@@ -297,7 +297,7 @@
   </channel>
   <channel id="LIVE EVENT 04">
     <display-name>LIVE EVENT 04</display-name>
-    <display-name>LIVE EVENT 04 - 10am Prelims Kabayel v Hysa</display-name>
+    <display-name>LIVE EVENT 04 - NO EVENT</display-name>
   </channel>
   <channel id="LIVE EVENT 05">
     <display-name>LIVE EVENT 05</display-name>
@@ -1511,7 +1511,7 @@
     <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261128220000 +0000" stop="20261129220000 +0000" channel="LIVE EVENT 04">
-    <title lang="en">Signing off</title>
+    <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261128220000 +0000" stop="20261129220000 +0000" channel="LIVE EVENT 05">
     <title lang="en">Signing off</title>
