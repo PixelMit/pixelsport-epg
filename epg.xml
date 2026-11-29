@@ -541,19 +541,19 @@
   </channel>
   <channel id="NBA League Pass 09">
     <display-name>NBA League Pass 09</display-name>
-    <display-name>NBA League Pass 09: Rockets vs 76ers (Rockets In-Arena) @ 28 Nov 08:30 PM ET</display-name>
+    <display-name>NBA League Pass 09: Knicks vs Hawks (Hawks In-Arena) @ 29 Nov 06:00 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 10">
     <display-name>NBA League Pass 10</display-name>
-    <display-name>NBA League Pass 10: Rockets vs 76ers (76ers In-Arena) @ 28 Nov 08:30 PM ET</display-name>
+    <display-name>NBA League Pass 10: Knicks vs Hawks (Knicks In-Arena) @ 29 Nov 06:00 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 11">
     <display-name>NBA League Pass 11</display-name>
-    <display-name>NBA League Pass 11: NO EVENT</display-name>
+    <display-name>NBA League Pass 11: Warriors vs Clippers (Clippers In-Arena) @ 29 Nov 08:30 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 12">
     <display-name>NBA League Pass 12</display-name>
-    <display-name>NBA League Pass 12: NO EVENT</display-name>
+    <display-name>NBA League Pass 12: Warriors vs Clippers (Warriors In-Arena) @ 29 Nov 08:30 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 13">
     <display-name>NBA League Pass 13</display-name>
@@ -2040,17 +2040,109 @@
   <programme start="20261130003000 +0000" stop="20261130160000 +0000" channel="NBA League Pass 08">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261129160000 +0000" stop="20261130160000 +0000" channel="NBA League Pass 09">
-    <title lang="en">No Event Today</title>
+  <programme start="20261129160000 +0000" stop="20261129170000 +0000" channel="NBA League Pass 09">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Knicks vs Hawks (Hawks In-Arena) starts Mon 30 Nov 10:00 AM</desc>
   </programme>
-  <programme start="20261129160000 +0000" stop="20261130160000 +0000" channel="NBA League Pass 10">
-    <title lang="en">No Event Today</title>
+  <programme start="20261129170000 +0000" stop="20261129190000 +0000" channel="NBA League Pass 09">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Knicks vs Hawks (Hawks In-Arena) starts Mon 30 Nov 10:00 AM</desc>
   </programme>
-  <programme start="20261129160000 +0000" stop="20261130160000 +0000" channel="NBA League Pass 11">
-    <title lang="en">No Event Today</title>
+  <programme start="20261129190000 +0000" stop="20261129210000 +0000" channel="NBA League Pass 09">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Knicks vs Hawks (Hawks In-Arena) starts Mon 30 Nov 10:00 AM</desc>
   </programme>
-  <programme start="20261129160000 +0000" stop="20261130160000 +0000" channel="NBA League Pass 12">
-    <title lang="en">No Event Today</title>
+  <programme start="20261129210000 +0000" stop="20261129230000 +0000" channel="NBA League Pass 09">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Knicks vs Hawks (Hawks In-Arena) starts Mon 30 Nov 10:00 AM</desc>
+  </programme>
+  <programme start="20261129230000 +0000" stop="20261130013000 +0000" channel="NBA League Pass 09">
+    <title lang="en">Knicks vs Hawks (Hawks In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 10:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261130013000 +0000" stop="20261130160000 +0000" channel="NBA League Pass 09">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129160000 +0000" stop="20261129170000 +0000" channel="NBA League Pass 10">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Knicks vs Hawks (Knicks In-Arena) starts Mon 30 Nov 10:00 AM</desc>
+  </programme>
+  <programme start="20261129170000 +0000" stop="20261129190000 +0000" channel="NBA League Pass 10">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Knicks vs Hawks (Knicks In-Arena) starts Mon 30 Nov 10:00 AM</desc>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261129210000 +0000" channel="NBA League Pass 10">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Knicks vs Hawks (Knicks In-Arena) starts Mon 30 Nov 10:00 AM</desc>
+  </programme>
+  <programme start="20261129210000 +0000" stop="20261129230000 +0000" channel="NBA League Pass 10">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Knicks vs Hawks (Knicks In-Arena) starts Mon 30 Nov 10:00 AM</desc>
+  </programme>
+  <programme start="20261129230000 +0000" stop="20261130013000 +0000" channel="NBA League Pass 10">
+    <title lang="en">Knicks vs Hawks (Knicks In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 10:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261130013000 +0000" stop="20261130160000 +0000" channel="NBA League Pass 10">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129160000 +0000" stop="20261129173000 +0000" channel="NBA League Pass 11">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Warriors vs Clippers (Clippers In-Arena) starts Mon 30 Nov 12:30 PM</desc>
+  </programme>
+  <programme start="20261129173000 +0000" stop="20261129193000 +0000" channel="NBA League Pass 11">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Warriors vs Clippers (Clippers In-Arena) starts Mon 30 Nov 12:30 PM</desc>
+  </programme>
+  <programme start="20261129193000 +0000" stop="20261129213000 +0000" channel="NBA League Pass 11">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Warriors vs Clippers (Clippers In-Arena) starts Mon 30 Nov 12:30 PM</desc>
+  </programme>
+  <programme start="20261129213000 +0000" stop="20261129233000 +0000" channel="NBA League Pass 11">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Warriors vs Clippers (Clippers In-Arena) starts Mon 30 Nov 12:30 PM</desc>
+  </programme>
+  <programme start="20261129233000 +0000" stop="20261130013000 +0000" channel="NBA League Pass 11">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Warriors vs Clippers (Clippers In-Arena) starts Mon 30 Nov 12:30 PM</desc>
+  </programme>
+  <programme start="20261130013000 +0000" stop="20261130040000 +0000" channel="NBA League Pass 11">
+    <title lang="en">Warriors vs Clippers (Clippers In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 12:30 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261130040000 +0000" stop="20261130160000 +0000" channel="NBA League Pass 11">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129160000 +0000" stop="20261129173000 +0000" channel="NBA League Pass 12">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Warriors vs Clippers (Warriors In-Arena) starts Mon 30 Nov 12:30 PM</desc>
+  </programme>
+  <programme start="20261129173000 +0000" stop="20261129193000 +0000" channel="NBA League Pass 12">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Warriors vs Clippers (Warriors In-Arena) starts Mon 30 Nov 12:30 PM</desc>
+  </programme>
+  <programme start="20261129193000 +0000" stop="20261129213000 +0000" channel="NBA League Pass 12">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Warriors vs Clippers (Warriors In-Arena) starts Mon 30 Nov 12:30 PM</desc>
+  </programme>
+  <programme start="20261129213000 +0000" stop="20261129233000 +0000" channel="NBA League Pass 12">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Warriors vs Clippers (Warriors In-Arena) starts Mon 30 Nov 12:30 PM</desc>
+  </programme>
+  <programme start="20261129233000 +0000" stop="20261130013000 +0000" channel="NBA League Pass 12">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Warriors vs Clippers (Warriors In-Arena) starts Mon 30 Nov 12:30 PM</desc>
+  </programme>
+  <programme start="20261130013000 +0000" stop="20261130040000 +0000" channel="NBA League Pass 12">
+    <title lang="en">Warriors vs Clippers (Warriors In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 12:30 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261130040000 +0000" stop="20261130160000 +0000" channel="NBA League Pass 12">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261129160000 +0000" stop="20261130160000 +0000" channel="NBA League Pass 13">
     <title lang="en">No Event Today</title>
