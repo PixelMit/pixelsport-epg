@@ -627,6 +627,150 @@
     <display-name>NBA League Pass 30</display-name>
     <display-name>NBA League Pass 30: NO EVENT</display-name>
   </channel>
+  <channel id="NFL Game Pass 01">
+    <display-name>NFL Game Pass 01</display-name>
+    <display-name>NFL Game Pass 01: NFL RedZone @ Nov 29 01:00 PM ET</display-name>
+  </channel>
+  <channel id="NFL Game Pass 02">
+    <display-name>NFL Game Pass 02</display-name>
+    <display-name>NFL Game Pass 02: Denver Broncos vs Pittsburgh Steelers @ Nov 27 03:00 PM ET - Prime Feed</display-name>
+  </channel>
+  <channel id="NFL Game Pass 03">
+    <display-name>NFL Game Pass 03</display-name>
+    <display-name>NFL Game Pass 03: Baltimore Ravens vs Houston Texans @ Nov 29 01:00 PM ET</display-name>
+  </channel>
+  <channel id="NFL Game Pass 04">
+    <display-name>NFL Game Pass 04</display-name>
+    <display-name>NFL Game Pass 04: New Orleans Saints vs Cincinnati Bengals @ Nov 29 01:00 PM ET</display-name>
+  </channel>
+  <channel id="NFL Game Pass 05">
+    <display-name>NFL Game Pass 05</display-name>
+    <display-name>NFL Game Pass 05: New York Giants vs Indianapolis Colts @ Nov 29 01:00 PM ET</display-name>
+  </channel>
+  <channel id="NFL Game Pass 06">
+    <display-name>NFL Game Pass 06</display-name>
+    <display-name>NFL Game Pass 06: New York Jets vs Miami Dolphins @ Nov 29 01:00 PM ET</display-name>
+  </channel>
+  <channel id="NFL Game Pass 07">
+    <display-name>NFL Game Pass 07</display-name>
+    <display-name>NFL Game Pass 07: Tennessee Titans vs Jacksonville Jaguars @ Nov 29 01:00 PM ET</display-name>
+  </channel>
+  <channel id="NFL Game Pass 08">
+    <display-name>NFL Game Pass 08</display-name>
+    <display-name>NFL Game Pass 08: New England Patriots vs Los Angeles Chargers @ Nov 29 04:05 PM ET</display-name>
+  </channel>
+  <channel id="NFL Game Pass 09">
+    <display-name>NFL Game Pass 09</display-name>
+    <display-name>NFL Game Pass 09: Seattle Seahawks vs San Francisco 49ers @ Nov 29 04:25 PM ET</display-name>
+  </channel>
+  <channel id="NFL Game Pass 10">
+    <display-name>NFL Game Pass 10</display-name>
+    <display-name>NFL Game Pass 10: Washington Commanders vs Arizona Cardinals @ Nov 29 04:25 PM ET</display-name>
+  </channel>
+  <channel id="NFL Game Pass 11">
+    <display-name>NFL Game Pass 11</display-name>
+    <display-name>NFL Game Pass 11: Las Vegas Raiders vs Cleveland Browns @ Nov 29 08:20 PM ET</display-name>
+  </channel>
+  <channel id="NFL Game Pass 12">
+    <display-name>NFL Game Pass 12</display-name>
+    <display-name>NFL Game Pass 12: [4K] Las Vegas Raiders vs Cleveland Browns @ Nov 29 08:20 PM ET</display-name>
+  </channel>
+  <channel id="NFL Game Pass 13">
+    <display-name>NFL Game Pass 13</display-name>
+    <display-name>NFL Game Pass 13: NO EVENT</display-name>
+  </channel>
+  <channel id="NFL Game Pass 14">
+    <display-name>NFL Game Pass 14</display-name>
+    <display-name>NFL Game Pass 14: NO EVENT</display-name>
+  </channel>
+  <channel id="NFL Game Pass 15">
+    <display-name>NFL Game Pass 15</display-name>
+    <display-name>NFL Game Pass 15: NO EVENT</display-name>
+  </channel>
+  <channel id="NFL Game Pass 16">
+    <display-name>NFL Game Pass 16</display-name>
+    <display-name>NFL Game Pass 16: NO EVENT</display-name>
+  </channel>
+  <channel id="NFL Multi Screen / HDR 01">
+    <display-name>NFL Multi Screen / HDR 01</display-name>
+    <display-name>NFL Multi Screen / HDR 01: TEN @ JAX, NYG @ IND, NYJ @ MIA, RedZone @ 29 Nov 01:00 PM ET</display-name>
+  </channel>
+  <channel id="NFL Multi Screen / HDR 02">
+    <display-name>NFL Multi Screen / HDR 02</display-name>
+    <display-name>NFL Multi Screen / HDR 02: NO @ CIN, TEN @ JAX, NYG @ IND, NYJ @ MIA @ 29 Nov 01:00 PM ET</display-name>
+  </channel>
+  <channel id="NFL Multi Screen / HDR 03">
+    <display-name>NFL Multi Screen / HDR 03</display-name>
+    <display-name>NFL Multi Screen / HDR 03: BAL @ HOU, TEN @ JAX, NYG @ IND, RedZone @ 29 Nov 01:00 PM ET</display-name>
+  </channel>
+  <channel id="NFL Multi Screen / HDR 04">
+    <display-name>NFL Multi Screen / HDR 04</display-name>
+    <display-name>NFL Multi Screen / HDR 04: ATL @ MIN, NO @ CIN, BAL @ HOU, TEN @ JAX @ 29 Nov 01:00 PM ET</display-name>
+  </channel>
+  <channel id="NFL Multi Screen / HDR 05">
+    <display-name>NFL Multi Screen / HDR 05</display-name>
+    <display-name>NFL Multi Screen / HDR 05: NO @ CIN, BAL @ HOU, NYG @ IND, RedZone @ 29 Nov 01:00 PM ET</display-name>
+  </channel>
+  <channel id="NFL Multi Screen / HDR 06">
+    <display-name>NFL Multi Screen / HDR 06</display-name>
+    <display-name>NFL Multi Screen / HDR 06: BAL @ HOU, TEN @ JAX, NYJ @ MIA, RedZone @ 29 Nov 01:00 PM ET</display-name>
+  </channel>
+  <channel id="NFL Multi Screen / HDR 07">
+    <display-name>NFL Multi Screen / HDR 07</display-name>
+    <display-name>NFL Multi Screen / HDR 07: NO @ CIN, BAL @ HOU, NYG @ IND, NYJ @ MIA @ 29 Nov 01:00 PM ET</display-name>
+  </channel>
+  <channel id="NFL Multi Screen / HDR 08">
+    <display-name>NFL Multi Screen / HDR 08</display-name>
+    <display-name>NFL Multi Screen / HDR 08: NO @ CIN, BAL @ HOU, NYJ @ MIA, RedZone @ 29 Nov 01:00 PM ET</display-name>
+  </channel>
+  <channel id="NFL Multi Screen / HDR 09">
+    <display-name>NFL Multi Screen / HDR 09</display-name>
+    <display-name>NFL Multi Screen / HDR 09: NO @ CIN, BAL @ HOU, TEN @ JAX, NYJ @ MIA @ 29 Nov 01:00 PM ET</display-name>
+  </channel>
+  <channel id="NFL Multi Screen / HDR 10">
+    <display-name>NFL Multi Screen / HDR 10</display-name>
+    <display-name>NFL Multi Screen / HDR 10: NO @ CIN, TEN @ JAX, NYG @ IND, RedZone @ 29 Nov 01:00 PM ET</display-name>
+  </channel>
+  <channel id="NFL Multi Screen / HDR 11">
+    <display-name>NFL Multi Screen / HDR 11</display-name>
+    <display-name>NFL Multi Screen / HDR 11: ATL @ MIN, NO @ CIN, BAL @ HOU, RedZone @ 29 Nov 01:00 PM ET</display-name>
+  </channel>
+  <channel id="NFL Multi Screen / HDR 12">
+    <display-name>NFL Multi Screen / HDR 12</display-name>
+    <display-name>NFL Multi Screen / HDR 12: ATL @ MIN, NYG @ IND, NYJ @ MIA, RedZone @ 29 Nov 01:00 PM ET</display-name>
+  </channel>
+  <channel id="NFL Multi Screen / HDR 13">
+    <display-name>NFL Multi Screen / HDR 13</display-name>
+    <display-name>NFL Multi Screen / HDR 13: RedZone, NE @ LAC, SEA @ SF, WAS @ ARI @ 29 Nov 04:05 PM ET</display-name>
+  </channel>
+  <channel id="NFL Multi Screen / HDR 14">
+    <display-name>NFL Multi Screen / HDR 14</display-name>
+    <display-name>NFL Multi Screen / HDR 14: NO EVENT</display-name>
+  </channel>
+  <channel id="NFL Multi Screen / HDR 15">
+    <display-name>NFL Multi Screen / HDR 15</display-name>
+    <display-name>NFL Multi Screen / HDR 15: NO EVENT</display-name>
+  </channel>
+  <channel id="NFL Multi Screen / HDR 16">
+    <display-name>NFL Multi Screen / HDR 16</display-name>
+    <display-name>NFL Multi Screen / HDR 16: NO EVENT</display-name>
+  </channel>
+  <channel id="NFL Multi Screen / HDR 17">
+    <display-name>NFL Multi Screen / HDR 17</display-name>
+    <display-name>NFL Multi Screen / HDR 17: NO EVENT</display-name>
+  </channel>
+  <channel id="NFL Multi Screen / HDR 18">
+    <display-name>NFL Multi Screen / HDR 18</display-name>
+    <display-name>NFL Multi Screen / HDR 18: NO EVENT</display-name>
+  </channel>
+  <channel id="NFL Multi Screen / HDR 19">
+    <display-name>NFL Multi Screen / HDR 19</display-name>
+    <display-name>NFL Multi Screen / HDR 19: NO EVENT</display-name>
+  </channel>
+  <channel id="NFL Multi Screen / HDR 20">
+    <display-name>NFL Multi Screen / HDR 20</display-name>
+    <display-name>NFL Multi Screen / HDR 20: NO EVENT</display-name>
+  </channel>
   <channel id="PL+ 01">
     <display-name>PL+ 01</display-name>
     <display-name>PL+ 01: Premier League: Brentford v Chelsea - World Feed [HDR] @ 18 Sep 07:50 PM London</display-name>
@@ -2034,6 +2178,290 @@
     <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261129190000 +0000" stop="20261130190000 +0000" channel="NBA League Pass 30">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261130004000 +0000" channel="NFL Game Pass 01">
+    <title lang="en">NFL RedZone ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261130004000 +0000" stop="20261130190000 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261130190000 +0000" channel="NFL Game Pass 02">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261130004000 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Baltimore Ravens vs Houston Texans ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261130004000 +0000" stop="20261130190000 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261130004000 +0000" channel="NFL Game Pass 04">
+    <title lang="en">New Orleans Saints vs Cincinnati Bengals ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261130004000 +0000" stop="20261130190000 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261130004000 +0000" channel="NFL Game Pass 05">
+    <title lang="en">New York Giants vs Indianapolis Colts ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261130004000 +0000" stop="20261130190000 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261130004000 +0000" channel="NFL Game Pass 06">
+    <title lang="en">New York Jets vs Miami Dolphins ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261130004000 +0000" stop="20261130190000 +0000" channel="NFL Game Pass 06">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261130004000 +0000" channel="NFL Game Pass 07">
+    <title lang="en">Tennessee Titans vs Jacksonville Jaguars ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261130004000 +0000" stop="20261130190000 +0000" channel="NFL Game Pass 07">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261129210500 +0000" channel="NFL Game Pass 08">
+    <title lang="en">Live in 3 hours</title>
+    <desc lang="en">New England Patriots vs Los Angeles Chargers starts Mon 30 Nov 8:05 AM</desc>
+  </programme>
+  <programme start="20261129210500 +0000" stop="20261130034500 +0000" channel="NFL Game Pass 08">
+    <title lang="en">New England Patriots vs Los Angeles Chargers ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 8:05 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261130034500 +0000" stop="20261130190000 +0000" channel="NFL Game Pass 08">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261129192500 +0000" channel="NFL Game Pass 09">
+    <title lang="en">Live in 3 hours</title>
+    <desc lang="en">Seattle Seahawks vs San Francisco 49ers starts Mon 30 Nov 8:25 AM</desc>
+  </programme>
+  <programme start="20261129192500 +0000" stop="20261129212500 +0000" channel="NFL Game Pass 09">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Seattle Seahawks vs San Francisco 49ers starts Mon 30 Nov 8:25 AM</desc>
+  </programme>
+  <programme start="20261129212500 +0000" stop="20261130040500 +0000" channel="NFL Game Pass 09">
+    <title lang="en">Seattle Seahawks vs San Francisco 49ers ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 8:25 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261130040500 +0000" stop="20261130190000 +0000" channel="NFL Game Pass 09">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261129192500 +0000" channel="NFL Game Pass 10">
+    <title lang="en">Live in 3 hours</title>
+    <desc lang="en">Washington Commanders vs Arizona Cardinals starts Mon 30 Nov 8:25 AM</desc>
+  </programme>
+  <programme start="20261129192500 +0000" stop="20261129212500 +0000" channel="NFL Game Pass 10">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Washington Commanders vs Arizona Cardinals starts Mon 30 Nov 8:25 AM</desc>
+  </programme>
+  <programme start="20261129212500 +0000" stop="20261130040500 +0000" channel="NFL Game Pass 10">
+    <title lang="en">Washington Commanders vs Arizona Cardinals ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 8:25 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261130040500 +0000" stop="20261130190000 +0000" channel="NFL Game Pass 10">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261129192000 +0000" channel="NFL Game Pass 11">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Las Vegas Raiders vs Cleveland Browns starts Mon 30 Nov 12:20 PM</desc>
+  </programme>
+  <programme start="20261129192000 +0000" stop="20261129212000 +0000" channel="NFL Game Pass 11">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Las Vegas Raiders vs Cleveland Browns starts Mon 30 Nov 12:20 PM</desc>
+  </programme>
+  <programme start="20261129212000 +0000" stop="20261129232000 +0000" channel="NFL Game Pass 11">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Las Vegas Raiders vs Cleveland Browns starts Mon 30 Nov 12:20 PM</desc>
+  </programme>
+  <programme start="20261129232000 +0000" stop="20261130012000 +0000" channel="NFL Game Pass 11">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Las Vegas Raiders vs Cleveland Browns starts Mon 30 Nov 12:20 PM</desc>
+  </programme>
+  <programme start="20261130012000 +0000" stop="20261130080000 +0000" channel="NFL Game Pass 11">
+    <title lang="en">Las Vegas Raiders vs Cleveland Browns ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 12:20 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261130080000 +0000" stop="20261130190000 +0000" channel="NFL Game Pass 11">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261129192000 +0000" channel="NFL Game Pass 12">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">[4K] Las Vegas Raiders vs Cleveland Browns starts Mon 30 Nov 12:20 PM</desc>
+  </programme>
+  <programme start="20261129192000 +0000" stop="20261129212000 +0000" channel="NFL Game Pass 12">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">[4K] Las Vegas Raiders vs Cleveland Browns starts Mon 30 Nov 12:20 PM</desc>
+  </programme>
+  <programme start="20261129212000 +0000" stop="20261129232000 +0000" channel="NFL Game Pass 12">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">[4K] Las Vegas Raiders vs Cleveland Browns starts Mon 30 Nov 12:20 PM</desc>
+  </programme>
+  <programme start="20261129232000 +0000" stop="20261130012000 +0000" channel="NFL Game Pass 12">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">[4K] Las Vegas Raiders vs Cleveland Browns starts Mon 30 Nov 12:20 PM</desc>
+  </programme>
+  <programme start="20261130012000 +0000" stop="20261130080000 +0000" channel="NFL Game Pass 12">
+    <title lang="en">[4K] Las Vegas Raiders vs Cleveland Browns ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 12:20 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261130080000 +0000" stop="20261130190000 +0000" channel="NFL Game Pass 12">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261130190000 +0000" channel="NFL Game Pass 13">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261130190000 +0000" channel="NFL Game Pass 14">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261130190000 +0000" channel="NFL Game Pass 15">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261130190000 +0000" channel="NFL Game Pass 16">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261130004000 +0000" channel="NFL Multi Screen / HDR 01">
+    <title lang="en">TEN @ JAX, NYG @ IND, NYJ @ MIA, RedZone ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261130004000 +0000" stop="20261130190000 +0000" channel="NFL Multi Screen / HDR 01">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261130004000 +0000" channel="NFL Multi Screen / HDR 02">
+    <title lang="en">NO @ CIN, TEN @ JAX, NYG @ IND, NYJ @ MIA ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261130004000 +0000" stop="20261130190000 +0000" channel="NFL Multi Screen / HDR 02">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261130004000 +0000" channel="NFL Multi Screen / HDR 03">
+    <title lang="en">BAL @ HOU, TEN @ JAX, NYG @ IND, RedZone ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261130004000 +0000" stop="20261130190000 +0000" channel="NFL Multi Screen / HDR 03">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261130004000 +0000" channel="NFL Multi Screen / HDR 04">
+    <title lang="en">ATL @ MIN, NO @ CIN, BAL @ HOU, TEN @ JAX ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261130004000 +0000" stop="20261130190000 +0000" channel="NFL Multi Screen / HDR 04">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261130004000 +0000" channel="NFL Multi Screen / HDR 05">
+    <title lang="en">NO @ CIN, BAL @ HOU, NYG @ IND, RedZone ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261130004000 +0000" stop="20261130190000 +0000" channel="NFL Multi Screen / HDR 05">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261130004000 +0000" channel="NFL Multi Screen / HDR 06">
+    <title lang="en">BAL @ HOU, TEN @ JAX, NYJ @ MIA, RedZone ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261130004000 +0000" stop="20261130190000 +0000" channel="NFL Multi Screen / HDR 06">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261130004000 +0000" channel="NFL Multi Screen / HDR 07">
+    <title lang="en">NO @ CIN, BAL @ HOU, NYG @ IND, NYJ @ MIA ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261130004000 +0000" stop="20261130190000 +0000" channel="NFL Multi Screen / HDR 07">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261130004000 +0000" channel="NFL Multi Screen / HDR 08">
+    <title lang="en">NO @ CIN, BAL @ HOU, NYJ @ MIA, RedZone ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261130004000 +0000" stop="20261130190000 +0000" channel="NFL Multi Screen / HDR 08">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261130004000 +0000" channel="NFL Multi Screen / HDR 09">
+    <title lang="en">NO @ CIN, BAL @ HOU, TEN @ JAX, NYJ @ MIA ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261130004000 +0000" stop="20261130190000 +0000" channel="NFL Multi Screen / HDR 09">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261130004000 +0000" channel="NFL Multi Screen / HDR 10">
+    <title lang="en">NO @ CIN, TEN @ JAX, NYG @ IND, RedZone ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261130004000 +0000" stop="20261130190000 +0000" channel="NFL Multi Screen / HDR 10">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261130004000 +0000" channel="NFL Multi Screen / HDR 11">
+    <title lang="en">ATL @ MIN, NO @ CIN, BAL @ HOU, RedZone ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261130004000 +0000" stop="20261130190000 +0000" channel="NFL Multi Screen / HDR 11">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261130004000 +0000" channel="NFL Multi Screen / HDR 12">
+    <title lang="en">ATL @ MIN, NYG @ IND, NYJ @ MIA, RedZone ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261130004000 +0000" stop="20261130190000 +0000" channel="NFL Multi Screen / HDR 12">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261129210500 +0000" channel="NFL Multi Screen / HDR 13">
+    <title lang="en">Live in 3 hours</title>
+    <desc lang="en">RedZone, NE @ LAC, SEA @ SF, WAS @ ARI starts Mon 30 Nov 8:05 AM</desc>
+  </programme>
+  <programme start="20261129210500 +0000" stop="20261130034500 +0000" channel="NFL Multi Screen / HDR 13">
+    <title lang="en">RedZone, NE @ LAC, SEA @ SF, WAS @ ARI ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 8:05 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261130034500 +0000" stop="20261130190000 +0000" channel="NFL Multi Screen / HDR 13">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261130190000 +0000" channel="NFL Multi Screen / HDR 14">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261130190000 +0000" channel="NFL Multi Screen / HDR 15">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261130190000 +0000" channel="NFL Multi Screen / HDR 16">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261130190000 +0000" channel="NFL Multi Screen / HDR 17">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261130190000 +0000" channel="NFL Multi Screen / HDR 18">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261130190000 +0000" channel="NFL Multi Screen / HDR 19">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261130190000 +0000" channel="NFL Multi Screen / HDR 20">
     <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261129190000 +0000" stop="20261130190000 +0000" channel="PL+ 01">
