@@ -2,27 +2,27 @@
 <tv generator-info-name="PixelSport">
   <channel id="EPL 01">
     <display-name>EPL 01</display-name>
-    <display-name>EPL01: Leeds 15:00 Coventry 28/11</display-name>
+    <display-name>EPL01: Everton 12:00 Liverpool 29/11</display-name>
   </channel>
   <channel id="EPL 02">
     <display-name>EPL 02</display-name>
-    <display-name>EPL02: Man Utd 15:00 Brentford 28/11</display-name>
+    <display-name>EPL02: Brighton 14:05 Newcastle Utd 29/11</display-name>
   </channel>
   <channel id="EPL 03">
     <display-name>EPL 03</display-name>
-    <display-name>EPL03: Ipswich 17:30 Aston Villa 28/11</display-name>
+    <display-name>EPL03: Crystal Palace 14:05 Hull 29/11</display-name>
   </channel>
   <channel id="EPL 04">
     <display-name>EPL 04</display-name>
-    <display-name>EPL04:</display-name>
+    <display-name>EPL04: Fulham 14:05 Bournemouth 29/11</display-name>
   </channel>
   <channel id="EPL 05">
     <display-name>EPL 05</display-name>
-    <display-name>EPL05:</display-name>
+    <display-name>EPL05: Sunderland 14:05 Spurs 29/11</display-name>
   </channel>
   <channel id="EPL 06">
     <display-name>EPL 06</display-name>
-    <display-name>EPL06:</display-name>
+    <display-name>EPL06: Arsenal 16:30 Man City 29/11</display-name>
   </channel>
   <channel id="EPL 07">
     <display-name>EPL 07</display-name>
@@ -1283,23 +1283,125 @@
     <display-name>Stan AU 50</display-name>
     <display-name>Stan AU 50: NO EVENT</display-name>
   </channel>
-  <programme start="20261129090000 +0000" stop="20261130090000 +0000" channel="EPL 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261129090000 +0000" stop="20261129100000 +0000" channel="EPL 01">
+    <title lang="en">Live in 3 hours</title>
+    <desc lang="en">Everton v Liverpool starts Sun 29 Nov 11:00 PM</desc>
   </programme>
-  <programme start="20261129090000 +0000" stop="20261130090000 +0000" channel="EPL 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261129100000 +0000" stop="20261129120000 +0000" channel="EPL 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Everton v Liverpool starts Sun 29 Nov 11:00 PM</desc>
   </programme>
-  <programme start="20261129090000 +0000" stop="20261130090000 +0000" channel="EPL 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261129120000 +0000" stop="20261129135500 +0000" channel="EPL 01">
+    <title lang="en">Everton v Liverpool ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 29 Nov 11:00 PM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261129090000 +0000" stop="20261130090000 +0000" channel="EPL 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261129135500 +0000" stop="20261130090000 +0000" channel="EPL 01">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261129090000 +0000" stop="20261130090000 +0000" channel="EPL 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20261129090000 +0000" stop="20261129100500 +0000" channel="EPL 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Brighton v Newcastle Utd starts Mon 30 Nov 1:05 AM</desc>
   </programme>
-  <programme start="20261129090000 +0000" stop="20261130090000 +0000" channel="EPL 06">
-    <title lang="en">No Event Today</title>
+  <programme start="20261129100500 +0000" stop="20261129120500 +0000" channel="EPL 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Brighton v Newcastle Utd starts Mon 30 Nov 1:05 AM</desc>
+  </programme>
+  <programme start="20261129120500 +0000" stop="20261129140500 +0000" channel="EPL 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Brighton v Newcastle Utd starts Mon 30 Nov 1:05 AM</desc>
+  </programme>
+  <programme start="20261129140500 +0000" stop="20261129160000 +0000" channel="EPL 02">
+    <title lang="en">Brighton v Newcastle Utd ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 1:05 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261129160000 +0000" stop="20261130090000 +0000" channel="EPL 02">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129090000 +0000" stop="20261129100500 +0000" channel="EPL 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Crystal Palace v Hull starts Mon 30 Nov 1:05 AM</desc>
+  </programme>
+  <programme start="20261129100500 +0000" stop="20261129120500 +0000" channel="EPL 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Crystal Palace v Hull starts Mon 30 Nov 1:05 AM</desc>
+  </programme>
+  <programme start="20261129120500 +0000" stop="20261129140500 +0000" channel="EPL 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Crystal Palace v Hull starts Mon 30 Nov 1:05 AM</desc>
+  </programme>
+  <programme start="20261129140500 +0000" stop="20261129160000 +0000" channel="EPL 03">
+    <title lang="en">Crystal Palace v Hull ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 1:05 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261129160000 +0000" stop="20261130090000 +0000" channel="EPL 03">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129090000 +0000" stop="20261129100500 +0000" channel="EPL 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Fulham v Bournemouth starts Mon 30 Nov 1:05 AM</desc>
+  </programme>
+  <programme start="20261129100500 +0000" stop="20261129120500 +0000" channel="EPL 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Fulham v Bournemouth starts Mon 30 Nov 1:05 AM</desc>
+  </programme>
+  <programme start="20261129120500 +0000" stop="20261129140500 +0000" channel="EPL 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Fulham v Bournemouth starts Mon 30 Nov 1:05 AM</desc>
+  </programme>
+  <programme start="20261129140500 +0000" stop="20261129160000 +0000" channel="EPL 04">
+    <title lang="en">Fulham v Bournemouth ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 1:05 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261129160000 +0000" stop="20261130090000 +0000" channel="EPL 04">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129090000 +0000" stop="20261129100500 +0000" channel="EPL 05">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Sunderland v Spurs starts Mon 30 Nov 1:05 AM</desc>
+  </programme>
+  <programme start="20261129100500 +0000" stop="20261129120500 +0000" channel="EPL 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Sunderland v Spurs starts Mon 30 Nov 1:05 AM</desc>
+  </programme>
+  <programme start="20261129120500 +0000" stop="20261129140500 +0000" channel="EPL 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Sunderland v Spurs starts Mon 30 Nov 1:05 AM</desc>
+  </programme>
+  <programme start="20261129140500 +0000" stop="20261129160000 +0000" channel="EPL 05">
+    <title lang="en">Sunderland v Spurs ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 1:05 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261129160000 +0000" stop="20261130090000 +0000" channel="EPL 05">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129090000 +0000" stop="20261129103000 +0000" channel="EPL 06">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Arsenal v Man City starts Mon 30 Nov 3:30 AM</desc>
+  </programme>
+  <programme start="20261129103000 +0000" stop="20261129123000 +0000" channel="EPL 06">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Arsenal v Man City starts Mon 30 Nov 3:30 AM</desc>
+  </programme>
+  <programme start="20261129123000 +0000" stop="20261129143000 +0000" channel="EPL 06">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Arsenal v Man City starts Mon 30 Nov 3:30 AM</desc>
+  </programme>
+  <programme start="20261129143000 +0000" stop="20261129163000 +0000" channel="EPL 06">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Arsenal v Man City starts Mon 30 Nov 3:30 AM</desc>
+  </programme>
+  <programme start="20261129163000 +0000" stop="20261129182500 +0000" channel="EPL 06">
+    <title lang="en">Arsenal v Man City ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 3:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261129182500 +0000" stop="20261130090000 +0000" channel="EPL 06">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261129090000 +0000" stop="20261130090000 +0000" channel="EPL 07">
     <title lang="en">No Event Today</title>
