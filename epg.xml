@@ -1085,43 +1085,43 @@
   </channel>
   <channel id="Stan AU 01">
     <display-name>Stan AU 01</display-name>
-    <display-name>Stan AU 01: Wales v Japan - Nations Championship Final 2026 @ 29 Nov 12:00 AM Sydney</display-name>
+    <display-name>Stan AU 01: Everton v Liverpool - Premier League Matchweek 12 2026/2027 @ 29 Nov 10:00 PM Sydney</display-name>
   </channel>
   <channel id="Stan AU 02">
     <display-name>Stan AU 02</display-name>
-    <display-name>Stan AU 02: Manchester United v Brentford - Premier League Matchweek 12 2026/2027 @ 29 Nov 01:00 AM Sydney</display-name>
+    <display-name>Stan AU 02: Scotland v Argentina - Nations Championship Final 2026 @ 30 Nov 12:00 AM Sydney</display-name>
   </channel>
   <channel id="Stan AU 03">
     <display-name>Stan AU 03</display-name>
-    <display-name>Stan AU 03: Leeds United v Coventry City - Premier League Matchweek 12 2026/2027 @ 29 Nov 01:50 AM Sydney</display-name>
+    <display-name>Stan AU 03: Men's Elite: Tabor - UCI Cyclo-cross World Cup 2026/27 @ 30 Nov 12:20 AM Sydney</display-name>
   </channel>
   <channel id="Stan AU 04">
     <display-name>Stan AU 04</display-name>
-    <display-name>Stan AU 04: England v New Zealand - Nations Championship Final 2026 @ 29 Nov 02:45 AM Sydney</display-name>
+    <display-name>Stan AU 04: Brighton &amp; Hove Albion v Newcastle United - Premier League Matchweek 12 2026/2027 @ 30 Nov 12:55 AM Sydney</display-name>
   </channel>
   <channel id="Stan AU 05">
     <display-name>Stan AU 05</display-name>
-    <display-name>Stan AU 05: Ipswich Town v Aston Villa - Premier League Matchweek 12 2026/2027 @ 29 Nov 04:20 AM Sydney</display-name>
+    <display-name>Stan AU 05: Fulham v Bournemouth - Premier League Matchweek 12 2026/2027 @ 30 Nov 12:55 AM Sydney</display-name>
   </channel>
   <channel id="Stan AU 06">
     <display-name>Stan AU 06</display-name>
-    <display-name>Stan AU 06: PL Saturday Wrap: Matchweek 12 - Nov 29 @ 29 Nov 07:00 AM Sydney</display-name>
+    <display-name>Stan AU 06: Crystal Palace v Hull City - Premier League Matchweek 12 2026/2027 @ 30 Nov 12:55 AM Sydney</display-name>
   </channel>
   <channel id="Stan AU 07">
     <display-name>Stan AU 07</display-name>
-    <display-name>Stan AU 07: Ulsan v Jeonbuk - K League 2026 @ 29 Nov 03:55 PM Sydney</display-name>
+    <display-name>Stan AU 07: Sunderland v Tottenham Hotspur - Premier League Matchweek 12 2026/2027 @ 30 Nov 12:55 AM Sydney</display-name>
   </channel>
   <channel id="Stan AU 08">
     <display-name>Stan AU 08</display-name>
-    <display-name>Stan AU 08: Kawasaki Frontale v Gamba Osaka - J.League 2026 @ 29 Nov 04:55 PM Sydney</display-name>
+    <display-name>Stan AU 08: Arsenal v Manchester City - Premier League Matchweek 12 2026/2027 @ 30 Nov 03:20 AM Sydney</display-name>
   </channel>
   <channel id="Stan AU 09">
     <display-name>Stan AU 09</display-name>
-    <display-name>Stan AU 09: Machida Zelvia v Tokyo Verdy - J.League 2026 @ 29 Nov 05:55 PM Sydney</display-name>
+    <display-name>Stan AU 09: France v South Africa - Nations Championship Final 2026 @ 30 Nov 03:30 AM Sydney</display-name>
   </channel>
   <channel id="Stan AU 10">
     <display-name>Stan AU 10</display-name>
-    <display-name>Stan AU 10: Incheon v Gangwon - K League 2026 @ 29 Nov 06:25 PM Sydney</display-name>
+    <display-name>Stan AU 10: PL Weekend Wrap: Matchweek 12 - Nov 30 @ 30 Nov 06:00 AM Sydney</display-name>
   </channel>
   <channel id="Stan AU 11">
     <display-name>Stan AU 11</display-name>
@@ -2230,34 +2230,148 @@
   <programme start="20261129120000 +0000" stop="20261130120000 +0000" channel="Paramount+ AU 50">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261129120000 +0000" stop="20261130120000 +0000" channel="Stan AU 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261129120000 +0000" stop="20261129125500 +0000" channel="Stan AU 01">
+    <title lang="en">Everton v Liverpool ᴸᶦᵛᵉ</title>
+    <desc lang="en">Premier League Matchweek 12 2026/2027 · Sun 29 Nov 10:00 PM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261129120000 +0000" stop="20261130120000 +0000" channel="Stan AU 02">
-    <title lang="en">No Event Today</title>
-  </programme>
-  <programme start="20261129120000 +0000" stop="20261130120000 +0000" channel="Stan AU 03">
-    <title lang="en">No Event Today</title>
-  </programme>
-  <programme start="20261129120000 +0000" stop="20261130120000 +0000" channel="Stan AU 04">
-    <title lang="en">No Event Today</title>
-  </programme>
-  <programme start="20261129120000 +0000" stop="20261130120000 +0000" channel="Stan AU 05">
-    <title lang="en">No Event Today</title>
-  </programme>
-  <programme start="20261129120000 +0000" stop="20261130120000 +0000" channel="Stan AU 06">
-    <title lang="en">No Event Today</title>
-  </programme>
-  <programme start="20261129120000 +0000" stop="20261130120000 +0000" channel="Stan AU 07">
+  <programme start="20261129125500 +0000" stop="20261130120000 +0000" channel="Stan AU 01">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261129120000 +0000" stop="20261130120000 +0000" channel="Stan AU 08">
+  <programme start="20261129120000 +0000" stop="20261129130000 +0000" channel="Stan AU 02">
+    <title lang="en">Live in 1 hour</title>
+    <desc lang="en">Scotland v Argentina starts Mon 30 Nov 12:00 AM · Nations Championship Final 2026</desc>
+  </programme>
+  <programme start="20261129130000 +0000" stop="20261129145500 +0000" channel="Stan AU 02">
+    <title lang="en">Scotland v Argentina ᴸᶦᵛᵉ</title>
+    <desc lang="en">Nations Championship Final 2026 · Mon 30 Nov 12:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261129145500 +0000" stop="20261130120000 +0000" channel="Stan AU 02">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261129120000 +0000" stop="20261130120000 +0000" channel="Stan AU 09">
+  <programme start="20261129120000 +0000" stop="20261129132000 +0000" channel="Stan AU 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Men's Elite: Tabor starts Mon 30 Nov 12:20 AM · UCI Cyclo-cross World Cup 2026/27</desc>
+  </programme>
+  <programme start="20261129132000 +0000" stop="20261129151500 +0000" channel="Stan AU 03">
+    <title lang="en">Men's Elite: Tabor ᴸᶦᵛᵉ</title>
+    <desc lang="en">UCI Cyclo-cross World Cup 2026/27 · Mon 30 Nov 12:20 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261129151500 +0000" stop="20261130120000 +0000" channel="Stan AU 03">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261129120000 +0000" stop="20261130120000 +0000" channel="Stan AU 10">
+  <programme start="20261129120000 +0000" stop="20261129135500 +0000" channel="Stan AU 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Brighton &amp; Hove Albion v Newcastle United starts Mon 30 Nov 12:55 AM · Premier League Matchweek 12 2026/2027</desc>
+  </programme>
+  <programme start="20261129135500 +0000" stop="20261129155000 +0000" channel="Stan AU 04">
+    <title lang="en">Brighton &amp; Hove Albion v Newcastle United ᴸᶦᵛᵉ</title>
+    <desc lang="en">Premier League Matchweek 12 2026/2027 · Mon 30 Nov 12:55 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261129155000 +0000" stop="20261130120000 +0000" channel="Stan AU 04">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129120000 +0000" stop="20261129135500 +0000" channel="Stan AU 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Fulham v Bournemouth starts Mon 30 Nov 12:55 AM · Premier League Matchweek 12 2026/2027</desc>
+  </programme>
+  <programme start="20261129135500 +0000" stop="20261129155000 +0000" channel="Stan AU 05">
+    <title lang="en">Fulham v Bournemouth ᴸᶦᵛᵉ</title>
+    <desc lang="en">Premier League Matchweek 12 2026/2027 · Mon 30 Nov 12:55 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261129155000 +0000" stop="20261130120000 +0000" channel="Stan AU 05">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129120000 +0000" stop="20261129135500 +0000" channel="Stan AU 06">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Crystal Palace v Hull City starts Mon 30 Nov 12:55 AM · Premier League Matchweek 12 2026/2027</desc>
+  </programme>
+  <programme start="20261129135500 +0000" stop="20261129155000 +0000" channel="Stan AU 06">
+    <title lang="en">Crystal Palace v Hull City ᴸᶦᵛᵉ</title>
+    <desc lang="en">Premier League Matchweek 12 2026/2027 · Mon 30 Nov 12:55 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261129155000 +0000" stop="20261130120000 +0000" channel="Stan AU 06">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129120000 +0000" stop="20261129135500 +0000" channel="Stan AU 07">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Sunderland v Tottenham Hotspur starts Mon 30 Nov 12:55 AM · Premier League Matchweek 12 2026/2027</desc>
+  </programme>
+  <programme start="20261129135500 +0000" stop="20261129155000 +0000" channel="Stan AU 07">
+    <title lang="en">Sunderland v Tottenham Hotspur ᴸᶦᵛᵉ</title>
+    <desc lang="en">Premier League Matchweek 12 2026/2027 · Mon 30 Nov 12:55 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261129155000 +0000" stop="20261130120000 +0000" channel="Stan AU 07">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129120000 +0000" stop="20261129122000 +0000" channel="Stan AU 08">
+    <title lang="en">Live in 5 hours</title>
+    <desc lang="en">Arsenal v Manchester City starts Mon 30 Nov 3:20 AM · Premier League Matchweek 12 2026/2027</desc>
+  </programme>
+  <programme start="20261129122000 +0000" stop="20261129142000 +0000" channel="Stan AU 08">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Arsenal v Manchester City starts Mon 30 Nov 3:20 AM · Premier League Matchweek 12 2026/2027</desc>
+  </programme>
+  <programme start="20261129142000 +0000" stop="20261129162000 +0000" channel="Stan AU 08">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Arsenal v Manchester City starts Mon 30 Nov 3:20 AM · Premier League Matchweek 12 2026/2027</desc>
+  </programme>
+  <programme start="20261129162000 +0000" stop="20261129181500 +0000" channel="Stan AU 08">
+    <title lang="en">Arsenal v Manchester City ᴸᶦᵛᵉ</title>
+    <desc lang="en">Premier League Matchweek 12 2026/2027 · Mon 30 Nov 3:20 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261129181500 +0000" stop="20261130120000 +0000" channel="Stan AU 08">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129120000 +0000" stop="20261129123000 +0000" channel="Stan AU 09">
+    <title lang="en">Live in 5 hours</title>
+    <desc lang="en">France v South Africa starts Mon 30 Nov 3:30 AM · Nations Championship Final 2026</desc>
+  </programme>
+  <programme start="20261129123000 +0000" stop="20261129143000 +0000" channel="Stan AU 09">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">France v South Africa starts Mon 30 Nov 3:30 AM · Nations Championship Final 2026</desc>
+  </programme>
+  <programme start="20261129143000 +0000" stop="20261129163000 +0000" channel="Stan AU 09">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">France v South Africa starts Mon 30 Nov 3:30 AM · Nations Championship Final 2026</desc>
+  </programme>
+  <programme start="20261129163000 +0000" stop="20261129182500 +0000" channel="Stan AU 09">
+    <title lang="en">France v South Africa ᴸᶦᵛᵉ</title>
+    <desc lang="en">Nations Championship Final 2026 · Mon 30 Nov 3:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261129182500 +0000" stop="20261130120000 +0000" channel="Stan AU 09">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129120000 +0000" stop="20261129130000 +0000" channel="Stan AU 10">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">PL Weekend Wrap: Matchweek 12 starts Mon 30 Nov 6:00 AM · Nov 30</desc>
+  </programme>
+  <programme start="20261129130000 +0000" stop="20261129150000 +0000" channel="Stan AU 10">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">PL Weekend Wrap: Matchweek 12 starts Mon 30 Nov 6:00 AM · Nov 30</desc>
+  </programme>
+  <programme start="20261129150000 +0000" stop="20261129170000 +0000" channel="Stan AU 10">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">PL Weekend Wrap: Matchweek 12 starts Mon 30 Nov 6:00 AM · Nov 30</desc>
+  </programme>
+  <programme start="20261129170000 +0000" stop="20261129190000 +0000" channel="Stan AU 10">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">PL Weekend Wrap: Matchweek 12 starts Mon 30 Nov 6:00 AM · Nov 30</desc>
+  </programme>
+  <programme start="20261129190000 +0000" stop="20261129205500 +0000" channel="Stan AU 10">
+    <title lang="en">PL Weekend Wrap: Matchweek 12 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Nov 30 · Mon 30 Nov 6:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261129205500 +0000" stop="20261130120000 +0000" channel="Stan AU 10">
     <title lang="en">Signing off</title>
   </programme>
   <programme start="20261129120000 +0000" stop="20261130120000 +0000" channel="Stan AU 11">
