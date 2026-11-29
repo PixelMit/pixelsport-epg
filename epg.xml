@@ -85,55 +85,55 @@
   </channel>
   <channel id="Kayo AU 01">
     <display-name>Kayo AU 01</display-name>
-    <display-name>Kayo AU 01: NO EVENT</display-name>
+    <display-name>Kayo AU 01: Tennis Davis Cup Finals Davis Cup Final Italy v Spain @ Nov 30 12:00AM AEST</display-name>
   </channel>
   <channel id="Kayo AU 02">
     <display-name>Kayo AU 02</display-name>
-    <display-name>Kayo AU 02: NO EVENT</display-name>
+    <display-name>Kayo AU 02: Pool Mosconi Cup Mosconi Cup Day 3 @ Nov 30 4:00AM AEST</display-name>
   </channel>
   <channel id="Kayo AU 03">
     <display-name>Kayo AU 03</display-name>
-    <display-name>Kayo AU 03: NO EVENT</display-name>
+    <display-name>Kayo AU 03: American Football NFL Bengals v Saints @ Nov 30 4:00AM AEST</display-name>
   </channel>
   <channel id="Kayo AU 04">
     <display-name>Kayo AU 04</display-name>
-    <display-name>Kayo AU 04: NO EVENT</display-name>
+    <display-name>Kayo AU 04: American Football NFL Titans V Jaguars @ Nov 30 4:00AM AEST</display-name>
   </channel>
   <channel id="Kayo AU 05">
     <display-name>Kayo AU 05</display-name>
-    <display-name>Kayo AU 05: NO EVENT</display-name>
+    <display-name>Kayo AU 05: Darts Players Championship Players Championship Final Day NS @ Nov 30 5:00AM AEST</display-name>
   </channel>
   <channel id="Kayo AU 06">
     <display-name>Kayo AU 06</display-name>
-    <display-name>Kayo AU 06: NO EVENT</display-name>
+    <display-name>Kayo AU 06: Football Serie A Como v Juventus @ Nov 30 5:38AM AEST</display-name>
   </channel>
   <channel id="Kayo AU 07">
     <display-name>Kayo AU 07</display-name>
-    <display-name>Kayo AU 07: NO EVENT</display-name>
+    <display-name>Kayo AU 07: Football LALIGA EA Sports Real Sociedad v Sevilla @ Nov 30 5:55AM AEST</display-name>
   </channel>
   <channel id="Kayo AU 08">
     <display-name>Kayo AU 08</display-name>
-    <display-name>Kayo AU 08: NO EVENT</display-name>
+    <display-name>Kayo AU 08: Golf WTGL Detroit v Atlanta @ Nov 30 6:30AM AEST</display-name>
   </channel>
   <channel id="Kayo AU 09">
     <display-name>Kayo AU 09</display-name>
-    <display-name>Kayo AU 09: NO EVENT</display-name>
+    <display-name>Kayo AU 09: Basketball NCAA Men's Basketball St. Louis v South Florida @ Nov 30 7:00AM AEST</display-name>
   </channel>
   <channel id="Kayo AU 10">
     <display-name>Kayo AU 10</display-name>
-    <display-name>Kayo AU 10: NO EVENT</display-name>
+    <display-name>Kayo AU 10: American Football NFL 49ers v Seahawks @ Nov 30 7:25AM AEST</display-name>
   </channel>
   <channel id="Kayo AU 11">
     <display-name>Kayo AU 11</display-name>
-    <display-name>Kayo AU 11: NO EVENT</display-name>
+    <display-name>Kayo AU 11: Cricket ICC World Test Championship New Zealand v India Second Test Day 4 @ Nov 30 7:30AM AEST</display-name>
   </channel>
   <channel id="Kayo AU 12">
     <display-name>Kayo AU 12</display-name>
-    <display-name>Kayo AU 12: NO EVENT</display-name>
+    <display-name>Kayo AU 12: American Football NFL Browns v Raiders @ Nov 30 11:15AM AEST</display-name>
   </channel>
   <channel id="Kayo AU 13">
     <display-name>Kayo AU 13</display-name>
-    <display-name>Kayo AU 13: NO EVENT</display-name>
+    <display-name>Kayo AU 13: Basketball NBA Kings v Timberwolves @ Nov 30 12:00PM AEST</display-name>
   </channel>
   <channel id="Kayo AU 14">
     <display-name>Kayo AU 14</display-name>
@@ -1491,43 +1491,143 @@
     <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261129200000 +0000" stop="20261130200000 +0000" channel="Kayo AU 01">
-    <title lang="en">No Event Today</title>
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261129200000 +0000" stop="20261130200000 +0000" channel="Kayo AU 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261129200000 +0000" stop="20261129210000 +0000" channel="Kayo AU 02">
+    <title lang="en">Pool Mosconi Cup Mosconi Cup Day 3 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 5:00 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261129200000 +0000" stop="20261130200000 +0000" channel="Kayo AU 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261129210000 +0000" stop="20261130200000 +0000" channel="Kayo AU 02">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261129200000 +0000" stop="20261130200000 +0000" channel="Kayo AU 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261129200000 +0000" stop="20261129210000 +0000" channel="Kayo AU 03">
+    <title lang="en">American Football NFL Bengals v Saints ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 5:00 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261129200000 +0000" stop="20261130200000 +0000" channel="Kayo AU 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20261129210000 +0000" stop="20261130200000 +0000" channel="Kayo AU 03">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261129200000 +0000" stop="20261130200000 +0000" channel="Kayo AU 06">
-    <title lang="en">No Event Today</title>
+  <programme start="20261129200000 +0000" stop="20261129210000 +0000" channel="Kayo AU 04">
+    <title lang="en">American Football NFL Titans V Jaguars ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 5:00 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261129200000 +0000" stop="20261130200000 +0000" channel="Kayo AU 07">
-    <title lang="en">No Event Today</title>
+  <programme start="20261129210000 +0000" stop="20261130200000 +0000" channel="Kayo AU 04">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261129200000 +0000" stop="20261130200000 +0000" channel="Kayo AU 08">
-    <title lang="en">No Event Today</title>
+  <programme start="20261129200000 +0000" stop="20261129220000 +0000" channel="Kayo AU 05">
+    <title lang="en">Darts Players Championship Players Championship Final Day NS ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 6:00 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261129200000 +0000" stop="20261130200000 +0000" channel="Kayo AU 09">
-    <title lang="en">No Event Today</title>
+  <programme start="20261129220000 +0000" stop="20261130200000 +0000" channel="Kayo AU 05">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261129200000 +0000" stop="20261130200000 +0000" channel="Kayo AU 10">
-    <title lang="en">No Event Today</title>
+  <programme start="20261129200000 +0000" stop="20261129223800 +0000" channel="Kayo AU 06">
+    <title lang="en">Football Serie A Como v Juventus ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 6:38 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261129200000 +0000" stop="20261130200000 +0000" channel="Kayo AU 11">
-    <title lang="en">No Event Today</title>
+  <programme start="20261129223800 +0000" stop="20261130200000 +0000" channel="Kayo AU 06">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261129200000 +0000" stop="20261130200000 +0000" channel="Kayo AU 12">
-    <title lang="en">No Event Today</title>
+  <programme start="20261129200000 +0000" stop="20261129225500 +0000" channel="Kayo AU 07">
+    <title lang="en">Football LALIGA EA Sports Real Sociedad v Sevilla ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 6:55 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261129200000 +0000" stop="20261130200000 +0000" channel="Kayo AU 13">
-    <title lang="en">No Event Today</title>
+  <programme start="20261129225500 +0000" stop="20261130200000 +0000" channel="Kayo AU 07">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129200000 +0000" stop="20261129203000 +0000" channel="Kayo AU 08">
+    <title lang="en">Live in 1 hour</title>
+    <desc lang="en">Golf WTGL Detroit v Atlanta starts Mon 30 Nov 7:30 AM</desc>
+  </programme>
+  <programme start="20261129203000 +0000" stop="20261129233000 +0000" channel="Kayo AU 08">
+    <title lang="en">Golf WTGL Detroit v Atlanta ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 7:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261129233000 +0000" stop="20261130200000 +0000" channel="Kayo AU 08">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129200000 +0000" stop="20261129210000 +0000" channel="Kayo AU 09">
+    <title lang="en">Live in 1 hour</title>
+    <desc lang="en">Basketball NCAA Men's Basketball St. Louis v South Florida starts Mon 30 Nov 8:00 AM</desc>
+  </programme>
+  <programme start="20261129210000 +0000" stop="20261130000000 +0000" channel="Kayo AU 09">
+    <title lang="en">Basketball NCAA Men's Basketball St. Louis v South Florida ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 8:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261130000000 +0000" stop="20261130200000 +0000" channel="Kayo AU 09">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129200000 +0000" stop="20261129212500 +0000" channel="Kayo AU 10">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">American Football NFL 49ers v Seahawks starts Mon 30 Nov 8:25 AM</desc>
+  </programme>
+  <programme start="20261129212500 +0000" stop="20261130002500 +0000" channel="Kayo AU 10">
+    <title lang="en">American Football NFL 49ers v Seahawks ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 8:25 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261130002500 +0000" stop="20261130200000 +0000" channel="Kayo AU 10">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129200000 +0000" stop="20261129213000 +0000" channel="Kayo AU 11">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Cricket ICC World Test Championship New Zealand v India Second Test Day 4 starts Mon 30 Nov 8:30 AM</desc>
+  </programme>
+  <programme start="20261129213000 +0000" stop="20261130003000 +0000" channel="Kayo AU 11">
+    <title lang="en">Cricket ICC World Test Championship New Zealand v India Second Test Day 4 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 8:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261130003000 +0000" stop="20261130200000 +0000" channel="Kayo AU 11">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129200000 +0000" stop="20261129211500 +0000" channel="Kayo AU 12">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">American Football NFL Browns v Raiders starts Mon 30 Nov 12:15 PM</desc>
+  </programme>
+  <programme start="20261129211500 +0000" stop="20261129231500 +0000" channel="Kayo AU 12">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">American Football NFL Browns v Raiders starts Mon 30 Nov 12:15 PM</desc>
+  </programme>
+  <programme start="20261129231500 +0000" stop="20261130011500 +0000" channel="Kayo AU 12">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">American Football NFL Browns v Raiders starts Mon 30 Nov 12:15 PM</desc>
+  </programme>
+  <programme start="20261130011500 +0000" stop="20261130041500 +0000" channel="Kayo AU 12">
+    <title lang="en">American Football NFL Browns v Raiders ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 12:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261130041500 +0000" stop="20261130200000 +0000" channel="Kayo AU 12">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129200000 +0000" stop="20261129220000 +0000" channel="Kayo AU 13">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Basketball NBA Kings v Timberwolves starts Mon 30 Nov 1:00 PM</desc>
+  </programme>
+  <programme start="20261129220000 +0000" stop="20261130000000 +0000" channel="Kayo AU 13">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Basketball NBA Kings v Timberwolves starts Mon 30 Nov 1:00 PM</desc>
+  </programme>
+  <programme start="20261130000000 +0000" stop="20261130020000 +0000" channel="Kayo AU 13">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Basketball NBA Kings v Timberwolves starts Mon 30 Nov 1:00 PM</desc>
+  </programme>
+  <programme start="20261130020000 +0000" stop="20261130050000 +0000" channel="Kayo AU 13">
+    <title lang="en">Basketball NBA Kings v Timberwolves ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 1:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261130050000 +0000" stop="20261130200000 +0000" channel="Kayo AU 13">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261129200000 +0000" stop="20261130200000 +0000" channel="Kayo AU 14">
     <title lang="en">No Event Today</title>
