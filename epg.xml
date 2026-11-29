@@ -149,35 +149,35 @@
   </channel>
   <channel id="Kayo AU 17">
     <display-name>Kayo AU 17</display-name>
-    <display-name>Kayo AU 17: NO EVENT</display-name>
+    <display-name>Kayo AU 17: Football Serie A Udinese v Fiorentina @ Nov 29 9:23PM AEST</display-name>
   </channel>
   <channel id="Kayo AU 18">
     <display-name>Kayo AU 18</display-name>
-    <display-name>Kayo AU 18: NO EVENT</display-name>
+    <display-name>Kayo AU 18: Basketball WC Qualification Asia Domestic Jordan v Australia @ Nov 29 9:50PM AEST</display-name>
   </channel>
   <channel id="Kayo AU 19">
     <display-name>Kayo AU 19</display-name>
-    <display-name>Kayo AU 19: NO EVENT</display-name>
+    <display-name>Kayo AU 19: Football Sky Bet Championship Swansea v Cardiff City @ Nov 29 9:52PM AEST</display-name>
   </channel>
   <channel id="Kayo AU 20">
     <display-name>Kayo AU 20</display-name>
-    <display-name>Kayo AU 20: NO EVENT</display-name>
+    <display-name>Kayo AU 20: Motorsport Formula 2 Qatar Feature Race @ Nov 29 9:55PM AEST</display-name>
   </channel>
   <channel id="Kayo AU 21">
     <display-name>Kayo AU 21</display-name>
-    <display-name>Kayo AU 21: NO EVENT</display-name>
+    <display-name>Kayo AU 21: Motorsport MotoGP MotoGP Valencia Race @ Nov 29 10:15PM AEST</display-name>
   </channel>
   <channel id="Kayo AU 22">
     <display-name>Kayo AU 22</display-name>
-    <display-name>Kayo AU 22: NO EVENT</display-name>
+    <display-name>Kayo AU 22: Golf ELPGA Costa Del Sol Open Final Round @ Nov 29 11:00PM AEST</display-name>
   </channel>
   <channel id="Kayo AU 23">
     <display-name>Kayo AU 23</display-name>
-    <display-name>Kayo AU 23: NO EVENT</display-name>
+    <display-name>Kayo AU 23: Darts Players Championship Players Championship Final Day DS @ Nov 29 11:00PM AEST</display-name>
   </channel>
   <channel id="Kayo AU 24">
     <display-name>Kayo AU 24</display-name>
-    <display-name>Kayo AU 24: NO EVENT</display-name>
+    <display-name>Kayo AU 24: Football Serie A Sassuolo v Napoli @ Nov 29 11:53PM AEST</display-name>
   </channel>
   <channel id="Kayo AU 25">
     <display-name>Kayo AU 25</display-name>
@@ -285,11 +285,11 @@
   </channel>
   <channel id="LIVE EVENT 01">
     <display-name>LIVE EVENT 01</display-name>
-    <display-name>LIVE EVENT 01 - 5pm WWE Survivor Series War Games</display-name>
+    <display-name>LIVE EVENT 01 - NO EVENT</display-name>
   </channel>
   <channel id="LIVE EVENT 02">
     <display-name>LIVE EVENT 02</display-name>
-    <display-name>LIVE EVENT 02 - (SD) WWE Survivor Series War Games</display-name>
+    <display-name>LIVE EVENT 02 - NO EVENT</display-name>
   </channel>
   <channel id="LIVE EVENT 03">
     <display-name>LIVE EVENT 03</display-name>
@@ -329,11 +329,11 @@
   </channel>
   <channel id="LIVE EVENT 12">
     <display-name>LIVE EVENT 12</display-name>
-    <display-name>LIVE EVENT 12 - 7pm ACW November Reign</display-name>
+    <display-name>LIVE EVENT 12 - NO EVENT</display-name>
   </channel>
   <channel id="LIVE EVENT 13">
     <display-name>LIVE EVENT 13</display-name>
-    <display-name>LIVE EVENT 13 - 10pm MMA Mexico 10</display-name>
+    <display-name>LIVE EVENT 13 - NO EVENT</display-name>
   </channel>
   <channel id="LIVE EVENT 14">
     <display-name>LIVE EVENT 14</display-name>
@@ -345,11 +345,11 @@
   </channel>
   <channel id="LIVE EVENT 16">
     <display-name>LIVE EVENT 16</display-name>
-    <display-name>LIVE EVENT 16 - 1pm 4 Cylinder Nationals Cherokee</display-name>
+    <display-name>LIVE EVENT 16 - NO EVENT</display-name>
   </channel>
   <channel id="LIVE EVENT 17">
     <display-name>LIVE EVENT 17</display-name>
-    <display-name>LIVE EVENT 17 - 6:15pm USAC Turkey Night Grand Prix Ventura</display-name>
+    <display-name>LIVE EVENT 17 - NO EVENT</display-name>
   </channel>
   <channel id="LIVE EVENT 18">
     <display-name>LIVE EVENT 18</display-name>
@@ -1564,29 +1564,213 @@
   <programme start="20261129140000 +0000" stop="20261130040000 +0000" channel="Kayo AU 16">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261129040000 +0000" stop="20261130040000 +0000" channel="Kayo AU 17">
-    <title lang="en">No Event Today</title>
+  <programme start="20261129040000 +0000" stop="20261129052300 +0000" channel="Kayo AU 17">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Football Serie A Udinese v Fiorentina starts Sun 29 Nov 10:23 PM</desc>
   </programme>
-  <programme start="20261129040000 +0000" stop="20261130040000 +0000" channel="Kayo AU 18">
-    <title lang="en">No Event Today</title>
+  <programme start="20261129052300 +0000" stop="20261129072300 +0000" channel="Kayo AU 17">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Football Serie A Udinese v Fiorentina starts Sun 29 Nov 10:23 PM</desc>
   </programme>
-  <programme start="20261129040000 +0000" stop="20261130040000 +0000" channel="Kayo AU 19">
-    <title lang="en">No Event Today</title>
+  <programme start="20261129072300 +0000" stop="20261129092300 +0000" channel="Kayo AU 17">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Football Serie A Udinese v Fiorentina starts Sun 29 Nov 10:23 PM</desc>
   </programme>
-  <programme start="20261129040000 +0000" stop="20261130040000 +0000" channel="Kayo AU 20">
-    <title lang="en">No Event Today</title>
+  <programme start="20261129092300 +0000" stop="20261129112300 +0000" channel="Kayo AU 17">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Football Serie A Udinese v Fiorentina starts Sun 29 Nov 10:23 PM</desc>
   </programme>
-  <programme start="20261129040000 +0000" stop="20261130040000 +0000" channel="Kayo AU 21">
-    <title lang="en">No Event Today</title>
+  <programme start="20261129112300 +0000" stop="20261129142300 +0000" channel="Kayo AU 17">
+    <title lang="en">Football Serie A Udinese v Fiorentina ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 29 Nov 10:23 PM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261129040000 +0000" stop="20261130040000 +0000" channel="Kayo AU 22">
-    <title lang="en">No Event Today</title>
+  <programme start="20261129142300 +0000" stop="20261130040000 +0000" channel="Kayo AU 17">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261129040000 +0000" stop="20261130040000 +0000" channel="Kayo AU 23">
-    <title lang="en">No Event Today</title>
+  <programme start="20261129040000 +0000" stop="20261129055000 +0000" channel="Kayo AU 18">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Basketball WC Qualification Asia Domestic Jordan v Australia starts Sun 29 Nov 10:50 PM</desc>
   </programme>
-  <programme start="20261129040000 +0000" stop="20261130040000 +0000" channel="Kayo AU 24">
-    <title lang="en">No Event Today</title>
+  <programme start="20261129055000 +0000" stop="20261129075000 +0000" channel="Kayo AU 18">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Basketball WC Qualification Asia Domestic Jordan v Australia starts Sun 29 Nov 10:50 PM</desc>
+  </programme>
+  <programme start="20261129075000 +0000" stop="20261129095000 +0000" channel="Kayo AU 18">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Basketball WC Qualification Asia Domestic Jordan v Australia starts Sun 29 Nov 10:50 PM</desc>
+  </programme>
+  <programme start="20261129095000 +0000" stop="20261129115000 +0000" channel="Kayo AU 18">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Basketball WC Qualification Asia Domestic Jordan v Australia starts Sun 29 Nov 10:50 PM</desc>
+  </programme>
+  <programme start="20261129115000 +0000" stop="20261129145000 +0000" channel="Kayo AU 18">
+    <title lang="en">Basketball WC Qualification Asia Domestic Jordan v Australia ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 29 Nov 10:50 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261129145000 +0000" stop="20261130040000 +0000" channel="Kayo AU 18">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129040000 +0000" stop="20261129055200 +0000" channel="Kayo AU 19">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Football Sky Bet Championship Swansea v Cardiff City starts Sun 29 Nov 10:52 PM</desc>
+  </programme>
+  <programme start="20261129055200 +0000" stop="20261129075200 +0000" channel="Kayo AU 19">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Football Sky Bet Championship Swansea v Cardiff City starts Sun 29 Nov 10:52 PM</desc>
+  </programme>
+  <programme start="20261129075200 +0000" stop="20261129095200 +0000" channel="Kayo AU 19">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Football Sky Bet Championship Swansea v Cardiff City starts Sun 29 Nov 10:52 PM</desc>
+  </programme>
+  <programme start="20261129095200 +0000" stop="20261129115200 +0000" channel="Kayo AU 19">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Football Sky Bet Championship Swansea v Cardiff City starts Sun 29 Nov 10:52 PM</desc>
+  </programme>
+  <programme start="20261129115200 +0000" stop="20261129145200 +0000" channel="Kayo AU 19">
+    <title lang="en">Football Sky Bet Championship Swansea v Cardiff City ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 29 Nov 10:52 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261129145200 +0000" stop="20261130040000 +0000" channel="Kayo AU 19">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129040000 +0000" stop="20261129055500 +0000" channel="Kayo AU 20">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Motorsport Formula 2 Qatar Feature Race starts Sun 29 Nov 10:55 PM</desc>
+  </programme>
+  <programme start="20261129055500 +0000" stop="20261129075500 +0000" channel="Kayo AU 20">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Motorsport Formula 2 Qatar Feature Race starts Sun 29 Nov 10:55 PM</desc>
+  </programme>
+  <programme start="20261129075500 +0000" stop="20261129095500 +0000" channel="Kayo AU 20">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Motorsport Formula 2 Qatar Feature Race starts Sun 29 Nov 10:55 PM</desc>
+  </programme>
+  <programme start="20261129095500 +0000" stop="20261129115500 +0000" channel="Kayo AU 20">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Motorsport Formula 2 Qatar Feature Race starts Sun 29 Nov 10:55 PM</desc>
+  </programme>
+  <programme start="20261129115500 +0000" stop="20261129145500 +0000" channel="Kayo AU 20">
+    <title lang="en">Motorsport Formula 2 Qatar Feature Race ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 29 Nov 10:55 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261129145500 +0000" stop="20261130040000 +0000" channel="Kayo AU 20">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129040000 +0000" stop="20261129041500 +0000" channel="Kayo AU 21">
+    <title lang="en">Live in 9 hours</title>
+    <desc lang="en">Motorsport MotoGP MotoGP Valencia Race starts Sun 29 Nov 11:15 PM</desc>
+  </programme>
+  <programme start="20261129041500 +0000" stop="20261129061500 +0000" channel="Kayo AU 21">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Motorsport MotoGP MotoGP Valencia Race starts Sun 29 Nov 11:15 PM</desc>
+  </programme>
+  <programme start="20261129061500 +0000" stop="20261129081500 +0000" channel="Kayo AU 21">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Motorsport MotoGP MotoGP Valencia Race starts Sun 29 Nov 11:15 PM</desc>
+  </programme>
+  <programme start="20261129081500 +0000" stop="20261129101500 +0000" channel="Kayo AU 21">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Motorsport MotoGP MotoGP Valencia Race starts Sun 29 Nov 11:15 PM</desc>
+  </programme>
+  <programme start="20261129101500 +0000" stop="20261129121500 +0000" channel="Kayo AU 21">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Motorsport MotoGP MotoGP Valencia Race starts Sun 29 Nov 11:15 PM</desc>
+  </programme>
+  <programme start="20261129121500 +0000" stop="20261129151500 +0000" channel="Kayo AU 21">
+    <title lang="en">Motorsport MotoGP MotoGP Valencia Race ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 29 Nov 11:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261129151500 +0000" stop="20261130040000 +0000" channel="Kayo AU 21">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129040000 +0000" stop="20261129050000 +0000" channel="Kayo AU 22">
+    <title lang="en">Live in 9 hours</title>
+    <desc lang="en">Golf ELPGA Costa Del Sol Open Final Round starts Mon 30 Nov 12:00 AM</desc>
+  </programme>
+  <programme start="20261129050000 +0000" stop="20261129070000 +0000" channel="Kayo AU 22">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Golf ELPGA Costa Del Sol Open Final Round starts Mon 30 Nov 12:00 AM</desc>
+  </programme>
+  <programme start="20261129070000 +0000" stop="20261129090000 +0000" channel="Kayo AU 22">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Golf ELPGA Costa Del Sol Open Final Round starts Mon 30 Nov 12:00 AM</desc>
+  </programme>
+  <programme start="20261129090000 +0000" stop="20261129110000 +0000" channel="Kayo AU 22">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Golf ELPGA Costa Del Sol Open Final Round starts Mon 30 Nov 12:00 AM</desc>
+  </programme>
+  <programme start="20261129110000 +0000" stop="20261129130000 +0000" channel="Kayo AU 22">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Golf ELPGA Costa Del Sol Open Final Round starts Mon 30 Nov 12:00 AM</desc>
+  </programme>
+  <programme start="20261129130000 +0000" stop="20261129160000 +0000" channel="Kayo AU 22">
+    <title lang="en">Golf ELPGA Costa Del Sol Open Final Round ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 12:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261129160000 +0000" stop="20261130040000 +0000" channel="Kayo AU 22">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129040000 +0000" stop="20261129050000 +0000" channel="Kayo AU 23">
+    <title lang="en">Live in 9 hours</title>
+    <desc lang="en">Darts Players Championship Players Championship Final Day DS starts Mon 30 Nov 12:00 AM</desc>
+  </programme>
+  <programme start="20261129050000 +0000" stop="20261129070000 +0000" channel="Kayo AU 23">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Darts Players Championship Players Championship Final Day DS starts Mon 30 Nov 12:00 AM</desc>
+  </programme>
+  <programme start="20261129070000 +0000" stop="20261129090000 +0000" channel="Kayo AU 23">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Darts Players Championship Players Championship Final Day DS starts Mon 30 Nov 12:00 AM</desc>
+  </programme>
+  <programme start="20261129090000 +0000" stop="20261129110000 +0000" channel="Kayo AU 23">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Darts Players Championship Players Championship Final Day DS starts Mon 30 Nov 12:00 AM</desc>
+  </programme>
+  <programme start="20261129110000 +0000" stop="20261129130000 +0000" channel="Kayo AU 23">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Darts Players Championship Players Championship Final Day DS starts Mon 30 Nov 12:00 AM</desc>
+  </programme>
+  <programme start="20261129130000 +0000" stop="20261129160000 +0000" channel="Kayo AU 23">
+    <title lang="en">Darts Players Championship Players Championship Final Day DS ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 12:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261129160000 +0000" stop="20261130040000 +0000" channel="Kayo AU 23">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261129040000 +0000" stop="20261129055300 +0000" channel="Kayo AU 24">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Football Serie A Sassuolo v Napoli starts Mon 30 Nov 12:53 AM</desc>
+  </programme>
+  <programme start="20261129055300 +0000" stop="20261129075300 +0000" channel="Kayo AU 24">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Football Serie A Sassuolo v Napoli starts Mon 30 Nov 12:53 AM</desc>
+  </programme>
+  <programme start="20261129075300 +0000" stop="20261129095300 +0000" channel="Kayo AU 24">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Football Serie A Sassuolo v Napoli starts Mon 30 Nov 12:53 AM</desc>
+  </programme>
+  <programme start="20261129095300 +0000" stop="20261129115300 +0000" channel="Kayo AU 24">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Football Serie A Sassuolo v Napoli starts Mon 30 Nov 12:53 AM</desc>
+  </programme>
+  <programme start="20261129115300 +0000" stop="20261129135300 +0000" channel="Kayo AU 24">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Football Serie A Sassuolo v Napoli starts Mon 30 Nov 12:53 AM</desc>
+  </programme>
+  <programme start="20261129135300 +0000" stop="20261129165300 +0000" channel="Kayo AU 24">
+    <title lang="en">Football Serie A Sassuolo v Napoli ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 30 Nov 12:53 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261129165300 +0000" stop="20261130040000 +0000" channel="Kayo AU 24">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261129040000 +0000" stop="20261130040000 +0000" channel="Kayo AU 25">
     <title lang="en">No Event Today</title>
@@ -1667,10 +1851,10 @@
     <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261129040000 +0000" stop="20261130040000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Signing off</title>
+    <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261129040000 +0000" stop="20261130040000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">(SD) WWE Survivor Series War Games</title>
+    <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261129040000 +0000" stop="20261130040000 +0000" channel="LIVE EVENT 03">
     <title lang="en">RAF 15 Event</title>
@@ -1700,15 +1884,10 @@
     <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261129040000 +0000" stop="20261130040000 +0000" channel="LIVE EVENT 12">
-    <title lang="en">Signing off</title>
+    <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261129040000 +0000" stop="20261129060000 +0000" channel="LIVE EVENT 13">
-    <title lang="en">MMA Mexico 10 ᴸᶦᵛᵉ</title>
-    <desc lang="en">Sun 29 Nov 2:00 PM</desc>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20261129060000 +0000" stop="20261130040000 +0000" channel="LIVE EVENT 13">
-    <title lang="en">Signing off</title>
+  <programme start="20261129040000 +0000" stop="20261130040000 +0000" channel="LIVE EVENT 13">
+    <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261129040000 +0000" stop="20261130040000 +0000" channel="LIVE EVENT 14">
     <title lang="en">No Event Today</title>
@@ -1720,7 +1899,7 @@
     <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261129040000 +0000" stop="20261130040000 +0000" channel="LIVE EVENT 17">
-    <title lang="en">Signing off</title>
+    <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261129040000 +0000" stop="20261130040000 +0000" channel="LIVE EVENT 18">
     <title lang="en">No Event Today</title>
