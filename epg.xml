@@ -293,7 +293,7 @@
   </channel>
   <channel id="LIVE EVENT 03">
     <display-name>LIVE EVENT 03</display-name>
-    <display-name>LIVE EVENT 03 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 03 - RAF 15 Event</display-name>
   </channel>
   <channel id="LIVE EVENT 04">
     <display-name>LIVE EVENT 04</display-name>
@@ -1503,7 +1503,7 @@
     <title lang="en">(SD) WWE Survivor Series War Games</title>
   </programme>
   <programme start="20261129040000 +0000" stop="20261130040000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">No Event Today</title>
+    <title lang="en">RAF 15 Event</title>
   </programme>
   <programme start="20261129040000 +0000" stop="20261130040000 +0000" channel="LIVE EVENT 04">
     <title lang="en">No Event Today</title>
