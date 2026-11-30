@@ -85,55 +85,55 @@
   </channel>
   <channel id="Kayo AU 01">
     <display-name>Kayo AU 01</display-name>
-    <display-name>Kayo AU 01: NO EVENT</display-name>
+    <display-name>Kayo AU 01: Pool Mosconi Cup Mosconi Cup Final Day @ Dec 1 4:00AM AEST</display-name>
   </channel>
   <channel id="Kayo AU 02">
     <display-name>Kayo AU 02</display-name>
-    <display-name>Kayo AU 02: NO EVENT</display-name>
+    <display-name>Kayo AU 02: Pool Ultimate Pool Mixed Pairs Last 16 Week 2 @ Dec 1 4:00AM AEST</display-name>
   </channel>
   <channel id="Kayo AU 03">
     <display-name>Kayo AU 03</display-name>
-    <display-name>Kayo AU 03: NO EVENT</display-name>
+    <display-name>Kayo AU 03: Football Serie A Cagliari v AC Milan @ Dec 1 5:38AM AEST</display-name>
   </channel>
   <channel id="Kayo AU 04">
     <display-name>Kayo AU 04</display-name>
-    <display-name>Kayo AU 04: NO EVENT</display-name>
+    <display-name>Kayo AU 04: Football LALIGA EA Sports Espanyol v Getafe @ Dec 1 5:55AM AEST</display-name>
   </channel>
   <channel id="Kayo AU 05">
     <display-name>Kayo AU 05</display-name>
-    <display-name>Kayo AU 05: NO EVENT</display-name>
+    <display-name>Kayo AU 05: Cricket ICC World Test Championship New Zealand v India Second Test Day 5 @ Dec 1 7:30AM AEST</display-name>
   </channel>
   <channel id="Kayo AU 06">
     <display-name>Kayo AU 06</display-name>
-    <display-name>Kayo AU 06: NO EVENT</display-name>
+    <display-name>Kayo AU 06: Basketball NBA Rockets v Lakers @ Dec 1 10:00AM AEST</display-name>
   </channel>
   <channel id="Kayo AU 07">
     <display-name>Kayo AU 07</display-name>
-    <display-name>Kayo AU 07: NO EVENT</display-name>
+    <display-name>Kayo AU 07: American Football NFL Buccaneers v Panthers @ Dec 1 11:00AM AEST</display-name>
   </channel>
   <channel id="Kayo AU 08">
     <display-name>Kayo AU 08</display-name>
-    <display-name>Kayo AU 08: NO EVENT</display-name>
+    <display-name>Kayo AU 08: Basketball NBA Kings v Pelicans @ Dec 1 1:00PM AEST</display-name>
   </channel>
   <channel id="Kayo AU 09">
     <display-name>Kayo AU 09</display-name>
-    <display-name>Kayo AU 09: NO EVENT</display-name>
+    <display-name>Kayo AU 09: Cricket WBBL Renegades v Heat @ Dec 1 5:30PM AEST</display-name>
   </channel>
   <channel id="Kayo AU 10">
     <display-name>Kayo AU 10</display-name>
-    <display-name>Kayo AU 10: NO EVENT</display-name>
+    <display-name>Kayo AU 10: Cricket ICC ODI Championship South Africa v Bangladesh G1 @ Dec 1 5:30PM AEST</display-name>
   </channel>
   <channel id="Kayo AU 11">
     <display-name>Kayo AU 11</display-name>
-    <display-name>Kayo AU 11: NO EVENT</display-name>
+    <display-name>Kayo AU 11: Basketball WNBL Venom v Fire @ Dec 1 6:00PM AEST</display-name>
   </channel>
   <channel id="Kayo AU 12">
     <display-name>Kayo AU 12</display-name>
-    <display-name>Kayo AU 12: NO EVENT</display-name>
+    <display-name>Kayo AU 12: Motorsport MotoGP Testing Valencia Session 1 @ Dec 1 6:50PM AEST</display-name>
   </channel>
   <channel id="Kayo AU 13">
     <display-name>Kayo AU 13</display-name>
-    <display-name>Kayo AU 13: NO EVENT</display-name>
+    <display-name>Kayo AU 13: Motorsport MotoGP Testing Valencia Session 2 @ Dec 1 11:20PM AEST</display-name>
   </channel>
   <channel id="Kayo AU 14">
     <display-name>Kayo AU 14</display-name>
@@ -1491,43 +1491,262 @@
     <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261130210000 +0000" stop="20261201210000 +0000" channel="Kayo AU 01">
-    <title lang="en">No Event Today</title>
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261130210000 +0000" stop="20261201210000 +0000" channel="Kayo AU 02">
-    <title lang="en">No Event Today</title>
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261130210000 +0000" stop="20261201210000 +0000" channel="Kayo AU 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261130210000 +0000" stop="20261130223800 +0000" channel="Kayo AU 03">
+    <title lang="en">Football Serie A Cagliari v AC Milan ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 01 Dec 6:38 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261130210000 +0000" stop="20261201210000 +0000" channel="Kayo AU 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261130223800 +0000" stop="20261201210000 +0000" channel="Kayo AU 03">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261130210000 +0000" stop="20261201210000 +0000" channel="Kayo AU 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20261130210000 +0000" stop="20261130225500 +0000" channel="Kayo AU 04">
+    <title lang="en">Football LALIGA EA Sports Espanyol v Getafe ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 01 Dec 6:55 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261130210000 +0000" stop="20261201210000 +0000" channel="Kayo AU 06">
-    <title lang="en">No Event Today</title>
+  <programme start="20261130225500 +0000" stop="20261201210000 +0000" channel="Kayo AU 04">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261130210000 +0000" stop="20261201210000 +0000" channel="Kayo AU 07">
-    <title lang="en">No Event Today</title>
+  <programme start="20261130210000 +0000" stop="20261130213000 +0000" channel="Kayo AU 05">
+    <title lang="en">Live in 1 hour</title>
+    <desc lang="en">Cricket ICC World Test Championship New Zealand v India Second Test Day 5 starts Tue 01 Dec 8:30 AM</desc>
   </programme>
-  <programme start="20261130210000 +0000" stop="20261201210000 +0000" channel="Kayo AU 08">
-    <title lang="en">No Event Today</title>
+  <programme start="20261130213000 +0000" stop="20261201003000 +0000" channel="Kayo AU 05">
+    <title lang="en">Cricket ICC World Test Championship New Zealand v India Second Test Day 5 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 01 Dec 8:30 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261130210000 +0000" stop="20261201210000 +0000" channel="Kayo AU 09">
-    <title lang="en">No Event Today</title>
+  <programme start="20261201003000 +0000" stop="20261201210000 +0000" channel="Kayo AU 05">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261130210000 +0000" stop="20261201210000 +0000" channel="Kayo AU 10">
-    <title lang="en">No Event Today</title>
+  <programme start="20261130210000 +0000" stop="20261130220000 +0000" channel="Kayo AU 06">
+    <title lang="en">Live in 3 hours</title>
+    <desc lang="en">Basketball NBA Rockets v Lakers starts Tue 01 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261130210000 +0000" stop="20261201210000 +0000" channel="Kayo AU 11">
-    <title lang="en">No Event Today</title>
+  <programme start="20261130220000 +0000" stop="20261201000000 +0000" channel="Kayo AU 06">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Basketball NBA Rockets v Lakers starts Tue 01 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261130210000 +0000" stop="20261201210000 +0000" channel="Kayo AU 12">
-    <title lang="en">No Event Today</title>
+  <programme start="20261201000000 +0000" stop="20261201030000 +0000" channel="Kayo AU 06">
+    <title lang="en">Basketball NBA Rockets v Lakers ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 01 Dec 11:00 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261130210000 +0000" stop="20261201210000 +0000" channel="Kayo AU 13">
-    <title lang="en">No Event Today</title>
+  <programme start="20261201030000 +0000" stop="20261201210000 +0000" channel="Kayo AU 06">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261130210000 +0000" stop="20261130230000 +0000" channel="Kayo AU 07">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">American Football NFL Buccaneers v Panthers starts Tue 01 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261130230000 +0000" stop="20261201010000 +0000" channel="Kayo AU 07">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">American Football NFL Buccaneers v Panthers starts Tue 01 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261201010000 +0000" stop="20261201040000 +0000" channel="Kayo AU 07">
+    <title lang="en">American Football NFL Buccaneers v Panthers ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 01 Dec 12:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261201040000 +0000" stop="20261201210000 +0000" channel="Kayo AU 07">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261130210000 +0000" stop="20261130230000 +0000" channel="Kayo AU 08">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Basketball NBA Kings v Pelicans starts Tue 01 Dec 2:00 PM</desc>
+  </programme>
+  <programme start="20261130230000 +0000" stop="20261201010000 +0000" channel="Kayo AU 08">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Basketball NBA Kings v Pelicans starts Tue 01 Dec 2:00 PM</desc>
+  </programme>
+  <programme start="20261201010000 +0000" stop="20261201030000 +0000" channel="Kayo AU 08">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Basketball NBA Kings v Pelicans starts Tue 01 Dec 2:00 PM</desc>
+  </programme>
+  <programme start="20261201030000 +0000" stop="20261201060000 +0000" channel="Kayo AU 08">
+    <title lang="en">Basketball NBA Kings v Pelicans ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 01 Dec 2:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261201060000 +0000" stop="20261201210000 +0000" channel="Kayo AU 08">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261130210000 +0000" stop="20261130213000 +0000" channel="Kayo AU 09">
+    <title lang="en">Live in 11 hours</title>
+    <desc lang="en">Cricket WBBL Renegades v Heat starts Tue 01 Dec 6:30 PM</desc>
+  </programme>
+  <programme start="20261130213000 +0000" stop="20261130233000 +0000" channel="Kayo AU 09">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Cricket WBBL Renegades v Heat starts Tue 01 Dec 6:30 PM</desc>
+  </programme>
+  <programme start="20261130233000 +0000" stop="20261201013000 +0000" channel="Kayo AU 09">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Cricket WBBL Renegades v Heat starts Tue 01 Dec 6:30 PM</desc>
+  </programme>
+  <programme start="20261201013000 +0000" stop="20261201033000 +0000" channel="Kayo AU 09">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Cricket WBBL Renegades v Heat starts Tue 01 Dec 6:30 PM</desc>
+  </programme>
+  <programme start="20261201033000 +0000" stop="20261201053000 +0000" channel="Kayo AU 09">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Cricket WBBL Renegades v Heat starts Tue 01 Dec 6:30 PM</desc>
+  </programme>
+  <programme start="20261201053000 +0000" stop="20261201073000 +0000" channel="Kayo AU 09">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Cricket WBBL Renegades v Heat starts Tue 01 Dec 6:30 PM</desc>
+  </programme>
+  <programme start="20261201073000 +0000" stop="20261201103000 +0000" channel="Kayo AU 09">
+    <title lang="en">Cricket WBBL Renegades v Heat ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 01 Dec 6:30 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261201103000 +0000" stop="20261201210000 +0000" channel="Kayo AU 09">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261130210000 +0000" stop="20261130213000 +0000" channel="Kayo AU 10">
+    <title lang="en">Live in 11 hours</title>
+    <desc lang="en">Cricket ICC ODI Championship South Africa v Bangladesh G1 starts Tue 01 Dec 6:30 PM</desc>
+  </programme>
+  <programme start="20261130213000 +0000" stop="20261130233000 +0000" channel="Kayo AU 10">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Cricket ICC ODI Championship South Africa v Bangladesh G1 starts Tue 01 Dec 6:30 PM</desc>
+  </programme>
+  <programme start="20261130233000 +0000" stop="20261201013000 +0000" channel="Kayo AU 10">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Cricket ICC ODI Championship South Africa v Bangladesh G1 starts Tue 01 Dec 6:30 PM</desc>
+  </programme>
+  <programme start="20261201013000 +0000" stop="20261201033000 +0000" channel="Kayo AU 10">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Cricket ICC ODI Championship South Africa v Bangladesh G1 starts Tue 01 Dec 6:30 PM</desc>
+  </programme>
+  <programme start="20261201033000 +0000" stop="20261201053000 +0000" channel="Kayo AU 10">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Cricket ICC ODI Championship South Africa v Bangladesh G1 starts Tue 01 Dec 6:30 PM</desc>
+  </programme>
+  <programme start="20261201053000 +0000" stop="20261201073000 +0000" channel="Kayo AU 10">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Cricket ICC ODI Championship South Africa v Bangladesh G1 starts Tue 01 Dec 6:30 PM</desc>
+  </programme>
+  <programme start="20261201073000 +0000" stop="20261201103000 +0000" channel="Kayo AU 10">
+    <title lang="en">Cricket ICC ODI Championship South Africa v Bangladesh G1 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 01 Dec 6:30 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261201103000 +0000" stop="20261201210000 +0000" channel="Kayo AU 10">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261130210000 +0000" stop="20261130220000 +0000" channel="Kayo AU 11">
+    <title lang="en">Live in 11 hours</title>
+    <desc lang="en">Basketball WNBL Venom v Fire starts Tue 01 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261130220000 +0000" stop="20261201000000 +0000" channel="Kayo AU 11">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Basketball WNBL Venom v Fire starts Tue 01 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261201000000 +0000" stop="20261201020000 +0000" channel="Kayo AU 11">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Basketball WNBL Venom v Fire starts Tue 01 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261201020000 +0000" stop="20261201040000 +0000" channel="Kayo AU 11">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Basketball WNBL Venom v Fire starts Tue 01 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261201040000 +0000" stop="20261201060000 +0000" channel="Kayo AU 11">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Basketball WNBL Venom v Fire starts Tue 01 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261201060000 +0000" stop="20261201080000 +0000" channel="Kayo AU 11">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Basketball WNBL Venom v Fire starts Tue 01 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261201080000 +0000" stop="20261201110000 +0000" channel="Kayo AU 11">
+    <title lang="en">Basketball WNBL Venom v Fire ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 01 Dec 7:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261201110000 +0000" stop="20261201210000 +0000" channel="Kayo AU 11">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261130210000 +0000" stop="20261130225000 +0000" channel="Kayo AU 12">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Motorsport MotoGP Testing Valencia Session 1 starts Tue 01 Dec 7:50 PM</desc>
+  </programme>
+  <programme start="20261130225000 +0000" stop="20261201005000 +0000" channel="Kayo AU 12">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Motorsport MotoGP Testing Valencia Session 1 starts Tue 01 Dec 7:50 PM</desc>
+  </programme>
+  <programme start="20261201005000 +0000" stop="20261201025000 +0000" channel="Kayo AU 12">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Motorsport MotoGP Testing Valencia Session 1 starts Tue 01 Dec 7:50 PM</desc>
+  </programme>
+  <programme start="20261201025000 +0000" stop="20261201045000 +0000" channel="Kayo AU 12">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Motorsport MotoGP Testing Valencia Session 1 starts Tue 01 Dec 7:50 PM</desc>
+  </programme>
+  <programme start="20261201045000 +0000" stop="20261201065000 +0000" channel="Kayo AU 12">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Motorsport MotoGP Testing Valencia Session 1 starts Tue 01 Dec 7:50 PM</desc>
+  </programme>
+  <programme start="20261201065000 +0000" stop="20261201085000 +0000" channel="Kayo AU 12">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Motorsport MotoGP Testing Valencia Session 1 starts Tue 01 Dec 7:50 PM</desc>
+  </programme>
+  <programme start="20261201085000 +0000" stop="20261201115000 +0000" channel="Kayo AU 12">
+    <title lang="en">Motorsport MotoGP Testing Valencia Session 1 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 01 Dec 7:50 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261201115000 +0000" stop="20261201210000 +0000" channel="Kayo AU 12">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261130210000 +0000" stop="20261130212000 +0000" channel="Kayo AU 13">
+    <title lang="en">Live in 17 hours</title>
+    <desc lang="en">Motorsport MotoGP Testing Valencia Session 2 starts Wed 02 Dec 12:20 AM</desc>
+  </programme>
+  <programme start="20261130212000 +0000" stop="20261130232000 +0000" channel="Kayo AU 13">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Motorsport MotoGP Testing Valencia Session 2 starts Wed 02 Dec 12:20 AM</desc>
+  </programme>
+  <programme start="20261130232000 +0000" stop="20261201012000 +0000" channel="Kayo AU 13">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Motorsport MotoGP Testing Valencia Session 2 starts Wed 02 Dec 12:20 AM</desc>
+  </programme>
+  <programme start="20261201012000 +0000" stop="20261201032000 +0000" channel="Kayo AU 13">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Motorsport MotoGP Testing Valencia Session 2 starts Wed 02 Dec 12:20 AM</desc>
+  </programme>
+  <programme start="20261201032000 +0000" stop="20261201052000 +0000" channel="Kayo AU 13">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Motorsport MotoGP Testing Valencia Session 2 starts Wed 02 Dec 12:20 AM</desc>
+  </programme>
+  <programme start="20261201052000 +0000" stop="20261201072000 +0000" channel="Kayo AU 13">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Motorsport MotoGP Testing Valencia Session 2 starts Wed 02 Dec 12:20 AM</desc>
+  </programme>
+  <programme start="20261201072000 +0000" stop="20261201092000 +0000" channel="Kayo AU 13">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Motorsport MotoGP Testing Valencia Session 2 starts Wed 02 Dec 12:20 AM</desc>
+  </programme>
+  <programme start="20261201092000 +0000" stop="20261201112000 +0000" channel="Kayo AU 13">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Motorsport MotoGP Testing Valencia Session 2 starts Wed 02 Dec 12:20 AM</desc>
+  </programme>
+  <programme start="20261201112000 +0000" stop="20261201132000 +0000" channel="Kayo AU 13">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Motorsport MotoGP Testing Valencia Session 2 starts Wed 02 Dec 12:20 AM</desc>
+  </programme>
+  <programme start="20261201132000 +0000" stop="20261201162000 +0000" channel="Kayo AU 13">
+    <title lang="en">Motorsport MotoGP Testing Valencia Session 2 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Wed 02 Dec 12:20 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261201162000 +0000" stop="20261201210000 +0000" channel="Kayo AU 13">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261130210000 +0000" stop="20261201210000 +0000" channel="Kayo AU 14">
     <title lang="en">No Event Today</title>
