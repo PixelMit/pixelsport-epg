@@ -2283,12 +2283,12 @@
     <title lang="en">Live in 2 hours</title>
     <desc lang="en">Carolina Panthers vs. Tampa Bay Buccaneers starts Tue 01 Dec 12:15 PM</desc>
   </programme>
-  <programme start="20261201011500 +0000" stop="20261201075500 +0000" channel="NFL Game Pass 01">
+  <programme start="20261201011500 +0000" stop="20261201044500 +0000" channel="NFL Game Pass 01">
     <title lang="en">Carolina Panthers vs. Tampa Bay Buccaneers ᴸᶦᵛᵉ</title>
     <desc lang="en">Tue 01 Dec 12:15 PM</desc>
     <category lang="en">Live</category>
   </programme>
-  <programme start="20261201075500 +0000" stop="20261201190000 +0000" channel="NFL Game Pass 01">
+  <programme start="20261201044500 +0000" stop="20261201190000 +0000" channel="NFL Game Pass 01">
     <title lang="en">Signing off</title>
   </programme>
   <programme start="20261130190000 +0000" stop="20261130191500 +0000" channel="NFL Game Pass 02">
@@ -2307,12 +2307,12 @@
     <title lang="en">Live in 2 hours</title>
     <desc lang="en">[4K] Carolina Panthers vs. Tampa Bay Buccaneers starts Tue 01 Dec 12:15 PM</desc>
   </programme>
-  <programme start="20261201011500 +0000" stop="20261201075500 +0000" channel="NFL Game Pass 02">
+  <programme start="20261201011500 +0000" stop="20261201044500 +0000" channel="NFL Game Pass 02">
     <title lang="en">[4K] Carolina Panthers vs. Tampa Bay Buccaneers ᴸᶦᵛᵉ</title>
     <desc lang="en">Tue 01 Dec 12:15 PM</desc>
     <category lang="en">Live</category>
   </programme>
-  <programme start="20261201075500 +0000" stop="20261201190000 +0000" channel="NFL Game Pass 02">
+  <programme start="20261201044500 +0000" stop="20261201190000 +0000" channel="NFL Game Pass 02">
     <title lang="en">Signing off</title>
   </programme>
   <programme start="20261130190000 +0000" stop="20261130191500 +0000" channel="NFL Game Pass 03">
@@ -2331,12 +2331,12 @@
     <title lang="en">Live in 2 hours</title>
     <desc lang="en">MNF Field Pass with The Pat McAfee Show: Carolina Panthers vs. Tampa Bay Buccaneers starts Tue 01 Dec 12:15 PM</desc>
   </programme>
-  <programme start="20261201011500 +0000" stop="20261201075500 +0000" channel="NFL Game Pass 03">
+  <programme start="20261201011500 +0000" stop="20261201044500 +0000" channel="NFL Game Pass 03">
     <title lang="en">MNF Field Pass with The Pat McAfee Show: Carolina Panthers vs. Tampa Bay Buccaneers ᴸᶦᵛᵉ</title>
     <desc lang="en">Tue 01 Dec 12:15 PM</desc>
     <category lang="en">Live</category>
   </programme>
-  <programme start="20261201075500 +0000" stop="20261201190000 +0000" channel="NFL Game Pass 03">
+  <programme start="20261201044500 +0000" stop="20261201190000 +0000" channel="NFL Game Pass 03">
     <title lang="en">Signing off</title>
   </programme>
   <programme start="20261130190000 +0000" stop="20261130191500 +0000" channel="NFL Game Pass 04">
@@ -2355,12 +2355,12 @@
     <title lang="en">Live in 2 hours</title>
     <desc lang="en">Carolina Panthers vs. Tampa Bay Buccaneers starts Tue 01 Dec 12:15 PM · Special Feed</desc>
   </programme>
-  <programme start="20261201011500 +0000" stop="20261201075500 +0000" channel="NFL Game Pass 04">
+  <programme start="20261201011500 +0000" stop="20261201044500 +0000" channel="NFL Game Pass 04">
     <title lang="en">Carolina Panthers vs. Tampa Bay Buccaneers ᴸᶦᵛᵉ</title>
     <desc lang="en">Special Feed · Tue 01 Dec 12:15 PM</desc>
     <category lang="en">Live</category>
   </programme>
-  <programme start="20261201075500 +0000" stop="20261201190000 +0000" channel="NFL Game Pass 04">
+  <programme start="20261201044500 +0000" stop="20261201190000 +0000" channel="NFL Game Pass 04">
     <title lang="en">Signing off</title>
   </programme>
   <programme start="20261130190000 +0000" stop="20261201190000 +0000" channel="NFL Game Pass 05">
