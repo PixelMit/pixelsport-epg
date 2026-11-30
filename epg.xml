@@ -509,55 +509,55 @@
   </channel>
   <channel id="NBA League Pass 01">
     <display-name>NBA League Pass 01</display-name>
-    <display-name>NBA League Pass 01: Cavaliers vs Heat (Heat In-Arena) @ 29 Nov 03:30 PM ET</display-name>
+    <display-name>NBA League Pass 01: Hornets vs Wizards (Wizards In-Arena) @ 30 Nov 07:00 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 02">
     <display-name>NBA League Pass 02</display-name>
-    <display-name>NBA League Pass 02: Cavaliers vs Heat (Cavaliers In-Arena) @ 29 Nov 03:30 PM ET</display-name>
+    <display-name>NBA League Pass 02: Hornets vs Wizards (Hornets In-Arena) @ 30 Nov 07:00 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 03">
     <display-name>NBA League Pass 03</display-name>
-    <display-name>NBA League Pass 03: Spurs vs Celtics (Spurs In-Arena) @ 29 Nov 04:00 PM ET</display-name>
+    <display-name>NBA League Pass 03: Pistons vs Nuggets (Nuggets In-Arena) @ 30 Nov 07:00 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 04">
     <display-name>NBA League Pass 04</display-name>
-    <display-name>NBA League Pass 04: Spurs vs Celtics (Celtics In-Arena) @ 29 Nov 04:00 PM ET</display-name>
+    <display-name>NBA League Pass 04: Pistons vs Nuggets (Pistons In-Arena) @ 30 Nov 07:00 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 05">
     <display-name>NBA League Pass 05</display-name>
-    <display-name>NBA League Pass 05: Grizzlies vs Lakers (Lakers In-Arena) @ 29 Nov 04:00 PM ET</display-name>
+    <display-name>NBA League Pass 05: Nets vs Thunder (Thunder In-Arena) @ 30 Nov 07:30 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 06">
     <display-name>NBA League Pass 06</display-name>
-    <display-name>NBA League Pass 06: Grizzlies vs Lakers (Grizzlies In-Arena) @ 29 Nov 04:00 PM ET</display-name>
+    <display-name>NBA League Pass 06: Nets vs Thunder (Nets In-Arena) @ 30 Nov 07:30 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 07">
     <display-name>NBA League Pass 07</display-name>
-    <display-name>NBA League Pass 07: Jazz vs Suns (Jazz In-Arena) @ 29 Nov 05:00 PM ET</display-name>
+    <display-name>NBA League Pass 07: Rockets vs Lakers (ESPN Feed) @ 30 Nov 07:30 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 08">
     <display-name>NBA League Pass 08</display-name>
-    <display-name>NBA League Pass 08: Jazz vs Suns (Suns In-Arena) @ 29 Nov 05:00 PM ET</display-name>
+    <display-name>NBA League Pass 08: Mavericks vs Celtics (Celtics In-Arena) @ 30 Nov 08:00 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 09">
     <display-name>NBA League Pass 09</display-name>
-    <display-name>NBA League Pass 09: Knicks vs Hawks (Hawks In-Arena) @ 29 Nov 06:00 PM ET</display-name>
+    <display-name>NBA League Pass 09: Mavericks vs Celtics (Mavericks In-Arena) @ 30 Nov 08:00 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 10">
     <display-name>NBA League Pass 10</display-name>
-    <display-name>NBA League Pass 10: Knicks vs Hawks (Knicks In-Arena) @ 29 Nov 06:00 PM ET</display-name>
+    <display-name>NBA League Pass 10: Bucks vs Spurs (Spurs In-Arena) @ 30 Nov 08:00 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 11">
     <display-name>NBA League Pass 11</display-name>
-    <display-name>NBA League Pass 11: Warriors vs Clippers (Clippers In-Arena) @ 29 Nov 08:30 PM ET</display-name>
+    <display-name>NBA League Pass 11: Bucks vs Spurs (Bucks In-Arena) @ 30 Nov 08:00 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 12">
     <display-name>NBA League Pass 12</display-name>
-    <display-name>NBA League Pass 12: Warriors vs Clippers (Warriors In-Arena) @ 29 Nov 08:30 PM ET</display-name>
+    <display-name>NBA League Pass 12: Kings vs Pelicans (Kings In-Arena) @ 30 Nov 10:00 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 13">
     <display-name>NBA League Pass 13</display-name>
-    <display-name>NBA League Pass 13: NO EVENT</display-name>
+    <display-name>NBA League Pass 13: Kings vs Pelicans (Pelicans In-Arena) @ 30 Nov 10:00 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 14">
     <display-name>NBA League Pass 14</display-name>
@@ -1972,44 +1972,309 @@
   <programme start="20261130180000 +0000" stop="20261201180000 +0000" channel="NBA 20">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261130180000 +0000" stop="20261201180000 +0000" channel="NBA League Pass 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261130180000 +0000" stop="20261130200000 +0000" channel="NBA League Pass 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Hornets vs Wizards (Wizards In-Arena) starts Tue 01 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261130180000 +0000" stop="20261201180000 +0000" channel="NBA League Pass 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261130200000 +0000" stop="20261130220000 +0000" channel="NBA League Pass 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Hornets vs Wizards (Wizards In-Arena) starts Tue 01 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261130180000 +0000" stop="20261201180000 +0000" channel="NBA League Pass 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261130220000 +0000" stop="20261201000000 +0000" channel="NBA League Pass 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Hornets vs Wizards (Wizards In-Arena) starts Tue 01 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261130180000 +0000" stop="20261201180000 +0000" channel="NBA League Pass 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261201000000 +0000" stop="20261201023000 +0000" channel="NBA League Pass 01">
+    <title lang="en">Hornets vs Wizards (Wizards In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 01 Dec 11:00 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261130180000 +0000" stop="20261201180000 +0000" channel="NBA League Pass 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20261201023000 +0000" stop="20261201180000 +0000" channel="NBA League Pass 01">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261130180000 +0000" stop="20261201180000 +0000" channel="NBA League Pass 06">
-    <title lang="en">No Event Today</title>
+  <programme start="20261130180000 +0000" stop="20261130200000 +0000" channel="NBA League Pass 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Hornets vs Wizards (Hornets In-Arena) starts Tue 01 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261130180000 +0000" stop="20261201180000 +0000" channel="NBA League Pass 07">
-    <title lang="en">No Event Today</title>
+  <programme start="20261130200000 +0000" stop="20261130220000 +0000" channel="NBA League Pass 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Hornets vs Wizards (Hornets In-Arena) starts Tue 01 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261130180000 +0000" stop="20261201180000 +0000" channel="NBA League Pass 08">
-    <title lang="en">No Event Today</title>
+  <programme start="20261130220000 +0000" stop="20261201000000 +0000" channel="NBA League Pass 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Hornets vs Wizards (Hornets In-Arena) starts Tue 01 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261130180000 +0000" stop="20261201180000 +0000" channel="NBA League Pass 09">
-    <title lang="en">No Event Today</title>
+  <programme start="20261201000000 +0000" stop="20261201023000 +0000" channel="NBA League Pass 02">
+    <title lang="en">Hornets vs Wizards (Hornets In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 01 Dec 11:00 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261130180000 +0000" stop="20261201180000 +0000" channel="NBA League Pass 10">
-    <title lang="en">No Event Today</title>
+  <programme start="20261201023000 +0000" stop="20261201180000 +0000" channel="NBA League Pass 02">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261130180000 +0000" stop="20261201180000 +0000" channel="NBA League Pass 11">
-    <title lang="en">No Event Today</title>
+  <programme start="20261130180000 +0000" stop="20261130200000 +0000" channel="NBA League Pass 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Pistons vs Nuggets (Nuggets In-Arena) starts Tue 01 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261130180000 +0000" stop="20261201180000 +0000" channel="NBA League Pass 12">
-    <title lang="en">No Event Today</title>
+  <programme start="20261130200000 +0000" stop="20261130220000 +0000" channel="NBA League Pass 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Pistons vs Nuggets (Nuggets In-Arena) starts Tue 01 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261130180000 +0000" stop="20261201180000 +0000" channel="NBA League Pass 13">
-    <title lang="en">No Event Today</title>
+  <programme start="20261130220000 +0000" stop="20261201000000 +0000" channel="NBA League Pass 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Pistons vs Nuggets (Nuggets In-Arena) starts Tue 01 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261201000000 +0000" stop="20261201023000 +0000" channel="NBA League Pass 03">
+    <title lang="en">Pistons vs Nuggets (Nuggets In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 01 Dec 11:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261201023000 +0000" stop="20261201180000 +0000" channel="NBA League Pass 03">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261130180000 +0000" stop="20261130200000 +0000" channel="NBA League Pass 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Pistons vs Nuggets (Pistons In-Arena) starts Tue 01 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261130200000 +0000" stop="20261130220000 +0000" channel="NBA League Pass 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Pistons vs Nuggets (Pistons In-Arena) starts Tue 01 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261130220000 +0000" stop="20261201000000 +0000" channel="NBA League Pass 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Pistons vs Nuggets (Pistons In-Arena) starts Tue 01 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261201000000 +0000" stop="20261201023000 +0000" channel="NBA League Pass 04">
+    <title lang="en">Pistons vs Nuggets (Pistons In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 01 Dec 11:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261201023000 +0000" stop="20261201180000 +0000" channel="NBA League Pass 04">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261130180000 +0000" stop="20261130183000 +0000" channel="NBA League Pass 05">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Nets vs Thunder (Thunder In-Arena) starts Tue 01 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261130183000 +0000" stop="20261130203000 +0000" channel="NBA League Pass 05">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Nets vs Thunder (Thunder In-Arena) starts Tue 01 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261130203000 +0000" stop="20261130223000 +0000" channel="NBA League Pass 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Nets vs Thunder (Thunder In-Arena) starts Tue 01 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261130223000 +0000" stop="20261201003000 +0000" channel="NBA League Pass 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Nets vs Thunder (Thunder In-Arena) starts Tue 01 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261201003000 +0000" stop="20261201030000 +0000" channel="NBA League Pass 05">
+    <title lang="en">Nets vs Thunder (Thunder In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 01 Dec 11:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261201030000 +0000" stop="20261201180000 +0000" channel="NBA League Pass 05">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261130180000 +0000" stop="20261130183000 +0000" channel="NBA League Pass 06">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Nets vs Thunder (Nets In-Arena) starts Tue 01 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261130183000 +0000" stop="20261130203000 +0000" channel="NBA League Pass 06">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Nets vs Thunder (Nets In-Arena) starts Tue 01 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261130203000 +0000" stop="20261130223000 +0000" channel="NBA League Pass 06">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Nets vs Thunder (Nets In-Arena) starts Tue 01 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261130223000 +0000" stop="20261201003000 +0000" channel="NBA League Pass 06">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Nets vs Thunder (Nets In-Arena) starts Tue 01 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261201003000 +0000" stop="20261201030000 +0000" channel="NBA League Pass 06">
+    <title lang="en">Nets vs Thunder (Nets In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 01 Dec 11:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261201030000 +0000" stop="20261201180000 +0000" channel="NBA League Pass 06">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261130180000 +0000" stop="20261130183000 +0000" channel="NBA League Pass 07">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Rockets vs Lakers (ESPN Feed) starts Tue 01 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261130183000 +0000" stop="20261130203000 +0000" channel="NBA League Pass 07">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Rockets vs Lakers (ESPN Feed) starts Tue 01 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261130203000 +0000" stop="20261130223000 +0000" channel="NBA League Pass 07">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Rockets vs Lakers (ESPN Feed) starts Tue 01 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261130223000 +0000" stop="20261201003000 +0000" channel="NBA League Pass 07">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Rockets vs Lakers (ESPN Feed) starts Tue 01 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261201003000 +0000" stop="20261201030000 +0000" channel="NBA League Pass 07">
+    <title lang="en">Rockets vs Lakers (ESPN Feed) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 01 Dec 11:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261201030000 +0000" stop="20261201180000 +0000" channel="NBA League Pass 07">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261130180000 +0000" stop="20261130190000 +0000" channel="NBA League Pass 08">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Mavericks vs Celtics (Celtics In-Arena) starts Tue 01 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261130190000 +0000" stop="20261130210000 +0000" channel="NBA League Pass 08">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Mavericks vs Celtics (Celtics In-Arena) starts Tue 01 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261130210000 +0000" stop="20261130230000 +0000" channel="NBA League Pass 08">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Mavericks vs Celtics (Celtics In-Arena) starts Tue 01 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261130230000 +0000" stop="20261201010000 +0000" channel="NBA League Pass 08">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Mavericks vs Celtics (Celtics In-Arena) starts Tue 01 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261201010000 +0000" stop="20261201033000 +0000" channel="NBA League Pass 08">
+    <title lang="en">Mavericks vs Celtics (Celtics In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 01 Dec 12:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261201033000 +0000" stop="20261201180000 +0000" channel="NBA League Pass 08">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261130180000 +0000" stop="20261130190000 +0000" channel="NBA League Pass 09">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Mavericks vs Celtics (Mavericks In-Arena) starts Tue 01 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261130190000 +0000" stop="20261130210000 +0000" channel="NBA League Pass 09">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Mavericks vs Celtics (Mavericks In-Arena) starts Tue 01 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261130210000 +0000" stop="20261130230000 +0000" channel="NBA League Pass 09">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Mavericks vs Celtics (Mavericks In-Arena) starts Tue 01 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261130230000 +0000" stop="20261201010000 +0000" channel="NBA League Pass 09">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Mavericks vs Celtics (Mavericks In-Arena) starts Tue 01 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261201010000 +0000" stop="20261201033000 +0000" channel="NBA League Pass 09">
+    <title lang="en">Mavericks vs Celtics (Mavericks In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 01 Dec 12:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261201033000 +0000" stop="20261201180000 +0000" channel="NBA League Pass 09">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261130180000 +0000" stop="20261130190000 +0000" channel="NBA League Pass 10">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Bucks vs Spurs (Spurs In-Arena) starts Tue 01 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261130190000 +0000" stop="20261130210000 +0000" channel="NBA League Pass 10">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Bucks vs Spurs (Spurs In-Arena) starts Tue 01 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261130210000 +0000" stop="20261130230000 +0000" channel="NBA League Pass 10">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Bucks vs Spurs (Spurs In-Arena) starts Tue 01 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261130230000 +0000" stop="20261201010000 +0000" channel="NBA League Pass 10">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Bucks vs Spurs (Spurs In-Arena) starts Tue 01 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261201010000 +0000" stop="20261201033000 +0000" channel="NBA League Pass 10">
+    <title lang="en">Bucks vs Spurs (Spurs In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 01 Dec 12:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261201033000 +0000" stop="20261201180000 +0000" channel="NBA League Pass 10">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261130180000 +0000" stop="20261130190000 +0000" channel="NBA League Pass 11">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Bucks vs Spurs (Bucks In-Arena) starts Tue 01 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261130190000 +0000" stop="20261130210000 +0000" channel="NBA League Pass 11">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Bucks vs Spurs (Bucks In-Arena) starts Tue 01 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261130210000 +0000" stop="20261130230000 +0000" channel="NBA League Pass 11">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Bucks vs Spurs (Bucks In-Arena) starts Tue 01 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261130230000 +0000" stop="20261201010000 +0000" channel="NBA League Pass 11">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Bucks vs Spurs (Bucks In-Arena) starts Tue 01 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261201010000 +0000" stop="20261201033000 +0000" channel="NBA League Pass 11">
+    <title lang="en">Bucks vs Spurs (Bucks In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 01 Dec 12:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261201033000 +0000" stop="20261201180000 +0000" channel="NBA League Pass 11">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261130180000 +0000" stop="20261130190000 +0000" channel="NBA League Pass 12">
+    <title lang="en">Live in 9 hours</title>
+    <desc lang="en">Kings vs Pelicans (Kings In-Arena) starts Tue 01 Dec 2:00 PM</desc>
+  </programme>
+  <programme start="20261130190000 +0000" stop="20261130210000 +0000" channel="NBA League Pass 12">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Kings vs Pelicans (Kings In-Arena) starts Tue 01 Dec 2:00 PM</desc>
+  </programme>
+  <programme start="20261130210000 +0000" stop="20261130230000 +0000" channel="NBA League Pass 12">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Kings vs Pelicans (Kings In-Arena) starts Tue 01 Dec 2:00 PM</desc>
+  </programme>
+  <programme start="20261130230000 +0000" stop="20261201010000 +0000" channel="NBA League Pass 12">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Kings vs Pelicans (Kings In-Arena) starts Tue 01 Dec 2:00 PM</desc>
+  </programme>
+  <programme start="20261201010000 +0000" stop="20261201030000 +0000" channel="NBA League Pass 12">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Kings vs Pelicans (Kings In-Arena) starts Tue 01 Dec 2:00 PM</desc>
+  </programme>
+  <programme start="20261201030000 +0000" stop="20261201053000 +0000" channel="NBA League Pass 12">
+    <title lang="en">Kings vs Pelicans (Kings In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 01 Dec 2:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261201053000 +0000" stop="20261201180000 +0000" channel="NBA League Pass 12">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261130180000 +0000" stop="20261130190000 +0000" channel="NBA League Pass 13">
+    <title lang="en">Live in 9 hours</title>
+    <desc lang="en">Kings vs Pelicans (Pelicans In-Arena) starts Tue 01 Dec 2:00 PM</desc>
+  </programme>
+  <programme start="20261130190000 +0000" stop="20261130210000 +0000" channel="NBA League Pass 13">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Kings vs Pelicans (Pelicans In-Arena) starts Tue 01 Dec 2:00 PM</desc>
+  </programme>
+  <programme start="20261130210000 +0000" stop="20261130230000 +0000" channel="NBA League Pass 13">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Kings vs Pelicans (Pelicans In-Arena) starts Tue 01 Dec 2:00 PM</desc>
+  </programme>
+  <programme start="20261130230000 +0000" stop="20261201010000 +0000" channel="NBA League Pass 13">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Kings vs Pelicans (Pelicans In-Arena) starts Tue 01 Dec 2:00 PM</desc>
+  </programme>
+  <programme start="20261201010000 +0000" stop="20261201030000 +0000" channel="NBA League Pass 13">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Kings vs Pelicans (Pelicans In-Arena) starts Tue 01 Dec 2:00 PM</desc>
+  </programme>
+  <programme start="20261201030000 +0000" stop="20261201053000 +0000" channel="NBA League Pass 13">
+    <title lang="en">Kings vs Pelicans (Pelicans In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 01 Dec 2:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261201053000 +0000" stop="20261201180000 +0000" channel="NBA League Pass 13">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261130180000 +0000" stop="20261201180000 +0000" channel="NBA League Pass 14">
     <title lang="en">No Event Today</title>
