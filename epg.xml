@@ -429,35 +429,35 @@
   </channel>
   <channel id="NBA 01">
     <display-name>NBA 01</display-name>
-    <display-name>NBA 01: Wizards vs. Hornets @ 30 Nov 06:58 PM ET</display-name>
+    <display-name>NBA 01: Grizzlies vs. 76ers @ 1 Dec 06:58 PM ET</display-name>
   </channel>
   <channel id="NBA 02">
     <display-name>NBA 02</display-name>
-    <display-name>NBA 02: Nuggets vs. Pistons @ 30 Nov 06:58 PM ET</display-name>
+    <display-name>NBA 02: Pacers vs. Cavaliers @ 1 Dec 06:58 PM ET</display-name>
   </channel>
   <channel id="NBA 03">
     <display-name>NBA 03</display-name>
-    <display-name>NBA 03: Lakers vs. Rockets @ 30 Nov 07:28 PM ET</display-name>
+    <display-name>NBA 03: Hawks vs. Heat @ 1 Dec 07:28 PM ET</display-name>
   </channel>
   <channel id="NBA 04">
     <display-name>NBA 04</display-name>
-    <display-name>NBA 04: Thunder vs. Nets @ 30 Nov 07:28 PM ET</display-name>
+    <display-name>NBA 04: Knicks vs. Bulls @ 1 Dec 07:58 PM ET</display-name>
   </channel>
   <channel id="NBA 05">
     <display-name>NBA 05</display-name>
-    <display-name>NBA 05: Spurs vs. Bucks @ 30 Nov 07:58 PM ET</display-name>
+    <display-name>NBA 05: Raptors vs. Rockets @ 1 Dec 08:28 PM ET</display-name>
   </channel>
   <channel id="NBA 06">
     <display-name>NBA 06</display-name>
-    <display-name>NBA 06: Celtics vs. Mavericks @ 30 Nov 07:58 PM ET</display-name>
+    <display-name>NBA 06: Clippers vs. Suns @ 1 Dec 08:58 PM ET</display-name>
   </channel>
   <channel id="NBA 07">
     <display-name>NBA 07</display-name>
-    <display-name>NBA 07: Pelicans vs. Kings @ 30 Nov 09:58 PM ET</display-name>
+    <display-name>NBA 07: Jazz vs. Warriors @ 1 Dec 09:58 PM ET</display-name>
   </channel>
   <channel id="NBA 08">
     <display-name>NBA 08</display-name>
-    <display-name>NBA 08: NO EVENT</display-name>
+    <display-name>NBA 08: Timberwolves vs. Trail Blazers @ 1 Dec 10:58 PM ET</display-name>
   </channel>
   <channel id="NBA 09">
     <display-name>NBA 09</display-name>
@@ -1029,19 +1029,19 @@
   </channel>
   <channel id="Paramount+ AU 01">
     <display-name>Paramount+ AU 01</display-name>
-    <display-name>Paramount+ AU 01: Tai Po FC vs. Adelaide United @ 26 Nov 11:15 PM Sydney</display-name>
+    <display-name>Paramount+ AU 01: Buriram United vs. Kyoto Sanga F.C. @ 1 Dec 11:15 PM Sydney</display-name>
   </channel>
   <channel id="Paramount+ AU 02">
     <display-name>Paramount+ AU 02</display-name>
-    <display-name>Paramount+ AU 02: BG Pathum United vs. Lion City Sailors FC @ 26 Nov 11:15 PM Sydney</display-name>
+    <display-name>Paramount+ AU 02: Johor Darul Ta'zim FC vs. Daejeon Hanacitizen @ 1 Dec 11:15 PM Sydney</display-name>
   </channel>
   <channel id="Paramount+ AU 03">
     <display-name>Paramount+ AU 03</display-name>
-    <display-name>Paramount+ AU 03: NO EVENT</display-name>
+    <display-name>Paramount+ AU 03: Beijing FC vs. Ratchaburi FC @ 1 Dec 11:15 PM Sydney</display-name>
   </channel>
   <channel id="Paramount+ AU 04">
     <display-name>Paramount+ AU 04</display-name>
-    <display-name>Paramount+ AU 04: NO EVENT</display-name>
+    <display-name>Paramount+ AU 04: Inter vs. Genoa @ 2 Dec 07:00 AM Sydney</display-name>
   </channel>
   <channel id="Paramount+ AU 05">
     <display-name>Paramount+ AU 05</display-name>
@@ -1229,43 +1229,43 @@
   </channel>
   <channel id="Stan AU 01">
     <display-name>Stan AU 01</display-name>
-    <display-name>Stan AU 01: Everton v Liverpool - Premier League Matchweek 12 2026/2027 @ 29 Nov 10:00 PM Sydney</display-name>
+    <display-name>Stan AU 01: Coventry City v Ipswich Town - Premier League Matchweek 13 2026/2027 @ 2 Dec 06:00 AM Sydney</display-name>
   </channel>
   <channel id="Stan AU 02">
     <display-name>Stan AU 02</display-name>
-    <display-name>Stan AU 02: Scotland v Argentina - Nations Championship Final 2026 @ 30 Nov 12:00 AM Sydney</display-name>
+    <display-name>Stan AU 02: NO EVENT</display-name>
   </channel>
   <channel id="Stan AU 03">
     <display-name>Stan AU 03</display-name>
-    <display-name>Stan AU 03: Men's Elite: Tabor - UCI Cyclo-cross World Cup 2026/27 @ 30 Nov 12:20 AM Sydney</display-name>
+    <display-name>Stan AU 03: NO EVENT</display-name>
   </channel>
   <channel id="Stan AU 04">
     <display-name>Stan AU 04</display-name>
-    <display-name>Stan AU 04: Brighton &amp; Hove Albion v Newcastle United - Premier League Matchweek 12 2026/2027 @ 30 Nov 12:55 AM Sydney</display-name>
+    <display-name>Stan AU 04: NO EVENT</display-name>
   </channel>
   <channel id="Stan AU 05">
     <display-name>Stan AU 05</display-name>
-    <display-name>Stan AU 05: Fulham v Bournemouth - Premier League Matchweek 12 2026/2027 @ 30 Nov 12:55 AM Sydney</display-name>
+    <display-name>Stan AU 05: NO EVENT</display-name>
   </channel>
   <channel id="Stan AU 06">
     <display-name>Stan AU 06</display-name>
-    <display-name>Stan AU 06: Crystal Palace v Hull City - Premier League Matchweek 12 2026/2027 @ 30 Nov 12:55 AM Sydney</display-name>
+    <display-name>Stan AU 06: NO EVENT</display-name>
   </channel>
   <channel id="Stan AU 07">
     <display-name>Stan AU 07</display-name>
-    <display-name>Stan AU 07: Sunderland v Tottenham Hotspur - Premier League Matchweek 12 2026/2027 @ 30 Nov 12:55 AM Sydney</display-name>
+    <display-name>Stan AU 07: NO EVENT</display-name>
   </channel>
   <channel id="Stan AU 08">
     <display-name>Stan AU 08</display-name>
-    <display-name>Stan AU 08: Arsenal v Manchester City - Premier League Matchweek 12 2026/2027 @ 30 Nov 03:20 AM Sydney</display-name>
+    <display-name>Stan AU 08: NO EVENT</display-name>
   </channel>
   <channel id="Stan AU 09">
     <display-name>Stan AU 09</display-name>
-    <display-name>Stan AU 09: France v South Africa - Nations Championship Final 2026 @ 30 Nov 03:30 AM Sydney</display-name>
+    <display-name>Stan AU 09: NO EVENT</display-name>
   </channel>
   <channel id="Stan AU 10">
     <display-name>Stan AU 10</display-name>
-    <display-name>Stan AU 10: PL Weekend Wrap: Matchweek 12 - Nov 30 @ 30 Nov 06:00 AM Sydney</display-name>
+    <display-name>Stan AU 10: NO EVENT</display-name>
   </channel>
   <channel id="Stan AU 11">
     <display-name>Stan AU 11</display-name>
@@ -1427,8 +1427,8 @@
     <display-name>Stan AU 50</display-name>
     <display-name>Stan AU 50: NO EVENT</display-name>
   </channel>
-  <programme start="20261201120000 +0000" stop="20261201140000 +0000" channel="EPL 01">
-    <title lang="en">Live in 8 hours</title>
+  <programme start="20261201130000 +0000" stop="20261201140000 +0000" channel="EPL 01">
+    <title lang="en">Live in 7 hours</title>
     <desc lang="en">Coventry v Ipswich starts Wed 02 Dec 7:00 AM</desc>
   </programme>
   <programme start="20261201140000 +0000" stop="20261201160000 +0000" channel="EPL 01">
@@ -1448,107 +1448,107 @@
     <desc lang="en">Wed 02 Dec 7:00 AM</desc>
     <category lang="en">Live</category>
   </programme>
-  <programme start="20261201215500 +0000" stop="20261202120000 +0000" channel="EPL 01">
+  <programme start="20261201215500 +0000" stop="20261202130000 +0000" channel="EPL 01">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="EPL 02">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="EPL 02">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="EPL 03">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="EPL 03">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="EPL 04">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="EPL 04">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="EPL 05">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="EPL 05">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="EPL 06">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="EPL 06">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="EPL 07">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="EPL 07">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="EPL 08">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="EPL 08">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="EPL 09">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="EPL 09">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="EPL 10">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="EPL 10">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="EPL Goal Rush: Multi View">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="EPL Goal Rush: Multi View">
     <title lang="en">EPL Goal Rush: Multi View</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="EPLⒷⓟ 01">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="EPLⒷⓟ 01">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="EPLⒷⓟ 02">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="EPLⒷⓟ 02">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="EPLⒷⓟ 03">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="EPLⒷⓟ 03">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="EPLⒷⓟ 04">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="EPLⒷⓟ 04">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="EPLⒷⓟ 05">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="EPLⒷⓟ 05">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="EPLⒷⓟ 06">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="EPLⒷⓟ 06">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="EPLⒷⓟ 07">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="EPLⒷⓟ 07">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="EPLⒷⓟ 08">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="EPLⒷⓟ 08">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="EPLⒷⓟ 09">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="EPLⒷⓟ 09">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="EPLⒷⓟ 10">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="EPLⒷⓟ 10">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 01">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 01">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 02">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 02">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 03">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 03">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 04">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 04">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 05">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 05">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 06">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 06">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 07">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 07">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 08">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 08">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 09">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 09">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 10">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 10">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 11">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 11">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 12">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 12">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261201132000 +0000" channel="Kayo AU 13">
-    <title lang="en">Live in 2 hours</title>
+  <programme start="20261201130000 +0000" stop="20261201132000 +0000" channel="Kayo AU 13">
+    <title lang="en">Live in 1 hour</title>
     <desc lang="en">Motorsport MotoGP Testing Valencia Session 2 starts Wed 02 Dec 12:20 AM</desc>
   </programme>
   <programme start="20261201132000 +0000" stop="20261201162000 +0000" channel="Kayo AU 13">
@@ -1556,125 +1556,121 @@
     <desc lang="en">Wed 02 Dec 12:20 AM</desc>
     <category lang="en">Live</category>
   </programme>
-  <programme start="20261201162000 +0000" stop="20261202120000 +0000" channel="Kayo AU 13">
+  <programme start="20261201162000 +0000" stop="20261202130000 +0000" channel="Kayo AU 13">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 14">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 14">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 15">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 15">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 16">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 16">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 17">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 17">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 18">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 18">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 19">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 19">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 20">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 20">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 21">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 21">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 22">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 22">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 23">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 23">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 24">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 24">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 25">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 25">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 26">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 26">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 27">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 27">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 28">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 28">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 29">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 29">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 30">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 30">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 31">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 31">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 32">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 32">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 33">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 33">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 34">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 34">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 35">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 35">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 36">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 36">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 37">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 37">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 38">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 38">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 39">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 39">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 40">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 40">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 41">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 41">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 42">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 42">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 43">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 43">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 44">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 44">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 45">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 45">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 46">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 46">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 47">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 47">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 48">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 48">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 49">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 49">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Kayo AU 50">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Kayo AU 50">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261201124500 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Live in 13 hours</title>
-    <desc lang="en">Snowball Derby Kickoff Show starts Wed 02 Dec 11:45 AM</desc>
-  </programme>
-  <programme start="20261201124500 +0000" stop="20261201144500 +0000" channel="LIVE EVENT 01">
+  <programme start="20261201130000 +0000" stop="20261201144500 +0000" channel="LIVE EVENT 01">
     <title lang="en">Live in 12 hours</title>
     <desc lang="en">Snowball Derby Kickoff Show starts Wed 02 Dec 11:45 AM</desc>
   </programme>
@@ -1703,11 +1699,11 @@
     <desc lang="en">Wed 02 Dec 11:45 AM</desc>
     <category lang="en">Live</category>
   </programme>
-  <programme start="20261202034500 +0000" stop="20261202120000 +0000" channel="LIVE EVENT 01">
+  <programme start="20261202034500 +0000" stop="20261202130000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261201131500 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 18 hours</title>
+  <programme start="20261201130000 +0000" stop="20261201131500 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 17 hours</title>
     <desc lang="en">SOREHEADS II starts Wed 02 Dec 4:15 PM</desc>
   </programme>
   <programme start="20261201131500 +0000" stop="20261201151500 +0000" channel="LIVE EVENT 02">
@@ -1747,859 +1743,1164 @@
     <desc lang="en">Wed 02 Dec 4:15 PM</desc>
     <category lang="en">Live</category>
   </programme>
-  <programme start="20261202081500 +0000" stop="20261202120000 +0000" channel="LIVE EVENT 02">
+  <programme start="20261202081500 +0000" stop="20261202130000 +0000" channel="LIVE EVENT 02">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="LIVE EVENT 03">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="LIVE EVENT 03">
     <title lang="en">RAF 15 Event</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="LIVE EVENT 04">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="LIVE EVENT 04">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="LIVE EVENT 05">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="LIVE EVENT 05">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="LIVE EVENT 06">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="LIVE EVENT 06">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="LIVE EVENT 07">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="LIVE EVENT 07">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="LIVE EVENT 08">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="LIVE EVENT 08">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="LIVE EVENT 09">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="LIVE EVENT 09">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="LIVE EVENT 10">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="LIVE EVENT 10">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="LIVE EVENT 11">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="LIVE EVENT 11">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="LIVE EVENT 12">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="LIVE EVENT 12">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="LIVE EVENT 13">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="LIVE EVENT 13">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="LIVE EVENT 14">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="LIVE EVENT 14">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="LIVE EVENT 15">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="LIVE EVENT 15">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="LIVE EVENT 16">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="LIVE EVENT 16">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="LIVE EVENT 17">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="LIVE EVENT 17">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="LIVE EVENT 18">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="LIVE EVENT 18">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="LIVE EVENT 19">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="LIVE EVENT 19">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="LIVE EVENT 20">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="LIVE EVENT 20">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="LIVE EVENT 21">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="LIVE EVENT 21">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="LIVE EVENT 22">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="LIVE EVENT 22">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="LIVE EVENT 23">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="LIVE EVENT 23">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="LIVE EVENT 24">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="LIVE EVENT 24">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="LIVE EVENT 25">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="LIVE EVENT 25">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="LIVE EVENT 26">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="LIVE EVENT 26">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="LIVE EVENT 27">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="LIVE EVENT 27">
     <title lang="en">UFC 334: Multiview</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="LIVE EVENT 28">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="LIVE EVENT 28">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="LIVE EVENT 29">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="LIVE EVENT 29">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="LIVE EVENT 30">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="LIVE EVENT 30">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="LIVE EVENT 31">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="LIVE EVENT 31">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="LIVE EVENT 32">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="LIVE EVENT 32">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="LIVE EVENT 33">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="LIVE EVENT 33">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="LIVE EVENT 34">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="LIVE EVENT 34">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="LIVE EVENT 35">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="LIVE EVENT 35">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="LIVE EVENT 36">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="LIVE EVENT 36">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261201130000 +0000" stop="20261201135800 +0000" channel="NBA 01">
+    <title lang="en">Live in 11 hours</title>
+    <desc lang="en">Grizzlies vs. 76ers starts Wed 02 Dec 10:58 AM</desc>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261201135800 +0000" stop="20261201155800 +0000" channel="NBA 01">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Grizzlies vs. 76ers starts Wed 02 Dec 10:58 AM</desc>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261201155800 +0000" stop="20261201175800 +0000" channel="NBA 01">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Grizzlies vs. 76ers starts Wed 02 Dec 10:58 AM</desc>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261201175800 +0000" stop="20261201195800 +0000" channel="NBA 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Grizzlies vs. 76ers starts Wed 02 Dec 10:58 AM</desc>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20261201195800 +0000" stop="20261201215800 +0000" channel="NBA 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Grizzlies vs. 76ers starts Wed 02 Dec 10:58 AM</desc>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA 06">
-    <title lang="en">No Event Today</title>
+  <programme start="20261201215800 +0000" stop="20261201235800 +0000" channel="NBA 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Grizzlies vs. 76ers starts Wed 02 Dec 10:58 AM</desc>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA 07">
-    <title lang="en">No Event Today</title>
+  <programme start="20261201235800 +0000" stop="20261202022800 +0000" channel="NBA 01">
+    <title lang="en">Grizzlies vs. 76ers ᴸᶦᵛᵉ</title>
+    <desc lang="en">Wed 02 Dec 10:58 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA 08">
-    <title lang="en">No Event Today</title>
+  <programme start="20261202022800 +0000" stop="20261202130000 +0000" channel="NBA 01">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA 09">
-    <title lang="en">No Event Today</title>
+  <programme start="20261201130000 +0000" stop="20261201135800 +0000" channel="NBA 02">
+    <title lang="en">Live in 11 hours</title>
+    <desc lang="en">Pacers vs. Cavaliers starts Wed 02 Dec 10:58 AM</desc>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA 10">
-    <title lang="en">No Event Today</title>
+  <programme start="20261201135800 +0000" stop="20261201155800 +0000" channel="NBA 02">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Pacers vs. Cavaliers starts Wed 02 Dec 10:58 AM</desc>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA 11">
-    <title lang="en">No Event Today</title>
+  <programme start="20261201155800 +0000" stop="20261201175800 +0000" channel="NBA 02">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Pacers vs. Cavaliers starts Wed 02 Dec 10:58 AM</desc>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA 12">
-    <title lang="en">No Event Today</title>
+  <programme start="20261201175800 +0000" stop="20261201195800 +0000" channel="NBA 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Pacers vs. Cavaliers starts Wed 02 Dec 10:58 AM</desc>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA 13">
-    <title lang="en">No Event Today</title>
+  <programme start="20261201195800 +0000" stop="20261201215800 +0000" channel="NBA 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Pacers vs. Cavaliers starts Wed 02 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261201215800 +0000" stop="20261201235800 +0000" channel="NBA 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Pacers vs. Cavaliers starts Wed 02 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261201235800 +0000" stop="20261202022800 +0000" channel="NBA 02">
+    <title lang="en">Pacers vs. Cavaliers ᴸᶦᵛᵉ</title>
+    <desc lang="en">Wed 02 Dec 10:58 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261202022800 +0000" stop="20261202130000 +0000" channel="NBA 02">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261201130000 +0000" stop="20261201142800 +0000" channel="NBA 03">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Hawks vs. Heat starts Wed 02 Dec 11:28 AM</desc>
+  </programme>
+  <programme start="20261201142800 +0000" stop="20261201162800 +0000" channel="NBA 03">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Hawks vs. Heat starts Wed 02 Dec 11:28 AM</desc>
+  </programme>
+  <programme start="20261201162800 +0000" stop="20261201182800 +0000" channel="NBA 03">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Hawks vs. Heat starts Wed 02 Dec 11:28 AM</desc>
+  </programme>
+  <programme start="20261201182800 +0000" stop="20261201202800 +0000" channel="NBA 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Hawks vs. Heat starts Wed 02 Dec 11:28 AM</desc>
+  </programme>
+  <programme start="20261201202800 +0000" stop="20261201222800 +0000" channel="NBA 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Hawks vs. Heat starts Wed 02 Dec 11:28 AM</desc>
+  </programme>
+  <programme start="20261201222800 +0000" stop="20261202002800 +0000" channel="NBA 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Hawks vs. Heat starts Wed 02 Dec 11:28 AM</desc>
+  </programme>
+  <programme start="20261202002800 +0000" stop="20261202025800 +0000" channel="NBA 03">
+    <title lang="en">Hawks vs. Heat ᴸᶦᵛᵉ</title>
+    <desc lang="en">Wed 02 Dec 11:28 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261202025800 +0000" stop="20261202130000 +0000" channel="NBA 03">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261201130000 +0000" stop="20261201145800 +0000" channel="NBA 04">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Knicks vs. Bulls starts Wed 02 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261201145800 +0000" stop="20261201165800 +0000" channel="NBA 04">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Knicks vs. Bulls starts Wed 02 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261201165800 +0000" stop="20261201185800 +0000" channel="NBA 04">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Knicks vs. Bulls starts Wed 02 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261201185800 +0000" stop="20261201205800 +0000" channel="NBA 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Knicks vs. Bulls starts Wed 02 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261201205800 +0000" stop="20261201225800 +0000" channel="NBA 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Knicks vs. Bulls starts Wed 02 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261201225800 +0000" stop="20261202005800 +0000" channel="NBA 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Knicks vs. Bulls starts Wed 02 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261202005800 +0000" stop="20261202032800 +0000" channel="NBA 04">
+    <title lang="en">Knicks vs. Bulls ᴸᶦᵛᵉ</title>
+    <desc lang="en">Wed 02 Dec 11:58 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261202032800 +0000" stop="20261202130000 +0000" channel="NBA 04">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261201130000 +0000" stop="20261201132800 +0000" channel="NBA 05">
+    <title lang="en">Live in 13 hours</title>
+    <desc lang="en">Raptors vs. Rockets starts Wed 02 Dec 12:28 PM</desc>
+  </programme>
+  <programme start="20261201132800 +0000" stop="20261201152800 +0000" channel="NBA 05">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Raptors vs. Rockets starts Wed 02 Dec 12:28 PM</desc>
+  </programme>
+  <programme start="20261201152800 +0000" stop="20261201172800 +0000" channel="NBA 05">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Raptors vs. Rockets starts Wed 02 Dec 12:28 PM</desc>
+  </programme>
+  <programme start="20261201172800 +0000" stop="20261201192800 +0000" channel="NBA 05">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Raptors vs. Rockets starts Wed 02 Dec 12:28 PM</desc>
+  </programme>
+  <programme start="20261201192800 +0000" stop="20261201212800 +0000" channel="NBA 05">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Raptors vs. Rockets starts Wed 02 Dec 12:28 PM</desc>
+  </programme>
+  <programme start="20261201212800 +0000" stop="20261201232800 +0000" channel="NBA 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Raptors vs. Rockets starts Wed 02 Dec 12:28 PM</desc>
+  </programme>
+  <programme start="20261201232800 +0000" stop="20261202012800 +0000" channel="NBA 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Raptors vs. Rockets starts Wed 02 Dec 12:28 PM</desc>
+  </programme>
+  <programme start="20261202012800 +0000" stop="20261202035800 +0000" channel="NBA 05">
+    <title lang="en">Raptors vs. Rockets ᴸᶦᵛᵉ</title>
+    <desc lang="en">Wed 02 Dec 12:28 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261202035800 +0000" stop="20261202130000 +0000" channel="NBA 05">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261201130000 +0000" stop="20261201135800 +0000" channel="NBA 06">
+    <title lang="en">Live in 13 hours</title>
+    <desc lang="en">Clippers vs. Suns starts Wed 02 Dec 12:58 PM</desc>
+  </programme>
+  <programme start="20261201135800 +0000" stop="20261201155800 +0000" channel="NBA 06">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Clippers vs. Suns starts Wed 02 Dec 12:58 PM</desc>
+  </programme>
+  <programme start="20261201155800 +0000" stop="20261201175800 +0000" channel="NBA 06">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Clippers vs. Suns starts Wed 02 Dec 12:58 PM</desc>
+  </programme>
+  <programme start="20261201175800 +0000" stop="20261201195800 +0000" channel="NBA 06">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Clippers vs. Suns starts Wed 02 Dec 12:58 PM</desc>
+  </programme>
+  <programme start="20261201195800 +0000" stop="20261201215800 +0000" channel="NBA 06">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Clippers vs. Suns starts Wed 02 Dec 12:58 PM</desc>
+  </programme>
+  <programme start="20261201215800 +0000" stop="20261201235800 +0000" channel="NBA 06">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Clippers vs. Suns starts Wed 02 Dec 12:58 PM</desc>
+  </programme>
+  <programme start="20261201235800 +0000" stop="20261202015800 +0000" channel="NBA 06">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Clippers vs. Suns starts Wed 02 Dec 12:58 PM</desc>
+  </programme>
+  <programme start="20261202015800 +0000" stop="20261202042800 +0000" channel="NBA 06">
+    <title lang="en">Clippers vs. Suns ᴸᶦᵛᵉ</title>
+    <desc lang="en">Wed 02 Dec 12:58 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261202042800 +0000" stop="20261202130000 +0000" channel="NBA 06">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261201130000 +0000" stop="20261201145800 +0000" channel="NBA 07">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Jazz vs. Warriors starts Wed 02 Dec 1:58 PM</desc>
+  </programme>
+  <programme start="20261201145800 +0000" stop="20261201165800 +0000" channel="NBA 07">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Jazz vs. Warriors starts Wed 02 Dec 1:58 PM</desc>
+  </programme>
+  <programme start="20261201165800 +0000" stop="20261201185800 +0000" channel="NBA 07">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Jazz vs. Warriors starts Wed 02 Dec 1:58 PM</desc>
+  </programme>
+  <programme start="20261201185800 +0000" stop="20261201205800 +0000" channel="NBA 07">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Jazz vs. Warriors starts Wed 02 Dec 1:58 PM</desc>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA 14">
+  <programme start="20261201205800 +0000" stop="20261201225800 +0000" channel="NBA 07">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Jazz vs. Warriors starts Wed 02 Dec 1:58 PM</desc>
+  </programme>
+  <programme start="20261201225800 +0000" stop="20261202005800 +0000" channel="NBA 07">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Jazz vs. Warriors starts Wed 02 Dec 1:58 PM</desc>
+  </programme>
+  <programme start="20261202005800 +0000" stop="20261202025800 +0000" channel="NBA 07">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Jazz vs. Warriors starts Wed 02 Dec 1:58 PM</desc>
+  </programme>
+  <programme start="20261202025800 +0000" stop="20261202052800 +0000" channel="NBA 07">
+    <title lang="en">Jazz vs. Warriors ᴸᶦᵛᵉ</title>
+    <desc lang="en">Wed 02 Dec 1:58 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261202052800 +0000" stop="20261202130000 +0000" channel="NBA 07">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261201130000 +0000" stop="20261201135800 +0000" channel="NBA 08">
+    <title lang="en">Live in 15 hours</title>
+    <desc lang="en">Timberwolves vs. Trail Blazers starts Wed 02 Dec 2:58 PM</desc>
+  </programme>
+  <programme start="20261201135800 +0000" stop="20261201155800 +0000" channel="NBA 08">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Timberwolves vs. Trail Blazers starts Wed 02 Dec 2:58 PM</desc>
+  </programme>
+  <programme start="20261201155800 +0000" stop="20261201175800 +0000" channel="NBA 08">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Timberwolves vs. Trail Blazers starts Wed 02 Dec 2:58 PM</desc>
+  </programme>
+  <programme start="20261201175800 +0000" stop="20261201195800 +0000" channel="NBA 08">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Timberwolves vs. Trail Blazers starts Wed 02 Dec 2:58 PM</desc>
+  </programme>
+  <programme start="20261201195800 +0000" stop="20261201215800 +0000" channel="NBA 08">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Timberwolves vs. Trail Blazers starts Wed 02 Dec 2:58 PM</desc>
+  </programme>
+  <programme start="20261201215800 +0000" stop="20261201235800 +0000" channel="NBA 08">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Timberwolves vs. Trail Blazers starts Wed 02 Dec 2:58 PM</desc>
+  </programme>
+  <programme start="20261201235800 +0000" stop="20261202015800 +0000" channel="NBA 08">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Timberwolves vs. Trail Blazers starts Wed 02 Dec 2:58 PM</desc>
+  </programme>
+  <programme start="20261202015800 +0000" stop="20261202035800 +0000" channel="NBA 08">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Timberwolves vs. Trail Blazers starts Wed 02 Dec 2:58 PM</desc>
+  </programme>
+  <programme start="20261202035800 +0000" stop="20261202062800 +0000" channel="NBA 08">
+    <title lang="en">Timberwolves vs. Trail Blazers ᴸᶦᵛᵉ</title>
+    <desc lang="en">Wed 02 Dec 2:58 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261202062800 +0000" stop="20261202130000 +0000" channel="NBA 08">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA 09">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA 15">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA 10">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA 16">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA 11">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA 17">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA 12">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA 18">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA 13">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA 19">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA 14">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA 20">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA 15">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA League Pass 01">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA 16">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA League Pass 02">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA 17">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA League Pass 03">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA 18">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA League Pass 04">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA 19">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA League Pass 05">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA 20">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA League Pass 06">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA League Pass 01">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA League Pass 07">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA League Pass 02">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA League Pass 08">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA League Pass 03">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA League Pass 09">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA League Pass 04">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA League Pass 10">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA League Pass 05">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA League Pass 11">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA League Pass 06">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA League Pass 12">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA League Pass 07">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA League Pass 13">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA League Pass 08">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA League Pass 14">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA League Pass 09">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA League Pass 15">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA League Pass 10">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA League Pass 16">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA League Pass 11">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA League Pass 17">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA League Pass 12">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA League Pass 18">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA League Pass 13">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA League Pass 19">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA League Pass 14">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA League Pass 20">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA League Pass 15">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA League Pass 21">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA League Pass 16">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA League Pass 22">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA League Pass 17">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA League Pass 23">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA League Pass 18">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA League Pass 24">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA League Pass 19">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA League Pass 25">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA League Pass 20">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA League Pass 26">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA League Pass 21">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA League Pass 27">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA League Pass 22">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA League Pass 28">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA League Pass 23">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA League Pass 29">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA League Pass 24">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NBA League Pass 30">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA League Pass 25">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NFL Game Pass 01">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA League Pass 26">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NFL Game Pass 02">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA League Pass 27">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NFL Game Pass 03">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA League Pass 28">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NFL Game Pass 04">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA League Pass 29">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NFL Game Pass 05">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NBA League Pass 30">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NFL Game Pass 06">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NFL Game Pass 01">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NFL Game Pass 07">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NFL Game Pass 02">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NFL Game Pass 08">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NFL Game Pass 03">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NFL Game Pass 09">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NFL Game Pass 04">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NFL Game Pass 10">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NFL Game Pass 05">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NFL Game Pass 11">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NFL Game Pass 06">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NFL Game Pass 12">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NFL Game Pass 07">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NFL Game Pass 13">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NFL Game Pass 08">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NFL Game Pass 14">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NFL Game Pass 09">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NFL Game Pass 15">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NFL Game Pass 10">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NFL Game Pass 16">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NFL Game Pass 11">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NFL Multi Screen / HDR 01">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NFL Game Pass 12">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NFL Multi Screen / HDR 02">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NFL Game Pass 13">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NFL Multi Screen / HDR 03">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NFL Game Pass 14">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NFL Multi Screen / HDR 04">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NFL Game Pass 15">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NFL Multi Screen / HDR 05">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NFL Game Pass 16">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NFL Multi Screen / HDR 06">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NFL Multi Screen / HDR 01">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NFL Multi Screen / HDR 07">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NFL Multi Screen / HDR 02">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NFL Multi Screen / HDR 08">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NFL Multi Screen / HDR 03">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NFL Multi Screen / HDR 09">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NFL Multi Screen / HDR 04">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NFL Multi Screen / HDR 10">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NFL Multi Screen / HDR 05">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NFL Multi Screen / HDR 11">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NFL Multi Screen / HDR 06">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NFL Multi Screen / HDR 12">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NFL Multi Screen / HDR 07">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NFL Multi Screen / HDR 13">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NFL Multi Screen / HDR 08">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NFL Multi Screen / HDR 14">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NFL Multi Screen / HDR 09">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NFL Multi Screen / HDR 15">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NFL Multi Screen / HDR 10">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NFL Multi Screen / HDR 16">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NFL Multi Screen / HDR 11">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NFL Multi Screen / HDR 17">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NFL Multi Screen / HDR 12">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NFL Multi Screen / HDR 18">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NFL Multi Screen / HDR 13">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NFL Multi Screen / HDR 19">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NFL Multi Screen / HDR 14">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="NFL Multi Screen / HDR 20">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NFL Multi Screen / HDR 15">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 01">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NFL Multi Screen / HDR 16">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 02">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NFL Multi Screen / HDR 17">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 03">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NFL Multi Screen / HDR 18">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 04">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NFL Multi Screen / HDR 19">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 05">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="NFL Multi Screen / HDR 20">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 06">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 01">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 07">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 02">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 08">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 03">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 09">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 04">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 10">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 05">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 11">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 06">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 12">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 07">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 13">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 08">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 14">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 09">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 15">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 10">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 16">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 11">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 17">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 12">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 18">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 13">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 19">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 14">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 20">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 15">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 21">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 16">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 22">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 17">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 23">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 18">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 24">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 19">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 25">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 20">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 26">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 21">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 27">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 22">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 28">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 23">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 29">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 24">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 30">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 25">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 31">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 26">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 32">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 27">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 33">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 28">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 34">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 29">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 35">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 30">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 36">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 31">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 37">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 32">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 38">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 33">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 39">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 34">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 40">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 35">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 41">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 36">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 42">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 37">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 43">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 38">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 44">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 39">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 45">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 40">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 46">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 41">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 47">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 42">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 48">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 43">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 49">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 44">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 50">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 45">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 51">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 46">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 52">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 47">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 53">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 48">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 54">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 49">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 55">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 50">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 56">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 51">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 57">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 52">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 58">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 53">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 59">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 54">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PL+ 60">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 55">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PPV EVENT 37">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 56">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PPV EVENT 38">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 57">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PPV EVENT 39">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 58">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="PPV EVENT 40">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 59">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 01">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PL+ 60">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 02">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PPV EVENT 37">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 03">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PPV EVENT 38">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 04">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PPV EVENT 39">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 05">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="PPV EVENT 40">
     <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261201130000 +0000" stop="20261201141000 +0000" channel="Paramount+ AU 01">
+    <title lang="en">Buriram United vs. Kyoto Sanga F.C. ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 01 Dec 11:15 PM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 06">
+  <programme start="20261201141000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 01">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261201130000 +0000" stop="20261201141000 +0000" channel="Paramount+ AU 02">
+    <title lang="en">Johor Darul Ta'zim FC vs. Daejeon Hanacitizen ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 01 Dec 11:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261201141000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 02">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261201130000 +0000" stop="20261201141000 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Beijing FC vs. Ratchaburi FC ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 01 Dec 11:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261201141000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261201130000 +0000" stop="20261201140000 +0000" channel="Paramount+ AU 04">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Inter vs. Genoa starts Wed 02 Dec 7:00 AM</desc>
+  </programme>
+  <programme start="20261201140000 +0000" stop="20261201160000 +0000" channel="Paramount+ AU 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Inter vs. Genoa starts Wed 02 Dec 7:00 AM</desc>
+  </programme>
+  <programme start="20261201160000 +0000" stop="20261201180000 +0000" channel="Paramount+ AU 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Inter vs. Genoa starts Wed 02 Dec 7:00 AM</desc>
+  </programme>
+  <programme start="20261201180000 +0000" stop="20261201200000 +0000" channel="Paramount+ AU 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Inter vs. Genoa starts Wed 02 Dec 7:00 AM</desc>
+  </programme>
+  <programme start="20261201200000 +0000" stop="20261201215500 +0000" channel="Paramount+ AU 04">
+    <title lang="en">Inter vs. Genoa ᴸᶦᵛᵉ</title>
+    <desc lang="en">Wed 02 Dec 7:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261201215500 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 04">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 05">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 07">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 06">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 08">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 07">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 09">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 08">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 10">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 09">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 11">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 10">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 12">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 11">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 13">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 12">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 14">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 13">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 15">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 14">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 16">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 15">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 17">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 16">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 18">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 17">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 19">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 18">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 20">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 19">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 21">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 20">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 22">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 21">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 23">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 22">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 24">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 23">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 25">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 24">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 26">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 25">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 27">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 26">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 28">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 27">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 29">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 28">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 30">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 29">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 31">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 30">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 32">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 31">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 33">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 32">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 34">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 33">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 35">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 34">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 36">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 35">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 37">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 36">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 38">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 37">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 39">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 38">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 40">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 39">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 41">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 40">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 42">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 41">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 43">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 42">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 44">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 43">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 45">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 44">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 46">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 45">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 47">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 46">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 48">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 47">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 49">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 48">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Paramount+ AU 50">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 49">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 01">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Paramount+ AU 50">
     <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261201130000 +0000" stop="20261201150000 +0000" channel="Stan AU 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Coventry City v Ipswich Town starts Wed 02 Dec 6:00 AM · Premier League Matchweek 13 2026/2027</desc>
+  </programme>
+  <programme start="20261201150000 +0000" stop="20261201170000 +0000" channel="Stan AU 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Coventry City v Ipswich Town starts Wed 02 Dec 6:00 AM · Premier League Matchweek 13 2026/2027</desc>
+  </programme>
+  <programme start="20261201170000 +0000" stop="20261201190000 +0000" channel="Stan AU 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Coventry City v Ipswich Town starts Wed 02 Dec 6:00 AM · Premier League Matchweek 13 2026/2027</desc>
+  </programme>
+  <programme start="20261201190000 +0000" stop="20261201205500 +0000" channel="Stan AU 01">
+    <title lang="en">Coventry City v Ipswich Town ᴸᶦᵛᵉ</title>
+    <desc lang="en">Premier League Matchweek 13 2026/2027 · Wed 02 Dec 6:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261201205500 +0000" stop="20261202130000 +0000" channel="Stan AU 01">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 02">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 02">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 03">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 03">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 04">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 04">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 05">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 05">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 06">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 06">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 07">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 07">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 08">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 08">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 09">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 09">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 10">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 10">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 11">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 11">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 12">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 12">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 13">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 13">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 14">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 14">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 15">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 15">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 16">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 16">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 17">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 17">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 18">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 18">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 19">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 19">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 20">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 20">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 21">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 21">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 22">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 22">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 23">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 23">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 24">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 24">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 25">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 25">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 26">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 26">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 27">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 27">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 28">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 28">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 29">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 29">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 30">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 30">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 31">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 31">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 32">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 32">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 33">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 33">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 34">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 34">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 35">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 35">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 36">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 36">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 37">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 37">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 38">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 38">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 39">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 39">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 40">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 40">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 41">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 41">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 42">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 42">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 43">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 43">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 44">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 44">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 45">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 45">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 46">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 46">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 47">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 47">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 48">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 48">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 49">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 49">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201120000 +0000" stop="20261202120000 +0000" channel="Stan AU 50">
+  <programme start="20261201130000 +0000" stop="20261202130000 +0000" channel="Stan AU 50">
     <title lang="en">No Event Today</title>
   </programme>
 </tv>
