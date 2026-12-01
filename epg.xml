@@ -2,7 +2,7 @@
 <tv generator-info-name="PixelSport">
   <channel id="EPL 01">
     <display-name>EPL 01</display-name>
-    <display-name>EPL01:</display-name>
+    <display-name>EPL01: Coventry 20:00 Ipswich 01/12</display-name>
   </channel>
   <channel id="EPL 02">
     <display-name>EPL 02</display-name>
@@ -1427,8 +1427,37 @@
     <display-name>Stan AU 50</display-name>
     <display-name>Stan AU 50: NO EVENT</display-name>
   </channel>
-  <programme start="20261201090000 +0000" stop="20261202090000 +0000" channel="EPL 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261201090000 +0000" stop="20261201100000 +0000" channel="EPL 01">
+    <title lang="en">Live in 11 hours</title>
+    <desc lang="en">Coventry v Ipswich starts Wed 02 Dec 7:00 AM</desc>
+  </programme>
+  <programme start="20261201100000 +0000" stop="20261201120000 +0000" channel="EPL 01">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Coventry v Ipswich starts Wed 02 Dec 7:00 AM</desc>
+  </programme>
+  <programme start="20261201120000 +0000" stop="20261201140000 +0000" channel="EPL 01">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Coventry v Ipswich starts Wed 02 Dec 7:00 AM</desc>
+  </programme>
+  <programme start="20261201140000 +0000" stop="20261201160000 +0000" channel="EPL 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Coventry v Ipswich starts Wed 02 Dec 7:00 AM</desc>
+  </programme>
+  <programme start="20261201160000 +0000" stop="20261201180000 +0000" channel="EPL 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Coventry v Ipswich starts Wed 02 Dec 7:00 AM</desc>
+  </programme>
+  <programme start="20261201180000 +0000" stop="20261201200000 +0000" channel="EPL 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Coventry v Ipswich starts Wed 02 Dec 7:00 AM</desc>
+  </programme>
+  <programme start="20261201200000 +0000" stop="20261201215500 +0000" channel="EPL 01">
+    <title lang="en">Coventry v Ipswich ᴸᶦᵛᵉ</title>
+    <desc lang="en">Wed 02 Dec 7:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261201215500 +0000" stop="20261202090000 +0000" channel="EPL 01">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261201090000 +0000" stop="20261202090000 +0000" channel="EPL 02">
     <title lang="en">No Event Today</title>
