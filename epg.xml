@@ -285,7 +285,7 @@
   </channel>
   <channel id="LIVE EVENT 01">
     <display-name>LIVE EVENT 01</display-name>
-    <display-name>LIVE EVENT 01 - 8pm WWE Monday Night RAW</display-name>
+    <display-name>LIVE EVENT 01 - 7:45pm Snowball Derby Kickoff Show</display-name>
   </channel>
   <channel id="LIVE EVENT 02">
     <display-name>LIVE EVENT 02</display-name>
@@ -1726,7 +1726,56 @@
   <programme start="20261201040000 +0000" stop="20261202040000 +0000" channel="Kayo AU 50">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261201040000 +0000" stop="20261202040000 +0000" channel="LIVE EVENT 01">
+  <programme start="20261201040000 +0000" stop="20261201044500 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 21 hours</title>
+    <desc lang="en">Snowball Derby Kickoff Show starts Wed 02 Dec 11:45 AM</desc>
+  </programme>
+  <programme start="20261201044500 +0000" stop="20261201064500 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">Snowball Derby Kickoff Show starts Wed 02 Dec 11:45 AM</desc>
+  </programme>
+  <programme start="20261201064500 +0000" stop="20261201084500 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Snowball Derby Kickoff Show starts Wed 02 Dec 11:45 AM</desc>
+  </programme>
+  <programme start="20261201084500 +0000" stop="20261201104500 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Snowball Derby Kickoff Show starts Wed 02 Dec 11:45 AM</desc>
+  </programme>
+  <programme start="20261201104500 +0000" stop="20261201124500 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Snowball Derby Kickoff Show starts Wed 02 Dec 11:45 AM</desc>
+  </programme>
+  <programme start="20261201124500 +0000" stop="20261201144500 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Snowball Derby Kickoff Show starts Wed 02 Dec 11:45 AM</desc>
+  </programme>
+  <programme start="20261201144500 +0000" stop="20261201164500 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Snowball Derby Kickoff Show starts Wed 02 Dec 11:45 AM</desc>
+  </programme>
+  <programme start="20261201164500 +0000" stop="20261201184500 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Snowball Derby Kickoff Show starts Wed 02 Dec 11:45 AM</desc>
+  </programme>
+  <programme start="20261201184500 +0000" stop="20261201204500 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Snowball Derby Kickoff Show starts Wed 02 Dec 11:45 AM</desc>
+  </programme>
+  <programme start="20261201204500 +0000" stop="20261201224500 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Snowball Derby Kickoff Show starts Wed 02 Dec 11:45 AM</desc>
+  </programme>
+  <programme start="20261201224500 +0000" stop="20261202004500 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Snowball Derby Kickoff Show starts Wed 02 Dec 11:45 AM</desc>
+  </programme>
+  <programme start="20261202004500 +0000" stop="20261202034500 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Snowball Derby Kickoff Show ᴸᶦᵛᵉ</title>
+    <desc lang="en">Wed 02 Dec 11:45 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261202034500 +0000" stop="20261202040000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Signing off</title>
   </programme>
   <programme start="20261201040000 +0000" stop="20261202040000 +0000" channel="LIVE EVENT 02">
