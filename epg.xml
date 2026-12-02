@@ -429,47 +429,47 @@
   </channel>
   <channel id="NBA 01">
     <display-name>NBA 01</display-name>
-    <display-name>NBA 01: Grizzlies vs. 76ers @ 1 Dec 06:58 PM ET</display-name>
+    <display-name>NBA 01: Nuggets vs. 76ers @ 2 Dec 06:58 PM ET</display-name>
   </channel>
   <channel id="NBA 02">
     <display-name>NBA 02</display-name>
-    <display-name>NBA 02: Pacers vs. Cavaliers @ 1 Dec 06:58 PM ET</display-name>
+    <display-name>NBA 02: Grizzlies vs. Pistons @ 2 Dec 06:58 PM ET</display-name>
   </channel>
   <channel id="NBA 03">
     <display-name>NBA 03</display-name>
-    <display-name>NBA 03: Hawks vs. Heat @ 1 Dec 07:28 PM ET</display-name>
+    <display-name>NBA 03: Hornets vs. Celtics @ 2 Dec 07:28 PM ET</display-name>
   </channel>
   <channel id="NBA 04">
     <display-name>NBA 04</display-name>
-    <display-name>NBA 04: Knicks vs. Bulls @ 1 Dec 07:58 PM ET</display-name>
+    <display-name>NBA 04: Magic vs. Mavericks @ 2 Dec 07:58 PM ET</display-name>
   </channel>
   <channel id="NBA 05">
     <display-name>NBA 05</display-name>
-    <display-name>NBA 05: Raptors vs. Rockets @ 1 Dec 08:28 PM ET</display-name>
+    <display-name>NBA 05: Pacers vs. Hawks @ 2 Dec 07:58 PM ET</display-name>
   </channel>
   <channel id="NBA 06">
     <display-name>NBA 06</display-name>
-    <display-name>NBA 06: Clippers vs. Suns @ 1 Dec 08:58 PM ET</display-name>
+    <display-name>NBA 06: Raptors vs. Spurs @ 2 Dec 07:58 PM ET</display-name>
   </channel>
   <channel id="NBA 07">
     <display-name>NBA 07</display-name>
-    <display-name>NBA 07: Jazz vs. Warriors @ 1 Dec 09:58 PM ET</display-name>
+    <display-name>NBA 07: Nets vs. Thunder @ 2 Dec 07:58 PM ET</display-name>
   </channel>
   <channel id="NBA 08">
     <display-name>NBA 08</display-name>
-    <display-name>NBA 08: Timberwolves vs. Trail Blazers @ 1 Dec 10:58 PM ET</display-name>
+    <display-name>NBA 08: Knicks vs. Bucks @ 2 Dec 07:58 PM ET</display-name>
   </channel>
   <channel id="NBA 09">
     <display-name>NBA 09</display-name>
-    <display-name>NBA 09: NO EVENT</display-name>
+    <display-name>NBA 09: Lakers vs. Pelicans @ 2 Dec 07:58 PM ET</display-name>
   </channel>
   <channel id="NBA 10">
     <display-name>NBA 10</display-name>
-    <display-name>NBA 10: NO EVENT</display-name>
+    <display-name>NBA 10: Kings vs. Suns @ 2 Dec 08:58 PM ET</display-name>
   </channel>
   <channel id="NBA 11">
     <display-name>NBA 11</display-name>
-    <display-name>NBA 11: NO EVENT</display-name>
+    <display-name>NBA 11: Timberwolves vs. Clippers @ 2 Dec 10:28 PM ET</display-name>
   </channel>
   <channel id="NBA 12">
     <display-name>NBA 12</display-name>
@@ -1029,23 +1029,23 @@
   </channel>
   <channel id="Paramount+ AU 01">
     <display-name>Paramount+ AU 01</display-name>
-    <display-name>Paramount+ AU 01: Buriram United vs. Kyoto Sanga F.C. @ 1 Dec 11:15 PM Sydney</display-name>
+    <display-name>Paramount+ AU 01: Port FC vs. Kashima Antlers @ 2 Dec 11:15 PM Sydney</display-name>
   </channel>
   <channel id="Paramount+ AU 02">
     <display-name>Paramount+ AU 02</display-name>
-    <display-name>Paramount+ AU 02: Johor Darul Ta'zim FC vs. Daejeon Hanacitizen @ 1 Dec 11:15 PM Sydney</display-name>
+    <display-name>Paramount+ AU 02: Como vs. Cremonese @ 3 Dec 07:00 AM Sydney</display-name>
   </channel>
   <channel id="Paramount+ AU 03">
     <display-name>Paramount+ AU 03</display-name>
-    <display-name>Paramount+ AU 03: Beijing FC vs. Ratchaburi FC @ 1 Dec 11:15 PM Sydney</display-name>
+    <display-name>Paramount+ AU 03: Adelaide United vs. BG Pathum United @ 3 Dec 09:00 PM Sydney</display-name>
   </channel>
   <channel id="Paramount+ AU 04">
     <display-name>Paramount+ AU 04</display-name>
-    <display-name>Paramount+ AU 04: Inter vs. Genoa @ 2 Dec 07:00 AM Sydney</display-name>
+    <display-name>Paramount+ AU 04: FC Machida Zelvia vs. Tampines Rovers FC @ 3 Dec 09:00 PM Sydney</display-name>
   </channel>
   <channel id="Paramount+ AU 05">
     <display-name>Paramount+ AU 05</display-name>
-    <display-name>Paramount+ AU 05: NO EVENT</display-name>
+    <display-name>Paramount+ AU 05: Lion City Sailors FC vs. Tai Po FC @ 3 Dec 09:00 PM Sydney</display-name>
   </channel>
   <channel id="Paramount+ AU 06">
     <display-name>Paramount+ AU 06</display-name>
@@ -1229,35 +1229,35 @@
   </channel>
   <channel id="Stan AU 01">
     <display-name>Stan AU 01</display-name>
-    <display-name>Stan AU 01: Coventry City v Ipswich Town - Premier League Matchweek 13 2026/2027 @ 2 Dec 06:00 AM Sydney</display-name>
+    <display-name>Stan AU 01: Liverpool v Sunderland - Premier League Matchweek 13 2026/2027 @ 3 Dec 06:20 AM Sydney</display-name>
   </channel>
   <channel id="Stan AU 02">
     <display-name>Stan AU 02</display-name>
-    <display-name>Stan AU 02: NO EVENT</display-name>
+    <display-name>Stan AU 02: Manchester City v Leeds United - Premier League Matchweek 13 2026/2027 @ 3 Dec 06:20 AM Sydney</display-name>
   </channel>
   <channel id="Stan AU 03">
     <display-name>Stan AU 03</display-name>
-    <display-name>Stan AU 03: NO EVENT</display-name>
+    <display-name>Stan AU 03: Chelsea v Crystal Palace - Premier League Matchweek 13 2026/2027 @ 3 Dec 06:20 AM Sydney</display-name>
   </channel>
   <channel id="Stan AU 04">
     <display-name>Stan AU 04</display-name>
-    <display-name>Stan AU 04: NO EVENT</display-name>
+    <display-name>Stan AU 04: Hull City v Nottingham Forest - Premier League Matchweek 13 2026/2027 @ 3 Dec 06:20 AM Sydney</display-name>
   </channel>
   <channel id="Stan AU 05">
     <display-name>Stan AU 05</display-name>
-    <display-name>Stan AU 05: NO EVENT</display-name>
+    <display-name>Stan AU 05: Newcastle United v Manchester United - Premier League Matchweek 13 2026/2027 @ 3 Dec 07:05 AM Sydney</display-name>
   </channel>
   <channel id="Stan AU 06">
     <display-name>Stan AU 06</display-name>
-    <display-name>Stan AU 06: NO EVENT</display-name>
+    <display-name>Stan AU 06: Brentford v Arsenal - Premier League Matchweek 13 2026/2027 @ 3 Dec 07:05 AM Sydney</display-name>
   </channel>
   <channel id="Stan AU 07">
     <display-name>Stan AU 07</display-name>
-    <display-name>Stan AU 07: NO EVENT</display-name>
+    <display-name>Stan AU 07: Aston Villa v Everton - Premier League Matchweek 13 2026/2027 @ 3 Dec 07:05 AM Sydney</display-name>
   </channel>
   <channel id="Stan AU 08">
     <display-name>Stan AU 08</display-name>
-    <display-name>Stan AU 08: NO EVENT</display-name>
+    <display-name>Stan AU 08: Bournemouth v Brighton &amp; Hove Albion - Premier League Matchweek 13 2026/2027 @ 3 Dec 07:05 AM Sydney</display-name>
   </channel>
   <channel id="Stan AU 09">
     <display-name>Stan AU 09</display-name>
@@ -1952,38 +1952,369 @@
   <programme start="20261202130000 +0000" stop="20261203130000 +0000" channel="LIVE EVENT 36">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261202130000 +0000" stop="20261203130000 +0000" channel="NBA 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261202130000 +0000" stop="20261202135800 +0000" channel="NBA 01">
+    <title lang="en">Live in 11 hours</title>
+    <desc lang="en">Nuggets vs. 76ers starts Thu 03 Dec 10:58 AM</desc>
   </programme>
-  <programme start="20261202130000 +0000" stop="20261203130000 +0000" channel="NBA 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261202135800 +0000" stop="20261202155800 +0000" channel="NBA 01">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Nuggets vs. 76ers starts Thu 03 Dec 10:58 AM</desc>
   </programme>
-  <programme start="20261202130000 +0000" stop="20261203130000 +0000" channel="NBA 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261202155800 +0000" stop="20261202175800 +0000" channel="NBA 01">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Nuggets vs. 76ers starts Thu 03 Dec 10:58 AM</desc>
   </programme>
-  <programme start="20261202130000 +0000" stop="20261203130000 +0000" channel="NBA 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261202175800 +0000" stop="20261202195800 +0000" channel="NBA 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Nuggets vs. 76ers starts Thu 03 Dec 10:58 AM</desc>
   </programme>
-  <programme start="20261202130000 +0000" stop="20261203130000 +0000" channel="NBA 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20261202195800 +0000" stop="20261202215800 +0000" channel="NBA 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Nuggets vs. 76ers starts Thu 03 Dec 10:58 AM</desc>
   </programme>
-  <programme start="20261202130000 +0000" stop="20261203130000 +0000" channel="NBA 06">
-    <title lang="en">No Event Today</title>
+  <programme start="20261202215800 +0000" stop="20261202235800 +0000" channel="NBA 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Nuggets vs. 76ers starts Thu 03 Dec 10:58 AM</desc>
   </programme>
-  <programme start="20261202130000 +0000" stop="20261203130000 +0000" channel="NBA 07">
-    <title lang="en">No Event Today</title>
+  <programme start="20261202235800 +0000" stop="20261203022800 +0000" channel="NBA 01">
+    <title lang="en">Nuggets vs. 76ers ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 03 Dec 10:58 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261202130000 +0000" stop="20261203130000 +0000" channel="NBA 08">
-    <title lang="en">No Event Today</title>
+  <programme start="20261203022800 +0000" stop="20261203130000 +0000" channel="NBA 01">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261202130000 +0000" stop="20261203130000 +0000" channel="NBA 09">
-    <title lang="en">No Event Today</title>
+  <programme start="20261202130000 +0000" stop="20261202135800 +0000" channel="NBA 02">
+    <title lang="en">Live in 11 hours</title>
+    <desc lang="en">Grizzlies vs. Pistons starts Thu 03 Dec 10:58 AM</desc>
   </programme>
-  <programme start="20261202130000 +0000" stop="20261203130000 +0000" channel="NBA 10">
-    <title lang="en">No Event Today</title>
+  <programme start="20261202135800 +0000" stop="20261202155800 +0000" channel="NBA 02">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Grizzlies vs. Pistons starts Thu 03 Dec 10:58 AM</desc>
   </programme>
-  <programme start="20261202130000 +0000" stop="20261203130000 +0000" channel="NBA 11">
-    <title lang="en">No Event Today</title>
+  <programme start="20261202155800 +0000" stop="20261202175800 +0000" channel="NBA 02">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Grizzlies vs. Pistons starts Thu 03 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261202175800 +0000" stop="20261202195800 +0000" channel="NBA 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Grizzlies vs. Pistons starts Thu 03 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261202195800 +0000" stop="20261202215800 +0000" channel="NBA 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Grizzlies vs. Pistons starts Thu 03 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261202215800 +0000" stop="20261202235800 +0000" channel="NBA 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Grizzlies vs. Pistons starts Thu 03 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261202235800 +0000" stop="20261203022800 +0000" channel="NBA 02">
+    <title lang="en">Grizzlies vs. Pistons ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 03 Dec 10:58 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261203022800 +0000" stop="20261203130000 +0000" channel="NBA 02">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261202130000 +0000" stop="20261202142800 +0000" channel="NBA 03">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Hornets vs. Celtics starts Thu 03 Dec 11:28 AM</desc>
+  </programme>
+  <programme start="20261202142800 +0000" stop="20261202162800 +0000" channel="NBA 03">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Hornets vs. Celtics starts Thu 03 Dec 11:28 AM</desc>
+  </programme>
+  <programme start="20261202162800 +0000" stop="20261202182800 +0000" channel="NBA 03">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Hornets vs. Celtics starts Thu 03 Dec 11:28 AM</desc>
+  </programme>
+  <programme start="20261202182800 +0000" stop="20261202202800 +0000" channel="NBA 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Hornets vs. Celtics starts Thu 03 Dec 11:28 AM</desc>
+  </programme>
+  <programme start="20261202202800 +0000" stop="20261202222800 +0000" channel="NBA 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Hornets vs. Celtics starts Thu 03 Dec 11:28 AM</desc>
+  </programme>
+  <programme start="20261202222800 +0000" stop="20261203002800 +0000" channel="NBA 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Hornets vs. Celtics starts Thu 03 Dec 11:28 AM</desc>
+  </programme>
+  <programme start="20261203002800 +0000" stop="20261203025800 +0000" channel="NBA 03">
+    <title lang="en">Hornets vs. Celtics ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 03 Dec 11:28 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261203025800 +0000" stop="20261203130000 +0000" channel="NBA 03">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261202130000 +0000" stop="20261202145800 +0000" channel="NBA 04">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Magic vs. Mavericks starts Thu 03 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261202145800 +0000" stop="20261202165800 +0000" channel="NBA 04">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Magic vs. Mavericks starts Thu 03 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261202165800 +0000" stop="20261202185800 +0000" channel="NBA 04">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Magic vs. Mavericks starts Thu 03 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261202185800 +0000" stop="20261202205800 +0000" channel="NBA 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Magic vs. Mavericks starts Thu 03 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261202205800 +0000" stop="20261202225800 +0000" channel="NBA 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Magic vs. Mavericks starts Thu 03 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261202225800 +0000" stop="20261203005800 +0000" channel="NBA 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Magic vs. Mavericks starts Thu 03 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261203005800 +0000" stop="20261203032800 +0000" channel="NBA 04">
+    <title lang="en">Magic vs. Mavericks ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 03 Dec 11:58 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261203032800 +0000" stop="20261203130000 +0000" channel="NBA 04">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261202130000 +0000" stop="20261202145800 +0000" channel="NBA 05">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Pacers vs. Hawks starts Thu 03 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261202145800 +0000" stop="20261202165800 +0000" channel="NBA 05">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Pacers vs. Hawks starts Thu 03 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261202165800 +0000" stop="20261202185800 +0000" channel="NBA 05">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Pacers vs. Hawks starts Thu 03 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261202185800 +0000" stop="20261202205800 +0000" channel="NBA 05">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Pacers vs. Hawks starts Thu 03 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261202205800 +0000" stop="20261202225800 +0000" channel="NBA 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Pacers vs. Hawks starts Thu 03 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261202225800 +0000" stop="20261203005800 +0000" channel="NBA 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Pacers vs. Hawks starts Thu 03 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261203005800 +0000" stop="20261203032800 +0000" channel="NBA 05">
+    <title lang="en">Pacers vs. Hawks ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 03 Dec 11:58 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261203032800 +0000" stop="20261203130000 +0000" channel="NBA 05">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261202130000 +0000" stop="20261202145800 +0000" channel="NBA 06">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Raptors vs. Spurs starts Thu 03 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261202145800 +0000" stop="20261202165800 +0000" channel="NBA 06">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Raptors vs. Spurs starts Thu 03 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261202165800 +0000" stop="20261202185800 +0000" channel="NBA 06">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Raptors vs. Spurs starts Thu 03 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261202185800 +0000" stop="20261202205800 +0000" channel="NBA 06">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Raptors vs. Spurs starts Thu 03 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261202205800 +0000" stop="20261202225800 +0000" channel="NBA 06">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Raptors vs. Spurs starts Thu 03 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261202225800 +0000" stop="20261203005800 +0000" channel="NBA 06">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Raptors vs. Spurs starts Thu 03 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261203005800 +0000" stop="20261203032800 +0000" channel="NBA 06">
+    <title lang="en">Raptors vs. Spurs ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 03 Dec 11:58 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261203032800 +0000" stop="20261203130000 +0000" channel="NBA 06">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261202130000 +0000" stop="20261202145800 +0000" channel="NBA 07">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Nets vs. Thunder starts Thu 03 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261202145800 +0000" stop="20261202165800 +0000" channel="NBA 07">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Nets vs. Thunder starts Thu 03 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261202165800 +0000" stop="20261202185800 +0000" channel="NBA 07">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Nets vs. Thunder starts Thu 03 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261202185800 +0000" stop="20261202205800 +0000" channel="NBA 07">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Nets vs. Thunder starts Thu 03 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261202205800 +0000" stop="20261202225800 +0000" channel="NBA 07">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Nets vs. Thunder starts Thu 03 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261202225800 +0000" stop="20261203005800 +0000" channel="NBA 07">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Nets vs. Thunder starts Thu 03 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261203005800 +0000" stop="20261203032800 +0000" channel="NBA 07">
+    <title lang="en">Nets vs. Thunder ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 03 Dec 11:58 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261203032800 +0000" stop="20261203130000 +0000" channel="NBA 07">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261202130000 +0000" stop="20261202145800 +0000" channel="NBA 08">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Knicks vs. Bucks starts Thu 03 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261202145800 +0000" stop="20261202165800 +0000" channel="NBA 08">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Knicks vs. Bucks starts Thu 03 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261202165800 +0000" stop="20261202185800 +0000" channel="NBA 08">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Knicks vs. Bucks starts Thu 03 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261202185800 +0000" stop="20261202205800 +0000" channel="NBA 08">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Knicks vs. Bucks starts Thu 03 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261202205800 +0000" stop="20261202225800 +0000" channel="NBA 08">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Knicks vs. Bucks starts Thu 03 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261202225800 +0000" stop="20261203005800 +0000" channel="NBA 08">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Knicks vs. Bucks starts Thu 03 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261203005800 +0000" stop="20261203032800 +0000" channel="NBA 08">
+    <title lang="en">Knicks vs. Bucks ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 03 Dec 11:58 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261203032800 +0000" stop="20261203130000 +0000" channel="NBA 08">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261202130000 +0000" stop="20261202145800 +0000" channel="NBA 09">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Lakers vs. Pelicans starts Thu 03 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261202145800 +0000" stop="20261202165800 +0000" channel="NBA 09">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Lakers vs. Pelicans starts Thu 03 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261202165800 +0000" stop="20261202185800 +0000" channel="NBA 09">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Lakers vs. Pelicans starts Thu 03 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261202185800 +0000" stop="20261202205800 +0000" channel="NBA 09">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Lakers vs. Pelicans starts Thu 03 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261202205800 +0000" stop="20261202225800 +0000" channel="NBA 09">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Lakers vs. Pelicans starts Thu 03 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261202225800 +0000" stop="20261203005800 +0000" channel="NBA 09">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Lakers vs. Pelicans starts Thu 03 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261203005800 +0000" stop="20261203032800 +0000" channel="NBA 09">
+    <title lang="en">Lakers vs. Pelicans ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 03 Dec 11:58 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261203032800 +0000" stop="20261203130000 +0000" channel="NBA 09">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261202130000 +0000" stop="20261202135800 +0000" channel="NBA 10">
+    <title lang="en">Live in 13 hours</title>
+    <desc lang="en">Kings vs. Suns starts Thu 03 Dec 12:58 PM</desc>
+  </programme>
+  <programme start="20261202135800 +0000" stop="20261202155800 +0000" channel="NBA 10">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Kings vs. Suns starts Thu 03 Dec 12:58 PM</desc>
+  </programme>
+  <programme start="20261202155800 +0000" stop="20261202175800 +0000" channel="NBA 10">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Kings vs. Suns starts Thu 03 Dec 12:58 PM</desc>
+  </programme>
+  <programme start="20261202175800 +0000" stop="20261202195800 +0000" channel="NBA 10">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Kings vs. Suns starts Thu 03 Dec 12:58 PM</desc>
+  </programme>
+  <programme start="20261202195800 +0000" stop="20261202215800 +0000" channel="NBA 10">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Kings vs. Suns starts Thu 03 Dec 12:58 PM</desc>
+  </programme>
+  <programme start="20261202215800 +0000" stop="20261202235800 +0000" channel="NBA 10">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Kings vs. Suns starts Thu 03 Dec 12:58 PM</desc>
+  </programme>
+  <programme start="20261202235800 +0000" stop="20261203015800 +0000" channel="NBA 10">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Kings vs. Suns starts Thu 03 Dec 12:58 PM</desc>
+  </programme>
+  <programme start="20261203015800 +0000" stop="20261203042800 +0000" channel="NBA 10">
+    <title lang="en">Kings vs. Suns ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 03 Dec 12:58 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261203042800 +0000" stop="20261203130000 +0000" channel="NBA 10">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261202130000 +0000" stop="20261202132800 +0000" channel="NBA 11">
+    <title lang="en">Live in 15 hours</title>
+    <desc lang="en">Timberwolves vs. Clippers starts Thu 03 Dec 2:28 PM</desc>
+  </programme>
+  <programme start="20261202132800 +0000" stop="20261202152800 +0000" channel="NBA 11">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Timberwolves vs. Clippers starts Thu 03 Dec 2:28 PM</desc>
+  </programme>
+  <programme start="20261202152800 +0000" stop="20261202172800 +0000" channel="NBA 11">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Timberwolves vs. Clippers starts Thu 03 Dec 2:28 PM</desc>
+  </programme>
+  <programme start="20261202172800 +0000" stop="20261202192800 +0000" channel="NBA 11">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Timberwolves vs. Clippers starts Thu 03 Dec 2:28 PM</desc>
+  </programme>
+  <programme start="20261202192800 +0000" stop="20261202212800 +0000" channel="NBA 11">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Timberwolves vs. Clippers starts Thu 03 Dec 2:28 PM</desc>
+  </programme>
+  <programme start="20261202212800 +0000" stop="20261202232800 +0000" channel="NBA 11">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Timberwolves vs. Clippers starts Thu 03 Dec 2:28 PM</desc>
+  </programme>
+  <programme start="20261202232800 +0000" stop="20261203012800 +0000" channel="NBA 11">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Timberwolves vs. Clippers starts Thu 03 Dec 2:28 PM</desc>
+  </programme>
+  <programme start="20261203012800 +0000" stop="20261203032800 +0000" channel="NBA 11">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Timberwolves vs. Clippers starts Thu 03 Dec 2:28 PM</desc>
+  </programme>
+  <programme start="20261203032800 +0000" stop="20261203055800 +0000" channel="NBA 11">
+    <title lang="en">Timberwolves vs. Clippers ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 03 Dec 2:28 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261203055800 +0000" stop="20261203130000 +0000" channel="NBA 11">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261202130000 +0000" stop="20261203130000 +0000" channel="NBA 12">
     <title lang="en">No Event Today</title>
@@ -2402,20 +2733,193 @@
   <programme start="20261202130000 +0000" stop="20261203130000 +0000" channel="PPV EVENT 40">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261202130000 +0000" stop="20261203130000 +0000" channel="Paramount+ AU 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261202130000 +0000" stop="20261202141000 +0000" channel="Paramount+ AU 01">
+    <title lang="en">Port FC vs. Kashima Antlers ᴸᶦᵛᵉ</title>
+    <desc lang="en">Wed 02 Dec 11:15 PM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261202130000 +0000" stop="20261203130000 +0000" channel="Paramount+ AU 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261202141000 +0000" stop="20261203130000 +0000" channel="Paramount+ AU 01">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261202130000 +0000" stop="20261203130000 +0000" channel="Paramount+ AU 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261202130000 +0000" stop="20261202140000 +0000" channel="Paramount+ AU 02">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Como vs. Cremonese starts Thu 03 Dec 7:00 AM</desc>
   </programme>
-  <programme start="20261202130000 +0000" stop="20261203130000 +0000" channel="Paramount+ AU 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261202140000 +0000" stop="20261202160000 +0000" channel="Paramount+ AU 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Como vs. Cremonese starts Thu 03 Dec 7:00 AM</desc>
   </programme>
-  <programme start="20261202130000 +0000" stop="20261203130000 +0000" channel="Paramount+ AU 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20261202160000 +0000" stop="20261202180000 +0000" channel="Paramount+ AU 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Como vs. Cremonese starts Thu 03 Dec 7:00 AM</desc>
+  </programme>
+  <programme start="20261202180000 +0000" stop="20261202200000 +0000" channel="Paramount+ AU 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Como vs. Cremonese starts Thu 03 Dec 7:00 AM</desc>
+  </programme>
+  <programme start="20261202200000 +0000" stop="20261202215500 +0000" channel="Paramount+ AU 02">
+    <title lang="en">Como vs. Cremonese ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 03 Dec 7:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261202215500 +0000" stop="20261203130000 +0000" channel="Paramount+ AU 02">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261202130000 +0000" stop="20261202140000 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 21 hours</title>
+    <desc lang="en">Adelaide United vs. BG Pathum United starts Thu 03 Dec 9:00 PM</desc>
+  </programme>
+  <programme start="20261202140000 +0000" stop="20261202160000 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">Adelaide United vs. BG Pathum United starts Thu 03 Dec 9:00 PM</desc>
+  </programme>
+  <programme start="20261202160000 +0000" stop="20261202180000 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Adelaide United vs. BG Pathum United starts Thu 03 Dec 9:00 PM</desc>
+  </programme>
+  <programme start="20261202180000 +0000" stop="20261202200000 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Adelaide United vs. BG Pathum United starts Thu 03 Dec 9:00 PM</desc>
+  </programme>
+  <programme start="20261202200000 +0000" stop="20261202220000 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Adelaide United vs. BG Pathum United starts Thu 03 Dec 9:00 PM</desc>
+  </programme>
+  <programme start="20261202220000 +0000" stop="20261203000000 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Adelaide United vs. BG Pathum United starts Thu 03 Dec 9:00 PM</desc>
+  </programme>
+  <programme start="20261203000000 +0000" stop="20261203020000 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Adelaide United vs. BG Pathum United starts Thu 03 Dec 9:00 PM</desc>
+  </programme>
+  <programme start="20261203020000 +0000" stop="20261203040000 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Adelaide United vs. BG Pathum United starts Thu 03 Dec 9:00 PM</desc>
+  </programme>
+  <programme start="20261203040000 +0000" stop="20261203060000 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Adelaide United vs. BG Pathum United starts Thu 03 Dec 9:00 PM</desc>
+  </programme>
+  <programme start="20261203060000 +0000" stop="20261203080000 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Adelaide United vs. BG Pathum United starts Thu 03 Dec 9:00 PM</desc>
+  </programme>
+  <programme start="20261203080000 +0000" stop="20261203100000 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Adelaide United vs. BG Pathum United starts Thu 03 Dec 9:00 PM</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261203115500 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Adelaide United vs. BG Pathum United ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 03 Dec 9:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261203115500 +0000" stop="20261203130000 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261202130000 +0000" stop="20261202140000 +0000" channel="Paramount+ AU 04">
+    <title lang="en">Live in 21 hours</title>
+    <desc lang="en">FC Machida Zelvia vs. Tampines Rovers FC starts Thu 03 Dec 9:00 PM</desc>
+  </programme>
+  <programme start="20261202140000 +0000" stop="20261202160000 +0000" channel="Paramount+ AU 04">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">FC Machida Zelvia vs. Tampines Rovers FC starts Thu 03 Dec 9:00 PM</desc>
+  </programme>
+  <programme start="20261202160000 +0000" stop="20261202180000 +0000" channel="Paramount+ AU 04">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">FC Machida Zelvia vs. Tampines Rovers FC starts Thu 03 Dec 9:00 PM</desc>
+  </programme>
+  <programme start="20261202180000 +0000" stop="20261202200000 +0000" channel="Paramount+ AU 04">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">FC Machida Zelvia vs. Tampines Rovers FC starts Thu 03 Dec 9:00 PM</desc>
+  </programme>
+  <programme start="20261202200000 +0000" stop="20261202220000 +0000" channel="Paramount+ AU 04">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">FC Machida Zelvia vs. Tampines Rovers FC starts Thu 03 Dec 9:00 PM</desc>
+  </programme>
+  <programme start="20261202220000 +0000" stop="20261203000000 +0000" channel="Paramount+ AU 04">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">FC Machida Zelvia vs. Tampines Rovers FC starts Thu 03 Dec 9:00 PM</desc>
+  </programme>
+  <programme start="20261203000000 +0000" stop="20261203020000 +0000" channel="Paramount+ AU 04">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">FC Machida Zelvia vs. Tampines Rovers FC starts Thu 03 Dec 9:00 PM</desc>
+  </programme>
+  <programme start="20261203020000 +0000" stop="20261203040000 +0000" channel="Paramount+ AU 04">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">FC Machida Zelvia vs. Tampines Rovers FC starts Thu 03 Dec 9:00 PM</desc>
+  </programme>
+  <programme start="20261203040000 +0000" stop="20261203060000 +0000" channel="Paramount+ AU 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">FC Machida Zelvia vs. Tampines Rovers FC starts Thu 03 Dec 9:00 PM</desc>
+  </programme>
+  <programme start="20261203060000 +0000" stop="20261203080000 +0000" channel="Paramount+ AU 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">FC Machida Zelvia vs. Tampines Rovers FC starts Thu 03 Dec 9:00 PM</desc>
+  </programme>
+  <programme start="20261203080000 +0000" stop="20261203100000 +0000" channel="Paramount+ AU 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">FC Machida Zelvia vs. Tampines Rovers FC starts Thu 03 Dec 9:00 PM</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261203115500 +0000" channel="Paramount+ AU 04">
+    <title lang="en">FC Machida Zelvia vs. Tampines Rovers FC ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 03 Dec 9:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261203115500 +0000" stop="20261203130000 +0000" channel="Paramount+ AU 04">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261202130000 +0000" stop="20261202140000 +0000" channel="Paramount+ AU 05">
+    <title lang="en">Live in 21 hours</title>
+    <desc lang="en">Lion City Sailors FC vs. Tai Po FC starts Thu 03 Dec 9:00 PM</desc>
+  </programme>
+  <programme start="20261202140000 +0000" stop="20261202160000 +0000" channel="Paramount+ AU 05">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">Lion City Sailors FC vs. Tai Po FC starts Thu 03 Dec 9:00 PM</desc>
+  </programme>
+  <programme start="20261202160000 +0000" stop="20261202180000 +0000" channel="Paramount+ AU 05">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Lion City Sailors FC vs. Tai Po FC starts Thu 03 Dec 9:00 PM</desc>
+  </programme>
+  <programme start="20261202180000 +0000" stop="20261202200000 +0000" channel="Paramount+ AU 05">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Lion City Sailors FC vs. Tai Po FC starts Thu 03 Dec 9:00 PM</desc>
+  </programme>
+  <programme start="20261202200000 +0000" stop="20261202220000 +0000" channel="Paramount+ AU 05">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Lion City Sailors FC vs. Tai Po FC starts Thu 03 Dec 9:00 PM</desc>
+  </programme>
+  <programme start="20261202220000 +0000" stop="20261203000000 +0000" channel="Paramount+ AU 05">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Lion City Sailors FC vs. Tai Po FC starts Thu 03 Dec 9:00 PM</desc>
+  </programme>
+  <programme start="20261203000000 +0000" stop="20261203020000 +0000" channel="Paramount+ AU 05">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Lion City Sailors FC vs. Tai Po FC starts Thu 03 Dec 9:00 PM</desc>
+  </programme>
+  <programme start="20261203020000 +0000" stop="20261203040000 +0000" channel="Paramount+ AU 05">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Lion City Sailors FC vs. Tai Po FC starts Thu 03 Dec 9:00 PM</desc>
+  </programme>
+  <programme start="20261203040000 +0000" stop="20261203060000 +0000" channel="Paramount+ AU 05">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Lion City Sailors FC vs. Tai Po FC starts Thu 03 Dec 9:00 PM</desc>
+  </programme>
+  <programme start="20261203060000 +0000" stop="20261203080000 +0000" channel="Paramount+ AU 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Lion City Sailors FC vs. Tai Po FC starts Thu 03 Dec 9:00 PM</desc>
+  </programme>
+  <programme start="20261203080000 +0000" stop="20261203100000 +0000" channel="Paramount+ AU 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Lion City Sailors FC vs. Tai Po FC starts Thu 03 Dec 9:00 PM</desc>
+  </programme>
+  <programme start="20261203100000 +0000" stop="20261203115500 +0000" channel="Paramount+ AU 05">
+    <title lang="en">Lion City Sailors FC vs. Tai Po FC ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 03 Dec 9:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261203115500 +0000" stop="20261203130000 +0000" channel="Paramount+ AU 05">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261202130000 +0000" stop="20261203130000 +0000" channel="Paramount+ AU 06">
     <title lang="en">No Event Today</title>
@@ -2552,29 +3056,197 @@
   <programme start="20261202130000 +0000" stop="20261203130000 +0000" channel="Paramount+ AU 50">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261202130000 +0000" stop="20261203130000 +0000" channel="Stan AU 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261202130000 +0000" stop="20261202132000 +0000" channel="Stan AU 01">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Liverpool v Sunderland starts Thu 03 Dec 6:20 AM · Premier League Matchweek 13 2026/2027</desc>
   </programme>
-  <programme start="20261202130000 +0000" stop="20261203130000 +0000" channel="Stan AU 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261202132000 +0000" stop="20261202152000 +0000" channel="Stan AU 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Liverpool v Sunderland starts Thu 03 Dec 6:20 AM · Premier League Matchweek 13 2026/2027</desc>
   </programme>
-  <programme start="20261202130000 +0000" stop="20261203130000 +0000" channel="Stan AU 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261202152000 +0000" stop="20261202172000 +0000" channel="Stan AU 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Liverpool v Sunderland starts Thu 03 Dec 6:20 AM · Premier League Matchweek 13 2026/2027</desc>
   </programme>
-  <programme start="20261202130000 +0000" stop="20261203130000 +0000" channel="Stan AU 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261202172000 +0000" stop="20261202192000 +0000" channel="Stan AU 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Liverpool v Sunderland starts Thu 03 Dec 6:20 AM · Premier League Matchweek 13 2026/2027</desc>
   </programme>
-  <programme start="20261202130000 +0000" stop="20261203130000 +0000" channel="Stan AU 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20261202192000 +0000" stop="20261202211500 +0000" channel="Stan AU 01">
+    <title lang="en">Liverpool v Sunderland ᴸᶦᵛᵉ</title>
+    <desc lang="en">Premier League Matchweek 13 2026/2027 · Thu 03 Dec 6:20 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261202130000 +0000" stop="20261203130000 +0000" channel="Stan AU 06">
-    <title lang="en">No Event Today</title>
+  <programme start="20261202211500 +0000" stop="20261203130000 +0000" channel="Stan AU 01">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261202130000 +0000" stop="20261203130000 +0000" channel="Stan AU 07">
-    <title lang="en">No Event Today</title>
+  <programme start="20261202130000 +0000" stop="20261202132000 +0000" channel="Stan AU 02">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Manchester City v Leeds United starts Thu 03 Dec 6:20 AM · Premier League Matchweek 13 2026/2027</desc>
   </programme>
-  <programme start="20261202130000 +0000" stop="20261203130000 +0000" channel="Stan AU 08">
-    <title lang="en">No Event Today</title>
+  <programme start="20261202132000 +0000" stop="20261202152000 +0000" channel="Stan AU 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Manchester City v Leeds United starts Thu 03 Dec 6:20 AM · Premier League Matchweek 13 2026/2027</desc>
+  </programme>
+  <programme start="20261202152000 +0000" stop="20261202172000 +0000" channel="Stan AU 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Manchester City v Leeds United starts Thu 03 Dec 6:20 AM · Premier League Matchweek 13 2026/2027</desc>
+  </programme>
+  <programme start="20261202172000 +0000" stop="20261202192000 +0000" channel="Stan AU 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Manchester City v Leeds United starts Thu 03 Dec 6:20 AM · Premier League Matchweek 13 2026/2027</desc>
+  </programme>
+  <programme start="20261202192000 +0000" stop="20261202211500 +0000" channel="Stan AU 02">
+    <title lang="en">Manchester City v Leeds United ᴸᶦᵛᵉ</title>
+    <desc lang="en">Premier League Matchweek 13 2026/2027 · Thu 03 Dec 6:20 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261202211500 +0000" stop="20261203130000 +0000" channel="Stan AU 02">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261202130000 +0000" stop="20261202132000 +0000" channel="Stan AU 03">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Chelsea v Crystal Palace starts Thu 03 Dec 6:20 AM · Premier League Matchweek 13 2026/2027</desc>
+  </programme>
+  <programme start="20261202132000 +0000" stop="20261202152000 +0000" channel="Stan AU 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Chelsea v Crystal Palace starts Thu 03 Dec 6:20 AM · Premier League Matchweek 13 2026/2027</desc>
+  </programme>
+  <programme start="20261202152000 +0000" stop="20261202172000 +0000" channel="Stan AU 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Chelsea v Crystal Palace starts Thu 03 Dec 6:20 AM · Premier League Matchweek 13 2026/2027</desc>
+  </programme>
+  <programme start="20261202172000 +0000" stop="20261202192000 +0000" channel="Stan AU 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Chelsea v Crystal Palace starts Thu 03 Dec 6:20 AM · Premier League Matchweek 13 2026/2027</desc>
+  </programme>
+  <programme start="20261202192000 +0000" stop="20261202211500 +0000" channel="Stan AU 03">
+    <title lang="en">Chelsea v Crystal Palace ᴸᶦᵛᵉ</title>
+    <desc lang="en">Premier League Matchweek 13 2026/2027 · Thu 03 Dec 6:20 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261202211500 +0000" stop="20261203130000 +0000" channel="Stan AU 03">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261202130000 +0000" stop="20261202132000 +0000" channel="Stan AU 04">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Hull City v Nottingham Forest starts Thu 03 Dec 6:20 AM · Premier League Matchweek 13 2026/2027</desc>
+  </programme>
+  <programme start="20261202132000 +0000" stop="20261202152000 +0000" channel="Stan AU 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Hull City v Nottingham Forest starts Thu 03 Dec 6:20 AM · Premier League Matchweek 13 2026/2027</desc>
+  </programme>
+  <programme start="20261202152000 +0000" stop="20261202172000 +0000" channel="Stan AU 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Hull City v Nottingham Forest starts Thu 03 Dec 6:20 AM · Premier League Matchweek 13 2026/2027</desc>
+  </programme>
+  <programme start="20261202172000 +0000" stop="20261202192000 +0000" channel="Stan AU 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Hull City v Nottingham Forest starts Thu 03 Dec 6:20 AM · Premier League Matchweek 13 2026/2027</desc>
+  </programme>
+  <programme start="20261202192000 +0000" stop="20261202211500 +0000" channel="Stan AU 04">
+    <title lang="en">Hull City v Nottingham Forest ᴸᶦᵛᵉ</title>
+    <desc lang="en">Premier League Matchweek 13 2026/2027 · Thu 03 Dec 6:20 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261202211500 +0000" stop="20261203130000 +0000" channel="Stan AU 04">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261202130000 +0000" stop="20261202140500 +0000" channel="Stan AU 05">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Newcastle United v Manchester United starts Thu 03 Dec 7:05 AM · Premier League Matchweek 13 2026/2027</desc>
+  </programme>
+  <programme start="20261202140500 +0000" stop="20261202160500 +0000" channel="Stan AU 05">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Newcastle United v Manchester United starts Thu 03 Dec 7:05 AM · Premier League Matchweek 13 2026/2027</desc>
+  </programme>
+  <programme start="20261202160500 +0000" stop="20261202180500 +0000" channel="Stan AU 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Newcastle United v Manchester United starts Thu 03 Dec 7:05 AM · Premier League Matchweek 13 2026/2027</desc>
+  </programme>
+  <programme start="20261202180500 +0000" stop="20261202200500 +0000" channel="Stan AU 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Newcastle United v Manchester United starts Thu 03 Dec 7:05 AM · Premier League Matchweek 13 2026/2027</desc>
+  </programme>
+  <programme start="20261202200500 +0000" stop="20261202220000 +0000" channel="Stan AU 05">
+    <title lang="en">Newcastle United v Manchester United ᴸᶦᵛᵉ</title>
+    <desc lang="en">Premier League Matchweek 13 2026/2027 · Thu 03 Dec 7:05 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261202220000 +0000" stop="20261203130000 +0000" channel="Stan AU 05">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261202130000 +0000" stop="20261202140500 +0000" channel="Stan AU 06">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Brentford v Arsenal starts Thu 03 Dec 7:05 AM · Premier League Matchweek 13 2026/2027</desc>
+  </programme>
+  <programme start="20261202140500 +0000" stop="20261202160500 +0000" channel="Stan AU 06">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Brentford v Arsenal starts Thu 03 Dec 7:05 AM · Premier League Matchweek 13 2026/2027</desc>
+  </programme>
+  <programme start="20261202160500 +0000" stop="20261202180500 +0000" channel="Stan AU 06">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Brentford v Arsenal starts Thu 03 Dec 7:05 AM · Premier League Matchweek 13 2026/2027</desc>
+  </programme>
+  <programme start="20261202180500 +0000" stop="20261202200500 +0000" channel="Stan AU 06">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Brentford v Arsenal starts Thu 03 Dec 7:05 AM · Premier League Matchweek 13 2026/2027</desc>
+  </programme>
+  <programme start="20261202200500 +0000" stop="20261202220000 +0000" channel="Stan AU 06">
+    <title lang="en">Brentford v Arsenal ᴸᶦᵛᵉ</title>
+    <desc lang="en">Premier League Matchweek 13 2026/2027 · Thu 03 Dec 7:05 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261202220000 +0000" stop="20261203130000 +0000" channel="Stan AU 06">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261202130000 +0000" stop="20261202140500 +0000" channel="Stan AU 07">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Aston Villa v Everton starts Thu 03 Dec 7:05 AM · Premier League Matchweek 13 2026/2027</desc>
+  </programme>
+  <programme start="20261202140500 +0000" stop="20261202160500 +0000" channel="Stan AU 07">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Aston Villa v Everton starts Thu 03 Dec 7:05 AM · Premier League Matchweek 13 2026/2027</desc>
+  </programme>
+  <programme start="20261202160500 +0000" stop="20261202180500 +0000" channel="Stan AU 07">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Aston Villa v Everton starts Thu 03 Dec 7:05 AM · Premier League Matchweek 13 2026/2027</desc>
+  </programme>
+  <programme start="20261202180500 +0000" stop="20261202200500 +0000" channel="Stan AU 07">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Aston Villa v Everton starts Thu 03 Dec 7:05 AM · Premier League Matchweek 13 2026/2027</desc>
+  </programme>
+  <programme start="20261202200500 +0000" stop="20261202220000 +0000" channel="Stan AU 07">
+    <title lang="en">Aston Villa v Everton ᴸᶦᵛᵉ</title>
+    <desc lang="en">Premier League Matchweek 13 2026/2027 · Thu 03 Dec 7:05 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261202220000 +0000" stop="20261203130000 +0000" channel="Stan AU 07">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261202130000 +0000" stop="20261202140500 +0000" channel="Stan AU 08">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Bournemouth v Brighton &amp; Hove Albion starts Thu 03 Dec 7:05 AM · Premier League Matchweek 13 2026/2027</desc>
+  </programme>
+  <programme start="20261202140500 +0000" stop="20261202160500 +0000" channel="Stan AU 08">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Bournemouth v Brighton &amp; Hove Albion starts Thu 03 Dec 7:05 AM · Premier League Matchweek 13 2026/2027</desc>
+  </programme>
+  <programme start="20261202160500 +0000" stop="20261202180500 +0000" channel="Stan AU 08">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Bournemouth v Brighton &amp; Hove Albion starts Thu 03 Dec 7:05 AM · Premier League Matchweek 13 2026/2027</desc>
+  </programme>
+  <programme start="20261202180500 +0000" stop="20261202200500 +0000" channel="Stan AU 08">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Bournemouth v Brighton &amp; Hove Albion starts Thu 03 Dec 7:05 AM · Premier League Matchweek 13 2026/2027</desc>
+  </programme>
+  <programme start="20261202200500 +0000" stop="20261202220000 +0000" channel="Stan AU 08">
+    <title lang="en">Bournemouth v Brighton &amp; Hove Albion ᴸᶦᵛᵉ</title>
+    <desc lang="en">Premier League Matchweek 13 2026/2027 · Thu 03 Dec 7:05 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261202220000 +0000" stop="20261203130000 +0000" channel="Stan AU 08">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261202130000 +0000" stop="20261203130000 +0000" channel="Stan AU 09">
     <title lang="en">No Event Today</title>
