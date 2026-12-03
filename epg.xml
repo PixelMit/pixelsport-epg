@@ -429,47 +429,47 @@
   </channel>
   <channel id="NBA 01">
     <display-name>NBA 01</display-name>
-    <display-name>NBA 01: Nuggets vs. 76ers @ 2 Dec 06:58 PM ET</display-name>
+    <display-name>NBA 01: Wizards vs. Heat @ 3 Dec 07:28 PM ET</display-name>
   </channel>
   <channel id="NBA 02">
     <display-name>NBA 02</display-name>
-    <display-name>NBA 02: Grizzlies vs. Pistons @ 2 Dec 06:58 PM ET</display-name>
+    <display-name>NBA 02: Cavaliers vs. Bulls @ 3 Dec 07:58 PM ET</display-name>
   </channel>
   <channel id="NBA 03">
     <display-name>NBA 03</display-name>
-    <display-name>NBA 03: Hornets vs. Celtics @ 2 Dec 07:28 PM ET</display-name>
+    <display-name>NBA 03: Jazz vs. Trail Blazers @ 3 Dec 09:58 PM ET</display-name>
   </channel>
   <channel id="NBA 04">
     <display-name>NBA 04</display-name>
-    <display-name>NBA 04: Magic vs. Mavericks @ 2 Dec 07:58 PM ET</display-name>
+    <display-name>NBA 04: NO EVENT</display-name>
   </channel>
   <channel id="NBA 05">
     <display-name>NBA 05</display-name>
-    <display-name>NBA 05: Pacers vs. Hawks @ 2 Dec 07:58 PM ET</display-name>
+    <display-name>NBA 05: NO EVENT</display-name>
   </channel>
   <channel id="NBA 06">
     <display-name>NBA 06</display-name>
-    <display-name>NBA 06: Raptors vs. Spurs @ 2 Dec 07:58 PM ET</display-name>
+    <display-name>NBA 06: NO EVENT</display-name>
   </channel>
   <channel id="NBA 07">
     <display-name>NBA 07</display-name>
-    <display-name>NBA 07: Nets vs. Thunder @ 2 Dec 07:58 PM ET</display-name>
+    <display-name>NBA 07: NO EVENT</display-name>
   </channel>
   <channel id="NBA 08">
     <display-name>NBA 08</display-name>
-    <display-name>NBA 08: Knicks vs. Bucks @ 2 Dec 07:58 PM ET</display-name>
+    <display-name>NBA 08: NO EVENT</display-name>
   </channel>
   <channel id="NBA 09">
     <display-name>NBA 09</display-name>
-    <display-name>NBA 09: Lakers vs. Pelicans @ 2 Dec 07:58 PM ET</display-name>
+    <display-name>NBA 09: NO EVENT</display-name>
   </channel>
   <channel id="NBA 10">
     <display-name>NBA 10</display-name>
-    <display-name>NBA 10: Kings vs. Suns @ 2 Dec 08:58 PM ET</display-name>
+    <display-name>NBA 10: NO EVENT</display-name>
   </channel>
   <channel id="NBA 11">
     <display-name>NBA 11</display-name>
-    <display-name>NBA 11: Timberwolves vs. Clippers @ 2 Dec 10:28 PM ET</display-name>
+    <display-name>NBA 11: NO EVENT</display-name>
   </channel>
   <channel id="NBA 12">
     <display-name>NBA 12</display-name>
@@ -1886,14 +1886,117 @@
   <programme start="20261203120000 +0000" stop="20261204120000 +0000" channel="LIVE EVENT 36">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261203120000 +0000" stop="20261204120000 +0000" channel="NBA 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261203120000 +0000" stop="20261203122800 +0000" channel="NBA 01">
+    <title lang="en">Live in 13 hours</title>
+    <desc lang="en">Wizards vs. Heat starts Fri 04 Dec 11:28 AM</desc>
   </programme>
-  <programme start="20261203120000 +0000" stop="20261204120000 +0000" channel="NBA 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261203122800 +0000" stop="20261203142800 +0000" channel="NBA 01">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Wizards vs. Heat starts Fri 04 Dec 11:28 AM</desc>
   </programme>
-  <programme start="20261203120000 +0000" stop="20261204120000 +0000" channel="NBA 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261203142800 +0000" stop="20261203162800 +0000" channel="NBA 01">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Wizards vs. Heat starts Fri 04 Dec 11:28 AM</desc>
+  </programme>
+  <programme start="20261203162800 +0000" stop="20261203182800 +0000" channel="NBA 01">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Wizards vs. Heat starts Fri 04 Dec 11:28 AM</desc>
+  </programme>
+  <programme start="20261203182800 +0000" stop="20261203202800 +0000" channel="NBA 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Wizards vs. Heat starts Fri 04 Dec 11:28 AM</desc>
+  </programme>
+  <programme start="20261203202800 +0000" stop="20261203222800 +0000" channel="NBA 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Wizards vs. Heat starts Fri 04 Dec 11:28 AM</desc>
+  </programme>
+  <programme start="20261203222800 +0000" stop="20261204002800 +0000" channel="NBA 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Wizards vs. Heat starts Fri 04 Dec 11:28 AM</desc>
+  </programme>
+  <programme start="20261204002800 +0000" stop="20261204025800 +0000" channel="NBA 01">
+    <title lang="en">Wizards vs. Heat ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 04 Dec 11:28 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261204025800 +0000" stop="20261204120000 +0000" channel="NBA 01">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261203120000 +0000" stop="20261203125800 +0000" channel="NBA 02">
+    <title lang="en">Live in 13 hours</title>
+    <desc lang="en">Cavaliers vs. Bulls starts Fri 04 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261203125800 +0000" stop="20261203145800 +0000" channel="NBA 02">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Cavaliers vs. Bulls starts Fri 04 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261203145800 +0000" stop="20261203165800 +0000" channel="NBA 02">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Cavaliers vs. Bulls starts Fri 04 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261203165800 +0000" stop="20261203185800 +0000" channel="NBA 02">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Cavaliers vs. Bulls starts Fri 04 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261203185800 +0000" stop="20261203205800 +0000" channel="NBA 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Cavaliers vs. Bulls starts Fri 04 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261203205800 +0000" stop="20261203225800 +0000" channel="NBA 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Cavaliers vs. Bulls starts Fri 04 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261203225800 +0000" stop="20261204005800 +0000" channel="NBA 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Cavaliers vs. Bulls starts Fri 04 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261204005800 +0000" stop="20261204032800 +0000" channel="NBA 02">
+    <title lang="en">Cavaliers vs. Bulls ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 04 Dec 11:58 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261204032800 +0000" stop="20261204120000 +0000" channel="NBA 02">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261203120000 +0000" stop="20261203125800 +0000" channel="NBA 03">
+    <title lang="en">Live in 15 hours</title>
+    <desc lang="en">Jazz vs. Trail Blazers starts Fri 04 Dec 1:58 PM</desc>
+  </programme>
+  <programme start="20261203125800 +0000" stop="20261203145800 +0000" channel="NBA 03">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Jazz vs. Trail Blazers starts Fri 04 Dec 1:58 PM</desc>
+  </programme>
+  <programme start="20261203145800 +0000" stop="20261203165800 +0000" channel="NBA 03">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Jazz vs. Trail Blazers starts Fri 04 Dec 1:58 PM</desc>
+  </programme>
+  <programme start="20261203165800 +0000" stop="20261203185800 +0000" channel="NBA 03">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Jazz vs. Trail Blazers starts Fri 04 Dec 1:58 PM</desc>
+  </programme>
+  <programme start="20261203185800 +0000" stop="20261203205800 +0000" channel="NBA 03">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Jazz vs. Trail Blazers starts Fri 04 Dec 1:58 PM</desc>
+  </programme>
+  <programme start="20261203205800 +0000" stop="20261203225800 +0000" channel="NBA 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Jazz vs. Trail Blazers starts Fri 04 Dec 1:58 PM</desc>
+  </programme>
+  <programme start="20261203225800 +0000" stop="20261204005800 +0000" channel="NBA 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Jazz vs. Trail Blazers starts Fri 04 Dec 1:58 PM</desc>
+  </programme>
+  <programme start="20261204005800 +0000" stop="20261204025800 +0000" channel="NBA 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Jazz vs. Trail Blazers starts Fri 04 Dec 1:58 PM</desc>
+  </programme>
+  <programme start="20261204025800 +0000" stop="20261204052800 +0000" channel="NBA 03">
+    <title lang="en">Jazz vs. Trail Blazers ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 04 Dec 1:58 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261204052800 +0000" stop="20261204120000 +0000" channel="NBA 03">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261203120000 +0000" stop="20261204120000 +0000" channel="NBA 04">
     <title lang="en">No Event Today</title>
