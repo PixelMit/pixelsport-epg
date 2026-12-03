@@ -285,11 +285,11 @@
   </channel>
   <channel id="LIVE EVENT 01">
     <display-name>LIVE EVENT 01</display-name>
-    <display-name>LIVE EVENT 01 - 10am Snowball Derby Five Flags</display-name>
+    <display-name>LIVE EVENT 01 - 10:30am Snowball Derby Five Flags</display-name>
   </channel>
   <channel id="LIVE EVENT 02">
     <display-name>LIVE EVENT 02</display-name>
-    <display-name>LIVE EVENT 02 - 5pm Eibach Gateway Dirt Nationals Kickoff Show</display-name>
+    <display-name>LIVE EVENT 02 - 3pm Eibach Gateway Dirt Nationals</display-name>
   </channel>
   <channel id="LIVE EVENT 03">
     <display-name>LIVE EVENT 03</display-name>
@@ -1764,88 +1764,84 @@
   <programme start="20261203020000 +0000" stop="20261204020000 +0000" channel="Kayo AU 50">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261203020000 +0000" stop="20261203030000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Live in 13 hours</title>
-    <desc lang="en">Snowball Derby Five Flags starts Fri 04 Dec 2:00 AM</desc>
+  <programme start="20261203020000 +0000" stop="20261203033000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Snowball Derby Five Flags starts Fri 04 Dec 2:30 AM</desc>
   </programme>
-  <programme start="20261203030000 +0000" stop="20261203050000 +0000" channel="LIVE EVENT 01">
+  <programme start="20261203033000 +0000" stop="20261203053000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Live in 12 hours</title>
-    <desc lang="en">Snowball Derby Five Flags starts Fri 04 Dec 2:00 AM</desc>
+    <desc lang="en">Snowball Derby Five Flags starts Fri 04 Dec 2:30 AM</desc>
   </programme>
-  <programme start="20261203050000 +0000" stop="20261203070000 +0000" channel="LIVE EVENT 01">
+  <programme start="20261203053000 +0000" stop="20261203073000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Live in 10 hours</title>
-    <desc lang="en">Snowball Derby Five Flags starts Fri 04 Dec 2:00 AM</desc>
+    <desc lang="en">Snowball Derby Five Flags starts Fri 04 Dec 2:30 AM</desc>
   </programme>
-  <programme start="20261203070000 +0000" stop="20261203090000 +0000" channel="LIVE EVENT 01">
+  <programme start="20261203073000 +0000" stop="20261203093000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Live in 8 hours</title>
-    <desc lang="en">Snowball Derby Five Flags starts Fri 04 Dec 2:00 AM</desc>
+    <desc lang="en">Snowball Derby Five Flags starts Fri 04 Dec 2:30 AM</desc>
   </programme>
-  <programme start="20261203090000 +0000" stop="20261203110000 +0000" channel="LIVE EVENT 01">
+  <programme start="20261203093000 +0000" stop="20261203113000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Live in 6 hours</title>
-    <desc lang="en">Snowball Derby Five Flags starts Fri 04 Dec 2:00 AM</desc>
+    <desc lang="en">Snowball Derby Five Flags starts Fri 04 Dec 2:30 AM</desc>
   </programme>
-  <programme start="20261203110000 +0000" stop="20261203130000 +0000" channel="LIVE EVENT 01">
+  <programme start="20261203113000 +0000" stop="20261203133000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Live in 4 hours</title>
-    <desc lang="en">Snowball Derby Five Flags starts Fri 04 Dec 2:00 AM</desc>
+    <desc lang="en">Snowball Derby Five Flags starts Fri 04 Dec 2:30 AM</desc>
   </programme>
-  <programme start="20261203130000 +0000" stop="20261203150000 +0000" channel="LIVE EVENT 01">
+  <programme start="20261203133000 +0000" stop="20261203153000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Live in 2 hours</title>
-    <desc lang="en">Snowball Derby Five Flags starts Fri 04 Dec 2:00 AM</desc>
+    <desc lang="en">Snowball Derby Five Flags starts Fri 04 Dec 2:30 AM</desc>
   </programme>
-  <programme start="20261203150000 +0000" stop="20261203180000 +0000" channel="LIVE EVENT 01">
+  <programme start="20261203153000 +0000" stop="20261203183000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Snowball Derby Five Flags ᴸᶦᵛᵉ</title>
-    <desc lang="en">Fri 04 Dec 2:00 AM</desc>
+    <desc lang="en">Fri 04 Dec 2:30 AM</desc>
     <category lang="en">Live</category>
   </programme>
-  <programme start="20261203180000 +0000" stop="20261204020000 +0000" channel="LIVE EVENT 01">
+  <programme start="20261203183000 +0000" stop="20261204020000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Signing off</title>
   </programme>
   <programme start="20261203020000 +0000" stop="20261203040000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 20 hours</title>
-    <desc lang="en">Eibach Gateway Dirt Nationals Kickoff Show starts Fri 04 Dec 9:00 AM</desc>
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Eibach Gateway Dirt Nationals starts Fri 04 Dec 7:00 AM</desc>
   </programme>
   <programme start="20261203040000 +0000" stop="20261203060000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 18 hours</title>
-    <desc lang="en">Eibach Gateway Dirt Nationals Kickoff Show starts Fri 04 Dec 9:00 AM</desc>
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Eibach Gateway Dirt Nationals starts Fri 04 Dec 7:00 AM</desc>
   </programme>
   <programme start="20261203060000 +0000" stop="20261203080000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 16 hours</title>
-    <desc lang="en">Eibach Gateway Dirt Nationals Kickoff Show starts Fri 04 Dec 9:00 AM</desc>
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Eibach Gateway Dirt Nationals starts Fri 04 Dec 7:00 AM</desc>
   </programme>
   <programme start="20261203080000 +0000" stop="20261203100000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 14 hours</title>
-    <desc lang="en">Eibach Gateway Dirt Nationals Kickoff Show starts Fri 04 Dec 9:00 AM</desc>
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Eibach Gateway Dirt Nationals starts Fri 04 Dec 7:00 AM</desc>
   </programme>
   <programme start="20261203100000 +0000" stop="20261203120000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 12 hours</title>
-    <desc lang="en">Eibach Gateway Dirt Nationals Kickoff Show starts Fri 04 Dec 9:00 AM</desc>
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Eibach Gateway Dirt Nationals starts Fri 04 Dec 7:00 AM</desc>
   </programme>
   <programme start="20261203120000 +0000" stop="20261203140000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 10 hours</title>
-    <desc lang="en">Eibach Gateway Dirt Nationals Kickoff Show starts Fri 04 Dec 9:00 AM</desc>
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Eibach Gateway Dirt Nationals starts Fri 04 Dec 7:00 AM</desc>
   </programme>
   <programme start="20261203140000 +0000" stop="20261203160000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 8 hours</title>
-    <desc lang="en">Eibach Gateway Dirt Nationals Kickoff Show starts Fri 04 Dec 9:00 AM</desc>
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Eibach Gateway Dirt Nationals starts Fri 04 Dec 7:00 AM</desc>
   </programme>
   <programme start="20261203160000 +0000" stop="20261203180000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 6 hours</title>
-    <desc lang="en">Eibach Gateway Dirt Nationals Kickoff Show starts Fri 04 Dec 9:00 AM</desc>
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Eibach Gateway Dirt Nationals starts Fri 04 Dec 7:00 AM</desc>
   </programme>
   <programme start="20261203180000 +0000" stop="20261203200000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 4 hours</title>
-    <desc lang="en">Eibach Gateway Dirt Nationals Kickoff Show starts Fri 04 Dec 9:00 AM</desc>
-  </programme>
-  <programme start="20261203200000 +0000" stop="20261203220000 +0000" channel="LIVE EVENT 02">
     <title lang="en">Live in 2 hours</title>
-    <desc lang="en">Eibach Gateway Dirt Nationals Kickoff Show starts Fri 04 Dec 9:00 AM</desc>
+    <desc lang="en">Eibach Gateway Dirt Nationals starts Fri 04 Dec 7:00 AM</desc>
   </programme>
-  <programme start="20261203220000 +0000" stop="20261204010000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Eibach Gateway Dirt Nationals Kickoff Show ᴸᶦᵛᵉ</title>
-    <desc lang="en">Fri 04 Dec 9:00 AM</desc>
+  <programme start="20261203200000 +0000" stop="20261203230000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Eibach Gateway Dirt Nationals ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 04 Dec 7:00 AM</desc>
     <category lang="en">Live</category>
   </programme>
-  <programme start="20261204010000 +0000" stop="20261204020000 +0000" channel="LIVE EVENT 02">
+  <programme start="20261203230000 +0000" stop="20261204020000 +0000" channel="LIVE EVENT 02">
     <title lang="en">Signing off</title>
   </programme>
   <programme start="20261203020000 +0000" stop="20261204020000 +0000" channel="LIVE EVENT 03">
