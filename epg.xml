@@ -1229,35 +1229,35 @@
   </channel>
   <channel id="Stan AU 01">
     <display-name>Stan AU 01</display-name>
-    <display-name>Stan AU 01: Liverpool v Sunderland - Premier League Matchweek 13 2026/2027 @ 3 Dec 06:20 AM Sydney</display-name>
+    <display-name>Stan AU 01: Tottenham Hotspur v Fulham - Premier League Matchweek 13 2026/2027 @ 4 Dec 06:30 AM Sydney</display-name>
   </channel>
   <channel id="Stan AU 02">
     <display-name>Stan AU 02</display-name>
-    <display-name>Stan AU 02: Manchester City v Leeds United - Premier League Matchweek 13 2026/2027 @ 3 Dec 06:20 AM Sydney</display-name>
+    <display-name>Stan AU 02: NO EVENT</display-name>
   </channel>
   <channel id="Stan AU 03">
     <display-name>Stan AU 03</display-name>
-    <display-name>Stan AU 03: Chelsea v Crystal Palace - Premier League Matchweek 13 2026/2027 @ 3 Dec 06:20 AM Sydney</display-name>
+    <display-name>Stan AU 03: NO EVENT</display-name>
   </channel>
   <channel id="Stan AU 04">
     <display-name>Stan AU 04</display-name>
-    <display-name>Stan AU 04: Hull City v Nottingham Forest - Premier League Matchweek 13 2026/2027 @ 3 Dec 06:20 AM Sydney</display-name>
+    <display-name>Stan AU 04: NO EVENT</display-name>
   </channel>
   <channel id="Stan AU 05">
     <display-name>Stan AU 05</display-name>
-    <display-name>Stan AU 05: Newcastle United v Manchester United - Premier League Matchweek 13 2026/2027 @ 3 Dec 07:05 AM Sydney</display-name>
+    <display-name>Stan AU 05: NO EVENT</display-name>
   </channel>
   <channel id="Stan AU 06">
     <display-name>Stan AU 06</display-name>
-    <display-name>Stan AU 06: Brentford v Arsenal - Premier League Matchweek 13 2026/2027 @ 3 Dec 07:05 AM Sydney</display-name>
+    <display-name>Stan AU 06: NO EVENT</display-name>
   </channel>
   <channel id="Stan AU 07">
     <display-name>Stan AU 07</display-name>
-    <display-name>Stan AU 07: Aston Villa v Everton - Premier League Matchweek 13 2026/2027 @ 3 Dec 07:05 AM Sydney</display-name>
+    <display-name>Stan AU 07: NO EVENT</display-name>
   </channel>
   <channel id="Stan AU 08">
     <display-name>Stan AU 08</display-name>
-    <display-name>Stan AU 08: Bournemouth v Brighton &amp; Hove Albion - Premier League Matchweek 13 2026/2027 @ 3 Dec 07:05 AM Sydney</display-name>
+    <display-name>Stan AU 08: NO EVENT</display-name>
   </channel>
   <channel id="Stan AU 09">
     <display-name>Stan AU 09</display-name>
@@ -2486,8 +2486,29 @@
   <programme start="20261203120000 +0000" stop="20261204120000 +0000" channel="Paramount+ AU 50">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261203120000 +0000" stop="20261204120000 +0000" channel="Stan AU 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261203120000 +0000" stop="20261203133000 +0000" channel="Stan AU 01">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Tottenham Hotspur v Fulham starts Fri 04 Dec 6:30 AM · Premier League Matchweek 13 2026/2027</desc>
+  </programme>
+  <programme start="20261203133000 +0000" stop="20261203153000 +0000" channel="Stan AU 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Tottenham Hotspur v Fulham starts Fri 04 Dec 6:30 AM · Premier League Matchweek 13 2026/2027</desc>
+  </programme>
+  <programme start="20261203153000 +0000" stop="20261203173000 +0000" channel="Stan AU 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Tottenham Hotspur v Fulham starts Fri 04 Dec 6:30 AM · Premier League Matchweek 13 2026/2027</desc>
+  </programme>
+  <programme start="20261203173000 +0000" stop="20261203193000 +0000" channel="Stan AU 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Tottenham Hotspur v Fulham starts Fri 04 Dec 6:30 AM · Premier League Matchweek 13 2026/2027</desc>
+  </programme>
+  <programme start="20261203193000 +0000" stop="20261203212500 +0000" channel="Stan AU 01">
+    <title lang="en">Tottenham Hotspur v Fulham ᴸᶦᵛᵉ</title>
+    <desc lang="en">Premier League Matchweek 13 2026/2027 · Fri 04 Dec 6:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261203212500 +0000" stop="20261204120000 +0000" channel="Stan AU 01">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261203120000 +0000" stop="20261204120000 +0000" channel="Stan AU 02">
     <title lang="en">No Event Today</title>
