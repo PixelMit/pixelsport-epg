@@ -2,35 +2,35 @@
 <tv generator-info-name="PixelSport">
   <channel id="EPL 01">
     <display-name>EPL 01</display-name>
-    <display-name>EPL01: Chelsea 19:30 Crystal Palace 02/12</display-name>
+    <display-name>EPL01: Spurs 20:00 Fulham 03/12</display-name>
   </channel>
   <channel id="EPL 02">
     <display-name>EPL 02</display-name>
-    <display-name>EPL02: Hull 19:30 Notts Forest 02/12</display-name>
+    <display-name>EPL02:</display-name>
   </channel>
   <channel id="EPL 03">
     <display-name>EPL 03</display-name>
-    <display-name>EPL03: Liverpool 19:30 Sunderland 02/12</display-name>
+    <display-name>EPL03:</display-name>
   </channel>
   <channel id="EPL 04">
     <display-name>EPL 04</display-name>
-    <display-name>EPL04: Man City 19:30 Leeds 02/12</display-name>
+    <display-name>EPL04:</display-name>
   </channel>
   <channel id="EPL 05">
     <display-name>EPL 05</display-name>
-    <display-name>EPL05: Aston Villa 20:15 Everton 02/12</display-name>
+    <display-name>EPL05:</display-name>
   </channel>
   <channel id="EPL 06">
     <display-name>EPL 06</display-name>
-    <display-name>EPL06: Bournemouth 20:15 Brighton 02/12</display-name>
+    <display-name>EPL06:</display-name>
   </channel>
   <channel id="EPL 07">
     <display-name>EPL 07</display-name>
-    <display-name>EPL07: Brentford 20:15 Arsenal 02/12</display-name>
+    <display-name>EPL07:</display-name>
   </channel>
   <channel id="EPL 08">
     <display-name>EPL 08</display-name>
-    <display-name>EPL08: Newcastle Utd 20:15 Man Utd 02/12</display-name>
+    <display-name>EPL08:</display-name>
   </channel>
   <channel id="EPL 09">
     <display-name>EPL 09</display-name>
@@ -1427,8 +1427,33 @@
     <display-name>Stan AU 50</display-name>
     <display-name>Stan AU 50: NO EVENT</display-name>
   </channel>
-  <programme start="20261203100000 +0000" stop="20261204100000 +0000" channel="EPL 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261203100000 +0000" stop="20261203120000 +0000" channel="EPL 01">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Spurs v Fulham starts Fri 04 Dec 7:00 AM</desc>
+  </programme>
+  <programme start="20261203120000 +0000" stop="20261203140000 +0000" channel="EPL 01">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Spurs v Fulham starts Fri 04 Dec 7:00 AM</desc>
+  </programme>
+  <programme start="20261203140000 +0000" stop="20261203160000 +0000" channel="EPL 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Spurs v Fulham starts Fri 04 Dec 7:00 AM</desc>
+  </programme>
+  <programme start="20261203160000 +0000" stop="20261203180000 +0000" channel="EPL 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Spurs v Fulham starts Fri 04 Dec 7:00 AM</desc>
+  </programme>
+  <programme start="20261203180000 +0000" stop="20261203200000 +0000" channel="EPL 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Spurs v Fulham starts Fri 04 Dec 7:00 AM</desc>
+  </programme>
+  <programme start="20261203200000 +0000" stop="20261203215500 +0000" channel="EPL 01">
+    <title lang="en">Spurs v Fulham ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 04 Dec 7:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261203215500 +0000" stop="20261204100000 +0000" channel="EPL 01">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261203100000 +0000" stop="20261204100000 +0000" channel="EPL 02">
     <title lang="en">No Event Today</title>
