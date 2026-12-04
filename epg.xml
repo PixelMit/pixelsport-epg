@@ -285,47 +285,47 @@
   </channel>
   <channel id="LIVE EVENT 01">
     <display-name>LIVE EVENT 01</display-name>
-    <display-name>LIVE EVENT 01 - 10:30am Snowball Derby Five Flags</display-name>
+    <display-name>LIVE EVENT 01 - 8:30am ONE Friday Fights 181 Petsangwan v Jomhod</display-name>
   </channel>
   <channel id="LIVE EVENT 02">
     <display-name>LIVE EVENT 02</display-name>
-    <display-name>LIVE EVENT 02 - 11am Power Slap 28</display-name>
+    <display-name>LIVE EVENT 02 - 6am ACA 210 Esengulov v Shamilov</display-name>
   </channel>
   <channel id="LIVE EVENT 03">
     <display-name>LIVE EVENT 03</display-name>
-    <display-name>LIVE EVENT 03 - 3pm Eibach Gateway Dirt Nationals</display-name>
+    <display-name>LIVE EVENT 03 - 12pm Prelims Azim v Valenzuela</display-name>
   </channel>
   <channel id="LIVE EVENT 04">
     <display-name>LIVE EVENT 04</display-name>
-    <display-name>LIVE EVENT 04 - 8pm UFC BJJ14 Tackett v Wojcik</display-name>
+    <display-name>LIVE EVENT 04 - 2pm Azim v Valenzuela</display-name>
   </channel>
   <channel id="LIVE EVENT 05">
     <display-name>LIVE EVENT 05</display-name>
-    <display-name>LIVE EVENT 05 - 11pm BFL 89</display-name>
+    <display-name>LIVE EVENT 05 - 7pm Shooto Brazil 142</display-name>
   </channel>
   <channel id="LIVE EVENT 06">
     <display-name>LIVE EVENT 06</display-name>
-    <display-name>LIVE EVENT 06 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 06 - 8pm BKFC Fight Night Pague v Richman</display-name>
   </channel>
   <channel id="LIVE EVENT 07">
     <display-name>LIVE EVENT 07</display-name>
-    <display-name>LIVE EVENT 07 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 07 - 8pm Budo Sento Championship 38</display-name>
   </channel>
   <channel id="LIVE EVENT 08">
     <display-name>LIVE EVENT 08</display-name>
-    <display-name>LIVE EVENT 08 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 08 - 8:30pm Cage Fury FC 162</display-name>
   </channel>
   <channel id="LIVE EVENT 09">
     <display-name>LIVE EVENT 09</display-name>
-    <display-name>LIVE EVENT 09 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 09 - 10pm Tuff N Uff 159</display-name>
   </channel>
   <channel id="LIVE EVENT 10">
     <display-name>LIVE EVENT 10</display-name>
-    <display-name>LIVE EVENT 10 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 10 - 10am Snowbird Outlaw Nationals Brandenton</display-name>
   </channel>
   <channel id="LIVE EVENT 11">
     <display-name>LIVE EVENT 11</display-name>
-    <display-name>LIVE EVENT 11 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 11 - 10:45am Snowball Derby Five Flags</display-name>
   </channel>
   <channel id="LIVE EVENT 12">
     <display-name>LIVE EVENT 12</display-name>
@@ -1874,48 +1874,445 @@
   <programme start="20261204040000 +0000" stop="20261205040000 +0000" channel="Kayo AU 50">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261204040000 +0000" stop="20261205040000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261204040000 +0000" stop="20261204053000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">ONE Friday Fights 181 Petsangwan v Jomhod starts Sat 05 Dec 12:30 AM</desc>
   </programme>
-  <programme start="20261204040000 +0000" stop="20261205040000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261204053000 +0000" stop="20261204073000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">ONE Friday Fights 181 Petsangwan v Jomhod starts Sat 05 Dec 12:30 AM</desc>
   </programme>
-  <programme start="20261204040000 +0000" stop="20261205040000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Signing off</title>
+  <programme start="20261204073000 +0000" stop="20261204093000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">ONE Friday Fights 181 Petsangwan v Jomhod starts Sat 05 Dec 12:30 AM</desc>
   </programme>
-  <programme start="20261204040000 +0000" stop="20261204060000 +0000" channel="LIVE EVENT 04">
-    <title lang="en">UFC BJJ14 Tackett v Wojcik ᴸᶦᵛᵉ</title>
-    <desc lang="en">Fri 04 Dec 12:00 PM</desc>
+  <programme start="20261204093000 +0000" stop="20261204113000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">ONE Friday Fights 181 Petsangwan v Jomhod starts Sat 05 Dec 12:30 AM</desc>
+  </programme>
+  <programme start="20261204113000 +0000" stop="20261204133000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">ONE Friday Fights 181 Petsangwan v Jomhod starts Sat 05 Dec 12:30 AM</desc>
+  </programme>
+  <programme start="20261204133000 +0000" stop="20261204163000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">ONE Friday Fights 181 Petsangwan v Jomhod ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 05 Dec 12:30 AM</desc>
     <category lang="en">Live</category>
   </programme>
-  <programme start="20261204060000 +0000" stop="20261205040000 +0000" channel="LIVE EVENT 04">
+  <programme start="20261204163000 +0000" stop="20261205040000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261204040000 +0000" stop="20261204070000 +0000" channel="LIVE EVENT 05">
-    <title lang="en">BFL 89 ᴸᶦᵛᵉ</title>
-    <desc lang="en">Fri 04 Dec 3:00 PM</desc>
+  <programme start="20261204040000 +0000" stop="20261204050000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">ACA 210 Esengulov v Shamilov starts Fri 04 Dec 10:00 PM</desc>
+  </programme>
+  <programme start="20261204050000 +0000" stop="20261204070000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">ACA 210 Esengulov v Shamilov starts Fri 04 Dec 10:00 PM</desc>
+  </programme>
+  <programme start="20261204070000 +0000" stop="20261204090000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">ACA 210 Esengulov v Shamilov starts Fri 04 Dec 10:00 PM</desc>
+  </programme>
+  <programme start="20261204090000 +0000" stop="20261204110000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">ACA 210 Esengulov v Shamilov starts Fri 04 Dec 10:00 PM</desc>
+  </programme>
+  <programme start="20261204110000 +0000" stop="20261204140000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">ACA 210 Esengulov v Shamilov ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 04 Dec 10:00 PM</desc>
     <category lang="en">Live</category>
   </programme>
-  <programme start="20261204070000 +0000" stop="20261205040000 +0000" channel="LIVE EVENT 05">
+  <programme start="20261204140000 +0000" stop="20261205040000 +0000" channel="LIVE EVENT 02">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261204040000 +0000" stop="20261205040000 +0000" channel="LIVE EVENT 06">
-    <title lang="en">No Event Today</title>
+  <programme start="20261204040000 +0000" stop="20261204050000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 13 hours</title>
+    <desc lang="en">Prelims Azim v Valenzuela starts Sat 05 Dec 4:00 AM</desc>
   </programme>
-  <programme start="20261204040000 +0000" stop="20261205040000 +0000" channel="LIVE EVENT 07">
-    <title lang="en">No Event Today</title>
+  <programme start="20261204050000 +0000" stop="20261204070000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Prelims Azim v Valenzuela starts Sat 05 Dec 4:00 AM</desc>
   </programme>
-  <programme start="20261204040000 +0000" stop="20261205040000 +0000" channel="LIVE EVENT 08">
-    <title lang="en">No Event Today</title>
+  <programme start="20261204070000 +0000" stop="20261204090000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Prelims Azim v Valenzuela starts Sat 05 Dec 4:00 AM</desc>
   </programme>
-  <programme start="20261204040000 +0000" stop="20261205040000 +0000" channel="LIVE EVENT 09">
-    <title lang="en">No Event Today</title>
+  <programme start="20261204090000 +0000" stop="20261204110000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Prelims Azim v Valenzuela starts Sat 05 Dec 4:00 AM</desc>
   </programme>
-  <programme start="20261204040000 +0000" stop="20261205040000 +0000" channel="LIVE EVENT 10">
-    <title lang="en">No Event Today</title>
+  <programme start="20261204110000 +0000" stop="20261204130000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Prelims Azim v Valenzuela starts Sat 05 Dec 4:00 AM</desc>
   </programme>
-  <programme start="20261204040000 +0000" stop="20261205040000 +0000" channel="LIVE EVENT 11">
-    <title lang="en">No Event Today</title>
+  <programme start="20261204130000 +0000" stop="20261204150000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Prelims Azim v Valenzuela starts Sat 05 Dec 4:00 AM</desc>
+  </programme>
+  <programme start="20261204150000 +0000" stop="20261204170000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Prelims Azim v Valenzuela starts Sat 05 Dec 4:00 AM</desc>
+  </programme>
+  <programme start="20261204170000 +0000" stop="20261204200000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Prelims Azim v Valenzuela ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 05 Dec 4:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261204200000 +0000" stop="20261205040000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261204040000 +0000" stop="20261204050000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 15 hours</title>
+    <desc lang="en">Azim v Valenzuela starts Sat 05 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261204050000 +0000" stop="20261204070000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Azim v Valenzuela starts Sat 05 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261204070000 +0000" stop="20261204090000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Azim v Valenzuela starts Sat 05 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261204090000 +0000" stop="20261204110000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Azim v Valenzuela starts Sat 05 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261204110000 +0000" stop="20261204130000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Azim v Valenzuela starts Sat 05 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261204130000 +0000" stop="20261204150000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Azim v Valenzuela starts Sat 05 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261204150000 +0000" stop="20261204170000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Azim v Valenzuela starts Sat 05 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261204170000 +0000" stop="20261204190000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Azim v Valenzuela starts Sat 05 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261204190000 +0000" stop="20261204220000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Azim v Valenzuela ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 05 Dec 6:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261204220000 +0000" stop="20261205040000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261204040000 +0000" stop="20261204060000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">Shooto Brazil 142 starts Sat 05 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261204060000 +0000" stop="20261204080000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Shooto Brazil 142 starts Sat 05 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261204080000 +0000" stop="20261204100000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Shooto Brazil 142 starts Sat 05 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261204100000 +0000" stop="20261204120000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Shooto Brazil 142 starts Sat 05 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261204120000 +0000" stop="20261204140000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Shooto Brazil 142 starts Sat 05 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261204140000 +0000" stop="20261204160000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Shooto Brazil 142 starts Sat 05 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261204160000 +0000" stop="20261204180000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Shooto Brazil 142 starts Sat 05 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261204180000 +0000" stop="20261204200000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Shooto Brazil 142 starts Sat 05 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261204200000 +0000" stop="20261204220000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Shooto Brazil 142 starts Sat 05 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261204220000 +0000" stop="20261205000000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Shooto Brazil 142 starts Sat 05 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261205000000 +0000" stop="20261205030000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Shooto Brazil 142 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 05 Dec 11:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261205030000 +0000" stop="20261205040000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261204040000 +0000" stop="20261204050000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 21 hours</title>
+    <desc lang="en">BKFC Fight Night Pague v Richman starts Sat 05 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261204050000 +0000" stop="20261204070000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">BKFC Fight Night Pague v Richman starts Sat 05 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261204070000 +0000" stop="20261204090000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">BKFC Fight Night Pague v Richman starts Sat 05 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261204090000 +0000" stop="20261204110000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">BKFC Fight Night Pague v Richman starts Sat 05 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261204110000 +0000" stop="20261204130000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">BKFC Fight Night Pague v Richman starts Sat 05 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261204130000 +0000" stop="20261204150000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">BKFC Fight Night Pague v Richman starts Sat 05 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261204150000 +0000" stop="20261204170000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">BKFC Fight Night Pague v Richman starts Sat 05 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261204170000 +0000" stop="20261204190000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">BKFC Fight Night Pague v Richman starts Sat 05 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261204190000 +0000" stop="20261204210000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">BKFC Fight Night Pague v Richman starts Sat 05 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261204210000 +0000" stop="20261204230000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">BKFC Fight Night Pague v Richman starts Sat 05 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261204230000 +0000" stop="20261205010000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">BKFC Fight Night Pague v Richman starts Sat 05 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261205010000 +0000" stop="20261205040000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">BKFC Fight Night Pague v Richman ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 05 Dec 12:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261204040000 +0000" stop="20261204050000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 21 hours</title>
+    <desc lang="en">Budo Sento Championship 38 starts Sat 05 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261204050000 +0000" stop="20261204070000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">Budo Sento Championship 38 starts Sat 05 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261204070000 +0000" stop="20261204090000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Budo Sento Championship 38 starts Sat 05 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261204090000 +0000" stop="20261204110000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Budo Sento Championship 38 starts Sat 05 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261204110000 +0000" stop="20261204130000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Budo Sento Championship 38 starts Sat 05 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261204130000 +0000" stop="20261204150000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Budo Sento Championship 38 starts Sat 05 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261204150000 +0000" stop="20261204170000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Budo Sento Championship 38 starts Sat 05 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261204170000 +0000" stop="20261204190000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Budo Sento Championship 38 starts Sat 05 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261204190000 +0000" stop="20261204210000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Budo Sento Championship 38 starts Sat 05 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261204210000 +0000" stop="20261204230000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Budo Sento Championship 38 starts Sat 05 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261204230000 +0000" stop="20261205010000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Budo Sento Championship 38 starts Sat 05 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261205010000 +0000" stop="20261205040000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Budo Sento Championship 38 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 05 Dec 12:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261204040000 +0000" stop="20261204053000 +0000" channel="LIVE EVENT 08">
+    <title lang="en">Live in 22 hours</title>
+    <desc lang="en">Cage Fury FC 162 starts Sat 05 Dec 12:30 PM</desc>
+  </programme>
+  <programme start="20261204053000 +0000" stop="20261204073000 +0000" channel="LIVE EVENT 08">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">Cage Fury FC 162 starts Sat 05 Dec 12:30 PM</desc>
+  </programme>
+  <programme start="20261204073000 +0000" stop="20261204093000 +0000" channel="LIVE EVENT 08">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Cage Fury FC 162 starts Sat 05 Dec 12:30 PM</desc>
+  </programme>
+  <programme start="20261204093000 +0000" stop="20261204113000 +0000" channel="LIVE EVENT 08">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Cage Fury FC 162 starts Sat 05 Dec 12:30 PM</desc>
+  </programme>
+  <programme start="20261204113000 +0000" stop="20261204133000 +0000" channel="LIVE EVENT 08">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Cage Fury FC 162 starts Sat 05 Dec 12:30 PM</desc>
+  </programme>
+  <programme start="20261204133000 +0000" stop="20261204153000 +0000" channel="LIVE EVENT 08">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Cage Fury FC 162 starts Sat 05 Dec 12:30 PM</desc>
+  </programme>
+  <programme start="20261204153000 +0000" stop="20261204173000 +0000" channel="LIVE EVENT 08">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Cage Fury FC 162 starts Sat 05 Dec 12:30 PM</desc>
+  </programme>
+  <programme start="20261204173000 +0000" stop="20261204193000 +0000" channel="LIVE EVENT 08">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Cage Fury FC 162 starts Sat 05 Dec 12:30 PM</desc>
+  </programme>
+  <programme start="20261204193000 +0000" stop="20261204213000 +0000" channel="LIVE EVENT 08">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Cage Fury FC 162 starts Sat 05 Dec 12:30 PM</desc>
+  </programme>
+  <programme start="20261204213000 +0000" stop="20261204233000 +0000" channel="LIVE EVENT 08">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Cage Fury FC 162 starts Sat 05 Dec 12:30 PM</desc>
+  </programme>
+  <programme start="20261204233000 +0000" stop="20261205013000 +0000" channel="LIVE EVENT 08">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Cage Fury FC 162 starts Sat 05 Dec 12:30 PM</desc>
+  </programme>
+  <programme start="20261205013000 +0000" stop="20261205040000 +0000" channel="LIVE EVENT 08">
+    <title lang="en">Cage Fury FC 162 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 05 Dec 12:30 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261204040000 +0000" stop="20261204050000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Live in 23 hours</title>
+    <desc lang="en">Tuff N Uff 159 starts Sat 05 Dec 2:00 PM</desc>
+  </programme>
+  <programme start="20261204050000 +0000" stop="20261204070000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Live in 22 hours</title>
+    <desc lang="en">Tuff N Uff 159 starts Sat 05 Dec 2:00 PM</desc>
+  </programme>
+  <programme start="20261204070000 +0000" stop="20261204090000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">Tuff N Uff 159 starts Sat 05 Dec 2:00 PM</desc>
+  </programme>
+  <programme start="20261204090000 +0000" stop="20261204110000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Tuff N Uff 159 starts Sat 05 Dec 2:00 PM</desc>
+  </programme>
+  <programme start="20261204110000 +0000" stop="20261204130000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Tuff N Uff 159 starts Sat 05 Dec 2:00 PM</desc>
+  </programme>
+  <programme start="20261204130000 +0000" stop="20261204150000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Tuff N Uff 159 starts Sat 05 Dec 2:00 PM</desc>
+  </programme>
+  <programme start="20261204150000 +0000" stop="20261204170000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Tuff N Uff 159 starts Sat 05 Dec 2:00 PM</desc>
+  </programme>
+  <programme start="20261204170000 +0000" stop="20261204190000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Tuff N Uff 159 starts Sat 05 Dec 2:00 PM</desc>
+  </programme>
+  <programme start="20261204190000 +0000" stop="20261204210000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Tuff N Uff 159 starts Sat 05 Dec 2:00 PM</desc>
+  </programme>
+  <programme start="20261204210000 +0000" stop="20261204230000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Tuff N Uff 159 starts Sat 05 Dec 2:00 PM</desc>
+  </programme>
+  <programme start="20261204230000 +0000" stop="20261205010000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Tuff N Uff 159 starts Sat 05 Dec 2:00 PM</desc>
+  </programme>
+  <programme start="20261205010000 +0000" stop="20261205030000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Tuff N Uff 159 starts Sat 05 Dec 2:00 PM</desc>
+  </programme>
+  <programme start="20261205030000 +0000" stop="20261205040000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Tuff N Uff 159 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 05 Dec 2:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261204040000 +0000" stop="20261204050000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Live in 11 hours</title>
+    <desc lang="en">Snowbird Outlaw Nationals Brandenton starts Sat 05 Dec 2:00 AM</desc>
+  </programme>
+  <programme start="20261204050000 +0000" stop="20261204070000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Snowbird Outlaw Nationals Brandenton starts Sat 05 Dec 2:00 AM</desc>
+  </programme>
+  <programme start="20261204070000 +0000" stop="20261204090000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Snowbird Outlaw Nationals Brandenton starts Sat 05 Dec 2:00 AM</desc>
+  </programme>
+  <programme start="20261204090000 +0000" stop="20261204110000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Snowbird Outlaw Nationals Brandenton starts Sat 05 Dec 2:00 AM</desc>
+  </programme>
+  <programme start="20261204110000 +0000" stop="20261204130000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Snowbird Outlaw Nationals Brandenton starts Sat 05 Dec 2:00 AM</desc>
+  </programme>
+  <programme start="20261204130000 +0000" stop="20261204150000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Snowbird Outlaw Nationals Brandenton starts Sat 05 Dec 2:00 AM</desc>
+  </programme>
+  <programme start="20261204150000 +0000" stop="20261204180000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Snowbird Outlaw Nationals Brandenton ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 05 Dec 2:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261204180000 +0000" stop="20261205040000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261204040000 +0000" stop="20261204054500 +0000" channel="LIVE EVENT 11">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Snowball Derby Five Flags starts Sat 05 Dec 2:45 AM</desc>
+  </programme>
+  <programme start="20261204054500 +0000" stop="20261204074500 +0000" channel="LIVE EVENT 11">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Snowball Derby Five Flags starts Sat 05 Dec 2:45 AM</desc>
+  </programme>
+  <programme start="20261204074500 +0000" stop="20261204094500 +0000" channel="LIVE EVENT 11">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Snowball Derby Five Flags starts Sat 05 Dec 2:45 AM</desc>
+  </programme>
+  <programme start="20261204094500 +0000" stop="20261204114500 +0000" channel="LIVE EVENT 11">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Snowball Derby Five Flags starts Sat 05 Dec 2:45 AM</desc>
+  </programme>
+  <programme start="20261204114500 +0000" stop="20261204134500 +0000" channel="LIVE EVENT 11">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Snowball Derby Five Flags starts Sat 05 Dec 2:45 AM</desc>
+  </programme>
+  <programme start="20261204134500 +0000" stop="20261204154500 +0000" channel="LIVE EVENT 11">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Snowball Derby Five Flags starts Sat 05 Dec 2:45 AM</desc>
+  </programme>
+  <programme start="20261204154500 +0000" stop="20261204184500 +0000" channel="LIVE EVENT 11">
+    <title lang="en">Snowball Derby Five Flags ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 05 Dec 2:45 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261204184500 +0000" stop="20261205040000 +0000" channel="LIVE EVENT 11">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261204040000 +0000" stop="20261205040000 +0000" channel="LIVE EVENT 12">
     <title lang="en">No Event Today</title>
