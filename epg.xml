@@ -329,7 +329,7 @@
   </channel>
   <channel id="LIVE EVENT 12">
     <display-name>LIVE EVENT 12</display-name>
-    <display-name>LIVE EVENT 12 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 12 - 3pm Eibach Gateway Dirt Nationals</display-name>
   </channel>
   <channel id="LIVE EVENT 13">
     <display-name>LIVE EVENT 13</display-name>
@@ -2255,8 +2255,46 @@
   <programme start="20261204184500 +0000" stop="20261205050000 +0000" channel="LIVE EVENT 11">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261204050000 +0000" stop="20261205050000 +0000" channel="LIVE EVENT 12">
-    <title lang="en">No Event Today</title>
+  <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="LIVE EVENT 12">
+    <title lang="en">Live in 15 hours</title>
+    <desc lang="en">Eibach Gateway Dirt Nationals starts Sat 05 Dec 7:00 AM</desc>
+  </programme>
+  <programme start="20261204060000 +0000" stop="20261204080000 +0000" channel="LIVE EVENT 12">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Eibach Gateway Dirt Nationals starts Sat 05 Dec 7:00 AM</desc>
+  </programme>
+  <programme start="20261204080000 +0000" stop="20261204100000 +0000" channel="LIVE EVENT 12">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Eibach Gateway Dirt Nationals starts Sat 05 Dec 7:00 AM</desc>
+  </programme>
+  <programme start="20261204100000 +0000" stop="20261204120000 +0000" channel="LIVE EVENT 12">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Eibach Gateway Dirt Nationals starts Sat 05 Dec 7:00 AM</desc>
+  </programme>
+  <programme start="20261204120000 +0000" stop="20261204140000 +0000" channel="LIVE EVENT 12">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Eibach Gateway Dirt Nationals starts Sat 05 Dec 7:00 AM</desc>
+  </programme>
+  <programme start="20261204140000 +0000" stop="20261204160000 +0000" channel="LIVE EVENT 12">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Eibach Gateway Dirt Nationals starts Sat 05 Dec 7:00 AM</desc>
+  </programme>
+  <programme start="20261204160000 +0000" stop="20261204180000 +0000" channel="LIVE EVENT 12">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Eibach Gateway Dirt Nationals starts Sat 05 Dec 7:00 AM</desc>
+  </programme>
+  <programme start="20261204180000 +0000" stop="20261204200000 +0000" channel="LIVE EVENT 12">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Eibach Gateway Dirt Nationals starts Sat 05 Dec 7:00 AM</desc>
+  </programme>
+  <programme start="20261204200000 +0000" stop="20261204230000 +0000" channel="LIVE EVENT 12">
+    <title lang="en">Eibach Gateway Dirt Nationals ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 05 Dec 7:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261204230000 +0000" stop="20261205050000 +0000" channel="LIVE EVENT 12">
+    <title lang="en">Next: Eibach Gateway Dirt Nationals</title>
+    <desc lang="en">Eibach Gateway Dirt Nationals · Sun 06 Dec 7:00 AM</desc>
   </programme>
   <programme start="20261204050000 +0000" stop="20261205050000 +0000" channel="LIVE EVENT 13">
     <title lang="en">No Event Today</title>
