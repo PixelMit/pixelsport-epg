@@ -429,15 +429,15 @@
   </channel>
   <channel id="NBA 01">
     <display-name>NBA 01</display-name>
-    <display-name>NBA 01: Wizards vs. Heat @ 3 Dec 07:28 PM ET</display-name>
+    <display-name>NBA 01: 76ers vs. Hawks @ 4 Dec 06:28 PM ET</display-name>
   </channel>
   <channel id="NBA 02">
     <display-name>NBA 02</display-name>
-    <display-name>NBA 02: Cavaliers vs. Bulls @ 3 Dec 07:58 PM ET</display-name>
+    <display-name>NBA 02: Spurs vs. Mavericks @ 4 Dec 09:28 PM ET</display-name>
   </channel>
   <channel id="NBA 03">
     <display-name>NBA 03</display-name>
-    <display-name>NBA 03: Jazz vs. Trail Blazers @ 3 Dec 09:58 PM ET</display-name>
+    <display-name>NBA 03: NO EVENT</display-name>
   </channel>
   <channel id="NBA 04">
     <display-name>NBA 04</display-name>
@@ -1029,23 +1029,23 @@
   </channel>
   <channel id="Paramount+ AU 01">
     <display-name>Paramount+ AU 01</display-name>
-    <display-name>Paramount+ AU 01: Port FC vs. Kashima Antlers @ 2 Dec 11:15 PM Sydney</display-name>
+    <display-name>Paramount+ AU 01: UFC Fight Night Preview Show @ 5 Dec 12:00 AM Sydney</display-name>
   </channel>
   <channel id="Paramount+ AU 02">
     <display-name>Paramount+ AU 02</display-name>
-    <display-name>Paramount+ AU 02: Como vs. Cremonese @ 3 Dec 07:00 AM Sydney</display-name>
+    <display-name>Paramount+ AU 02: Zuffa Boxing-14 @ 5 Dec 12:40 AM Sydney</display-name>
   </channel>
   <channel id="Paramount+ AU 03">
     <display-name>Paramount+ AU 03</display-name>
-    <display-name>Paramount+ AU 03: Adelaide United vs. BG Pathum United @ 3 Dec 09:00 PM Sydney</display-name>
+    <display-name>Paramount+ AU 03: Western Sydney Wanderers vs. Perth Glory @ 5 Dec 07:45 PM Sydney</display-name>
   </channel>
   <channel id="Paramount+ AU 04">
     <display-name>Paramount+ AU 04</display-name>
-    <display-name>Paramount+ AU 04: FC Machida Zelvia vs. Tampines Rovers FC @ 3 Dec 09:00 PM Sydney</display-name>
+    <display-name>Paramount+ AU 04: NO EVENT</display-name>
   </channel>
   <channel id="Paramount+ AU 05">
     <display-name>Paramount+ AU 05</display-name>
-    <display-name>Paramount+ AU 05: Lion City Sailors FC vs. Tai Po FC @ 3 Dec 09:00 PM Sydney</display-name>
+    <display-name>Paramount+ AU 05: NO EVENT</display-name>
   </channel>
   <channel id="Paramount+ AU 06">
     <display-name>Paramount+ AU 06</display-name>
@@ -1229,27 +1229,27 @@
   </channel>
   <channel id="Stan AU 01">
     <display-name>Stan AU 01</display-name>
-    <display-name>Stan AU 01: Tottenham Hotspur v Fulham - Premier League Matchweek 13 2026/2027 @ 4 Dec 06:30 AM Sydney</display-name>
+    <display-name>Stan AU 01: Wimborne Town v Bradford City - FA Cup 2026/2027 @ 5 Dec 06:20 AM Sydney</display-name>
   </channel>
   <channel id="Stan AU 02">
     <display-name>Stan AU 02</display-name>
-    <display-name>Stan AU 02: NO EVENT</display-name>
+    <display-name>Stan AU 02: Bath v Bristol - PREM Rugby Round 6 2026/27 @ 5 Dec 06:40 AM Sydney</display-name>
   </channel>
   <channel id="Stan AU 03">
     <display-name>Stan AU 03</display-name>
-    <display-name>Stan AU 03: NO EVENT</display-name>
+    <display-name>Stan AU 03: Urawa Red Diamonds v Nagoya Grampus - J.League 2026 @ 5 Dec 03:55 PM Sydney</display-name>
   </channel>
   <channel id="Stan AU 04">
     <display-name>Stan AU 04</display-name>
-    <display-name>Stan AU 04: NO EVENT</display-name>
+    <display-name>Stan AU 04: Jeju v Bucheon - K League 2026 @ 5 Dec 03:55 PM Sydney</display-name>
   </channel>
   <channel id="Stan AU 05">
     <display-name>Stan AU 05</display-name>
-    <display-name>Stan AU 05: NO EVENT</display-name>
+    <display-name>Stan AU 05: Anyang v Gwangju - K League 2026 @ 5 Dec 03:55 PM Sydney</display-name>
   </channel>
   <channel id="Stan AU 06">
     <display-name>Stan AU 06</display-name>
-    <display-name>Stan AU 06: NO EVENT</display-name>
+    <display-name>Stan AU 06: Chelsea v Liverpool - Premier League Matchweek 14 2026/2027 @ 5 Dec 10:30 PM Sydney</display-name>
   </channel>
   <channel id="Stan AU 07">
     <display-name>Stan AU 07</display-name>
@@ -2018,11 +2018,73 @@
   <programme start="20261204130000 +0000" stop="20261205130000 +0000" channel="LIVE EVENT 36">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261204130000 +0000" stop="20261205130000 +0000" channel="NBA 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261204130000 +0000" stop="20261204132800 +0000" channel="NBA 01">
+    <title lang="en">Live in 11 hours</title>
+    <desc lang="en">76ers vs. Hawks starts Sat 05 Dec 10:28 AM</desc>
   </programme>
-  <programme start="20261204130000 +0000" stop="20261205130000 +0000" channel="NBA 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261204132800 +0000" stop="20261204152800 +0000" channel="NBA 01">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">76ers vs. Hawks starts Sat 05 Dec 10:28 AM</desc>
+  </programme>
+  <programme start="20261204152800 +0000" stop="20261204172800 +0000" channel="NBA 01">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">76ers vs. Hawks starts Sat 05 Dec 10:28 AM</desc>
+  </programme>
+  <programme start="20261204172800 +0000" stop="20261204192800 +0000" channel="NBA 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">76ers vs. Hawks starts Sat 05 Dec 10:28 AM</desc>
+  </programme>
+  <programme start="20261204192800 +0000" stop="20261204212800 +0000" channel="NBA 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">76ers vs. Hawks starts Sat 05 Dec 10:28 AM</desc>
+  </programme>
+  <programme start="20261204212800 +0000" stop="20261204232800 +0000" channel="NBA 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">76ers vs. Hawks starts Sat 05 Dec 10:28 AM</desc>
+  </programme>
+  <programme start="20261204232800 +0000" stop="20261205015800 +0000" channel="NBA 01">
+    <title lang="en">76ers vs. Hawks ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 05 Dec 10:28 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261205015800 +0000" stop="20261205130000 +0000" channel="NBA 01">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261204130000 +0000" stop="20261204142800 +0000" channel="NBA 02">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Spurs vs. Mavericks starts Sat 05 Dec 1:28 PM</desc>
+  </programme>
+  <programme start="20261204142800 +0000" stop="20261204162800 +0000" channel="NBA 02">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Spurs vs. Mavericks starts Sat 05 Dec 1:28 PM</desc>
+  </programme>
+  <programme start="20261204162800 +0000" stop="20261204182800 +0000" channel="NBA 02">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Spurs vs. Mavericks starts Sat 05 Dec 1:28 PM</desc>
+  </programme>
+  <programme start="20261204182800 +0000" stop="20261204202800 +0000" channel="NBA 02">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Spurs vs. Mavericks starts Sat 05 Dec 1:28 PM</desc>
+  </programme>
+  <programme start="20261204202800 +0000" stop="20261204222800 +0000" channel="NBA 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Spurs vs. Mavericks starts Sat 05 Dec 1:28 PM</desc>
+  </programme>
+  <programme start="20261204222800 +0000" stop="20261205002800 +0000" channel="NBA 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Spurs vs. Mavericks starts Sat 05 Dec 1:28 PM</desc>
+  </programme>
+  <programme start="20261205002800 +0000" stop="20261205022800 +0000" channel="NBA 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Spurs vs. Mavericks starts Sat 05 Dec 1:28 PM</desc>
+  </programme>
+  <programme start="20261205022800 +0000" stop="20261205045800 +0000" channel="NBA 02">
+    <title lang="en">Spurs vs. Mavericks ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 05 Dec 1:28 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261205045800 +0000" stop="20261205130000 +0000" channel="NBA 02">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261204130000 +0000" stop="20261205130000 +0000" channel="NBA 03">
     <title lang="en">No Event Today</title>
@@ -2468,14 +2530,73 @@
   <programme start="20261204130000 +0000" stop="20261205130000 +0000" channel="PPV EVENT 40">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261204130000 +0000" stop="20261205130000 +0000" channel="Paramount+ AU 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261204130000 +0000" stop="20261204180000 +0000" channel="Paramount+ AU 01">
+    <title lang="en">UFC Fight Night Preview Show ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 05 Dec 12:00 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261204130000 +0000" stop="20261205130000 +0000" channel="Paramount+ AU 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261204180000 +0000" stop="20261205130000 +0000" channel="Paramount+ AU 01">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261204130000 +0000" stop="20261205130000 +0000" channel="Paramount+ AU 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261204130000 +0000" stop="20261204134000 +0000" channel="Paramount+ AU 02">
+    <title lang="en">Live in 1 hour</title>
+    <desc lang="en">Zuffa Boxing-14 starts Sat 05 Dec 12:40 AM</desc>
+  </programme>
+  <programme start="20261204134000 +0000" stop="20261204174000 +0000" channel="Paramount+ AU 02">
+    <title lang="en">Zuffa Boxing-14 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 05 Dec 12:40 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261204174000 +0000" stop="20261205130000 +0000" channel="Paramount+ AU 02">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261204130000 +0000" stop="20261204144500 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">Western Sydney Wanderers vs. Perth Glory starts Sat 05 Dec 7:45 PM</desc>
+  </programme>
+  <programme start="20261204144500 +0000" stop="20261204164500 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Western Sydney Wanderers vs. Perth Glory starts Sat 05 Dec 7:45 PM</desc>
+  </programme>
+  <programme start="20261204164500 +0000" stop="20261204184500 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Western Sydney Wanderers vs. Perth Glory starts Sat 05 Dec 7:45 PM</desc>
+  </programme>
+  <programme start="20261204184500 +0000" stop="20261204204500 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Western Sydney Wanderers vs. Perth Glory starts Sat 05 Dec 7:45 PM</desc>
+  </programme>
+  <programme start="20261204204500 +0000" stop="20261204224500 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Western Sydney Wanderers vs. Perth Glory starts Sat 05 Dec 7:45 PM</desc>
+  </programme>
+  <programme start="20261204224500 +0000" stop="20261205004500 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Western Sydney Wanderers vs. Perth Glory starts Sat 05 Dec 7:45 PM</desc>
+  </programme>
+  <programme start="20261205004500 +0000" stop="20261205024500 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Western Sydney Wanderers vs. Perth Glory starts Sat 05 Dec 7:45 PM</desc>
+  </programme>
+  <programme start="20261205024500 +0000" stop="20261205044500 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Western Sydney Wanderers vs. Perth Glory starts Sat 05 Dec 7:45 PM</desc>
+  </programme>
+  <programme start="20261205044500 +0000" stop="20261205064500 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Western Sydney Wanderers vs. Perth Glory starts Sat 05 Dec 7:45 PM</desc>
+  </programme>
+  <programme start="20261205064500 +0000" stop="20261205084500 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Western Sydney Wanderers vs. Perth Glory starts Sat 05 Dec 7:45 PM</desc>
+  </programme>
+  <programme start="20261205084500 +0000" stop="20261205104000 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Western Sydney Wanderers vs. Perth Glory ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 05 Dec 7:45 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261205104000 +0000" stop="20261205130000 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261204130000 +0000" stop="20261205130000 +0000" channel="Paramount+ AU 04">
     <title lang="en">No Event Today</title>
@@ -2618,23 +2739,226 @@
   <programme start="20261204130000 +0000" stop="20261205130000 +0000" channel="Paramount+ AU 50">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261204130000 +0000" stop="20261205130000 +0000" channel="Stan AU 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261204130000 +0000" stop="20261204132000 +0000" channel="Stan AU 01">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Wimborne Town v Bradford City starts Sat 05 Dec 6:20 AM · FA Cup 2026/2027</desc>
   </programme>
-  <programme start="20261204130000 +0000" stop="20261205130000 +0000" channel="Stan AU 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261204132000 +0000" stop="20261204152000 +0000" channel="Stan AU 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Wimborne Town v Bradford City starts Sat 05 Dec 6:20 AM · FA Cup 2026/2027</desc>
   </programme>
-  <programme start="20261204130000 +0000" stop="20261205130000 +0000" channel="Stan AU 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261204152000 +0000" stop="20261204172000 +0000" channel="Stan AU 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Wimborne Town v Bradford City starts Sat 05 Dec 6:20 AM · FA Cup 2026/2027</desc>
   </programme>
-  <programme start="20261204130000 +0000" stop="20261205130000 +0000" channel="Stan AU 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261204172000 +0000" stop="20261204192000 +0000" channel="Stan AU 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Wimborne Town v Bradford City starts Sat 05 Dec 6:20 AM · FA Cup 2026/2027</desc>
   </programme>
-  <programme start="20261204130000 +0000" stop="20261205130000 +0000" channel="Stan AU 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20261204192000 +0000" stop="20261204211500 +0000" channel="Stan AU 01">
+    <title lang="en">Wimborne Town v Bradford City ᴸᶦᵛᵉ</title>
+    <desc lang="en">FA Cup 2026/2027 · Sat 05 Dec 6:20 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261204130000 +0000" stop="20261205130000 +0000" channel="Stan AU 06">
-    <title lang="en">No Event Today</title>
+  <programme start="20261204211500 +0000" stop="20261205130000 +0000" channel="Stan AU 01">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261204130000 +0000" stop="20261204134000 +0000" channel="Stan AU 02">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Bath v Bristol starts Sat 05 Dec 6:40 AM · PREM Rugby Round 6 2026/27</desc>
+  </programme>
+  <programme start="20261204134000 +0000" stop="20261204154000 +0000" channel="Stan AU 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Bath v Bristol starts Sat 05 Dec 6:40 AM · PREM Rugby Round 6 2026/27</desc>
+  </programme>
+  <programme start="20261204154000 +0000" stop="20261204174000 +0000" channel="Stan AU 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Bath v Bristol starts Sat 05 Dec 6:40 AM · PREM Rugby Round 6 2026/27</desc>
+  </programme>
+  <programme start="20261204174000 +0000" stop="20261204194000 +0000" channel="Stan AU 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Bath v Bristol starts Sat 05 Dec 6:40 AM · PREM Rugby Round 6 2026/27</desc>
+  </programme>
+  <programme start="20261204194000 +0000" stop="20261204213500 +0000" channel="Stan AU 02">
+    <title lang="en">Bath v Bristol ᴸᶦᵛᵉ</title>
+    <desc lang="en">PREM Rugby Round 6 2026/27 · Sat 05 Dec 6:40 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261204213500 +0000" stop="20261205130000 +0000" channel="Stan AU 02">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261204130000 +0000" stop="20261204145500 +0000" channel="Stan AU 03">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Urawa Red Diamonds v Nagoya Grampus starts Sat 05 Dec 3:55 PM · J.League 2026</desc>
+  </programme>
+  <programme start="20261204145500 +0000" stop="20261204165500 +0000" channel="Stan AU 03">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Urawa Red Diamonds v Nagoya Grampus starts Sat 05 Dec 3:55 PM · J.League 2026</desc>
+  </programme>
+  <programme start="20261204165500 +0000" stop="20261204185500 +0000" channel="Stan AU 03">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Urawa Red Diamonds v Nagoya Grampus starts Sat 05 Dec 3:55 PM · J.League 2026</desc>
+  </programme>
+  <programme start="20261204185500 +0000" stop="20261204205500 +0000" channel="Stan AU 03">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Urawa Red Diamonds v Nagoya Grampus starts Sat 05 Dec 3:55 PM · J.League 2026</desc>
+  </programme>
+  <programme start="20261204205500 +0000" stop="20261204225500 +0000" channel="Stan AU 03">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Urawa Red Diamonds v Nagoya Grampus starts Sat 05 Dec 3:55 PM · J.League 2026</desc>
+  </programme>
+  <programme start="20261204225500 +0000" stop="20261205005500 +0000" channel="Stan AU 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Urawa Red Diamonds v Nagoya Grampus starts Sat 05 Dec 3:55 PM · J.League 2026</desc>
+  </programme>
+  <programme start="20261205005500 +0000" stop="20261205025500 +0000" channel="Stan AU 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Urawa Red Diamonds v Nagoya Grampus starts Sat 05 Dec 3:55 PM · J.League 2026</desc>
+  </programme>
+  <programme start="20261205025500 +0000" stop="20261205045500 +0000" channel="Stan AU 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Urawa Red Diamonds v Nagoya Grampus starts Sat 05 Dec 3:55 PM · J.League 2026</desc>
+  </programme>
+  <programme start="20261205045500 +0000" stop="20261205065000 +0000" channel="Stan AU 03">
+    <title lang="en">Urawa Red Diamonds v Nagoya Grampus ᴸᶦᵛᵉ</title>
+    <desc lang="en">J.League 2026 · Sat 05 Dec 3:55 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261205065000 +0000" stop="20261205130000 +0000" channel="Stan AU 03">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261204130000 +0000" stop="20261204145500 +0000" channel="Stan AU 04">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Jeju v Bucheon starts Sat 05 Dec 3:55 PM · K League 2026</desc>
+  </programme>
+  <programme start="20261204145500 +0000" stop="20261204165500 +0000" channel="Stan AU 04">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Jeju v Bucheon starts Sat 05 Dec 3:55 PM · K League 2026</desc>
+  </programme>
+  <programme start="20261204165500 +0000" stop="20261204185500 +0000" channel="Stan AU 04">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Jeju v Bucheon starts Sat 05 Dec 3:55 PM · K League 2026</desc>
+  </programme>
+  <programme start="20261204185500 +0000" stop="20261204205500 +0000" channel="Stan AU 04">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Jeju v Bucheon starts Sat 05 Dec 3:55 PM · K League 2026</desc>
+  </programme>
+  <programme start="20261204205500 +0000" stop="20261204225500 +0000" channel="Stan AU 04">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Jeju v Bucheon starts Sat 05 Dec 3:55 PM · K League 2026</desc>
+  </programme>
+  <programme start="20261204225500 +0000" stop="20261205005500 +0000" channel="Stan AU 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Jeju v Bucheon starts Sat 05 Dec 3:55 PM · K League 2026</desc>
+  </programme>
+  <programme start="20261205005500 +0000" stop="20261205025500 +0000" channel="Stan AU 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Jeju v Bucheon starts Sat 05 Dec 3:55 PM · K League 2026</desc>
+  </programme>
+  <programme start="20261205025500 +0000" stop="20261205045500 +0000" channel="Stan AU 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Jeju v Bucheon starts Sat 05 Dec 3:55 PM · K League 2026</desc>
+  </programme>
+  <programme start="20261205045500 +0000" stop="20261205065000 +0000" channel="Stan AU 04">
+    <title lang="en">Jeju v Bucheon ᴸᶦᵛᵉ</title>
+    <desc lang="en">K League 2026 · Sat 05 Dec 3:55 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261205065000 +0000" stop="20261205130000 +0000" channel="Stan AU 04">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261204130000 +0000" stop="20261204145500 +0000" channel="Stan AU 05">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Anyang v Gwangju starts Sat 05 Dec 3:55 PM · K League 2026</desc>
+  </programme>
+  <programme start="20261204145500 +0000" stop="20261204165500 +0000" channel="Stan AU 05">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Anyang v Gwangju starts Sat 05 Dec 3:55 PM · K League 2026</desc>
+  </programme>
+  <programme start="20261204165500 +0000" stop="20261204185500 +0000" channel="Stan AU 05">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Anyang v Gwangju starts Sat 05 Dec 3:55 PM · K League 2026</desc>
+  </programme>
+  <programme start="20261204185500 +0000" stop="20261204205500 +0000" channel="Stan AU 05">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Anyang v Gwangju starts Sat 05 Dec 3:55 PM · K League 2026</desc>
+  </programme>
+  <programme start="20261204205500 +0000" stop="20261204225500 +0000" channel="Stan AU 05">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Anyang v Gwangju starts Sat 05 Dec 3:55 PM · K League 2026</desc>
+  </programme>
+  <programme start="20261204225500 +0000" stop="20261205005500 +0000" channel="Stan AU 05">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Anyang v Gwangju starts Sat 05 Dec 3:55 PM · K League 2026</desc>
+  </programme>
+  <programme start="20261205005500 +0000" stop="20261205025500 +0000" channel="Stan AU 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Anyang v Gwangju starts Sat 05 Dec 3:55 PM · K League 2026</desc>
+  </programme>
+  <programme start="20261205025500 +0000" stop="20261205045500 +0000" channel="Stan AU 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Anyang v Gwangju starts Sat 05 Dec 3:55 PM · K League 2026</desc>
+  </programme>
+  <programme start="20261205045500 +0000" stop="20261205065000 +0000" channel="Stan AU 05">
+    <title lang="en">Anyang v Gwangju ᴸᶦᵛᵉ</title>
+    <desc lang="en">K League 2026 · Sat 05 Dec 3:55 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261205065000 +0000" stop="20261205130000 +0000" channel="Stan AU 05">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261204130000 +0000" stop="20261204133000 +0000" channel="Stan AU 06">
+    <title lang="en">Live in 23 hours</title>
+    <desc lang="en">Chelsea v Liverpool starts Sat 05 Dec 10:30 PM · Premier League Matchweek 14 2026/2027</desc>
+  </programme>
+  <programme start="20261204133000 +0000" stop="20261204153000 +0000" channel="Stan AU 06">
+    <title lang="en">Live in 22 hours</title>
+    <desc lang="en">Chelsea v Liverpool starts Sat 05 Dec 10:30 PM · Premier League Matchweek 14 2026/2027</desc>
+  </programme>
+  <programme start="20261204153000 +0000" stop="20261204173000 +0000" channel="Stan AU 06">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">Chelsea v Liverpool starts Sat 05 Dec 10:30 PM · Premier League Matchweek 14 2026/2027</desc>
+  </programme>
+  <programme start="20261204173000 +0000" stop="20261204193000 +0000" channel="Stan AU 06">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Chelsea v Liverpool starts Sat 05 Dec 10:30 PM · Premier League Matchweek 14 2026/2027</desc>
+  </programme>
+  <programme start="20261204193000 +0000" stop="20261204213000 +0000" channel="Stan AU 06">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Chelsea v Liverpool starts Sat 05 Dec 10:30 PM · Premier League Matchweek 14 2026/2027</desc>
+  </programme>
+  <programme start="20261204213000 +0000" stop="20261204233000 +0000" channel="Stan AU 06">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Chelsea v Liverpool starts Sat 05 Dec 10:30 PM · Premier League Matchweek 14 2026/2027</desc>
+  </programme>
+  <programme start="20261204233000 +0000" stop="20261205013000 +0000" channel="Stan AU 06">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Chelsea v Liverpool starts Sat 05 Dec 10:30 PM · Premier League Matchweek 14 2026/2027</desc>
+  </programme>
+  <programme start="20261205013000 +0000" stop="20261205033000 +0000" channel="Stan AU 06">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Chelsea v Liverpool starts Sat 05 Dec 10:30 PM · Premier League Matchweek 14 2026/2027</desc>
+  </programme>
+  <programme start="20261205033000 +0000" stop="20261205053000 +0000" channel="Stan AU 06">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Chelsea v Liverpool starts Sat 05 Dec 10:30 PM · Premier League Matchweek 14 2026/2027</desc>
+  </programme>
+  <programme start="20261205053000 +0000" stop="20261205073000 +0000" channel="Stan AU 06">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Chelsea v Liverpool starts Sat 05 Dec 10:30 PM · Premier League Matchweek 14 2026/2027</desc>
+  </programme>
+  <programme start="20261205073000 +0000" stop="20261205093000 +0000" channel="Stan AU 06">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Chelsea v Liverpool starts Sat 05 Dec 10:30 PM · Premier League Matchweek 14 2026/2027</desc>
+  </programme>
+  <programme start="20261205093000 +0000" stop="20261205113000 +0000" channel="Stan AU 06">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Chelsea v Liverpool starts Sat 05 Dec 10:30 PM · Premier League Matchweek 14 2026/2027</desc>
+  </programme>
+  <programme start="20261205113000 +0000" stop="20261205130000 +0000" channel="Stan AU 06">
+    <title lang="en">Chelsea v Liverpool ᴸᶦᵛᵉ</title>
+    <desc lang="en">Premier League Matchweek 14 2026/2027 · Sat 05 Dec 10:30 PM</desc>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261204130000 +0000" stop="20261205130000 +0000" channel="Stan AU 07">
     <title lang="en">No Event Today</title>
