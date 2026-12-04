@@ -645,7 +645,7 @@
   </channel>
   <channel id="NFL Game Pass 05">
     <display-name>NFL Game Pass 05</display-name>
-    <display-name>NFL Game Pass 05: NO EVENT</display-name>
+    <display-name>NFL Game Pass 05: Kansas City Chiefs vs Los Angeles Rams @ Dec 03 08:15 PM ET - Special Feed</display-name>
   </channel>
   <channel id="NFL Game Pass 06">
     <display-name>NFL Game Pass 06</display-name>
@@ -2432,8 +2432,17 @@
   <programme start="20261204044500 +0000" stop="20261205000000 +0000" channel="NFL Game Pass 04">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261204000000 +0000" stop="20261205000000 +0000" channel="NFL Game Pass 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20261204000000 +0000" stop="20261204011500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Kansas City Chiefs vs Los Angeles Rams starts Fri 04 Dec 12:15 PM · Special Feed</desc>
+  </programme>
+  <programme start="20261204011500 +0000" stop="20261204044500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Kansas City Chiefs vs Los Angeles Rams ᴸᶦᵛᵉ</title>
+    <desc lang="en">Special Feed · Fri 04 Dec 12:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261204044500 +0000" stop="20261205000000 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261204000000 +0000" stop="20261205000000 +0000" channel="NFL Game Pass 06">
     <title lang="en">No Event Today</title>
