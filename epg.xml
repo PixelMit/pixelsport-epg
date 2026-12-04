@@ -333,7 +333,7 @@
   </channel>
   <channel id="LIVE EVENT 13">
     <display-name>LIVE EVENT 13</display-name>
-    <display-name>LIVE EVENT 13 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 13 - 2pm Russ v Kirky</display-name>
   </channel>
   <channel id="LIVE EVENT 14">
     <display-name>LIVE EVENT 14</display-name>
@@ -509,27 +509,27 @@
   </channel>
   <channel id="NBA League Pass 01">
     <display-name>NBA League Pass 01</display-name>
-    <display-name>NBA League Pass 01: Heat vs Wizards (Heat In-Arena) @ 3 Dec 07:30 PM ET</display-name>
+    <display-name>NBA League Pass 01: Hawks vs 76ers (76ers In-Arena) @ 4 Dec 07:00 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 02">
     <display-name>NBA League Pass 02</display-name>
-    <display-name>NBA League Pass 02: Heat vs Wizards (Wizards In-Arena) @ 3 Dec 07:30 PM ET</display-name>
+    <display-name>NBA League Pass 02: Mavericks vs Spurs (Spurs In-Arena) @ 4 Dec 09:30 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 03">
     <display-name>NBA League Pass 03</display-name>
-    <display-name>NBA League Pass 03: Bulls vs Cavaliers (Bulls In-Arena) @ 3 Dec 08:00 PM ET</display-name>
+    <display-name>NBA League Pass 03: NO EVENT</display-name>
   </channel>
   <channel id="NBA League Pass 04">
     <display-name>NBA League Pass 04</display-name>
-    <display-name>NBA League Pass 04: Bulls vs Cavaliers (Cavaliers In-Arena) @ 3 Dec 08:00 PM ET</display-name>
+    <display-name>NBA League Pass 04: NO EVENT</display-name>
   </channel>
   <channel id="NBA League Pass 05">
     <display-name>NBA League Pass 05</display-name>
-    <display-name>NBA League Pass 05: Trail Blazers vs Jazz (Trail Blazers In-Arena) @ 3 Dec 10:00 PM ET</display-name>
+    <display-name>NBA League Pass 05: NO EVENT</display-name>
   </channel>
   <channel id="NBA League Pass 06">
     <display-name>NBA League Pass 06</display-name>
-    <display-name>NBA League Pass 06: Trail Blazers vs Jazz (Jazz In-Arena) @ 3 Dec 10:00 PM ET</display-name>
+    <display-name>NBA League Pass 06: NO EVENT</display-name>
   </channel>
   <channel id="NBA League Pass 07">
     <display-name>NBA League Pass 07</display-name>
@@ -1907,8 +1907,26 @@
     <title lang="en">Next: Eibach Gateway Dirt Nationals</title>
     <desc lang="en">Eibach Gateway Dirt Nationals · Sun 06 Dec 7:00 AM</desc>
   </programme>
-  <programme start="20261204140000 +0000" stop="20261205140000 +0000" channel="LIVE EVENT 13">
-    <title lang="en">No Event Today</title>
+  <programme start="20261204140000 +0000" stop="20261204150000 +0000" channel="LIVE EVENT 13">
+    <title lang="en">Live in 5 hours</title>
+    <desc lang="en">Russ v Kirky starts Sat 05 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261204150000 +0000" stop="20261204170000 +0000" channel="LIVE EVENT 13">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Russ v Kirky starts Sat 05 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261204170000 +0000" stop="20261204190000 +0000" channel="LIVE EVENT 13">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Russ v Kirky starts Sat 05 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261204190000 +0000" stop="20261204220000 +0000" channel="LIVE EVENT 13">
+    <title lang="en">Russ v Kirky ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 05 Dec 6:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261204220000 +0000" stop="20261205140000 +0000" channel="LIVE EVENT 13">
+    <title lang="en">Next: Russ v Kirky</title>
+    <desc lang="en">Russ v Kirky · Sun 06 Dec 6:00 AM</desc>
   </programme>
   <programme start="20261204140000 +0000" stop="20261205140000 +0000" channel="LIVE EVENT 14">
     <title lang="en">No Event Today</title>
@@ -2097,11 +2115,69 @@
   <programme start="20261204140000 +0000" stop="20261205140000 +0000" channel="NBA 20">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261204140000 +0000" stop="20261205140000 +0000" channel="NBA League Pass 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261204140000 +0000" stop="20261204160000 +0000" channel="NBA League Pass 01">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Hawks vs 76ers (76ers In-Arena) starts Sat 05 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261204140000 +0000" stop="20261205140000 +0000" channel="NBA League Pass 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261204160000 +0000" stop="20261204180000 +0000" channel="NBA League Pass 01">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Hawks vs 76ers (76ers In-Arena) starts Sat 05 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261204180000 +0000" stop="20261204200000 +0000" channel="NBA League Pass 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Hawks vs 76ers (76ers In-Arena) starts Sat 05 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261204200000 +0000" stop="20261204220000 +0000" channel="NBA League Pass 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Hawks vs 76ers (76ers In-Arena) starts Sat 05 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261204220000 +0000" stop="20261205000000 +0000" channel="NBA League Pass 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Hawks vs 76ers (76ers In-Arena) starts Sat 05 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261205000000 +0000" stop="20261205023000 +0000" channel="NBA League Pass 01">
+    <title lang="en">Hawks vs 76ers (76ers In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 05 Dec 11:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261205023000 +0000" stop="20261205140000 +0000" channel="NBA League Pass 01">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261204140000 +0000" stop="20261204143000 +0000" channel="NBA League Pass 02">
+    <title lang="en">Live in 13 hours</title>
+    <desc lang="en">Mavericks vs Spurs (Spurs In-Arena) starts Sat 05 Dec 1:30 PM</desc>
+  </programme>
+  <programme start="20261204143000 +0000" stop="20261204163000 +0000" channel="NBA League Pass 02">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Mavericks vs Spurs (Spurs In-Arena) starts Sat 05 Dec 1:30 PM</desc>
+  </programme>
+  <programme start="20261204163000 +0000" stop="20261204183000 +0000" channel="NBA League Pass 02">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Mavericks vs Spurs (Spurs In-Arena) starts Sat 05 Dec 1:30 PM</desc>
+  </programme>
+  <programme start="20261204183000 +0000" stop="20261204203000 +0000" channel="NBA League Pass 02">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Mavericks vs Spurs (Spurs In-Arena) starts Sat 05 Dec 1:30 PM</desc>
+  </programme>
+  <programme start="20261204203000 +0000" stop="20261204223000 +0000" channel="NBA League Pass 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Mavericks vs Spurs (Spurs In-Arena) starts Sat 05 Dec 1:30 PM</desc>
+  </programme>
+  <programme start="20261204223000 +0000" stop="20261205003000 +0000" channel="NBA League Pass 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Mavericks vs Spurs (Spurs In-Arena) starts Sat 05 Dec 1:30 PM</desc>
+  </programme>
+  <programme start="20261205003000 +0000" stop="20261205023000 +0000" channel="NBA League Pass 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Mavericks vs Spurs (Spurs In-Arena) starts Sat 05 Dec 1:30 PM</desc>
+  </programme>
+  <programme start="20261205023000 +0000" stop="20261205050000 +0000" channel="NBA League Pass 02">
+    <title lang="en">Mavericks vs Spurs (Spurs In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 05 Dec 1:30 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261205050000 +0000" stop="20261205140000 +0000" channel="NBA League Pass 02">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261204140000 +0000" stop="20261205140000 +0000" channel="NBA League Pass 03">
     <title lang="en">No Event Today</title>
