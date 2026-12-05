@@ -289,7 +289,7 @@
   </channel>
   <channel id="LIVE EVENT 02">
     <display-name>LIVE EVENT 02</display-name>
-    <display-name>LIVE EVENT 02 - 6am ACA 210 Esengulov v Shamilov</display-name>
+    <display-name>LIVE EVENT 02 - 8pm ROH Final Battle</display-name>
   </channel>
   <channel id="LIVE EVENT 03">
     <display-name>LIVE EVENT 03</display-name>
@@ -2058,7 +2058,8 @@
     <category lang="en">Live</category>
   </programme>
   <programme start="20261205010000 +0000" stop="20261206010000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">No Event Today</title>
+    <title lang="en">Next: ROH Final Battle</title>
+    <desc lang="en">ROH Final Battle · Sun 06 Dec 12:00 PM</desc>
   </programme>
   <programme start="20261205010000 +0000" stop="20261206010000 +0000" channel="LIVE EVENT 03">
     <title lang="en">Signing off</title>
