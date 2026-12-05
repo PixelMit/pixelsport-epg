@@ -283,8 +283,9 @@
     <display-name>Kayo AU 50</display-name>
     <display-name>Kayo AU 50: NO EVENT</display-name>
   </channel>
-  <channel id="LIVE EVENT 01 7PM ROH Final Battle 2026">
-    <display-name>LIVE EVENT 01 7PM ROH Final Battle 2026</display-name>
+  <channel id="LIVE EVENT 01">
+    <display-name>LIVE EVENT 01</display-name>
+    <display-name>LIVE EVENT 01 - 7PM ROH Final Battle 2026</display-name>
   </channel>
   <channel id="LIVE EVENT 02">
     <display-name>LIVE EVENT 02</display-name>
@@ -2040,9 +2041,9 @@
   <programme start="20261205000000 +0000" stop="20261206000000 +0000" channel="Kayo AU 50">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261205000000 +0000" stop="20261206000000 +0000" channel="LIVE EVENT 01 7PM ROH Final Battle 2026">
-    <title lang="en">Next: LIVE EVENT 01 ROH Final Battle 2026</title>
-    <desc lang="en">LIVE EVENT 01 ROH Final Battle 2026 · Sun 06 Dec 11:00 AM</desc>
+  <programme start="20261205000000 +0000" stop="20261206000000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Next: ROH Final Battle 2026</title>
+    <desc lang="en">ROH Final Battle 2026 · Sun 06 Dec 11:00 AM</desc>
   </programme>
   <programme start="20261205000000 +0000" stop="20261206000000 +0000" channel="LIVE EVENT 02">
     <title lang="en">No Event Today</title>
