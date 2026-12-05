@@ -289,7 +289,7 @@
   </channel>
   <channel id="LIVE EVENT 02">
     <display-name>LIVE EVENT 02</display-name>
-    <display-name>LIVE EVENT 02 - 8pm ROH Final Battle</display-name>
+    <display-name>LIVE EVENT 02 - 6pm Benavidez v Cieslak</display-name>
   </channel>
   <channel id="LIVE EVENT 03">
     <display-name>LIVE EVENT 03</display-name>
@@ -305,7 +305,7 @@
   </channel>
   <channel id="LIVE EVENT 06">
     <display-name>LIVE EVENT 06</display-name>
-    <display-name>LIVE EVENT 06 - 8pm BKFC Fight Night Pague v Richman</display-name>
+    <display-name>LIVE EVENT 06 - 12pm Senshi 34</display-name>
   </channel>
   <channel id="LIVE EVENT 07">
     <display-name>LIVE EVENT 07</display-name>
@@ -313,11 +313,11 @@
   </channel>
   <channel id="LIVE EVENT 08">
     <display-name>LIVE EVENT 08</display-name>
-    <display-name>LIVE EVENT 08 - 8:30pm Cage Fury FC 162</display-name>
+    <display-name>LIVE EVENT 08 - 1pm Bushido 106</display-name>
   </channel>
   <channel id="LIVE EVENT 09">
     <display-name>LIVE EVENT 09</display-name>
-    <display-name>LIVE EVENT 09 - 10pm Tuff N Uff 159</display-name>
+    <display-name>LIVE EVENT 09 - 1:30/3:30pm Cage Warriors 216</display-name>
   </channel>
   <channel id="LIVE EVENT 10">
     <display-name>LIVE EVENT 10</display-name>
@@ -1895,52 +1895,49 @@
     <title lang="en">Signing off</title>
   </programme>
   <programme start="20261205050000 +0000" stop="20261205070000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 20 hours</title>
-    <desc lang="en">ROH Final Battle starts Sun 06 Dec 12:00 PM</desc>
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Benavidez v Cieslak starts Sun 06 Dec 10:00 AM</desc>
   </programme>
   <programme start="20261205070000 +0000" stop="20261205090000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 18 hours</title>
-    <desc lang="en">ROH Final Battle starts Sun 06 Dec 12:00 PM</desc>
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Benavidez v Cieslak starts Sun 06 Dec 10:00 AM</desc>
   </programme>
   <programme start="20261205090000 +0000" stop="20261205110000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 16 hours</title>
-    <desc lang="en">ROH Final Battle starts Sun 06 Dec 12:00 PM</desc>
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Benavidez v Cieslak starts Sun 06 Dec 10:00 AM</desc>
   </programme>
   <programme start="20261205110000 +0000" stop="20261205130000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 14 hours</title>
-    <desc lang="en">ROH Final Battle starts Sun 06 Dec 12:00 PM</desc>
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Benavidez v Cieslak starts Sun 06 Dec 10:00 AM</desc>
   </programme>
   <programme start="20261205130000 +0000" stop="20261205150000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 12 hours</title>
-    <desc lang="en">ROH Final Battle starts Sun 06 Dec 12:00 PM</desc>
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Benavidez v Cieslak starts Sun 06 Dec 10:00 AM</desc>
   </programme>
   <programme start="20261205150000 +0000" stop="20261205170000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 10 hours</title>
-    <desc lang="en">ROH Final Battle starts Sun 06 Dec 12:00 PM</desc>
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Benavidez v Cieslak starts Sun 06 Dec 10:00 AM</desc>
   </programme>
   <programme start="20261205170000 +0000" stop="20261205190000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 8 hours</title>
-    <desc lang="en">ROH Final Battle starts Sun 06 Dec 12:00 PM</desc>
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Benavidez v Cieslak starts Sun 06 Dec 10:00 AM</desc>
   </programme>
   <programme start="20261205190000 +0000" stop="20261205210000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 6 hours</title>
-    <desc lang="en">ROH Final Battle starts Sun 06 Dec 12:00 PM</desc>
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Benavidez v Cieslak starts Sun 06 Dec 10:00 AM</desc>
   </programme>
   <programme start="20261205210000 +0000" stop="20261205230000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 4 hours</title>
-    <desc lang="en">ROH Final Battle starts Sun 06 Dec 12:00 PM</desc>
-  </programme>
-  <programme start="20261205230000 +0000" stop="20261206010000 +0000" channel="LIVE EVENT 02">
     <title lang="en">Live in 2 hours</title>
-    <desc lang="en">ROH Final Battle starts Sun 06 Dec 12:00 PM</desc>
+    <desc lang="en">Benavidez v Cieslak starts Sun 06 Dec 10:00 AM</desc>
   </programme>
-  <programme start="20261206010000 +0000" stop="20261206040000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">ROH Final Battle ᴸᶦᵛᵉ</title>
-    <desc lang="en">Sun 06 Dec 12:00 PM</desc>
+  <programme start="20261205230000 +0000" stop="20261206020000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Benavidez v Cieslak ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 10:00 AM</desc>
     <category lang="en">Live</category>
   </programme>
-  <programme start="20261206040000 +0000" stop="20261206050000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Signing off</title>
+  <programme start="20261206020000 +0000" stop="20261206050000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Next: Benavidez v Cieslak</title>
+    <desc lang="en">Benavidez v Cieslak · Mon 07 Dec 10:00 AM</desc>
   </programme>
   <programme start="20261205050000 +0000" stop="20261206050000 +0000" channel="LIVE EVENT 03">
     <title lang="en">(HD) Benavidez v Cieslak</title>
@@ -2009,13 +2006,38 @@
   <programme start="20261205194500 +0000" stop="20261206050000 +0000" channel="LIVE EVENT 05">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205060000 +0000" channel="LIVE EVENT 06">
-    <title lang="en">BKFC Fight Night Pague v Richman ᴸᶦᵛᵉ</title>
-    <desc lang="en">Sat 05 Dec 12:00 PM</desc>
+  <programme start="20261205050000 +0000" stop="20261205070000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Senshi 34 starts Sun 06 Dec 4:00 AM</desc>
+  </programme>
+  <programme start="20261205070000 +0000" stop="20261205090000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Senshi 34 starts Sun 06 Dec 4:00 AM</desc>
+  </programme>
+  <programme start="20261205090000 +0000" stop="20261205110000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Senshi 34 starts Sun 06 Dec 4:00 AM</desc>
+  </programme>
+  <programme start="20261205110000 +0000" stop="20261205130000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Senshi 34 starts Sun 06 Dec 4:00 AM</desc>
+  </programme>
+  <programme start="20261205130000 +0000" stop="20261205150000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Senshi 34 starts Sun 06 Dec 4:00 AM</desc>
+  </programme>
+  <programme start="20261205150000 +0000" stop="20261205170000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Senshi 34 starts Sun 06 Dec 4:00 AM</desc>
+  </programme>
+  <programme start="20261205170000 +0000" stop="20261205200000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Senshi 34 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 4:00 AM</desc>
     <category lang="en">Live</category>
   </programme>
-  <programme start="20261205060000 +0000" stop="20261206050000 +0000" channel="LIVE EVENT 06">
-    <title lang="en">Signing off</title>
+  <programme start="20261205200000 +0000" stop="20261206050000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Next: Senshi 34</title>
+    <desc lang="en">Senshi 34 · Mon 07 Dec 4:00 AM</desc>
   </programme>
   <programme start="20261205050000 +0000" stop="20261205070000 +0000" channel="LIVE EVENT 07">
     <title lang="en">Live in 12 hours</title>
@@ -2049,15 +2071,53 @@
   <programme start="20261205200000 +0000" stop="20261206050000 +0000" channel="LIVE EVENT 07">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261206050000 +0000" channel="LIVE EVENT 08">
-    <title lang="en">Signing off</title>
+  <programme start="20261205050000 +0000" stop="20261205060000 +0000" channel="LIVE EVENT 08">
+    <title lang="en">Live in 13 hours</title>
+    <desc lang="en">Bushido 106 starts Sun 06 Dec 5:00 AM</desc>
   </programme>
-  <programme start="20261205050000 +0000" stop="20261205060000 +0000" channel="LIVE EVENT 09">
-    <title lang="en">Tuff N Uff 159 ᴸᶦᵛᵉ</title>
-    <desc lang="en">Sat 05 Dec 2:00 PM</desc>
+  <programme start="20261205060000 +0000" stop="20261205080000 +0000" channel="LIVE EVENT 08">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Bushido 106 starts Sun 06 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261205080000 +0000" stop="20261205100000 +0000" channel="LIVE EVENT 08">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Bushido 106 starts Sun 06 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261205100000 +0000" stop="20261205120000 +0000" channel="LIVE EVENT 08">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Bushido 106 starts Sun 06 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261205120000 +0000" stop="20261205140000 +0000" channel="LIVE EVENT 08">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Bushido 106 starts Sun 06 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261205140000 +0000" stop="20261205160000 +0000" channel="LIVE EVENT 08">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Bushido 106 starts Sun 06 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261205160000 +0000" stop="20261205180000 +0000" channel="LIVE EVENT 08">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Bushido 106 starts Sun 06 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261205180000 +0000" stop="20261205210000 +0000" channel="LIVE EVENT 08">
+    <title lang="en">Bushido 106 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 5:00 AM</desc>
     <category lang="en">Live</category>
   </programme>
-  <programme start="20261205060000 +0000" stop="20261206050000 +0000" channel="LIVE EVENT 09">
+  <programme start="20261205210000 +0000" stop="20261206050000 +0000" channel="LIVE EVENT 08">
+    <title lang="en">Next: Bushido 106</title>
+    <desc lang="en">Bushido 106 · Mon 07 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261205050000 +0000" stop="20261205063000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">/3:30pm Cage Warriors 216 starts Sat 05 Dec 5:30 PM</desc>
+  </programme>
+  <programme start="20261205063000 +0000" stop="20261205093000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">/3:30pm Cage Warriors 216 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 05 Dec 5:30 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261205093000 +0000" stop="20261206050000 +0000" channel="LIVE EVENT 09">
     <title lang="en">Signing off</title>
   </programme>
   <programme start="20261205050000 +0000" stop="20261205055000 +0000" channel="LIVE EVENT 10">
