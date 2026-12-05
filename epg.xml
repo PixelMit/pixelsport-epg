@@ -1029,19 +1029,19 @@
   </channel>
   <channel id="Paramount+ AU 01">
     <display-name>Paramount+ AU 01</display-name>
-    <display-name>Paramount+ AU 01: UFC Fight Night Preview Show @ 5 Dec 12:00 AM Sydney</display-name>
+    <display-name>Paramount+ AU 01: UFC Fight Night in English @ 6 Dec 02:00 AM Sydney</display-name>
   </channel>
   <channel id="Paramount+ AU 02">
     <display-name>Paramount+ AU 02</display-name>
-    <display-name>Paramount+ AU 02: Zuffa Boxing-14 @ 5 Dec 12:40 AM Sydney</display-name>
+    <display-name>Paramount+ AU 02: UFC Fight Night: Multiview @ 6 Dec 05:00 AM Sydney</display-name>
   </channel>
   <channel id="Paramount+ AU 03">
     <display-name>Paramount+ AU 03</display-name>
-    <display-name>Paramount+ AU 03: Western Sydney Wanderers vs. Perth Glory @ 5 Dec 07:45 PM Sydney</display-name>
+    <display-name>Paramount+ AU 03: Wellington Phoenix vs. Adelaide United @ 6 Dec 01:00 PM Sydney</display-name>
   </channel>
   <channel id="Paramount+ AU 04">
     <display-name>Paramount+ AU 04</display-name>
-    <display-name>Paramount+ AU 04: NO EVENT</display-name>
+    <display-name>Paramount+ AU 04: Sydney FC vs. Melbourne Victory @ 6 Dec 05:00 PM Sydney</display-name>
   </channel>
   <channel id="Paramount+ AU 05">
     <display-name>Paramount+ AU 05</display-name>
@@ -1229,51 +1229,51 @@
   </channel>
   <channel id="Stan AU 01">
     <display-name>Stan AU 01</display-name>
-    <display-name>Stan AU 01: Wimborne Town v Bradford City - FA Cup 2026/2027 @ 5 Dec 06:20 AM Sydney</display-name>
+    <display-name>Stan AU 01: Chelsea v Liverpool - Premier League Matchweek 14 2026/2027 @ 5 Dec 10:30 PM Sydney</display-name>
   </channel>
   <channel id="Stan AU 02">
     <display-name>Stan AU 02</display-name>
-    <display-name>Stan AU 02: Bath v Bristol - PREM Rugby Round 6 2026/27 @ 5 Dec 06:40 AM Sydney</display-name>
+    <display-name>Stan AU 02: Manchester United v Coventry City - Premier League Matchweek 14 2026/2027 @ 6 Dec 01:50 AM Sydney</display-name>
   </channel>
   <channel id="Stan AU 03">
     <display-name>Stan AU 03</display-name>
-    <display-name>Stan AU 03: Urawa Red Diamonds v Nagoya Grampus - J.League 2026 @ 5 Dec 03:55 PM Sydney</display-name>
+    <display-name>Stan AU 03: Leeds United v Ipswich Town - Premier League Matchweek 14 2026/2027 @ 6 Dec 01:50 AM Sydney</display-name>
   </channel>
   <channel id="Stan AU 04">
     <display-name>Stan AU 04</display-name>
-    <display-name>Stan AU 04: Jeju v Bucheon - K League 2026 @ 5 Dec 03:55 PM Sydney</display-name>
+    <display-name>Stan AU 04: Bournemouth v Hull City - Premier League Matchweek 14 2026/2027 @ 6 Dec 01:50 AM Sydney</display-name>
   </channel>
   <channel id="Stan AU 05">
     <display-name>Stan AU 05</display-name>
-    <display-name>Stan AU 05: Anyang v Gwangju - K League 2026 @ 5 Dec 03:55 PM Sydney</display-name>
+    <display-name>Stan AU 05: Aston Villa v Crystal Palace - Premier League Matchweek 14 2026/2027 @ 6 Dec 01:50 AM Sydney</display-name>
   </channel>
   <channel id="Stan AU 06">
     <display-name>Stan AU 06</display-name>
-    <display-name>Stan AU 06: Chelsea v Liverpool - Premier League Matchweek 14 2026/2027 @ 5 Dec 10:30 PM Sydney</display-name>
+    <display-name>Stan AU 06: Gloucester v Newcastle - PREM Rugby Round 6 2026/27 @ 6 Dec 01:55 AM Sydney</display-name>
   </channel>
   <channel id="Stan AU 07">
     <display-name>Stan AU 07</display-name>
-    <display-name>Stan AU 07: NO EVENT</display-name>
+    <display-name>Stan AU 07: Harlequins v Leicester - PREM Rugby Round 6 2026/27 @ 6 Dec 02:00 AM Sydney</display-name>
   </channel>
   <channel id="Stan AU 08">
     <display-name>Stan AU 08</display-name>
-    <display-name>Stan AU 08: NO EVENT</display-name>
+    <display-name>Stan AU 08: Dover Athletic v Leicester City - FA Cup 2026/2027 @ 6 Dec 04:05 AM Sydney</display-name>
   </channel>
   <channel id="Stan AU 09">
     <display-name>Stan AU 09</display-name>
-    <display-name>Stan AU 09: NO EVENT</display-name>
+    <display-name>Stan AU 09: Nottingham Forest v Brighton &amp; Hove Albion - Premier League Matchweek 14 2026/2027 @ 6 Dec 04:20 AM Sydney</display-name>
   </channel>
   <channel id="Stan AU 10">
     <display-name>Stan AU 10</display-name>
-    <display-name>Stan AU 10: NO EVENT</display-name>
+    <display-name>Stan AU 10: Saracens v Northampton - PREM Rugby Round 6 2026/27 @ 6 Dec 04:25 AM Sydney</display-name>
   </channel>
   <channel id="Stan AU 11">
     <display-name>Stan AU 11</display-name>
-    <display-name>Stan AU 11: NO EVENT</display-name>
+    <display-name>Stan AU 11: Brentford v Manchester City - Premier League Matchweek 14 2026/2027 @ 6 Dec 06:50 AM Sydney</display-name>
   </channel>
   <channel id="Stan AU 12">
     <display-name>Stan AU 12</display-name>
-    <display-name>Stan AU 12: NO EVENT</display-name>
+    <display-name>Stan AU 12: Barrow v Kidderminster Harriers - FA Cup 2026/2027 @ 6 Dec 06:50 AM Sydney</display-name>
   </channel>
   <channel id="Stan AU 13">
     <display-name>Stan AU 13</display-name>
@@ -2600,17 +2600,121 @@
   <programme start="20261205120000 +0000" stop="20261206120000 +0000" channel="PPV EVENT 40">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261205120000 +0000" stop="20261206120000 +0000" channel="Paramount+ AU 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261205120000 +0000" stop="20261205130000 +0000" channel="Paramount+ AU 01">
+    <title lang="en">Live in 3 hours</title>
+    <desc lang="en">UFC Fight Night in English starts Sun 06 Dec 2:00 AM</desc>
   </programme>
-  <programme start="20261205120000 +0000" stop="20261206120000 +0000" channel="Paramount+ AU 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261205130000 +0000" stop="20261205150000 +0000" channel="Paramount+ AU 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">UFC Fight Night in English starts Sun 06 Dec 2:00 AM</desc>
   </programme>
-  <programme start="20261205120000 +0000" stop="20261206120000 +0000" channel="Paramount+ AU 03">
+  <programme start="20261205150000 +0000" stop="20261205200000 +0000" channel="Paramount+ AU 01">
+    <title lang="en">UFC Fight Night in English ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 2:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261205200000 +0000" stop="20261206120000 +0000" channel="Paramount+ AU 01">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261205120000 +0000" stop="20261206120000 +0000" channel="Paramount+ AU 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261205120000 +0000" stop="20261205140000 +0000" channel="Paramount+ AU 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">UFC Fight Night: Multiview starts Sun 06 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261205140000 +0000" stop="20261205160000 +0000" channel="Paramount+ AU 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">UFC Fight Night: Multiview starts Sun 06 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261205160000 +0000" stop="20261205180000 +0000" channel="Paramount+ AU 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">UFC Fight Night: Multiview starts Sun 06 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261205180000 +0000" stop="20261205230000 +0000" channel="Paramount+ AU 02">
+    <title lang="en">UFC Fight Night: Multiview ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261205230000 +0000" stop="20261206120000 +0000" channel="Paramount+ AU 02">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261205120000 +0000" stop="20261205140000 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Wellington Phoenix vs. Adelaide United starts Sun 06 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261205140000 +0000" stop="20261205160000 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Wellington Phoenix vs. Adelaide United starts Sun 06 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261205160000 +0000" stop="20261205180000 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Wellington Phoenix vs. Adelaide United starts Sun 06 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261205180000 +0000" stop="20261205200000 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Wellington Phoenix vs. Adelaide United starts Sun 06 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261205200000 +0000" stop="20261205220000 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Wellington Phoenix vs. Adelaide United starts Sun 06 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261205220000 +0000" stop="20261206000000 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Wellington Phoenix vs. Adelaide United starts Sun 06 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261206000000 +0000" stop="20261206020000 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Wellington Phoenix vs. Adelaide United starts Sun 06 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261206020000 +0000" stop="20261206035500 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Wellington Phoenix vs. Adelaide United ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 1:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206035500 +0000" stop="20261206120000 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261205120000 +0000" stop="20261205140000 +0000" channel="Paramount+ AU 04">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Sydney FC vs. Melbourne Victory starts Sun 06 Dec 5:00 PM</desc>
+  </programme>
+  <programme start="20261205140000 +0000" stop="20261205160000 +0000" channel="Paramount+ AU 04">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Sydney FC vs. Melbourne Victory starts Sun 06 Dec 5:00 PM</desc>
+  </programme>
+  <programme start="20261205160000 +0000" stop="20261205180000 +0000" channel="Paramount+ AU 04">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Sydney FC vs. Melbourne Victory starts Sun 06 Dec 5:00 PM</desc>
+  </programme>
+  <programme start="20261205180000 +0000" stop="20261205200000 +0000" channel="Paramount+ AU 04">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Sydney FC vs. Melbourne Victory starts Sun 06 Dec 5:00 PM</desc>
+  </programme>
+  <programme start="20261205200000 +0000" stop="20261205220000 +0000" channel="Paramount+ AU 04">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Sydney FC vs. Melbourne Victory starts Sun 06 Dec 5:00 PM</desc>
+  </programme>
+  <programme start="20261205220000 +0000" stop="20261206000000 +0000" channel="Paramount+ AU 04">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Sydney FC vs. Melbourne Victory starts Sun 06 Dec 5:00 PM</desc>
+  </programme>
+  <programme start="20261206000000 +0000" stop="20261206020000 +0000" channel="Paramount+ AU 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Sydney FC vs. Melbourne Victory starts Sun 06 Dec 5:00 PM</desc>
+  </programme>
+  <programme start="20261206020000 +0000" stop="20261206040000 +0000" channel="Paramount+ AU 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Sydney FC vs. Melbourne Victory starts Sun 06 Dec 5:00 PM</desc>
+  </programme>
+  <programme start="20261206040000 +0000" stop="20261206060000 +0000" channel="Paramount+ AU 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Sydney FC vs. Melbourne Victory starts Sun 06 Dec 5:00 PM</desc>
+  </programme>
+  <programme start="20261206060000 +0000" stop="20261206075500 +0000" channel="Paramount+ AU 04">
+    <title lang="en">Sydney FC vs. Melbourne Victory ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 5:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206075500 +0000" stop="20261206120000 +0000" channel="Paramount+ AU 04">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261205120000 +0000" stop="20261206120000 +0000" channel="Paramount+ AU 05">
     <title lang="en">No Event Today</title>
@@ -2750,46 +2854,217 @@
   <programme start="20261205120000 +0000" stop="20261206120000 +0000" channel="Paramount+ AU 50">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261205120000 +0000" stop="20261206120000 +0000" channel="Stan AU 01">
-    <title lang="en">No Event Today</title>
-  </programme>
-  <programme start="20261205120000 +0000" stop="20261206120000 +0000" channel="Stan AU 02">
-    <title lang="en">No Event Today</title>
-  </programme>
-  <programme start="20261205120000 +0000" stop="20261206120000 +0000" channel="Stan AU 03">
-    <title lang="en">Signing off</title>
-  </programme>
-  <programme start="20261205120000 +0000" stop="20261206120000 +0000" channel="Stan AU 04">
-    <title lang="en">Signing off</title>
-  </programme>
-  <programme start="20261205120000 +0000" stop="20261206120000 +0000" channel="Stan AU 05">
-    <title lang="en">Signing off</title>
-  </programme>
-  <programme start="20261205120000 +0000" stop="20261205132500 +0000" channel="Stan AU 06">
+  <programme start="20261205120000 +0000" stop="20261205132500 +0000" channel="Stan AU 01">
     <title lang="en">Chelsea v Liverpool ᴸᶦᵛᵉ</title>
     <desc lang="en">Premier League Matchweek 14 2026/2027 · Sat 05 Dec 10:30 PM</desc>
     <category lang="en">Live</category>
   </programme>
-  <programme start="20261205132500 +0000" stop="20261206120000 +0000" channel="Stan AU 06">
+  <programme start="20261205132500 +0000" stop="20261206120000 +0000" channel="Stan AU 01">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261205120000 +0000" stop="20261206120000 +0000" channel="Stan AU 07">
-    <title lang="en">No Event Today</title>
+  <programme start="20261205120000 +0000" stop="20261205125000 +0000" channel="Stan AU 02">
+    <title lang="en">Live in 3 hours</title>
+    <desc lang="en">Manchester United v Coventry City starts Sun 06 Dec 1:50 AM · Premier League Matchweek 14 2026/2027</desc>
   </programme>
-  <programme start="20261205120000 +0000" stop="20261206120000 +0000" channel="Stan AU 08">
-    <title lang="en">No Event Today</title>
+  <programme start="20261205125000 +0000" stop="20261205145000 +0000" channel="Stan AU 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Manchester United v Coventry City starts Sun 06 Dec 1:50 AM · Premier League Matchweek 14 2026/2027</desc>
   </programme>
-  <programme start="20261205120000 +0000" stop="20261206120000 +0000" channel="Stan AU 09">
-    <title lang="en">No Event Today</title>
+  <programme start="20261205145000 +0000" stop="20261205164500 +0000" channel="Stan AU 02">
+    <title lang="en">Manchester United v Coventry City ᴸᶦᵛᵉ</title>
+    <desc lang="en">Premier League Matchweek 14 2026/2027 · Sun 06 Dec 1:50 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261205120000 +0000" stop="20261206120000 +0000" channel="Stan AU 10">
-    <title lang="en">No Event Today</title>
+  <programme start="20261205164500 +0000" stop="20261206120000 +0000" channel="Stan AU 02">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261205120000 +0000" stop="20261206120000 +0000" channel="Stan AU 11">
-    <title lang="en">No Event Today</title>
+  <programme start="20261205120000 +0000" stop="20261205125000 +0000" channel="Stan AU 03">
+    <title lang="en">Live in 3 hours</title>
+    <desc lang="en">Leeds United v Ipswich Town starts Sun 06 Dec 1:50 AM · Premier League Matchweek 14 2026/2027</desc>
   </programme>
-  <programme start="20261205120000 +0000" stop="20261206120000 +0000" channel="Stan AU 12">
-    <title lang="en">No Event Today</title>
+  <programme start="20261205125000 +0000" stop="20261205145000 +0000" channel="Stan AU 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Leeds United v Ipswich Town starts Sun 06 Dec 1:50 AM · Premier League Matchweek 14 2026/2027</desc>
+  </programme>
+  <programme start="20261205145000 +0000" stop="20261205164500 +0000" channel="Stan AU 03">
+    <title lang="en">Leeds United v Ipswich Town ᴸᶦᵛᵉ</title>
+    <desc lang="en">Premier League Matchweek 14 2026/2027 · Sun 06 Dec 1:50 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261205164500 +0000" stop="20261206120000 +0000" channel="Stan AU 03">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261205120000 +0000" stop="20261205125000 +0000" channel="Stan AU 04">
+    <title lang="en">Live in 3 hours</title>
+    <desc lang="en">Bournemouth v Hull City starts Sun 06 Dec 1:50 AM · Premier League Matchweek 14 2026/2027</desc>
+  </programme>
+  <programme start="20261205125000 +0000" stop="20261205145000 +0000" channel="Stan AU 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Bournemouth v Hull City starts Sun 06 Dec 1:50 AM · Premier League Matchweek 14 2026/2027</desc>
+  </programme>
+  <programme start="20261205145000 +0000" stop="20261205164500 +0000" channel="Stan AU 04">
+    <title lang="en">Bournemouth v Hull City ᴸᶦᵛᵉ</title>
+    <desc lang="en">Premier League Matchweek 14 2026/2027 · Sun 06 Dec 1:50 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261205164500 +0000" stop="20261206120000 +0000" channel="Stan AU 04">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261205120000 +0000" stop="20261205125000 +0000" channel="Stan AU 05">
+    <title lang="en">Live in 3 hours</title>
+    <desc lang="en">Aston Villa v Crystal Palace starts Sun 06 Dec 1:50 AM · Premier League Matchweek 14 2026/2027</desc>
+  </programme>
+  <programme start="20261205125000 +0000" stop="20261205145000 +0000" channel="Stan AU 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Aston Villa v Crystal Palace starts Sun 06 Dec 1:50 AM · Premier League Matchweek 14 2026/2027</desc>
+  </programme>
+  <programme start="20261205145000 +0000" stop="20261205164500 +0000" channel="Stan AU 05">
+    <title lang="en">Aston Villa v Crystal Palace ᴸᶦᵛᵉ</title>
+    <desc lang="en">Premier League Matchweek 14 2026/2027 · Sun 06 Dec 1:50 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261205164500 +0000" stop="20261206120000 +0000" channel="Stan AU 05">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261205120000 +0000" stop="20261205125500 +0000" channel="Stan AU 06">
+    <title lang="en">Live in 3 hours</title>
+    <desc lang="en">Gloucester v Newcastle starts Sun 06 Dec 1:55 AM · PREM Rugby Round 6 2026/27</desc>
+  </programme>
+  <programme start="20261205125500 +0000" stop="20261205145500 +0000" channel="Stan AU 06">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Gloucester v Newcastle starts Sun 06 Dec 1:55 AM · PREM Rugby Round 6 2026/27</desc>
+  </programme>
+  <programme start="20261205145500 +0000" stop="20261205165000 +0000" channel="Stan AU 06">
+    <title lang="en">Gloucester v Newcastle ᴸᶦᵛᵉ</title>
+    <desc lang="en">PREM Rugby Round 6 2026/27 · Sun 06 Dec 1:55 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261205165000 +0000" stop="20261206120000 +0000" channel="Stan AU 06">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261205120000 +0000" stop="20261205130000 +0000" channel="Stan AU 07">
+    <title lang="en">Live in 3 hours</title>
+    <desc lang="en">Harlequins v Leicester starts Sun 06 Dec 2:00 AM · PREM Rugby Round 6 2026/27</desc>
+  </programme>
+  <programme start="20261205130000 +0000" stop="20261205150000 +0000" channel="Stan AU 07">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Harlequins v Leicester starts Sun 06 Dec 2:00 AM · PREM Rugby Round 6 2026/27</desc>
+  </programme>
+  <programme start="20261205150000 +0000" stop="20261205165500 +0000" channel="Stan AU 07">
+    <title lang="en">Harlequins v Leicester ᴸᶦᵛᵉ</title>
+    <desc lang="en">PREM Rugby Round 6 2026/27 · Sun 06 Dec 2:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261205165500 +0000" stop="20261206120000 +0000" channel="Stan AU 07">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261205120000 +0000" stop="20261205130500 +0000" channel="Stan AU 08">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Dover Athletic v Leicester City starts Sun 06 Dec 4:05 AM · FA Cup 2026/2027</desc>
+  </programme>
+  <programme start="20261205130500 +0000" stop="20261205150500 +0000" channel="Stan AU 08">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Dover Athletic v Leicester City starts Sun 06 Dec 4:05 AM · FA Cup 2026/2027</desc>
+  </programme>
+  <programme start="20261205150500 +0000" stop="20261205170500 +0000" channel="Stan AU 08">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Dover Athletic v Leicester City starts Sun 06 Dec 4:05 AM · FA Cup 2026/2027</desc>
+  </programme>
+  <programme start="20261205170500 +0000" stop="20261205190000 +0000" channel="Stan AU 08">
+    <title lang="en">Dover Athletic v Leicester City ᴸᶦᵛᵉ</title>
+    <desc lang="en">FA Cup 2026/2027 · Sun 06 Dec 4:05 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261205190000 +0000" stop="20261206120000 +0000" channel="Stan AU 08">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261205120000 +0000" stop="20261205132000 +0000" channel="Stan AU 09">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Nottingham Forest v Brighton &amp; Hove Albion starts Sun 06 Dec 4:20 AM · Premier League Matchweek 14 2026/2027</desc>
+  </programme>
+  <programme start="20261205132000 +0000" stop="20261205152000 +0000" channel="Stan AU 09">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Nottingham Forest v Brighton &amp; Hove Albion starts Sun 06 Dec 4:20 AM · Premier League Matchweek 14 2026/2027</desc>
+  </programme>
+  <programme start="20261205152000 +0000" stop="20261205172000 +0000" channel="Stan AU 09">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Nottingham Forest v Brighton &amp; Hove Albion starts Sun 06 Dec 4:20 AM · Premier League Matchweek 14 2026/2027</desc>
+  </programme>
+  <programme start="20261205172000 +0000" stop="20261205191500 +0000" channel="Stan AU 09">
+    <title lang="en">Nottingham Forest v Brighton &amp; Hove Albion ᴸᶦᵛᵉ</title>
+    <desc lang="en">Premier League Matchweek 14 2026/2027 · Sun 06 Dec 4:20 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261205191500 +0000" stop="20261206120000 +0000" channel="Stan AU 09">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261205120000 +0000" stop="20261205132500 +0000" channel="Stan AU 10">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Saracens v Northampton starts Sun 06 Dec 4:25 AM · PREM Rugby Round 6 2026/27</desc>
+  </programme>
+  <programme start="20261205132500 +0000" stop="20261205152500 +0000" channel="Stan AU 10">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Saracens v Northampton starts Sun 06 Dec 4:25 AM · PREM Rugby Round 6 2026/27</desc>
+  </programme>
+  <programme start="20261205152500 +0000" stop="20261205172500 +0000" channel="Stan AU 10">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Saracens v Northampton starts Sun 06 Dec 4:25 AM · PREM Rugby Round 6 2026/27</desc>
+  </programme>
+  <programme start="20261205172500 +0000" stop="20261205192000 +0000" channel="Stan AU 10">
+    <title lang="en">Saracens v Northampton ᴸᶦᵛᵉ</title>
+    <desc lang="en">PREM Rugby Round 6 2026/27 · Sun 06 Dec 4:25 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261205192000 +0000" stop="20261206120000 +0000" channel="Stan AU 10">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261205120000 +0000" stop="20261205135000 +0000" channel="Stan AU 11">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Brentford v Manchester City starts Sun 06 Dec 6:50 AM · Premier League Matchweek 14 2026/2027</desc>
+  </programme>
+  <programme start="20261205135000 +0000" stop="20261205155000 +0000" channel="Stan AU 11">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Brentford v Manchester City starts Sun 06 Dec 6:50 AM · Premier League Matchweek 14 2026/2027</desc>
+  </programme>
+  <programme start="20261205155000 +0000" stop="20261205175000 +0000" channel="Stan AU 11">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Brentford v Manchester City starts Sun 06 Dec 6:50 AM · Premier League Matchweek 14 2026/2027</desc>
+  </programme>
+  <programme start="20261205175000 +0000" stop="20261205195000 +0000" channel="Stan AU 11">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Brentford v Manchester City starts Sun 06 Dec 6:50 AM · Premier League Matchweek 14 2026/2027</desc>
+  </programme>
+  <programme start="20261205195000 +0000" stop="20261205214500 +0000" channel="Stan AU 11">
+    <title lang="en">Brentford v Manchester City ᴸᶦᵛᵉ</title>
+    <desc lang="en">Premier League Matchweek 14 2026/2027 · Sun 06 Dec 6:50 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261205214500 +0000" stop="20261206120000 +0000" channel="Stan AU 11">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261205120000 +0000" stop="20261205135000 +0000" channel="Stan AU 12">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Barrow v Kidderminster Harriers starts Sun 06 Dec 6:50 AM · FA Cup 2026/2027</desc>
+  </programme>
+  <programme start="20261205135000 +0000" stop="20261205155000 +0000" channel="Stan AU 12">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Barrow v Kidderminster Harriers starts Sun 06 Dec 6:50 AM · FA Cup 2026/2027</desc>
+  </programme>
+  <programme start="20261205155000 +0000" stop="20261205175000 +0000" channel="Stan AU 12">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Barrow v Kidderminster Harriers starts Sun 06 Dec 6:50 AM · FA Cup 2026/2027</desc>
+  </programme>
+  <programme start="20261205175000 +0000" stop="20261205195000 +0000" channel="Stan AU 12">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Barrow v Kidderminster Harriers starts Sun 06 Dec 6:50 AM · FA Cup 2026/2027</desc>
+  </programme>
+  <programme start="20261205195000 +0000" stop="20261205214500 +0000" channel="Stan AU 12">
+    <title lang="en">Barrow v Kidderminster Harriers ᴸᶦᵛᵉ</title>
+    <desc lang="en">FA Cup 2026/2027 · Sun 06 Dec 6:50 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261205214500 +0000" stop="20261206120000 +0000" channel="Stan AU 12">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261205120000 +0000" stop="20261206120000 +0000" channel="Stan AU 13">
     <title lang="en">No Event Today</title>
