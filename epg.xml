@@ -309,7 +309,7 @@
   </channel>
   <channel id="LIVE EVENT 07">
     <display-name>LIVE EVENT 07</display-name>
-    <display-name>LIVE EVENT 07 - 8pm Budo Sento Championship 38</display-name>
+    <display-name>LIVE EVENT 07 - 12pm Fight Club Rush 32</display-name>
   </channel>
   <channel id="LIVE EVENT 08">
     <display-name>LIVE EVENT 08</display-name>
@@ -2054,7 +2054,40 @@
   <programme start="20261205060000 +0000" stop="20261206040000 +0000" channel="LIVE EVENT 06">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261205040000 +0000" stop="20261206040000 +0000" channel="LIVE EVENT 07">
+  <programme start="20261205040000 +0000" stop="20261205050000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 13 hours</title>
+    <desc lang="en">Fight Club Rush 32 starts Sun 06 Dec 4:00 AM</desc>
+  </programme>
+  <programme start="20261205050000 +0000" stop="20261205070000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Fight Club Rush 32 starts Sun 06 Dec 4:00 AM</desc>
+  </programme>
+  <programme start="20261205070000 +0000" stop="20261205090000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Fight Club Rush 32 starts Sun 06 Dec 4:00 AM</desc>
+  </programme>
+  <programme start="20261205090000 +0000" stop="20261205110000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Fight Club Rush 32 starts Sun 06 Dec 4:00 AM</desc>
+  </programme>
+  <programme start="20261205110000 +0000" stop="20261205130000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Fight Club Rush 32 starts Sun 06 Dec 4:00 AM</desc>
+  </programme>
+  <programme start="20261205130000 +0000" stop="20261205150000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Fight Club Rush 32 starts Sun 06 Dec 4:00 AM</desc>
+  </programme>
+  <programme start="20261205150000 +0000" stop="20261205170000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Fight Club Rush 32 starts Sun 06 Dec 4:00 AM</desc>
+  </programme>
+  <programme start="20261205170000 +0000" stop="20261205200000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Fight Club Rush 32 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 4:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261205200000 +0000" stop="20261206040000 +0000" channel="LIVE EVENT 07">
     <title lang="en">Signing off</title>
   </programme>
   <programme start="20261205040000 +0000" stop="20261205043000 +0000" channel="LIVE EVENT 08">
