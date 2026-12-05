@@ -429,11 +429,11 @@
   </channel>
   <channel id="NBA 01">
     <display-name>NBA 01</display-name>
-    <display-name>NBA 01: 76ers vs. Hawks @ 4 Dec 06:28 PM ET</display-name>
+    <display-name>NBA 01: Celtics vs. Pistons @ 5 Dec 06:58 PM ET</display-name>
   </channel>
   <channel id="NBA 02">
     <display-name>NBA 02</display-name>
-    <display-name>NBA 02: Spurs vs. Mavericks @ 4 Dec 09:28 PM ET</display-name>
+    <display-name>NBA 02: Grizzlies vs. Trail Blazers @ 5 Dec 09:58 PM ET</display-name>
   </channel>
   <channel id="NBA 03">
     <display-name>NBA 03</display-name>
@@ -2150,11 +2150,77 @@
   <programme start="20261205120000 +0000" stop="20261206120000 +0000" channel="LIVE EVENT 36">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261205120000 +0000" stop="20261206120000 +0000" channel="NBA 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261205120000 +0000" stop="20261205135800 +0000" channel="NBA 01">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Celtics vs. Pistons starts Sun 06 Dec 10:58 AM</desc>
   </programme>
-  <programme start="20261205120000 +0000" stop="20261206120000 +0000" channel="NBA 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261205135800 +0000" stop="20261205155800 +0000" channel="NBA 01">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Celtics vs. Pistons starts Sun 06 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261205155800 +0000" stop="20261205175800 +0000" channel="NBA 01">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Celtics vs. Pistons starts Sun 06 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261205175800 +0000" stop="20261205195800 +0000" channel="NBA 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Celtics vs. Pistons starts Sun 06 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261205195800 +0000" stop="20261205215800 +0000" channel="NBA 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Celtics vs. Pistons starts Sun 06 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261205215800 +0000" stop="20261205235800 +0000" channel="NBA 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Celtics vs. Pistons starts Sun 06 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261205235800 +0000" stop="20261206022800 +0000" channel="NBA 01">
+    <title lang="en">Celtics vs. Pistons ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 10:58 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206022800 +0000" stop="20261206120000 +0000" channel="NBA 01">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261205120000 +0000" stop="20261205125800 +0000" channel="NBA 02">
+    <title lang="en">Live in 15 hours</title>
+    <desc lang="en">Grizzlies vs. Trail Blazers starts Sun 06 Dec 1:58 PM</desc>
+  </programme>
+  <programme start="20261205125800 +0000" stop="20261205145800 +0000" channel="NBA 02">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Grizzlies vs. Trail Blazers starts Sun 06 Dec 1:58 PM</desc>
+  </programme>
+  <programme start="20261205145800 +0000" stop="20261205165800 +0000" channel="NBA 02">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Grizzlies vs. Trail Blazers starts Sun 06 Dec 1:58 PM</desc>
+  </programme>
+  <programme start="20261205165800 +0000" stop="20261205185800 +0000" channel="NBA 02">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Grizzlies vs. Trail Blazers starts Sun 06 Dec 1:58 PM</desc>
+  </programme>
+  <programme start="20261205185800 +0000" stop="20261205205800 +0000" channel="NBA 02">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Grizzlies vs. Trail Blazers starts Sun 06 Dec 1:58 PM</desc>
+  </programme>
+  <programme start="20261205205800 +0000" stop="20261205225800 +0000" channel="NBA 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Grizzlies vs. Trail Blazers starts Sun 06 Dec 1:58 PM</desc>
+  </programme>
+  <programme start="20261205225800 +0000" stop="20261206005800 +0000" channel="NBA 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Grizzlies vs. Trail Blazers starts Sun 06 Dec 1:58 PM</desc>
+  </programme>
+  <programme start="20261206005800 +0000" stop="20261206025800 +0000" channel="NBA 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Grizzlies vs. Trail Blazers starts Sun 06 Dec 1:58 PM</desc>
+  </programme>
+  <programme start="20261206025800 +0000" stop="20261206052800 +0000" channel="NBA 02">
+    <title lang="en">Grizzlies vs. Trail Blazers ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 1:58 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206052800 +0000" stop="20261206120000 +0000" channel="NBA 02">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261205120000 +0000" stop="20261206120000 +0000" channel="NBA 03">
     <title lang="en">No Event Today</title>
