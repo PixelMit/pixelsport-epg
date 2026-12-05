@@ -285,7 +285,7 @@
   </channel>
   <channel id="LIVE EVENT 01">
     <display-name>LIVE EVENT 01</display-name>
-    <display-name>LIVE EVENT 01 - 7PM ROH Final Battle 2026</display-name>
+    <display-name>LIVE EVENT 01 - 10am UFC Fight Night Adesanya v Kopylov</display-name>
   </channel>
   <channel id="LIVE EVENT 02">
     <display-name>LIVE EVENT 02</display-name>
@@ -293,15 +293,15 @@
   </channel>
   <channel id="LIVE EVENT 03">
     <display-name>LIVE EVENT 03</display-name>
-    <display-name>LIVE EVENT 03 - 12pm Prelims Azim v Valenzuela</display-name>
+    <display-name>LIVE EVENT 03 - (HD) Benavidez v Cieslak</display-name>
   </channel>
   <channel id="LIVE EVENT 04">
     <display-name>LIVE EVENT 04</display-name>
-    <display-name>LIVE EVENT 04 - 2pm Azim v Valenzuela</display-name>
+    <display-name>LIVE EVENT 04 - 11:30am/2pm Walker v Rocha</display-name>
   </channel>
   <channel id="LIVE EVENT 05">
     <display-name>LIVE EVENT 05</display-name>
-    <display-name>LIVE EVENT 05 - 7pm Shooto Brazil 142</display-name>
+    <display-name>LIVE EVENT 05 - 11:45am Oktagon 99 Aras v Flores</display-name>
   </channel>
   <channel id="LIVE EVENT 06">
     <display-name>LIVE EVENT 06</display-name>
@@ -321,7 +321,7 @@
   </channel>
   <channel id="LIVE EVENT 10">
     <display-name>LIVE EVENT 10</display-name>
-    <display-name>LIVE EVENT 10 - 10am Snowbird Outlaw Nationals Brandenton</display-name>
+    <display-name>LIVE EVENT 10 - 2:50pm Oktagon Roma 30 Years</display-name>
   </channel>
   <channel id="LIVE EVENT 11">
     <display-name>LIVE EVENT 11</display-name>
@@ -1971,54 +1971,41 @@
   <programme start="20261205020000 +0000" stop="20261206020000 +0000" channel="Kayo AU 50">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261205020000 +0000" stop="20261205040000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Live in 22 hours</title>
-    <desc lang="en">ROH Final Battle 2026 starts Sun 06 Dec 11:00 AM</desc>
+  <programme start="20261205020000 +0000" stop="20261205030000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 13 hours</title>
+    <desc lang="en">UFC Fight Night Adesanya v Kopylov starts Sun 06 Dec 2:00 AM</desc>
   </programme>
-  <programme start="20261205040000 +0000" stop="20261205060000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Live in 20 hours</title>
-    <desc lang="en">ROH Final Battle 2026 starts Sun 06 Dec 11:00 AM</desc>
-  </programme>
-  <programme start="20261205060000 +0000" stop="20261205080000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Live in 18 hours</title>
-    <desc lang="en">ROH Final Battle 2026 starts Sun 06 Dec 11:00 AM</desc>
-  </programme>
-  <programme start="20261205080000 +0000" stop="20261205100000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Live in 16 hours</title>
-    <desc lang="en">ROH Final Battle 2026 starts Sun 06 Dec 11:00 AM</desc>
-  </programme>
-  <programme start="20261205100000 +0000" stop="20261205120000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Live in 14 hours</title>
-    <desc lang="en">ROH Final Battle 2026 starts Sun 06 Dec 11:00 AM</desc>
-  </programme>
-  <programme start="20261205120000 +0000" stop="20261205140000 +0000" channel="LIVE EVENT 01">
+  <programme start="20261205030000 +0000" stop="20261205050000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Live in 12 hours</title>
-    <desc lang="en">ROH Final Battle 2026 starts Sun 06 Dec 11:00 AM</desc>
+    <desc lang="en">UFC Fight Night Adesanya v Kopylov starts Sun 06 Dec 2:00 AM</desc>
   </programme>
-  <programme start="20261205140000 +0000" stop="20261205160000 +0000" channel="LIVE EVENT 01">
+  <programme start="20261205050000 +0000" stop="20261205070000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Live in 10 hours</title>
-    <desc lang="en">ROH Final Battle 2026 starts Sun 06 Dec 11:00 AM</desc>
+    <desc lang="en">UFC Fight Night Adesanya v Kopylov starts Sun 06 Dec 2:00 AM</desc>
   </programme>
-  <programme start="20261205160000 +0000" stop="20261205180000 +0000" channel="LIVE EVENT 01">
+  <programme start="20261205070000 +0000" stop="20261205090000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Live in 8 hours</title>
-    <desc lang="en">ROH Final Battle 2026 starts Sun 06 Dec 11:00 AM</desc>
+    <desc lang="en">UFC Fight Night Adesanya v Kopylov starts Sun 06 Dec 2:00 AM</desc>
   </programme>
-  <programme start="20261205180000 +0000" stop="20261205200000 +0000" channel="LIVE EVENT 01">
+  <programme start="20261205090000 +0000" stop="20261205110000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Live in 6 hours</title>
-    <desc lang="en">ROH Final Battle 2026 starts Sun 06 Dec 11:00 AM</desc>
+    <desc lang="en">UFC Fight Night Adesanya v Kopylov starts Sun 06 Dec 2:00 AM</desc>
   </programme>
-  <programme start="20261205200000 +0000" stop="20261205220000 +0000" channel="LIVE EVENT 01">
+  <programme start="20261205110000 +0000" stop="20261205130000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Live in 4 hours</title>
-    <desc lang="en">ROH Final Battle 2026 starts Sun 06 Dec 11:00 AM</desc>
+    <desc lang="en">UFC Fight Night Adesanya v Kopylov starts Sun 06 Dec 2:00 AM</desc>
   </programme>
-  <programme start="20261205220000 +0000" stop="20261206000000 +0000" channel="LIVE EVENT 01">
+  <programme start="20261205130000 +0000" stop="20261205150000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Live in 2 hours</title>
-    <desc lang="en">ROH Final Battle 2026 starts Sun 06 Dec 11:00 AM</desc>
+    <desc lang="en">UFC Fight Night Adesanya v Kopylov starts Sun 06 Dec 2:00 AM</desc>
   </programme>
-  <programme start="20261206000000 +0000" stop="20261206020000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">ROH Final Battle 2026 ᴸᶦᵛᵉ</title>
-    <desc lang="en">Sun 06 Dec 11:00 AM</desc>
+  <programme start="20261205150000 +0000" stop="20261205200000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">UFC Fight Night Adesanya v Kopylov ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 2:00 AM</desc>
     <category lang="en">Live</category>
+  </programme>
+  <programme start="20261205200000 +0000" stop="20261206020000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261205020000 +0000" stop="20261205030000 +0000" channel="LIVE EVENT 02">
     <title lang="en">Live in 23 hours</title>
@@ -2074,17 +2061,86 @@
     <category lang="en">Live</category>
   </programme>
   <programme start="20261205020000 +0000" stop="20261206020000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">No Event Today</title>
+    <title lang="en">(HD) Benavidez v Cieslak</title>
   </programme>
-  <programme start="20261205020000 +0000" stop="20261206020000 +0000" channel="LIVE EVENT 04">
-    <title lang="en">Signing off</title>
+  <programme start="20261205020000 +0000" stop="20261205023000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 15 hours</title>
+    <desc lang="en">/2pm Walker v Rocha starts Sun 06 Dec 3:30 AM</desc>
   </programme>
-  <programme start="20261205020000 +0000" stop="20261205030000 +0000" channel="LIVE EVENT 05">
-    <title lang="en">Shooto Brazil 142 ᴸᶦᵛᵉ</title>
-    <desc lang="en">Sat 05 Dec 11:00 AM</desc>
+  <programme start="20261205023000 +0000" stop="20261205043000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">/2pm Walker v Rocha starts Sun 06 Dec 3:30 AM</desc>
+  </programme>
+  <programme start="20261205043000 +0000" stop="20261205063000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">/2pm Walker v Rocha starts Sun 06 Dec 3:30 AM</desc>
+  </programme>
+  <programme start="20261205063000 +0000" stop="20261205083000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">/2pm Walker v Rocha starts Sun 06 Dec 3:30 AM</desc>
+  </programme>
+  <programme start="20261205083000 +0000" stop="20261205103000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">/2pm Walker v Rocha starts Sun 06 Dec 3:30 AM</desc>
+  </programme>
+  <programme start="20261205103000 +0000" stop="20261205123000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">/2pm Walker v Rocha starts Sun 06 Dec 3:30 AM</desc>
+  </programme>
+  <programme start="20261205123000 +0000" stop="20261205143000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">/2pm Walker v Rocha starts Sun 06 Dec 3:30 AM</desc>
+  </programme>
+  <programme start="20261205143000 +0000" stop="20261205163000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">/2pm Walker v Rocha starts Sun 06 Dec 3:30 AM</desc>
+  </programme>
+  <programme start="20261205163000 +0000" stop="20261205193000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">/2pm Walker v Rocha ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 3:30 AM</desc>
     <category lang="en">Live</category>
   </programme>
-  <programme start="20261205030000 +0000" stop="20261206020000 +0000" channel="LIVE EVENT 05">
+  <programme start="20261205193000 +0000" stop="20261206020000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261205020000 +0000" stop="20261205024500 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 15 hours</title>
+    <desc lang="en">Oktagon 99 Aras v Flores starts Sun 06 Dec 3:45 AM</desc>
+  </programme>
+  <programme start="20261205024500 +0000" stop="20261205044500 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Oktagon 99 Aras v Flores starts Sun 06 Dec 3:45 AM</desc>
+  </programme>
+  <programme start="20261205044500 +0000" stop="20261205064500 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Oktagon 99 Aras v Flores starts Sun 06 Dec 3:45 AM</desc>
+  </programme>
+  <programme start="20261205064500 +0000" stop="20261205084500 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Oktagon 99 Aras v Flores starts Sun 06 Dec 3:45 AM</desc>
+  </programme>
+  <programme start="20261205084500 +0000" stop="20261205104500 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Oktagon 99 Aras v Flores starts Sun 06 Dec 3:45 AM</desc>
+  </programme>
+  <programme start="20261205104500 +0000" stop="20261205124500 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Oktagon 99 Aras v Flores starts Sun 06 Dec 3:45 AM</desc>
+  </programme>
+  <programme start="20261205124500 +0000" stop="20261205144500 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Oktagon 99 Aras v Flores starts Sun 06 Dec 3:45 AM</desc>
+  </programme>
+  <programme start="20261205144500 +0000" stop="20261205164500 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Oktagon 99 Aras v Flores starts Sun 06 Dec 3:45 AM</desc>
+  </programme>
+  <programme start="20261205164500 +0000" stop="20261205194500 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Oktagon 99 Aras v Flores ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 3:45 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261205194500 +0000" stop="20261206020000 +0000" channel="LIVE EVENT 05">
     <title lang="en">Signing off</title>
   </programme>
   <programme start="20261205020000 +0000" stop="20261205060000 +0000" channel="LIVE EVENT 06">
@@ -2123,8 +2179,49 @@
   <programme start="20261205060000 +0000" stop="20261206020000 +0000" channel="LIVE EVENT 09">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261205020000 +0000" stop="20261206020000 +0000" channel="LIVE EVENT 10">
-    <title lang="en">No Event Today</title>
+  <programme start="20261205020000 +0000" stop="20261205035000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Oktagon Roma 30 Years starts Sun 06 Dec 6:50 AM</desc>
+  </programme>
+  <programme start="20261205035000 +0000" stop="20261205055000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Oktagon Roma 30 Years starts Sun 06 Dec 6:50 AM</desc>
+  </programme>
+  <programme start="20261205055000 +0000" stop="20261205075000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Oktagon Roma 30 Years starts Sun 06 Dec 6:50 AM</desc>
+  </programme>
+  <programme start="20261205075000 +0000" stop="20261205095000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Oktagon Roma 30 Years starts Sun 06 Dec 6:50 AM</desc>
+  </programme>
+  <programme start="20261205095000 +0000" stop="20261205115000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Oktagon Roma 30 Years starts Sun 06 Dec 6:50 AM</desc>
+  </programme>
+  <programme start="20261205115000 +0000" stop="20261205135000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Oktagon Roma 30 Years starts Sun 06 Dec 6:50 AM</desc>
+  </programme>
+  <programme start="20261205135000 +0000" stop="20261205155000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Oktagon Roma 30 Years starts Sun 06 Dec 6:50 AM</desc>
+  </programme>
+  <programme start="20261205155000 +0000" stop="20261205175000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Oktagon Roma 30 Years starts Sun 06 Dec 6:50 AM</desc>
+  </programme>
+  <programme start="20261205175000 +0000" stop="20261205195000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Oktagon Roma 30 Years starts Sun 06 Dec 6:50 AM</desc>
+  </programme>
+  <programme start="20261205195000 +0000" stop="20261205225000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Oktagon Roma 30 Years ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 6:50 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261205225000 +0000" stop="20261206020000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261205020000 +0000" stop="20261205030000 +0000" channel="LIVE EVENT 11">
     <title lang="en">Live in 21 hours</title>
