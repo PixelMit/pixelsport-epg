@@ -297,7 +297,7 @@
   </channel>
   <channel id="LIVE EVENT 04">
     <display-name>LIVE EVENT 04</display-name>
-    <display-name>LIVE EVENT 04 - 11:30am/2pm Walker v Rocha</display-name>
+    <display-name>LIVE EVENT 04 - NO EVENT</display-name>
   </channel>
   <channel id="LIVE EVENT 05">
     <display-name>LIVE EVENT 05</display-name>
@@ -305,11 +305,11 @@
   </channel>
   <channel id="LIVE EVENT 06">
     <display-name>LIVE EVENT 06</display-name>
-    <display-name>LIVE EVENT 06 - 12pm Senshi 34</display-name>
+    <display-name>LIVE EVENT 06 - NO EVENT</display-name>
   </channel>
   <channel id="LIVE EVENT 07">
     <display-name>LIVE EVENT 07</display-name>
-    <display-name>LIVE EVENT 07 - 12pm Fight Club Rush 32</display-name>
+    <display-name>LIVE EVENT 07 - NO EVENT</display-name>
   </channel>
   <channel id="LIVE EVENT 08">
     <display-name>LIVE EVENT 08</display-name>
@@ -2373,61 +2373,16 @@
     <title lang="en">(HD) Benavidez v Cieslak</title>
   </programme>
   <programme start="20261205220000 +0000" stop="20261206220000 +0000" channel="LIVE EVENT 04">
-    <title lang="en">Signing off</title>
+    <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261205220000 +0000" stop="20261206220000 +0000" channel="LIVE EVENT 05">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261205220000 +0000" stop="20261205230000 +0000" channel="LIVE EVENT 06">
-    <title lang="en">Live in 19 hours</title>
-    <desc lang="en">Senshi 34 starts Mon 07 Dec 4:00 AM</desc>
-  </programme>
-  <programme start="20261205230000 +0000" stop="20261206010000 +0000" channel="LIVE EVENT 06">
-    <title lang="en">Live in 18 hours</title>
-    <desc lang="en">Senshi 34 starts Mon 07 Dec 4:00 AM</desc>
-  </programme>
-  <programme start="20261206010000 +0000" stop="20261206030000 +0000" channel="LIVE EVENT 06">
-    <title lang="en">Live in 16 hours</title>
-    <desc lang="en">Senshi 34 starts Mon 07 Dec 4:00 AM</desc>
-  </programme>
-  <programme start="20261206030000 +0000" stop="20261206050000 +0000" channel="LIVE EVENT 06">
-    <title lang="en">Live in 14 hours</title>
-    <desc lang="en">Senshi 34 starts Mon 07 Dec 4:00 AM</desc>
-  </programme>
-  <programme start="20261206050000 +0000" stop="20261206070000 +0000" channel="LIVE EVENT 06">
-    <title lang="en">Live in 12 hours</title>
-    <desc lang="en">Senshi 34 starts Mon 07 Dec 4:00 AM</desc>
-  </programme>
-  <programme start="20261206070000 +0000" stop="20261206090000 +0000" channel="LIVE EVENT 06">
-    <title lang="en">Live in 10 hours</title>
-    <desc lang="en">Senshi 34 starts Mon 07 Dec 4:00 AM</desc>
-  </programme>
-  <programme start="20261206090000 +0000" stop="20261206110000 +0000" channel="LIVE EVENT 06">
-    <title lang="en">Live in 8 hours</title>
-    <desc lang="en">Senshi 34 starts Mon 07 Dec 4:00 AM</desc>
-  </programme>
-  <programme start="20261206110000 +0000" stop="20261206130000 +0000" channel="LIVE EVENT 06">
-    <title lang="en">Live in 6 hours</title>
-    <desc lang="en">Senshi 34 starts Mon 07 Dec 4:00 AM</desc>
-  </programme>
-  <programme start="20261206130000 +0000" stop="20261206150000 +0000" channel="LIVE EVENT 06">
-    <title lang="en">Live in 4 hours</title>
-    <desc lang="en">Senshi 34 starts Mon 07 Dec 4:00 AM</desc>
-  </programme>
-  <programme start="20261206150000 +0000" stop="20261206170000 +0000" channel="LIVE EVENT 06">
-    <title lang="en">Live in 2 hours</title>
-    <desc lang="en">Senshi 34 starts Mon 07 Dec 4:00 AM</desc>
-  </programme>
-  <programme start="20261206170000 +0000" stop="20261206200000 +0000" channel="LIVE EVENT 06">
-    <title lang="en">Senshi 34 ᴸᶦᵛᵉ</title>
-    <desc lang="en">Mon 07 Dec 4:00 AM</desc>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="LIVE EVENT 06">
-    <title lang="en">Signing off</title>
+  <programme start="20261205220000 +0000" stop="20261206220000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261205220000 +0000" stop="20261206220000 +0000" channel="LIVE EVENT 07">
-    <title lang="en">Signing off</title>
+    <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261205220000 +0000" stop="20261206000000 +0000" channel="LIVE EVENT 08">
     <title lang="en">Live in 20 hours</title>
