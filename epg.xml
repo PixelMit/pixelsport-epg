@@ -1589,15 +1589,15 @@
   </channel>
   <channel id="NBA League Pass 01">
     <display-name>NBA League Pass 01</display-name>
-    <display-name>NBA League Pass 01: Hawks vs 76ers (76ers In-Arena) @ 4 Dec 07:00 PM ET</display-name>
+    <display-name>NBA League Pass 01: Rockets vs Suns (Rockets In-Arena) @ 6 Dec 03:30 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 02">
     <display-name>NBA League Pass 02</display-name>
-    <display-name>NBA League Pass 02: Mavericks vs Spurs (Spurs In-Arena) @ 4 Dec 09:30 PM ET</display-name>
+    <display-name>NBA League Pass 02: Rockets vs Suns (Suns In-Arena) @ 6 Dec 03:30 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 03">
     <display-name>NBA League Pass 03</display-name>
-    <display-name>NBA League Pass 03: NO EVENT</display-name>
+    <display-name>NBA League Pass 03: Jazz vs Bucks (Jazz In-Arena) @ 6 Dec 05:00 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 04">
     <display-name>NBA League Pass 04</display-name>
@@ -1713,55 +1713,55 @@
   </channel>
   <channel id="NFL Game Pass 02">
     <display-name>NFL Game Pass 02</display-name>
-    <display-name>NFL Game Pass 02: [4K] Kansas City Chiefs vs Los Angeles Rams @ Dec 03 08:15 PM ET</display-name>
+    <display-name>NFL Game Pass 02: Cincinnati Bengals vs Cleveland Browns @ Dec 06 01:00 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 03">
     <display-name>NFL Game Pass 03</display-name>
-    <display-name>NFL Game Pass 03: Kansas City Chiefs vs Los Angeles Rams @ Dec 03 08:15 PM ET - Prime Feed</display-name>
+    <display-name>NFL Game Pass 03: Detroit Lions vs Atlanta Falcons @ Dec 06 01:00 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 04">
     <display-name>NFL Game Pass 04</display-name>
-    <display-name>NFL Game Pass 04: Chiefs @ Rams (Prime Vision with Next Gen Stats) @ Dec 03 08:15 PM ET</display-name>
+    <display-name>NFL Game Pass 04: Green Bay Packers vs New Orleans Saints @ Dec 06 01:00 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 05">
     <display-name>NFL Game Pass 05</display-name>
-    <display-name>NFL Game Pass 05: Kansas City Chiefs vs Los Angeles Rams @ Dec 03 08:15 PM ET - Special Feed</display-name>
+    <display-name>NFL Game Pass 05: Jacksonville Jaguars vs Chicago Bears @ Dec 06 01:00 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 06">
     <display-name>NFL Game Pass 06</display-name>
-    <display-name>NFL Game Pass 06: NO EVENT</display-name>
+    <display-name>NFL Game Pass 06: Los Angeles Chargers vs Tampa Bay Buccaneers @ Dec 06 01:00 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 07">
     <display-name>NFL Game Pass 07</display-name>
-    <display-name>NFL Game Pass 07: NO EVENT</display-name>
+    <display-name>NFL Game Pass 07: San Francisco 49ers vs New York Giants @ Dec 06 01:00 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 08">
     <display-name>NFL Game Pass 08</display-name>
-    <display-name>NFL Game Pass 08: NO EVENT</display-name>
+    <display-name>NFL Game Pass 08: Washington Commanders vs Tennessee Titans @ Dec 06 01:00 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 09">
     <display-name>NFL Game Pass 09</display-name>
-    <display-name>NFL Game Pass 09: NO EVENT</display-name>
+    <display-name>NFL Game Pass 09: Miami Dolphins vs Denver Broncos @ Dec 06 04:05 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 10">
     <display-name>NFL Game Pass 10</display-name>
-    <display-name>NFL Game Pass 10: NO EVENT</display-name>
+    <display-name>NFL Game Pass 10: Philadelphia Eagles vs Arizona Cardinals @ Dec 06 04:05 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 11">
     <display-name>NFL Game Pass 11</display-name>
-    <display-name>NFL Game Pass 11: NO EVENT</display-name>
+    <display-name>NFL Game Pass 11: Buffalo Bills vs New England Patriots @ Dec 06 04:25 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 12">
     <display-name>NFL Game Pass 12</display-name>
-    <display-name>NFL Game Pass 12: NO EVENT</display-name>
+    <display-name>NFL Game Pass 12: Carolina Panthers vs Minnesota Vikings @ Dec 06 04:25 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 13">
     <display-name>NFL Game Pass 13</display-name>
-    <display-name>NFL Game Pass 13: NO EVENT</display-name>
+    <display-name>NFL Game Pass 13: Houston Texans vs Pittsburgh Steelers @ Dec 06 08:20 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 14">
     <display-name>NFL Game Pass 14</display-name>
-    <display-name>NFL Game Pass 14: NO EVENT</display-name>
+    <display-name>NFL Game Pass 14: [4K] Houston Texans vs Pittsburgh Steelers @ Dec 06 08:20 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 15">
     <display-name>NFL Game Pass 15</display-name>
@@ -6505,14 +6505,77 @@
   <programme start="20261206140000 +0000" stop="20261207140000 +0000" channel="NBA 20">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261206140000 +0000" stop="20261207140000 +0000" channel="NBA League Pass 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261206140000 +0000" stop="20261206143000 +0000" channel="NBA League Pass 01">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Rockets vs Suns (Rockets In-Arena) starts Mon 07 Dec 7:30 AM</desc>
   </programme>
-  <programme start="20261206140000 +0000" stop="20261207140000 +0000" channel="NBA League Pass 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261206143000 +0000" stop="20261206163000 +0000" channel="NBA League Pass 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Rockets vs Suns (Rockets In-Arena) starts Mon 07 Dec 7:30 AM</desc>
   </programme>
-  <programme start="20261206140000 +0000" stop="20261207140000 +0000" channel="NBA League Pass 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261206163000 +0000" stop="20261206183000 +0000" channel="NBA League Pass 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Rockets vs Suns (Rockets In-Arena) starts Mon 07 Dec 7:30 AM</desc>
+  </programme>
+  <programme start="20261206183000 +0000" stop="20261206203000 +0000" channel="NBA League Pass 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Rockets vs Suns (Rockets In-Arena) starts Mon 07 Dec 7:30 AM</desc>
+  </programme>
+  <programme start="20261206203000 +0000" stop="20261206230000 +0000" channel="NBA League Pass 01">
+    <title lang="en">Rockets vs Suns (Rockets In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 07 Dec 7:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206230000 +0000" stop="20261207140000 +0000" channel="NBA League Pass 01">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206140000 +0000" stop="20261206143000 +0000" channel="NBA League Pass 02">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Rockets vs Suns (Suns In-Arena) starts Mon 07 Dec 7:30 AM</desc>
+  </programme>
+  <programme start="20261206143000 +0000" stop="20261206163000 +0000" channel="NBA League Pass 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Rockets vs Suns (Suns In-Arena) starts Mon 07 Dec 7:30 AM</desc>
+  </programme>
+  <programme start="20261206163000 +0000" stop="20261206183000 +0000" channel="NBA League Pass 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Rockets vs Suns (Suns In-Arena) starts Mon 07 Dec 7:30 AM</desc>
+  </programme>
+  <programme start="20261206183000 +0000" stop="20261206203000 +0000" channel="NBA League Pass 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Rockets vs Suns (Suns In-Arena) starts Mon 07 Dec 7:30 AM</desc>
+  </programme>
+  <programme start="20261206203000 +0000" stop="20261206230000 +0000" channel="NBA League Pass 02">
+    <title lang="en">Rockets vs Suns (Suns In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 07 Dec 7:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206230000 +0000" stop="20261207140000 +0000" channel="NBA League Pass 02">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206140000 +0000" stop="20261206160000 +0000" channel="NBA League Pass 03">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Jazz vs Bucks (Jazz In-Arena) starts Mon 07 Dec 9:00 AM</desc>
+  </programme>
+  <programme start="20261206160000 +0000" stop="20261206180000 +0000" channel="NBA League Pass 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Jazz vs Bucks (Jazz In-Arena) starts Mon 07 Dec 9:00 AM</desc>
+  </programme>
+  <programme start="20261206180000 +0000" stop="20261206200000 +0000" channel="NBA League Pass 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Jazz vs Bucks (Jazz In-Arena) starts Mon 07 Dec 9:00 AM</desc>
+  </programme>
+  <programme start="20261206200000 +0000" stop="20261206220000 +0000" channel="NBA League Pass 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Jazz vs Bucks (Jazz In-Arena) starts Mon 07 Dec 9:00 AM</desc>
+  </programme>
+  <programme start="20261206220000 +0000" stop="20261207003000 +0000" channel="NBA League Pass 03">
+    <title lang="en">Jazz vs Bucks (Jazz In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 07 Dec 9:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261207003000 +0000" stop="20261207140000 +0000" channel="NBA League Pass 03">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261206140000 +0000" stop="20261207140000 +0000" channel="NBA League Pass 04">
     <title lang="en">No Event Today</title>
@@ -6611,44 +6674,277 @@
   <programme start="20261206213000 +0000" stop="20261207140000 +0000" channel="NFL Game Pass 01">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261206140000 +0000" stop="20261207140000 +0000" channel="NFL Game Pass 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261206140000 +0000" stop="20261206160000 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Cincinnati Bengals vs Cleveland Browns starts Mon 07 Dec 5:00 AM</desc>
   </programme>
-  <programme start="20261206140000 +0000" stop="20261207140000 +0000" channel="NFL Game Pass 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261206160000 +0000" stop="20261206180000 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Cincinnati Bengals vs Cleveland Browns starts Mon 07 Dec 5:00 AM</desc>
   </programme>
-  <programme start="20261206140000 +0000" stop="20261207140000 +0000" channel="NFL Game Pass 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261206180000 +0000" stop="20261206213000 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Cincinnati Bengals vs Cleveland Browns ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 07 Dec 5:00 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261206140000 +0000" stop="20261207140000 +0000" channel="NFL Game Pass 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20261206213000 +0000" stop="20261207140000 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261206140000 +0000" stop="20261207140000 +0000" channel="NFL Game Pass 06">
-    <title lang="en">No Event Today</title>
+  <programme start="20261206140000 +0000" stop="20261206160000 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Detroit Lions vs Atlanta Falcons starts Mon 07 Dec 5:00 AM</desc>
   </programme>
-  <programme start="20261206140000 +0000" stop="20261207140000 +0000" channel="NFL Game Pass 07">
-    <title lang="en">No Event Today</title>
+  <programme start="20261206160000 +0000" stop="20261206180000 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Detroit Lions vs Atlanta Falcons starts Mon 07 Dec 5:00 AM</desc>
   </programme>
-  <programme start="20261206140000 +0000" stop="20261207140000 +0000" channel="NFL Game Pass 08">
-    <title lang="en">No Event Today</title>
+  <programme start="20261206180000 +0000" stop="20261206213000 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Detroit Lions vs Atlanta Falcons ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 07 Dec 5:00 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261206140000 +0000" stop="20261207140000 +0000" channel="NFL Game Pass 09">
-    <title lang="en">No Event Today</title>
+  <programme start="20261206213000 +0000" stop="20261207140000 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261206140000 +0000" stop="20261207140000 +0000" channel="NFL Game Pass 10">
-    <title lang="en">No Event Today</title>
+  <programme start="20261206140000 +0000" stop="20261206160000 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Green Bay Packers vs New Orleans Saints starts Mon 07 Dec 5:00 AM</desc>
   </programme>
-  <programme start="20261206140000 +0000" stop="20261207140000 +0000" channel="NFL Game Pass 11">
-    <title lang="en">No Event Today</title>
+  <programme start="20261206160000 +0000" stop="20261206180000 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Green Bay Packers vs New Orleans Saints starts Mon 07 Dec 5:00 AM</desc>
   </programme>
-  <programme start="20261206140000 +0000" stop="20261207140000 +0000" channel="NFL Game Pass 12">
-    <title lang="en">No Event Today</title>
+  <programme start="20261206180000 +0000" stop="20261206213000 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Green Bay Packers vs New Orleans Saints ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 07 Dec 5:00 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261206140000 +0000" stop="20261207140000 +0000" channel="NFL Game Pass 13">
-    <title lang="en">No Event Today</title>
+  <programme start="20261206213000 +0000" stop="20261207140000 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261206140000 +0000" stop="20261207140000 +0000" channel="NFL Game Pass 14">
-    <title lang="en">No Event Today</title>
+  <programme start="20261206140000 +0000" stop="20261206160000 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Jacksonville Jaguars vs Chicago Bears starts Mon 07 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261206160000 +0000" stop="20261206180000 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Jacksonville Jaguars vs Chicago Bears starts Mon 07 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261206180000 +0000" stop="20261206213000 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Jacksonville Jaguars vs Chicago Bears ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 07 Dec 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206213000 +0000" stop="20261207140000 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206140000 +0000" stop="20261206160000 +0000" channel="NFL Game Pass 06">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Los Angeles Chargers vs Tampa Bay Buccaneers starts Mon 07 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261206160000 +0000" stop="20261206180000 +0000" channel="NFL Game Pass 06">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Los Angeles Chargers vs Tampa Bay Buccaneers starts Mon 07 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261206180000 +0000" stop="20261206213000 +0000" channel="NFL Game Pass 06">
+    <title lang="en">Los Angeles Chargers vs Tampa Bay Buccaneers ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 07 Dec 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206213000 +0000" stop="20261207140000 +0000" channel="NFL Game Pass 06">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206140000 +0000" stop="20261206160000 +0000" channel="NFL Game Pass 07">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">San Francisco 49ers vs New York Giants starts Mon 07 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261206160000 +0000" stop="20261206180000 +0000" channel="NFL Game Pass 07">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">San Francisco 49ers vs New York Giants starts Mon 07 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261206180000 +0000" stop="20261206213000 +0000" channel="NFL Game Pass 07">
+    <title lang="en">San Francisco 49ers vs New York Giants ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 07 Dec 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206213000 +0000" stop="20261207140000 +0000" channel="NFL Game Pass 07">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206140000 +0000" stop="20261206160000 +0000" channel="NFL Game Pass 08">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Washington Commanders vs Tennessee Titans starts Mon 07 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261206160000 +0000" stop="20261206180000 +0000" channel="NFL Game Pass 08">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Washington Commanders vs Tennessee Titans starts Mon 07 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261206180000 +0000" stop="20261206213000 +0000" channel="NFL Game Pass 08">
+    <title lang="en">Washington Commanders vs Tennessee Titans ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 07 Dec 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206213000 +0000" stop="20261207140000 +0000" channel="NFL Game Pass 08">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206140000 +0000" stop="20261206150500 +0000" channel="NFL Game Pass 09">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Miami Dolphins vs Denver Broncos starts Mon 07 Dec 8:05 AM</desc>
+  </programme>
+  <programme start="20261206150500 +0000" stop="20261206170500 +0000" channel="NFL Game Pass 09">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Miami Dolphins vs Denver Broncos starts Mon 07 Dec 8:05 AM</desc>
+  </programme>
+  <programme start="20261206170500 +0000" stop="20261206190500 +0000" channel="NFL Game Pass 09">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Miami Dolphins vs Denver Broncos starts Mon 07 Dec 8:05 AM</desc>
+  </programme>
+  <programme start="20261206190500 +0000" stop="20261206210500 +0000" channel="NFL Game Pass 09">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Miami Dolphins vs Denver Broncos starts Mon 07 Dec 8:05 AM</desc>
+  </programme>
+  <programme start="20261206210500 +0000" stop="20261207003500 +0000" channel="NFL Game Pass 09">
+    <title lang="en">Miami Dolphins vs Denver Broncos ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 07 Dec 8:05 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261207003500 +0000" stop="20261207140000 +0000" channel="NFL Game Pass 09">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206140000 +0000" stop="20261206150500 +0000" channel="NFL Game Pass 10">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Philadelphia Eagles vs Arizona Cardinals starts Mon 07 Dec 8:05 AM</desc>
+  </programme>
+  <programme start="20261206150500 +0000" stop="20261206170500 +0000" channel="NFL Game Pass 10">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Philadelphia Eagles vs Arizona Cardinals starts Mon 07 Dec 8:05 AM</desc>
+  </programme>
+  <programme start="20261206170500 +0000" stop="20261206190500 +0000" channel="NFL Game Pass 10">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Philadelphia Eagles vs Arizona Cardinals starts Mon 07 Dec 8:05 AM</desc>
+  </programme>
+  <programme start="20261206190500 +0000" stop="20261206210500 +0000" channel="NFL Game Pass 10">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Philadelphia Eagles vs Arizona Cardinals starts Mon 07 Dec 8:05 AM</desc>
+  </programme>
+  <programme start="20261206210500 +0000" stop="20261207003500 +0000" channel="NFL Game Pass 10">
+    <title lang="en">Philadelphia Eagles vs Arizona Cardinals ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 07 Dec 8:05 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261207003500 +0000" stop="20261207140000 +0000" channel="NFL Game Pass 10">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206140000 +0000" stop="20261206152500 +0000" channel="NFL Game Pass 11">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Buffalo Bills vs New England Patriots starts Mon 07 Dec 8:25 AM</desc>
+  </programme>
+  <programme start="20261206152500 +0000" stop="20261206172500 +0000" channel="NFL Game Pass 11">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Buffalo Bills vs New England Patriots starts Mon 07 Dec 8:25 AM</desc>
+  </programme>
+  <programme start="20261206172500 +0000" stop="20261206192500 +0000" channel="NFL Game Pass 11">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Buffalo Bills vs New England Patriots starts Mon 07 Dec 8:25 AM</desc>
+  </programme>
+  <programme start="20261206192500 +0000" stop="20261206212500 +0000" channel="NFL Game Pass 11">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Buffalo Bills vs New England Patriots starts Mon 07 Dec 8:25 AM</desc>
+  </programme>
+  <programme start="20261206212500 +0000" stop="20261207005500 +0000" channel="NFL Game Pass 11">
+    <title lang="en">Buffalo Bills vs New England Patriots ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 07 Dec 8:25 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261207005500 +0000" stop="20261207140000 +0000" channel="NFL Game Pass 11">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206140000 +0000" stop="20261206152500 +0000" channel="NFL Game Pass 12">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Carolina Panthers vs Minnesota Vikings starts Mon 07 Dec 8:25 AM</desc>
+  </programme>
+  <programme start="20261206152500 +0000" stop="20261206172500 +0000" channel="NFL Game Pass 12">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Carolina Panthers vs Minnesota Vikings starts Mon 07 Dec 8:25 AM</desc>
+  </programme>
+  <programme start="20261206172500 +0000" stop="20261206192500 +0000" channel="NFL Game Pass 12">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Carolina Panthers vs Minnesota Vikings starts Mon 07 Dec 8:25 AM</desc>
+  </programme>
+  <programme start="20261206192500 +0000" stop="20261206212500 +0000" channel="NFL Game Pass 12">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Carolina Panthers vs Minnesota Vikings starts Mon 07 Dec 8:25 AM</desc>
+  </programme>
+  <programme start="20261206212500 +0000" stop="20261207005500 +0000" channel="NFL Game Pass 12">
+    <title lang="en">Carolina Panthers vs Minnesota Vikings ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 07 Dec 8:25 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261207005500 +0000" stop="20261207140000 +0000" channel="NFL Game Pass 12">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206140000 +0000" stop="20261206152000 +0000" channel="NFL Game Pass 13">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Houston Texans vs Pittsburgh Steelers starts Mon 07 Dec 12:20 PM</desc>
+  </programme>
+  <programme start="20261206152000 +0000" stop="20261206172000 +0000" channel="NFL Game Pass 13">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Houston Texans vs Pittsburgh Steelers starts Mon 07 Dec 12:20 PM</desc>
+  </programme>
+  <programme start="20261206172000 +0000" stop="20261206192000 +0000" channel="NFL Game Pass 13">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Houston Texans vs Pittsburgh Steelers starts Mon 07 Dec 12:20 PM</desc>
+  </programme>
+  <programme start="20261206192000 +0000" stop="20261206212000 +0000" channel="NFL Game Pass 13">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Houston Texans vs Pittsburgh Steelers starts Mon 07 Dec 12:20 PM</desc>
+  </programme>
+  <programme start="20261206212000 +0000" stop="20261206232000 +0000" channel="NFL Game Pass 13">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Houston Texans vs Pittsburgh Steelers starts Mon 07 Dec 12:20 PM</desc>
+  </programme>
+  <programme start="20261206232000 +0000" stop="20261207012000 +0000" channel="NFL Game Pass 13">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Houston Texans vs Pittsburgh Steelers starts Mon 07 Dec 12:20 PM</desc>
+  </programme>
+  <programme start="20261207012000 +0000" stop="20261207045000 +0000" channel="NFL Game Pass 13">
+    <title lang="en">Houston Texans vs Pittsburgh Steelers ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 07 Dec 12:20 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261207045000 +0000" stop="20261207140000 +0000" channel="NFL Game Pass 13">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206140000 +0000" stop="20261206152000 +0000" channel="NFL Game Pass 14">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">[4K] Houston Texans vs Pittsburgh Steelers starts Mon 07 Dec 12:20 PM</desc>
+  </programme>
+  <programme start="20261206152000 +0000" stop="20261206172000 +0000" channel="NFL Game Pass 14">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">[4K] Houston Texans vs Pittsburgh Steelers starts Mon 07 Dec 12:20 PM</desc>
+  </programme>
+  <programme start="20261206172000 +0000" stop="20261206192000 +0000" channel="NFL Game Pass 14">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">[4K] Houston Texans vs Pittsburgh Steelers starts Mon 07 Dec 12:20 PM</desc>
+  </programme>
+  <programme start="20261206192000 +0000" stop="20261206212000 +0000" channel="NFL Game Pass 14">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">[4K] Houston Texans vs Pittsburgh Steelers starts Mon 07 Dec 12:20 PM</desc>
+  </programme>
+  <programme start="20261206212000 +0000" stop="20261206232000 +0000" channel="NFL Game Pass 14">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">[4K] Houston Texans vs Pittsburgh Steelers starts Mon 07 Dec 12:20 PM</desc>
+  </programme>
+  <programme start="20261206232000 +0000" stop="20261207012000 +0000" channel="NFL Game Pass 14">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">[4K] Houston Texans vs Pittsburgh Steelers starts Mon 07 Dec 12:20 PM</desc>
+  </programme>
+  <programme start="20261207012000 +0000" stop="20261207045000 +0000" channel="NFL Game Pass 14">
+    <title lang="en">[4K] Houston Texans vs Pittsburgh Steelers ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 07 Dec 12:20 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261207045000 +0000" stop="20261207140000 +0000" channel="NFL Game Pass 14">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261206140000 +0000" stop="20261207140000 +0000" channel="NFL Game Pass 15">
     <title lang="en">No Event Today</title>
