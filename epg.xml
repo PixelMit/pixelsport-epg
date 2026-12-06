@@ -1709,7 +1709,7 @@
   </channel>
   <channel id="NFL Game Pass 01">
     <display-name>NFL Game Pass 01</display-name>
-    <display-name>NFL Game Pass 01: Kansas City Chiefs vs Los Angeles Rams @ Dec 03 08:15 PM ET</display-name>
+    <display-name>NFL Game Pass 01: NFL RedZone @ Dec 06 01:00 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 02">
     <display-name>NFL Game Pass 02</display-name>
@@ -6595,8 +6595,21 @@
   <programme start="20261206140000 +0000" stop="20261207140000 +0000" channel="NBA League Pass 30">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261206140000 +0000" stop="20261207140000 +0000" channel="NFL Game Pass 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261206140000 +0000" stop="20261206160000 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">NFL RedZone starts Mon 07 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261206160000 +0000" stop="20261206180000 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">NFL RedZone starts Mon 07 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261206180000 +0000" stop="20261206213000 +0000" channel="NFL Game Pass 01">
+    <title lang="en">NFL RedZone ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 07 Dec 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206213000 +0000" stop="20261207140000 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261206140000 +0000" stop="20261207140000 +0000" channel="NFL Game Pass 02">
     <title lang="en">No Event Today</title>
