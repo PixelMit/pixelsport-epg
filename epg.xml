@@ -1,5 +1,285 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv generator-info-name="PixelSport">
+  <channel id="DAZN CA 01">
+    <display-name>DAZN CA 01</display-name>
+    <display-name>DAZN CA 01: Portimonense vs. CAB Madeira @ 5 Dec 06:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 02">
+    <display-name>DAZN CA 02</display-name>
+    <display-name>DAZN CA 02: Kaiserslautern vs. Fürth @ 5 Dec 07:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 03">
+    <display-name>DAZN CA 03</display-name>
+    <display-name>DAZN CA 03: RWS Superfight: Kan Nakamura vs. Samingdet @ 5 Dec 07:10 AM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 04">
+    <display-name>DAZN CA 04</display-name>
+    <display-name>DAZN CA 04: Gateshead vs. Hornchurch @ 5 Dec 07:30 AM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 05">
+    <display-name>DAZN CA 05</display-name>
+    <display-name>DAZN CA 05: Chelsea vs. Liverpool @ 5 Dec 07:30 AM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 06">
+    <display-name>DAZN CA 06</display-name>
+    <display-name>DAZN CA 06: Bolton vs. Blackburn @ 5 Dec 07:30 AM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 07">
+    <display-name>DAZN CA 07</display-name>
+    <display-name>DAZN CA 07: Prince Fahad Bin Jalawi Cup @ 5 Dec 08:05 AM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 08">
+    <display-name>DAZN CA 08</display-name>
+    <display-name>DAZN CA 08: Monza vs. Como @ 5 Dec 09:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 09">
+    <display-name>DAZN CA 09</display-name>
+    <display-name>DAZN CA 09: Augsburg vs. Köln @ 5 Dec 09:30 AM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 10">
+    <display-name>DAZN CA 10</display-name>
+    <display-name>DAZN CA 10: Union Berlin vs. Hamburg @ 5 Dec 09:30 AM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 11">
+    <display-name>DAZN CA 11</display-name>
+    <display-name>DAZN CA 11: Leipzig vs. Mainz @ 5 Dec 09:30 AM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 12">
+    <display-name>DAZN CA 12</display-name>
+    <display-name>DAZN CA 12: Freiburg vs. Hoffenheim @ 5 Dec 09:30 AM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 13">
+    <display-name>DAZN CA 13</display-name>
+    <display-name>DAZN CA 13: Leverkusen vs. Mönchengladbach @ 5 Dec 09:30 AM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 14">
+    <display-name>DAZN CA 14</display-name>
+    <display-name>DAZN CA 14: Bundesliga Conference | Matchday 12 @ 5 Dec 09:30 AM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 15">
+    <display-name>DAZN CA 15</display-name>
+    <display-name>DAZN CA 15: Sporting vs. Porto @ 5 Dec 10:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 16">
+    <display-name>DAZN CA 16</display-name>
+    <display-name>DAZN CA 16: Leeds vs. Ipswich @ 5 Dec 10:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 17">
+    <display-name>DAZN CA 17</display-name>
+    <display-name>DAZN CA 17: Bournemouth vs. Hull @ 5 Dec 10:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 18">
+    <display-name>DAZN CA 18</display-name>
+    <display-name>DAZN CA 18: Vitória Guimarães vs. CA Queluz @ 5 Dec 10:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 19">
+    <display-name>DAZN CA 19</display-name>
+    <display-name>DAZN CA 19: Man United vs. Coventry @ 5 Dec 10:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 20">
+    <display-name>DAZN CA 20</display-name>
+    <display-name>DAZN CA 20: Aston Villa vs. Crystal Palace @ 5 Dec 10:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 21">
+    <display-name>DAZN CA 21</display-name>
+    <display-name>DAZN CA 21: Southend vs. Harrogate @ 5 Dec 10:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 22">
+    <display-name>DAZN CA 22</display-name>
+    <display-name>DAZN CA 22: Stoke vs. QPR @ 5 Dec 10:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 23">
+    <display-name>DAZN CA 23</display-name>
+    <display-name>DAZN CA 23: National Havoc Robot League 2026 - Finals - KO Show @ 5 Dec 10:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 24">
+    <display-name>DAZN CA 24</display-name>
+    <display-name>DAZN CA 24: Aldershot vs. Forest Green @ 5 Dec 10:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 25">
+    <display-name>DAZN CA 25</display-name>
+    <display-name>DAZN CA 25: Solihull Moors vs. Eastleigh @ 5 Dec 10:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 26">
+    <display-name>DAZN CA 26</display-name>
+    <display-name>DAZN CA 26: Tamworth vs. Altrincham @ 5 Dec 10:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 27">
+    <display-name>DAZN CA 27</display-name>
+    <display-name>DAZN CA 27: Yeovil vs. Hartlepool @ 5 Dec 10:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 28">
+    <display-name>DAZN CA 28</display-name>
+    <display-name>DAZN CA 28: Worthing vs. Boston @ 5 Dec 10:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 29">
+    <display-name>DAZN CA 29</display-name>
+    <display-name>DAZN CA 29: Dagenham &amp; Redbridge vs. Folkestone Invicta @ 5 Dec 10:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 30">
+    <display-name>DAZN CA 30</display-name>
+    <display-name>DAZN CA 30: Ovarense vs. Esgueira @ 5 Dec 11:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 31">
+    <display-name>DAZN CA 31</display-name>
+    <display-name>DAZN CA 31: OKTAGON 99: Aras vs. Flores @ 5 Dec 11:45 AM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 32">
+    <display-name>DAZN CA 32</display-name>
+    <display-name>DAZN CA 32: Frosinone vs. Inter @ 5 Dec 12:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 33">
+    <display-name>DAZN CA 33</display-name>
+    <display-name>DAZN CA 33: Louisville vs. Michigan @ 5 Dec 12:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 34">
+    <display-name>DAZN CA 34</display-name>
+    <display-name>DAZN CA 34: Papua New Guinea vs. Ghana @ 5 Dec 12:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 35">
+    <display-name>DAZN CA 35</display-name>
+    <display-name>DAZN CA 35: Força Lleida vs. Tenerife @ 5 Dec 12:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 36">
+    <display-name>DAZN CA 36</display-name>
+    <display-name>DAZN CA 36: Ohio State @ Rutgers @ 5 Dec 12:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 37">
+    <display-name>DAZN CA 37</display-name>
+    <display-name>DAZN CA 37: SENSHI 34 @ 5 Dec 12:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 38">
+    <display-name>DAZN CA 38</display-name>
+    <display-name>DAZN CA 38: Arizona @ St. John's @ 5 Dec 12:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 39">
+    <display-name>DAZN CA 39</display-name>
+    <display-name>DAZN CA 39: Chinese Taipei vs. Ecuador @ 5 Dec 12:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 40">
+    <display-name>DAZN CA 40</display-name>
+    <display-name>DAZN CA 40: South Africa vs. Uzbekistan @ 5 Dec 12:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 41">
+    <display-name>DAZN CA 41</display-name>
+    <display-name>DAZN CA 41: Walker vs. Rocha: Prelims @ 5 Dec 12:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 42">
+    <display-name>DAZN CA 42</display-name>
+    <display-name>DAZN CA 42: Frankfurt vs. Werder Bremen @ 5 Dec 12:30 PM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 43">
+    <display-name>DAZN CA 43</display-name>
+    <display-name>DAZN CA 43: Nottingham Forest vs. Brighton @ 5 Dec 12:30 PM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 44">
+    <display-name>DAZN CA 44</display-name>
+    <display-name>DAZN CA 44: Tofaş vs. Galatasaray @ 5 Dec 12:30 PM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 45">
+    <display-name>DAZN CA 45</display-name>
+    <display-name>DAZN CA 45: Braga vs. Benfica @ 5 Dec 01:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 46">
+    <display-name>DAZN CA 46</display-name>
+    <display-name>DAZN CA 46: MMA Bushido 106: Frankfurt, Germany @ 5 Dec 01:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 47">
+    <display-name>DAZN CA 47</display-name>
+    <display-name>DAZN CA 47: Obradoiro vs. Bilbao @ 5 Dec 01:30 PM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 48">
+    <display-name>DAZN CA 48</display-name>
+    <display-name>DAZN CA 48: Walker vs. Rocha @ 5 Dec 02:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 49">
+    <display-name>DAZN CA 49</display-name>
+    <display-name>DAZN CA 49: Oklahoma vs. Michigan @ 5 Dec 02:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 50">
+    <display-name>DAZN CA 50</display-name>
+    <display-name>DAZN CA 50: Indiana @ Northwestern @ 5 Dec 02:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 51">
+    <display-name>DAZN CA 51</display-name>
+    <display-name>DAZN CA 51: Drake @ Michigan State @ 5 Dec 02:30 PM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 52">
+    <display-name>DAZN CA 52</display-name>
+    <display-name>DAZN CA 52: Napoli vs. Lecce @ 5 Dec 02:45 PM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 53">
+    <display-name>DAZN CA 53</display-name>
+    <display-name>DAZN CA 53: Oktagon Roma: 30 Years @ 5 Dec 02:50 PM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 54">
+    <display-name>DAZN CA 54</display-name>
+    <display-name>DAZN CA 54: Brentford vs. Man City @ 5 Dec 03:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 55">
+    <display-name>DAZN CA 55</display-name>
+    <display-name>DAZN CA 55: Zaragoza vs. Breogán @ 5 Dec 03:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 56">
+    <display-name>DAZN CA 56</display-name>
+    <display-name>DAZN CA 56: Póvoa vs. Oliveirense @ 5 Dec 04:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 57">
+    <display-name>DAZN CA 57</display-name>
+    <display-name>DAZN CA 57: PPL Miami - Day 3 @ 5 Dec 04:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 58">
+    <display-name>DAZN CA 58</display-name>
+    <display-name>DAZN CA 58: USC @ Oregon @ 5 Dec 04:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 59">
+    <display-name>DAZN CA 59</display-name>
+    <display-name>DAZN CA 59: UConn @ Maryland @ 5 Dec 04:30 PM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 60">
+    <display-name>DAZN CA 60</display-name>
+    <display-name>DAZN CA 60: Virginia Tech @ West Virginia @ 5 Dec 04:30 PM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 61">
+    <display-name>DAZN CA 61</display-name>
+    <display-name>DAZN CA 61: Benavidez vs. Cieslak @ 5 Dec 06:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 62">
+    <display-name>DAZN CA 62</display-name>
+    <display-name>DAZN CA 62: Benavidez vs. Cieslak: Prelims @ 5 Dec 06:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 63">
+    <display-name>DAZN CA 63</display-name>
+    <display-name>DAZN CA 63: USC @ Washington @ 5 Dec 06:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 64">
+    <display-name>DAZN CA 64</display-name>
+    <display-name>DAZN CA 64: Nebraska @ Iowa @ 5 Dec 06:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 65">
+    <display-name>DAZN CA 65</display-name>
+    <display-name>DAZN CA 65: MLTT - Week 7: Texas Smash vs. Princeton Revolution @ 5 Dec 07:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 66">
+    <display-name>DAZN CA 66</display-name>
+    <display-name>DAZN CA 66: National Havoc Robot League 2026 - Finals – Prime Time Show @ 5 Dec 07:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 67">
+    <display-name>DAZN CA 67</display-name>
+    <display-name>DAZN CA 67: Big Ten Championship: Indiana vs. UCLA @ 5 Dec 08:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 68">
+    <display-name>DAZN CA 68</display-name>
+    <display-name>DAZN CA 68: MLTT - Week 7: New York Slice vs. Bay Area Blasters @ 5 Dec 10:30 PM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 69">
+    <display-name>DAZN CA 69</display-name>
+    <display-name>DAZN CA 69: Gonzaga vs. UCLA @ 5 Dec 11:30 PM ET</display-name>
+  </channel>
+  <channel id="DAZN CA 70">
+    <display-name>DAZN CA 70</display-name>
+    <display-name>DAZN CA 70: NO EVENT</display-name>
+  </channel>
   <channel id="DAZN UK 01">
     <display-name>DAZN UK 01</display-name>
     <display-name>DAZN UK 01: Girls | Day 2: Pitch 2 @ 5 Dec 08:00 AM ET</display-name>
@@ -1827,6 +2107,406 @@
     <display-name>PPV EVENT 40</display-name>
     <display-name>[PPV EVENT 40]</display-name>
   </channel>
+  <channel id="Paramount+ 01">
+    <display-name>Paramount+ 01</display-name>
+    <display-name>Paramount+ 01: World Rugby: Cape Town - Day 1 @ 5 Dec 04:15 AM ET</display-name>
+  </channel>
+  <channel id="Paramount+ 02">
+    <display-name>Paramount+ 02</display-name>
+    <display-name>Paramount+ 02: cbssportshq: Scoreboard Final @ 5 Dec 07:00 AM ET</display-name>
+  </channel>
+  <channel id="Paramount+ 03">
+    <display-name>Paramount+ 03</display-name>
+    <display-name>Paramount+ 03: English Football League: Bolton Wanderers vs. Blackburn Rovers @ 5 Dec 08:20 AM ET</display-name>
+  </channel>
+  <channel id="Paramount+ 04">
+    <display-name>Paramount+ 04</display-name>
+    <display-name>Paramount+ 04: English Football League: Bristol City vs. Swansea City @ 5 Dec 08:20 AM ET</display-name>
+  </channel>
+  <channel id="Paramount+ 05">
+    <display-name>Paramount+ 05</display-name>
+    <display-name>Paramount+ 05: English Football League: Middlesbrough vs. Derby County @ 5 Dec 08:20 AM ET</display-name>
+  </channel>
+  <channel id="Paramount+ 06">
+    <display-name>Paramount+ 06</display-name>
+    <display-name>Paramount+ 06: Serie A: Monza vs. Como @ 5 Dec 09:50 AM ET</display-name>
+  </channel>
+  <channel id="Paramount+ 07">
+    <display-name>Paramount+ 07</display-name>
+    <display-name>Paramount+ 07: UFC: UFC Fight Night em Português @ 5 Dec 10:00 AM ET</display-name>
+  </channel>
+  <channel id="Paramount+ 08">
+    <display-name>Paramount+ 08</display-name>
+    <display-name>Paramount+ 08: UFC: UFC Fight Night: English @ 5 Dec 10:00 AM ET</display-name>
+  </channel>
+  <channel id="Paramount+ 09">
+    <display-name>Paramount+ 09</display-name>
+    <display-name>Paramount+ 09: UFC: UFC Fight Night en Español @ 5 Dec 10:00 AM ET</display-name>
+  </channel>
+  <channel id="Paramount+ 10">
+    <display-name>Paramount+ 10</display-name>
+    <display-name>Paramount+ 10: English Football League: Wolves vs. Southampton @ 5 Dec 10:30 AM ET</display-name>
+  </channel>
+  <channel id="Paramount+ 100">
+    <display-name>Paramount+ 100</display-name>
+    <display-name>Paramount+ 100: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 11">
+    <display-name>Paramount+ 11</display-name>
+    <display-name>Paramount+ 11: English Football League: Norwich City vs. Wrexham @ 5 Dec 10:30 AM ET</display-name>
+  </channel>
+  <channel id="Paramount+ 12">
+    <display-name>Paramount+ 12</display-name>
+    <display-name>Paramount+ 12: English Football League: Charlton Athletic vs. Birmingham City @ 5 Dec 10:30 AM ET</display-name>
+  </channel>
+  <channel id="Paramount+ 13">
+    <display-name>Paramount+ 13</display-name>
+    <display-name>Paramount+ 13: English Football League: Stoke City vs. Queens Park Rangers @ 5 Dec 10:30 AM ET</display-name>
+  </channel>
+  <channel id="Paramount+ 14">
+    <display-name>Paramount+ 14</display-name>
+    <display-name>Paramount+ 14: cbssportshq: Cover 3 @ 5 Dec 11:00 AM ET</display-name>
+  </channel>
+  <channel id="Paramount+ 15">
+    <display-name>Paramount+ 15</display-name>
+    <display-name>Paramount+ 15: cbssportshq: College Football Pregame @ 5 Dec 12:00 PM ET</display-name>
+  </channel>
+  <channel id="Paramount+ 16">
+    <display-name>Paramount+ 16</display-name>
+    <display-name>Paramount+ 16: Serie A: Frosinone vs. Inter @ 5 Dec 12:50 PM ET</display-name>
+  </channel>
+  <channel id="Paramount+ 17">
+    <display-name>Paramount+ 17</display-name>
+    <display-name>Paramount+ 17: cbssportshq: HQ Gameday Scoreboard @ 5 Dec 01:00 PM ET</display-name>
+  </channel>
+  <channel id="Paramount+ 18">
+    <display-name>Paramount+ 18</display-name>
+    <display-name>Paramount+ 18: Scottish Professional Football League: St. Mirren vs. Heart of Midlothian @ 5 Dec 01:25 PM ET</display-name>
+  </channel>
+  <channel id="Paramount+ 19">
+    <display-name>Paramount+ 19</display-name>
+    <display-name>Paramount+ 19: UFC: UFC Fight Night: Multiview @ 5 Dec 02:00 PM ET</display-name>
+  </channel>
+  <channel id="Paramount+ 20">
+    <display-name>Paramount+ 20</display-name>
+    <display-name>Paramount+ 20: cbssportshq: College Football Today+ @ 5 Dec 03:00 PM ET</display-name>
+  </channel>
+  <channel id="Paramount+ 21">
+    <display-name>Paramount+ 21</display-name>
+    <display-name>Paramount+ 21: Concacaf W Championship: USA vs. Mexico @ 5 Dec 03:00 PM ET</display-name>
+  </channel>
+  <channel id="Paramount+ 22">
+    <display-name>Paramount+ 22</display-name>
+    <display-name>Paramount+ 22: cbssportshq: Gameday Pregame @ 5 Dec 03:30 PM ET</display-name>
+  </channel>
+  <channel id="Paramount+ 23">
+    <display-name>Paramount+ 23</display-name>
+    <display-name>Paramount+ 23: Serie A: Napoli vs. Lecce @ 5 Dec 03:35 PM ET</display-name>
+  </channel>
+  <channel id="Paramount+ 24">
+    <display-name>Paramount+ 24</display-name>
+    <display-name>Paramount+ 24: Concacaf Champions Cup: Violette AC vs. Club Sando FC @ 5 Dec 04:50 PM ET</display-name>
+  </channel>
+  <channel id="Paramount+ 25">
+    <display-name>Paramount+ 25</display-name>
+    <display-name>Paramount+ 25: Concacaf W Championship: Jamaica vs. Canada @ 5 Dec 06:00 PM ET</display-name>
+  </channel>
+  <channel id="Paramount+ 26">
+    <display-name>Paramount+ 26</display-name>
+    <display-name>Paramount+ 26: cbssportshq: College Football Postgame @ 5 Dec 07:30 PM ET</display-name>
+  </channel>
+  <channel id="Paramount+ 27">
+    <display-name>Paramount+ 27</display-name>
+    <display-name>Paramount+ 27: Concacaf Champions Cup: Mount Pleasant FA vs. Portmore United FC @ 5 Dec 07:50 PM ET</display-name>
+  </channel>
+  <channel id="Paramount+ 28">
+    <display-name>Paramount+ 28</display-name>
+    <display-name>Paramount+ 28: cbssportshq: Scoreboard &amp; Highlights @ 5 Dec 09:00 PM ET</display-name>
+  </channel>
+  <channel id="Paramount+ 29">
+    <display-name>Paramount+ 29</display-name>
+    <display-name>Paramount+ 29: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 30">
+    <display-name>Paramount+ 30</display-name>
+    <display-name>Paramount+ 30: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 31">
+    <display-name>Paramount+ 31</display-name>
+    <display-name>Paramount+ 31: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 32">
+    <display-name>Paramount+ 32</display-name>
+    <display-name>Paramount+ 32: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 33">
+    <display-name>Paramount+ 33</display-name>
+    <display-name>Paramount+ 33: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 34">
+    <display-name>Paramount+ 34</display-name>
+    <display-name>Paramount+ 34: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 35">
+    <display-name>Paramount+ 35</display-name>
+    <display-name>Paramount+ 35: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 36">
+    <display-name>Paramount+ 36</display-name>
+    <display-name>Paramount+ 36: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 37">
+    <display-name>Paramount+ 37</display-name>
+    <display-name>Paramount+ 37: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 38">
+    <display-name>Paramount+ 38</display-name>
+    <display-name>Paramount+ 38: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 39">
+    <display-name>Paramount+ 39</display-name>
+    <display-name>Paramount+ 39: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 40">
+    <display-name>Paramount+ 40</display-name>
+    <display-name>Paramount+ 40: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 41">
+    <display-name>Paramount+ 41</display-name>
+    <display-name>Paramount+ 41: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 42">
+    <display-name>Paramount+ 42</display-name>
+    <display-name>Paramount+ 42: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 43">
+    <display-name>Paramount+ 43</display-name>
+    <display-name>Paramount+ 43: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 44">
+    <display-name>Paramount+ 44</display-name>
+    <display-name>Paramount+ 44: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 45">
+    <display-name>Paramount+ 45</display-name>
+    <display-name>Paramount+ 45: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 46">
+    <display-name>Paramount+ 46</display-name>
+    <display-name>Paramount+ 46: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 47">
+    <display-name>Paramount+ 47</display-name>
+    <display-name>Paramount+ 47: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 48">
+    <display-name>Paramount+ 48</display-name>
+    <display-name>Paramount+ 48: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 49">
+    <display-name>Paramount+ 49</display-name>
+    <display-name>Paramount+ 49: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 50">
+    <display-name>Paramount+ 50</display-name>
+    <display-name>Paramount+ 50: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 51">
+    <display-name>Paramount+ 51</display-name>
+    <display-name>Paramount+ 51: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 52">
+    <display-name>Paramount+ 52</display-name>
+    <display-name>Paramount+ 52: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 53">
+    <display-name>Paramount+ 53</display-name>
+    <display-name>Paramount+ 53: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 54">
+    <display-name>Paramount+ 54</display-name>
+    <display-name>Paramount+ 54: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 55">
+    <display-name>Paramount+ 55</display-name>
+    <display-name>Paramount+ 55: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 56">
+    <display-name>Paramount+ 56</display-name>
+    <display-name>Paramount+ 56: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 57">
+    <display-name>Paramount+ 57</display-name>
+    <display-name>Paramount+ 57: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 58">
+    <display-name>Paramount+ 58</display-name>
+    <display-name>Paramount+ 58: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 59">
+    <display-name>Paramount+ 59</display-name>
+    <display-name>Paramount+ 59: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 60">
+    <display-name>Paramount+ 60</display-name>
+    <display-name>Paramount+ 60: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 61">
+    <display-name>Paramount+ 61</display-name>
+    <display-name>Paramount+ 61: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 62">
+    <display-name>Paramount+ 62</display-name>
+    <display-name>Paramount+ 62: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 63">
+    <display-name>Paramount+ 63</display-name>
+    <display-name>Paramount+ 63: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 64">
+    <display-name>Paramount+ 64</display-name>
+    <display-name>Paramount+ 64: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 65">
+    <display-name>Paramount+ 65</display-name>
+    <display-name>Paramount+ 65: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 66">
+    <display-name>Paramount+ 66</display-name>
+    <display-name>Paramount+ 66: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 67">
+    <display-name>Paramount+ 67</display-name>
+    <display-name>Paramount+ 67: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 68">
+    <display-name>Paramount+ 68</display-name>
+    <display-name>Paramount+ 68: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 69">
+    <display-name>Paramount+ 69</display-name>
+    <display-name>Paramount+ 69: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 70">
+    <display-name>Paramount+ 70</display-name>
+    <display-name>Paramount+ 70: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 71">
+    <display-name>Paramount+ 71</display-name>
+    <display-name>Paramount+ 71: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 72">
+    <display-name>Paramount+ 72</display-name>
+    <display-name>Paramount+ 72: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 73">
+    <display-name>Paramount+ 73</display-name>
+    <display-name>Paramount+ 73: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 74">
+    <display-name>Paramount+ 74</display-name>
+    <display-name>Paramount+ 74: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 75">
+    <display-name>Paramount+ 75</display-name>
+    <display-name>Paramount+ 75: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 76">
+    <display-name>Paramount+ 76</display-name>
+    <display-name>Paramount+ 76: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 77">
+    <display-name>Paramount+ 77</display-name>
+    <display-name>Paramount+ 77: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 78">
+    <display-name>Paramount+ 78</display-name>
+    <display-name>Paramount+ 78: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 79">
+    <display-name>Paramount+ 79</display-name>
+    <display-name>Paramount+ 79: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 80">
+    <display-name>Paramount+ 80</display-name>
+    <display-name>Paramount+ 80: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 81">
+    <display-name>Paramount+ 81</display-name>
+    <display-name>Paramount+ 81: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 82">
+    <display-name>Paramount+ 82</display-name>
+    <display-name>Paramount+ 82: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 83">
+    <display-name>Paramount+ 83</display-name>
+    <display-name>Paramount+ 83: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 84">
+    <display-name>Paramount+ 84</display-name>
+    <display-name>Paramount+ 84: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 85">
+    <display-name>Paramount+ 85</display-name>
+    <display-name>Paramount+ 85: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 86">
+    <display-name>Paramount+ 86</display-name>
+    <display-name>Paramount+ 86: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 87">
+    <display-name>Paramount+ 87</display-name>
+    <display-name>Paramount+ 87: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 88">
+    <display-name>Paramount+ 88</display-name>
+    <display-name>Paramount+ 88: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 89">
+    <display-name>Paramount+ 89</display-name>
+    <display-name>Paramount+ 89: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 90">
+    <display-name>Paramount+ 90</display-name>
+    <display-name>Paramount+ 90: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 91">
+    <display-name>Paramount+ 91</display-name>
+    <display-name>Paramount+ 91: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 92">
+    <display-name>Paramount+ 92</display-name>
+    <display-name>Paramount+ 92: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 93">
+    <display-name>Paramount+ 93</display-name>
+    <display-name>Paramount+ 93: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 94">
+    <display-name>Paramount+ 94</display-name>
+    <display-name>Paramount+ 94: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 95">
+    <display-name>Paramount+ 95</display-name>
+    <display-name>Paramount+ 95: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 96">
+    <display-name>Paramount+ 96</display-name>
+    <display-name>Paramount+ 96: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 97">
+    <display-name>Paramount+ 97</display-name>
+    <display-name>Paramount+ 97: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 98">
+    <display-name>Paramount+ 98</display-name>
+    <display-name>Paramount+ 98: NO EVENT</display-name>
+  </channel>
+  <channel id="Paramount+ 99">
+    <display-name>Paramount+ 99</display-name>
+    <display-name>Paramount+ 99: NO EVENT</display-name>
+  </channel>
   <channel id="Paramount+ AU 01">
     <display-name>Paramount+ AU 01</display-name>
     <display-name>Paramount+ AU 01: UFC Fight Night in English @ 6 Dec 02:00 AM Sydney</display-name>
@@ -2227,6 +2907,277 @@
     <display-name>Stan AU 50</display-name>
     <display-name>Stan AU 50: NO EVENT</display-name>
   </channel>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 01">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 02">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 03">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 04">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 05">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 06">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 07">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 08">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 09">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 10">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 11">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 12">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 13">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 14">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 15">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 16">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 17">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 18">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 19">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 20">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 21">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 22">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 23">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 24">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 25">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 26">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 27">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 28">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 29">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 30">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 31">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 32">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 33">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 34">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 35">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 36">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 37">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 38">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 39">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 40">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 41">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 42">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 43">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 44">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 45">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 46">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 47">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 48">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 49">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 50">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 51">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 52">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 53">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 54">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 55">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 56">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 57">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 58">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 59">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 60">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206023000 +0000" channel="DAZN CA 61">
+    <title lang="en">Benavidez vs. Cieslak ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 10:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206023000 +0000" stop="20261207010000 +0000" channel="DAZN CA 61">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206023000 +0000" channel="DAZN CA 62">
+    <title lang="en">Benavidez vs. Cieslak: Prelims ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 10:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206023000 +0000" stop="20261207010000 +0000" channel="DAZN CA 62">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206023000 +0000" channel="DAZN CA 63">
+    <title lang="en">USC @ Washington ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 10:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206023000 +0000" stop="20261207010000 +0000" channel="DAZN CA 63">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206023000 +0000" channel="DAZN CA 64">
+    <title lang="en">Nebraska @ Iowa ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 10:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206023000 +0000" stop="20261207010000 +0000" channel="DAZN CA 64">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206033000 +0000" channel="DAZN CA 65">
+    <title lang="en">MLTT ᴸᶦᵛᵉ</title>
+    <desc lang="en">Week 7: Texas Smash vs. Princeton Revolution · Sun 06 Dec 11:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206033000 +0000" stop="20261207010000 +0000" channel="DAZN CA 65">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206033000 +0000" channel="DAZN CA 66">
+    <title lang="en">National Havoc Robot League 2026 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Finals – Prime Time Show · Sun 06 Dec 11:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206033000 +0000" stop="20261207010000 +0000" channel="DAZN CA 66">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206043000 +0000" channel="DAZN CA 67">
+    <title lang="en">Big Ten Championship: Indiana vs. UCLA ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 12:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206043000 +0000" stop="20261207010000 +0000" channel="DAZN CA 67">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206013000 +0000" channel="DAZN CA 68">
+    <title lang="en">Live in 3 hours</title>
+    <desc lang="en">MLTT starts Sun 06 Dec 2:30 PM · Week 7: New York Slice vs. Bay Area Blasters</desc>
+  </programme>
+  <programme start="20261206013000 +0000" stop="20261206033000 +0000" channel="DAZN CA 68">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">MLTT starts Sun 06 Dec 2:30 PM · Week 7: New York Slice vs. Bay Area Blasters</desc>
+  </programme>
+  <programme start="20261206033000 +0000" stop="20261206070000 +0000" channel="DAZN CA 68">
+    <title lang="en">MLTT ᴸᶦᵛᵉ</title>
+    <desc lang="en">Week 7: New York Slice vs. Bay Area Blasters · Sun 06 Dec 2:30 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206070000 +0000" stop="20261207010000 +0000" channel="DAZN CA 68">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206023000 +0000" channel="DAZN CA 69">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Gonzaga vs. UCLA starts Sun 06 Dec 3:30 PM</desc>
+  </programme>
+  <programme start="20261206023000 +0000" stop="20261206043000 +0000" channel="DAZN CA 69">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Gonzaga vs. UCLA starts Sun 06 Dec 3:30 PM</desc>
+  </programme>
+  <programme start="20261206043000 +0000" stop="20261206080000 +0000" channel="DAZN CA 69">
+    <title lang="en">Gonzaga vs. UCLA ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 3:30 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206080000 +0000" stop="20261207010000 +0000" channel="DAZN CA 69">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN CA 70">
+    <title lang="en">No Event Today</title>
+  </programme>
   <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN UK 01">
     <title lang="en">No Event Today</title>
   </programme>
@@ -4814,6 +5765,335 @@
     <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="PPV EVENT 40">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 01">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 02">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 03">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 04">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 05">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 06">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 07">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 08">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 09">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 10">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 100">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 11">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 12">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 13">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 14">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 15">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 16">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 17">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 18">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 19">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 20">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 21">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 22">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 23">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206012000 +0000" channel="Paramount+ 24">
+    <title lang="en">Concacaf Champions Cup: Violette AC vs. Club Sando FC ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 8:50 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206012000 +0000" stop="20261207010000 +0000" channel="Paramount+ 24">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206023000 +0000" channel="Paramount+ 25">
+    <title lang="en">Concacaf W Championship: Jamaica vs. Canada ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 10:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206023000 +0000" stop="20261207010000 +0000" channel="Paramount+ 25">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206040000 +0000" channel="Paramount+ 26">
+    <title lang="en">cbssportshq: College Football Postgame ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 11:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206040000 +0000" stop="20261207010000 +0000" channel="Paramount+ 26">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206042000 +0000" channel="Paramount+ 27">
+    <title lang="en">Concacaf Champions Cup: Mount Pleasant FA vs. Portmore United FC ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 11:50 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206042000 +0000" stop="20261207010000 +0000" channel="Paramount+ 27">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206020000 +0000" channel="Paramount+ 28">
+    <title lang="en">Live in 1 hour</title>
+    <desc lang="en">cbssportshq: Scoreboard &amp; Highlights starts Sun 06 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261206020000 +0000" stop="20261206053000 +0000" channel="Paramount+ 28">
+    <title lang="en">cbssportshq: Scoreboard &amp; Highlights ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 1:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206053000 +0000" stop="20261207010000 +0000" channel="Paramount+ 28">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 29">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 30">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 31">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 32">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 33">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 34">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 35">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 36">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 37">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 38">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 39">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 40">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 41">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 42">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 43">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 44">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 45">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 46">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 47">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 48">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 49">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 50">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 51">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 52">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 53">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 54">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 55">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 56">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 57">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 58">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 59">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 60">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 61">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 62">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 63">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 64">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 65">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 66">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 67">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 68">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 69">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 70">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 71">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 72">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 73">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 74">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 75">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 76">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 77">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 78">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 79">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 80">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 81">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 82">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 83">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 84">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 85">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 86">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 87">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 88">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 89">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 90">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 91">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 92">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 93">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 94">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 95">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 96">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 97">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 98">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ 99">
     <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="Paramount+ AU 01">
