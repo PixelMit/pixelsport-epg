@@ -1369,11 +1369,11 @@
   </channel>
   <channel id="LIVE EVENT 02">
     <display-name>LIVE EVENT 02</display-name>
-    <display-name>LIVE EVENT 02 - 12pm Snowball Derby Five Flags</display-name>
+    <display-name>LIVE EVENT 02 - NO EVENT</display-name>
   </channel>
   <channel id="LIVE EVENT 03">
     <display-name>LIVE EVENT 03</display-name>
-    <display-name>LIVE EVENT 03 - 12pm Redstall v Brankaer</display-name>
+    <display-name>LIVE EVENT 03 - NO EVENT</display-name>
   </channel>
   <channel id="LIVE EVENT 04">
     <display-name>LIVE EVENT 04</display-name>
@@ -4238,93 +4238,11 @@
   <programme start="20261206230000 +0000" stop="20261207230000 +0000" channel="LIVE EVENT 01">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 18 hours</title>
-    <desc lang="en">Snowball Derby Five Flags starts Tue 08 Dec 4:00 AM</desc>
+  <programme start="20261206230000 +0000" stop="20261207230000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261207010000 +0000" stop="20261207030000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 16 hours</title>
-    <desc lang="en">Snowball Derby Five Flags starts Tue 08 Dec 4:00 AM</desc>
-  </programme>
-  <programme start="20261207030000 +0000" stop="20261207050000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 14 hours</title>
-    <desc lang="en">Snowball Derby Five Flags starts Tue 08 Dec 4:00 AM</desc>
-  </programme>
-  <programme start="20261207050000 +0000" stop="20261207070000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 12 hours</title>
-    <desc lang="en">Snowball Derby Five Flags starts Tue 08 Dec 4:00 AM</desc>
-  </programme>
-  <programme start="20261207070000 +0000" stop="20261207090000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 10 hours</title>
-    <desc lang="en">Snowball Derby Five Flags starts Tue 08 Dec 4:00 AM</desc>
-  </programme>
-  <programme start="20261207090000 +0000" stop="20261207110000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 8 hours</title>
-    <desc lang="en">Snowball Derby Five Flags starts Tue 08 Dec 4:00 AM</desc>
-  </programme>
-  <programme start="20261207110000 +0000" stop="20261207130000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 6 hours</title>
-    <desc lang="en">Snowball Derby Five Flags starts Tue 08 Dec 4:00 AM</desc>
-  </programme>
-  <programme start="20261207130000 +0000" stop="20261207150000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 4 hours</title>
-    <desc lang="en">Snowball Derby Five Flags starts Tue 08 Dec 4:00 AM</desc>
-  </programme>
-  <programme start="20261207150000 +0000" stop="20261207170000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 2 hours</title>
-    <desc lang="en">Snowball Derby Five Flags starts Tue 08 Dec 4:00 AM</desc>
-  </programme>
-  <programme start="20261207170000 +0000" stop="20261207200000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Snowball Derby Five Flags ᴸᶦᵛᵉ</title>
-    <desc lang="en">Tue 08 Dec 4:00 AM</desc>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20261207200000 +0000" stop="20261207230000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Signing off</title>
-  </programme>
-  <programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 18 hours</title>
-    <desc lang="en">Redstall v Brankaer starts Tue 08 Dec 4:00 AM</desc>
-  </programme>
-  <programme start="20261207010000 +0000" stop="20261207030000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 16 hours</title>
-    <desc lang="en">Redstall v Brankaer starts Tue 08 Dec 4:00 AM</desc>
-  </programme>
-  <programme start="20261207030000 +0000" stop="20261207050000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 14 hours</title>
-    <desc lang="en">Redstall v Brankaer starts Tue 08 Dec 4:00 AM</desc>
-  </programme>
-  <programme start="20261207050000 +0000" stop="20261207070000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 12 hours</title>
-    <desc lang="en">Redstall v Brankaer starts Tue 08 Dec 4:00 AM</desc>
-  </programme>
-  <programme start="20261207070000 +0000" stop="20261207090000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 10 hours</title>
-    <desc lang="en">Redstall v Brankaer starts Tue 08 Dec 4:00 AM</desc>
-  </programme>
-  <programme start="20261207090000 +0000" stop="20261207110000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 8 hours</title>
-    <desc lang="en">Redstall v Brankaer starts Tue 08 Dec 4:00 AM</desc>
-  </programme>
-  <programme start="20261207110000 +0000" stop="20261207130000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 6 hours</title>
-    <desc lang="en">Redstall v Brankaer starts Tue 08 Dec 4:00 AM</desc>
-  </programme>
-  <programme start="20261207130000 +0000" stop="20261207150000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 4 hours</title>
-    <desc lang="en">Redstall v Brankaer starts Tue 08 Dec 4:00 AM</desc>
-  </programme>
-  <programme start="20261207150000 +0000" stop="20261207170000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 2 hours</title>
-    <desc lang="en">Redstall v Brankaer starts Tue 08 Dec 4:00 AM</desc>
-  </programme>
-  <programme start="20261207170000 +0000" stop="20261207200000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Redstall v Brankaer ᴸᶦᵛᵉ</title>
-    <desc lang="en">Tue 08 Dec 4:00 AM</desc>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20261207200000 +0000" stop="20261207230000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Signing off</title>
+  <programme start="20261206230000 +0000" stop="20261207230000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261206230000 +0000" stop="20261207013000 +0000" channel="LIVE EVENT 04">
     <title lang="en">Fury FC ᴸᶦᵛᵉ</title>
