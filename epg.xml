@@ -1509,19 +1509,19 @@
   </channel>
   <channel id="NBA 01">
     <display-name>NBA 01</display-name>
-    <display-name>NBA 01: Celtics vs. Pistons @ 5 Dec 06:58 PM ET</display-name>
+    <display-name>NBA 01: Suns vs. Rockets @ 6 Dec 03:28 PM ET</display-name>
   </channel>
   <channel id="NBA 02">
     <display-name>NBA 02</display-name>
-    <display-name>NBA 02: Grizzlies vs. Trail Blazers @ 5 Dec 09:58 PM ET</display-name>
+    <display-name>NBA 02: Bucks vs. Jazz @ 6 Dec 04:58 PM ET</display-name>
   </channel>
   <channel id="NBA 03">
     <display-name>NBA 03</display-name>
-    <display-name>NBA 03: NO EVENT</display-name>
+    <display-name>NBA 03: Wizards vs. Knicks @ 6 Dec 05:58 PM ET</display-name>
   </channel>
   <channel id="NBA 04">
     <display-name>NBA 04</display-name>
-    <display-name>NBA 04: NO EVENT</display-name>
+    <display-name>NBA 04: Magic vs. Cavaliers @ 6 Dec 05:58 PM ET</display-name>
   </channel>
   <channel id="NBA 05">
     <display-name>NBA 05</display-name>
@@ -6602,17 +6602,113 @@
   <programme start="20261206130000 +0000" stop="20261207130000 +0000" channel="LIVE EVENT 36">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261206130000 +0000" stop="20261207130000 +0000" channel="NBA 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261206130000 +0000" stop="20261206142800 +0000" channel="NBA 01">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Suns vs. Rockets starts Mon 07 Dec 7:28 AM</desc>
   </programme>
-  <programme start="20261206130000 +0000" stop="20261207130000 +0000" channel="NBA 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261206142800 +0000" stop="20261206162800 +0000" channel="NBA 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Suns vs. Rockets starts Mon 07 Dec 7:28 AM</desc>
   </programme>
-  <programme start="20261206130000 +0000" stop="20261207130000 +0000" channel="NBA 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261206162800 +0000" stop="20261206182800 +0000" channel="NBA 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Suns vs. Rockets starts Mon 07 Dec 7:28 AM</desc>
   </programme>
-  <programme start="20261206130000 +0000" stop="20261207130000 +0000" channel="NBA 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261206182800 +0000" stop="20261206202800 +0000" channel="NBA 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Suns vs. Rockets starts Mon 07 Dec 7:28 AM</desc>
+  </programme>
+  <programme start="20261206202800 +0000" stop="20261206225800 +0000" channel="NBA 01">
+    <title lang="en">Suns vs. Rockets ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 07 Dec 7:28 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206225800 +0000" stop="20261207130000 +0000" channel="NBA 01">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206130000 +0000" stop="20261206135800 +0000" channel="NBA 02">
+    <title lang="en">Live in 9 hours</title>
+    <desc lang="en">Bucks vs. Jazz starts Mon 07 Dec 8:58 AM</desc>
+  </programme>
+  <programme start="20261206135800 +0000" stop="20261206155800 +0000" channel="NBA 02">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Bucks vs. Jazz starts Mon 07 Dec 8:58 AM</desc>
+  </programme>
+  <programme start="20261206155800 +0000" stop="20261206175800 +0000" channel="NBA 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Bucks vs. Jazz starts Mon 07 Dec 8:58 AM</desc>
+  </programme>
+  <programme start="20261206175800 +0000" stop="20261206195800 +0000" channel="NBA 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Bucks vs. Jazz starts Mon 07 Dec 8:58 AM</desc>
+  </programme>
+  <programme start="20261206195800 +0000" stop="20261206215800 +0000" channel="NBA 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Bucks vs. Jazz starts Mon 07 Dec 8:58 AM</desc>
+  </programme>
+  <programme start="20261206215800 +0000" stop="20261207002800 +0000" channel="NBA 02">
+    <title lang="en">Bucks vs. Jazz ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 07 Dec 8:58 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261207002800 +0000" stop="20261207130000 +0000" channel="NBA 02">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206130000 +0000" stop="20261206145800 +0000" channel="NBA 03">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Wizards vs. Knicks starts Mon 07 Dec 9:58 AM</desc>
+  </programme>
+  <programme start="20261206145800 +0000" stop="20261206165800 +0000" channel="NBA 03">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Wizards vs. Knicks starts Mon 07 Dec 9:58 AM</desc>
+  </programme>
+  <programme start="20261206165800 +0000" stop="20261206185800 +0000" channel="NBA 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Wizards vs. Knicks starts Mon 07 Dec 9:58 AM</desc>
+  </programme>
+  <programme start="20261206185800 +0000" stop="20261206205800 +0000" channel="NBA 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Wizards vs. Knicks starts Mon 07 Dec 9:58 AM</desc>
+  </programme>
+  <programme start="20261206205800 +0000" stop="20261206225800 +0000" channel="NBA 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Wizards vs. Knicks starts Mon 07 Dec 9:58 AM</desc>
+  </programme>
+  <programme start="20261206225800 +0000" stop="20261207012800 +0000" channel="NBA 03">
+    <title lang="en">Wizards vs. Knicks ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 07 Dec 9:58 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261207012800 +0000" stop="20261207130000 +0000" channel="NBA 03">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206130000 +0000" stop="20261206145800 +0000" channel="NBA 04">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Magic vs. Cavaliers starts Mon 07 Dec 9:58 AM</desc>
+  </programme>
+  <programme start="20261206145800 +0000" stop="20261206165800 +0000" channel="NBA 04">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Magic vs. Cavaliers starts Mon 07 Dec 9:58 AM</desc>
+  </programme>
+  <programme start="20261206165800 +0000" stop="20261206185800 +0000" channel="NBA 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Magic vs. Cavaliers starts Mon 07 Dec 9:58 AM</desc>
+  </programme>
+  <programme start="20261206185800 +0000" stop="20261206205800 +0000" channel="NBA 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Magic vs. Cavaliers starts Mon 07 Dec 9:58 AM</desc>
+  </programme>
+  <programme start="20261206205800 +0000" stop="20261206225800 +0000" channel="NBA 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Magic vs. Cavaliers starts Mon 07 Dec 9:58 AM</desc>
+  </programme>
+  <programme start="20261206225800 +0000" stop="20261207012800 +0000" channel="NBA 04">
+    <title lang="en">Magic vs. Cavaliers ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 07 Dec 9:58 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261207012800 +0000" stop="20261207130000 +0000" channel="NBA 04">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261206130000 +0000" stop="20261207130000 +0000" channel="NBA 05">
     <title lang="en">No Event Today</title>
