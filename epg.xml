@@ -1,5 +1,805 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv generator-info-name="PixelSport">
+  <channel id="DAZN UK 01">
+    <display-name>DAZN UK 01</display-name>
+    <display-name>DAZN UK 01: Girls | Day 2: Pitch 2 @ 5 Dec 08:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 02">
+    <display-name>DAZN UK 02</display-name>
+    <display-name>DAZN UK 02: Boys | Day 2: Pitch 2 @ 5 Dec 09:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 03">
+    <display-name>DAZN UK 03</display-name>
+    <display-name>DAZN UK 03: LDF FC vs. Linare FC @ 5 Dec 10:15 AM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 04">
+    <display-name>DAZN UK 04</display-name>
+    <display-name>DAZN UK 04: Girls | Day 2: Pitch 1 @ 5 Dec 10:30 AM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 05">
+    <display-name>DAZN UK 05</display-name>
+    <display-name>DAZN UK 05: Azerbaijan vs. Saudi Arabia @ 5 Dec 11:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 06">
+    <display-name>DAZN UK 06</display-name>
+    <display-name>DAZN UK 06: Boys | Day 2: Pitch 1 @ 5 Dec 11:30 AM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 07">
+    <display-name>DAZN UK 07</display-name>
+    <display-name>DAZN UK 07: RWS Superfight: Kan Nakamura vs. Samingdet @ 5 Dec 12:10 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 08">
+    <display-name>DAZN UK 08</display-name>
+    <display-name>DAZN UK 08: FCB Nyasa Big Bullets vs. Kamuzu Barracks FC @ 5 Dec 01:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 09">
+    <display-name>DAZN UK 09</display-name>
+    <display-name>DAZN UK 09: Muzinga vs. Inter Star @ 5 Dec 01:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 10">
+    <display-name>DAZN UK 10</display-name>
+    <display-name>DAZN UK 10: Inter Club vs. AS Vegas @ 5 Dec 01:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 100">
+    <display-name>DAZN UK 100</display-name>
+    <display-name>DAZN UK 100: Gonzaga vs. UCLA @ 6 Dec 04:30 AM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 11">
+    <display-name>DAZN UK 11</display-name>
+    <display-name>DAZN UK 11: Kitwe United vs. Chambishi FC @ 5 Dec 01:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 12">
+    <display-name>DAZN UK 12</display-name>
+    <display-name>DAZN UK 12: Zambia U17 vs. Zimbabwe U17 @ 5 Dec 01:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 13">
+    <display-name>DAZN UK 13</display-name>
+    <display-name>DAZN UK 13: Karonga United vs. Blue Eagles @ 5 Dec 01:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 14">
+    <display-name>DAZN UK 14</display-name>
+    <display-name>DAZN UK 14: Mbuni FC vs. Bandari FC @ 5 Dec 01:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 15">
+    <display-name>DAZN UK 15</display-name>
+    <display-name>DAZN UK 15: Mitundu Baptist vs. Moyale Barracks @ 5 Dec 01:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 16">
+    <display-name>DAZN UK 16</display-name>
+    <display-name>DAZN UK 16: Creck Sporting FC vs. Masters FC @ 5 Dec 01:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 17">
+    <display-name>DAZN UK 17</display-name>
+    <display-name>DAZN UK 17: Flambeau du Centre vs. Ngozi City @ 5 Dec 01:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 18">
+    <display-name>DAZN UK 18</display-name>
+    <display-name>DAZN UK 18: Panthere Noir vs Vision FC @ 5 Dec 01:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 19">
+    <display-name>DAZN UK 19</display-name>
+    <display-name>DAZN UK 19: Burayu vs. Arba Minch @ 5 Dec 01:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 20">
+    <display-name>DAZN UK 20</display-name>
+    <display-name>DAZN UK 20: Prince Fahad Bin Jalawi Cup @ 5 Dec 01:05 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 21">
+    <display-name>DAZN UK 21</display-name>
+    <display-name>DAZN UK 21: College GameDay - Dec 5 @ 5 Dec 02:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 22">
+    <display-name>DAZN UK 22</display-name>
+    <display-name>DAZN UK 22: Bantu FC vs. Majantja FC @ 5 Dec 02:15 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 23">
+    <display-name>DAZN UK 23</display-name>
+    <display-name>DAZN UK 23: USGN vs. AS GNN @ 5 Dec 03:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 24">
+    <display-name>DAZN UK 24</display-name>
+    <display-name>DAZN UK 24: National Havoc Robot League 2026 - Finals - KO Show @ 5 Dec 03:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 25">
+    <display-name>DAZN UK 25</display-name>
+    <display-name>DAZN UK 25: Vitória Guimarães vs. CA Queluz @ 5 Dec 03:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 26">
+    <display-name>DAZN UK 26</display-name>
+    <display-name>DAZN UK 26: Sporting vs. Porto @ 5 Dec 03:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 27">
+    <display-name>DAZN UK 27</display-name>
+    <display-name>DAZN UK 27: USS Kraké vs. Dynamo FC @ 5 Dec 03:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 28">
+    <display-name>DAZN UK 28</display-name>
+    <display-name>DAZN UK 28: Sobemap FC vs. Djèffa FC @ 5 Dec 03:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 29">
+    <display-name>DAZN UK 29</display-name>
+    <display-name>DAZN UK 29: JU Kintélé vs. RC Brazzaville @ 5 Dec 03:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 30">
+    <display-name>DAZN UK 30</display-name>
+    <display-name>DAZN UK 30: Sahel SC vs. AS UAM @ 5 Dec 03:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 31">
+    <display-name>DAZN UK 31</display-name>
+    <display-name>DAZN UK 31: Yeka vs. Homosha Shenga @ 5 Dec 03:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 32">
+    <display-name>DAZN UK 32</display-name>
+    <display-name>DAZN UK 32: ESPI vs. 2 Plateaux FC @ 5 Dec 03:30 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 33">
+    <display-name>DAZN UK 33</display-name>
+    <display-name>DAZN UK 33: FocuSport FC vs. ASF Bobo @ 5 Dec 03:30 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 34">
+    <display-name>DAZN UK 34</display-name>
+    <display-name>DAZN UK 34: Ovarense vs. Esgueira @ 5 Dec 04:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 35">
+    <display-name>DAZN UK 35</display-name>
+    <display-name>DAZN UK 35: OKTAGON 99: Aras vs. Flores @ 5 Dec 04:45 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 36">
+    <display-name>DAZN UK 36</display-name>
+    <display-name>DAZN UK 36: Papua New Guinea vs. Ghana @ 5 Dec 05:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 37">
+    <display-name>DAZN UK 37</display-name>
+    <display-name>DAZN UK 37: South Africa vs. Uzbekistan @ 5 Dec 05:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 38">
+    <display-name>DAZN UK 38</display-name>
+    <display-name>DAZN UK 38: Memphis @ Baylor @ 5 Dec 05:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 39">
+    <display-name>DAZN UK 39</display-name>
+    <display-name>DAZN UK 39: SENSHI 34 @ 5 Dec 05:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 40">
+    <display-name>DAZN UK 40</display-name>
+    <display-name>DAZN UK 40: Ohio State @ Rutgers @ 5 Dec 05:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 41">
+    <display-name>DAZN UK 41</display-name>
+    <display-name>DAZN UK 41: Força Lleida vs. Tenerife @ 5 Dec 05:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 42">
+    <display-name>DAZN UK 42</display-name>
+    <display-name>DAZN UK 42: Chinese Taipei vs. Ecuador @ 5 Dec 05:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 43">
+    <display-name>DAZN UK 43</display-name>
+    <display-name>DAZN UK 43: Arizona @ St. John's @ 5 Dec 05:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 44">
+    <display-name>DAZN UK 44</display-name>
+    <display-name>DAZN UK 44: Saint Quentin vs. Nanterre 92 @ 5 Dec 05:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 45">
+    <display-name>DAZN UK 45</display-name>
+    <display-name>DAZN UK 45: Thunder Bay, ON - Day 5 - Men’s Quarter-Finals @ 5 Dec 05:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 46">
+    <display-name>DAZN UK 46</display-name>
+    <display-name>DAZN UK 46: Louisville vs. Michigan @ 5 Dec 05:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 47">
+    <display-name>DAZN UK 47</display-name>
+    <display-name>DAZN UK 47: Arizona State @ Oklahoma @ 5 Dec 05:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 48">
+    <display-name>DAZN UK 48</display-name>
+    <display-name>DAZN UK 48: ACC Championship: Wake Forest vs. Miami @ 5 Dec 05:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 49">
+    <display-name>DAZN UK 49</display-name>
+    <display-name>DAZN UK 49: Walker vs. Rocha: Prelims @ 5 Dec 05:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 50">
+    <display-name>DAZN UK 50</display-name>
+    <display-name>DAZN UK 50: MAC Championship: Toledo vs. Buffalo @ 5 Dec 05:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 51">
+    <display-name>DAZN UK 51</display-name>
+    <display-name>DAZN UK 51: Frosinone vs. Inter @ 5 Dec 05:15 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 52">
+    <display-name>DAZN UK 52</display-name>
+    <display-name>DAZN UK 52: Le Mans vs. Chorale Roanne @ 5 Dec 05:30 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 53">
+    <display-name>DAZN UK 53</display-name>
+    <display-name>DAZN UK 53: Boulazac vs. Nancy @ 5 Dec 05:30 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 54">
+    <display-name>DAZN UK 54</display-name>
+    <display-name>DAZN UK 54: Tofaş vs. Galatasaray @ 5 Dec 05:30 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 55">
+    <display-name>DAZN UK 55</display-name>
+    <display-name>DAZN UK 55: Braga vs. Benfica @ 5 Dec 06:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 56">
+    <display-name>DAZN UK 56</display-name>
+    <display-name>DAZN UK 56: Red Wings @ Bruins @ 5 Dec 06:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 57">
+    <display-name>DAZN UK 57</display-name>
+    <display-name>DAZN UK 57: Limoges vs. Cholet @ 5 Dec 06:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 58">
+    <display-name>DAZN UK 58</display-name>
+    <display-name>DAZN UK 58: MMA Bushido 106: Frankfurt, Germany @ 5 Dec 06:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 59">
+    <display-name>DAZN UK 59</display-name>
+    <display-name>DAZN UK 59: Gravelines-Dunkerque vs. Élan Chalon @ 5 Dec 06:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 60">
+    <display-name>DAZN UK 60</display-name>
+    <display-name>DAZN UK 60: Panthers @ Canadiens @ 5 Dec 06:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 61">
+    <display-name>DAZN UK 61</display-name>
+    <display-name>DAZN UK 61: Obradoiro vs. Bilbao @ 5 Dec 06:30 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 62">
+    <display-name>DAZN UK 62</display-name>
+    <display-name>DAZN UK 62: TCU @ Notre Dame @ 5 Dec 07:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 63">
+    <display-name>DAZN UK 63</display-name>
+    <display-name>DAZN UK 63: Walker vs. Rocha @ 5 Dec 07:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 64">
+    <display-name>DAZN UK 64</display-name>
+    <display-name>DAZN UK 64: Oklahoma vs. Michigan @ 5 Dec 07:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 65">
+    <display-name>DAZN UK 65</display-name>
+    <display-name>DAZN UK 65: Blue Jackets @ Predators @ 5 Dec 07:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 66">
+    <display-name>DAZN UK 66</display-name>
+    <display-name>DAZN UK 66: Indiana @ Northwestern @ 5 Dec 07:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 67">
+    <display-name>DAZN UK 67</display-name>
+    <display-name>DAZN UK 67: Bourg vs. Dijon @ 5 Dec 07:30 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 68">
+    <display-name>DAZN UK 68</display-name>
+    <display-name>DAZN UK 68: Drake @ Michigan State @ 5 Dec 07:30 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 69">
+    <display-name>DAZN UK 69</display-name>
+    <display-name>DAZN UK 69: Napoli vs. Lecce @ 5 Dec 07:45 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 70">
+    <display-name>DAZN UK 70</display-name>
+    <display-name>DAZN UK 70: Oktagon Roma: 30 Years @ 5 Dec 07:50 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 71">
+    <display-name>DAZN UK 71</display-name>
+    <display-name>DAZN UK 71: Zaragoza vs. Breogán @ 5 Dec 08:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 72">
+    <display-name>DAZN UK 72</display-name>
+    <display-name>DAZN UK 72: Devils @ Penguins @ 5 Dec 08:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 73">
+    <display-name>DAZN UK 73</display-name>
+    <display-name>DAZN UK 73: Capitals @ Flames @ 5 Dec 08:30 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 74">
+    <display-name>DAZN UK 74</display-name>
+    <display-name>DAZN UK 74: USC @ Oregon @ 5 Dec 09:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 75">
+    <display-name>DAZN UK 75</display-name>
+    <display-name>DAZN UK 75: Póvoa vs. Oliveirense @ 5 Dec 09:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 76">
+    <display-name>DAZN UK 76</display-name>
+    <display-name>DAZN UK 76: SEC Championship: Texas vs. Georgia @ 5 Dec 09:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 77">
+    <display-name>DAZN UK 77</display-name>
+    <display-name>DAZN UK 77: PPL Miami - Day 3 @ 5 Dec 09:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 78">
+    <display-name>DAZN UK 78</display-name>
+    <display-name>DAZN UK 78: Thunder Bay, ON - Day 5 - Women’s Quarter-Finals @ 5 Dec 09:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 79">
+    <display-name>DAZN UK 79</display-name>
+    <display-name>DAZN UK 79: UConn @ Maryland @ 5 Dec 09:30 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 80">
+    <display-name>DAZN UK 80</display-name>
+    <display-name>DAZN UK 80: Virginia Tech @ West Virginia @ 5 Dec 09:30 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 81">
+    <display-name>DAZN UK 81</display-name>
+    <display-name>DAZN UK 81: Texas State @ Houston @ 5 Dec 10:30 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 82">
+    <display-name>DAZN UK 82</display-name>
+    <display-name>DAZN UK 82: USC @ Washington @ 5 Dec 11:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 83">
+    <display-name>DAZN UK 83</display-name>
+    <display-name>DAZN UK 83: Benavidez vs. Cieslak (Polish Commentary) @ 5 Dec 11:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 84">
+    <display-name>DAZN UK 84</display-name>
+    <display-name>DAZN UK 84: Benavidez vs. Cieslak @ 5 Dec 11:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 85">
+    <display-name>DAZN UK 85</display-name>
+    <display-name>DAZN UK 85: Benavidez vs. Cieslak: Prelims @ 5 Dec 11:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 86">
+    <display-name>DAZN UK 86</display-name>
+    <display-name>DAZN UK 86: Nebraska @ Iowa @ 5 Dec 11:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 87">
+    <display-name>DAZN UK 87</display-name>
+    <display-name>DAZN UK 87: National Havoc Robot League 2026 - Finals – Prime Time Show @ 6 Dec 12:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 88">
+    <display-name>DAZN UK 88</display-name>
+    <display-name>DAZN UK 88: Maple Leafs @ Hurricanes @ 6 Dec 12:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 89">
+    <display-name>DAZN UK 89</display-name>
+    <display-name>DAZN UK 89: MLTT - Week 7: Texas Smash vs. Princeton Revolution @ 6 Dec 12:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 90">
+    <display-name>DAZN UK 90</display-name>
+    <display-name>DAZN UK 90: Jets @ Golden Knights @ 6 Dec 12:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 91">
+    <display-name>DAZN UK 91</display-name>
+    <display-name>DAZN UK 91: Lightning @ Senators @ 6 Dec 12:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 92">
+    <display-name>DAZN UK 92</display-name>
+    <display-name>DAZN UK 92: Purdue @ Iowa State @ 6 Dec 01:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 93">
+    <display-name>DAZN UK 93</display-name>
+    <display-name>DAZN UK 93: American Championship: North Texas vs. UTSA @ 6 Dec 01:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 94">
+    <display-name>DAZN UK 94</display-name>
+    <display-name>DAZN UK 94: Big Ten Championship: Indiana vs. UCLA @ 6 Dec 01:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 95">
+    <display-name>DAZN UK 95</display-name>
+    <display-name>DAZN UK 95: Flyers @ Wild @ 6 Dec 01:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 96">
+    <display-name>DAZN UK 96</display-name>
+    <display-name>DAZN UK 96: Thunder Bay, ON - Day 5 - Men’s &amp; Women’s Semi-Finals @ 6 Dec 01:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 97">
+    <display-name>DAZN UK 97</display-name>
+    <display-name>DAZN UK 97: Stars @ Canucks @ 6 Dec 03:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 98">
+    <display-name>DAZN UK 98</display-name>
+    <display-name>DAZN UK 98: Mammoth @ Kings @ 6 Dec 03:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN UK 99">
+    <display-name>DAZN UK 99</display-name>
+    <display-name>DAZN UK 99: MLTT - Week 7: New York Slice vs. Bay Area Blasters @ 6 Dec 03:30 AM ET</display-name>
+  </channel>
+  <channel id="DAZN US 01">
+    <display-name>DAZN US 01</display-name>
+    <display-name>DAZN US 01: Portimonense vs. CAB Madeira @ 5 Dec 06:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN US 02">
+    <display-name>DAZN US 02</display-name>
+    <display-name>DAZN US 02: RWS Superfight: Kan Nakamura vs. Samingdet @ 5 Dec 07:10 AM ET</display-name>
+  </channel>
+  <channel id="DAZN US 03">
+    <display-name>DAZN US 03</display-name>
+    <display-name>DAZN US 03: Gateshead vs. Hornchurch @ 5 Dec 07:30 AM ET</display-name>
+  </channel>
+  <channel id="DAZN US 04">
+    <display-name>DAZN US 04</display-name>
+    <display-name>DAZN US 04: Prince Fahad Bin Jalawi Cup @ 5 Dec 08:05 AM ET</display-name>
+  </channel>
+  <channel id="DAZN US 05">
+    <display-name>DAZN US 05</display-name>
+    <display-name>DAZN US 05: Sporting vs. Porto @ 5 Dec 10:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN US 06">
+    <display-name>DAZN US 06</display-name>
+    <display-name>DAZN US 06: Vitória Guimarães vs. CA Queluz @ 5 Dec 10:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN US 07">
+    <display-name>DAZN US 07</display-name>
+    <display-name>DAZN US 07: Southend vs. Harrogate @ 5 Dec 10:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN US 08">
+    <display-name>DAZN US 08</display-name>
+    <display-name>DAZN US 08: National Havoc Robot League 2026 - Finals - KO Show @ 5 Dec 10:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN US 09">
+    <display-name>DAZN US 09</display-name>
+    <display-name>DAZN US 09: Aldershot vs. Forest Green @ 5 Dec 10:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN US 10">
+    <display-name>DAZN US 10</display-name>
+    <display-name>DAZN US 10: Solihull Moors vs. Eastleigh @ 5 Dec 10:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN US 100">
+    <display-name>DAZN US 100</display-name>
+    <display-name>DAZN US 100: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 11">
+    <display-name>DAZN US 11</display-name>
+    <display-name>DAZN US 11: Tamworth vs. Altrincham @ 5 Dec 10:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN US 12">
+    <display-name>DAZN US 12</display-name>
+    <display-name>DAZN US 12: Yeovil vs. Hartlepool @ 5 Dec 10:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN US 13">
+    <display-name>DAZN US 13</display-name>
+    <display-name>DAZN US 13: Worthing vs. Boston @ 5 Dec 10:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN US 14">
+    <display-name>DAZN US 14</display-name>
+    <display-name>DAZN US 14: Dagenham &amp; Redbridge vs. Folkestone Invicta @ 5 Dec 10:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN US 15">
+    <display-name>DAZN US 15</display-name>
+    <display-name>DAZN US 15: Ovarense vs. Esgueira @ 5 Dec 11:00 AM ET</display-name>
+  </channel>
+  <channel id="DAZN US 16">
+    <display-name>DAZN US 16</display-name>
+    <display-name>DAZN US 16: OKTAGON 99: Aras vs. Flores @ 5 Dec 11:45 AM ET</display-name>
+  </channel>
+  <channel id="DAZN US 17">
+    <display-name>DAZN US 17</display-name>
+    <display-name>DAZN US 17: Papua New Guinea vs. Ghana @ 5 Dec 12:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN US 18">
+    <display-name>DAZN US 18</display-name>
+    <display-name>DAZN US 18: Força Lleida vs. Tenerife @ 5 Dec 12:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN US 19">
+    <display-name>DAZN US 19</display-name>
+    <display-name>DAZN US 19: SENSHI 34 @ 5 Dec 12:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN US 20">
+    <display-name>DAZN US 20</display-name>
+    <display-name>DAZN US 20: Chinese Taipei vs. Ecuador @ 5 Dec 12:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN US 21">
+    <display-name>DAZN US 21</display-name>
+    <display-name>DAZN US 21: South Africa vs. Uzbekistan @ 5 Dec 12:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN US 22">
+    <display-name>DAZN US 22</display-name>
+    <display-name>DAZN US 22: Walker vs. Rocha: Prelims @ 5 Dec 12:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN US 23">
+    <display-name>DAZN US 23</display-name>
+    <display-name>DAZN US 23: Tofaş vs. Galatasaray @ 5 Dec 12:30 PM ET</display-name>
+  </channel>
+  <channel id="DAZN US 24">
+    <display-name>DAZN US 24</display-name>
+    <display-name>DAZN US 24: Braga vs. Benfica @ 5 Dec 01:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN US 25">
+    <display-name>DAZN US 25</display-name>
+    <display-name>DAZN US 25: MMA Bushido 106: Frankfurt, Germany @ 5 Dec 01:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN US 26">
+    <display-name>DAZN US 26</display-name>
+    <display-name>DAZN US 26: Obradoiro vs. Bilbao @ 5 Dec 01:30 PM ET</display-name>
+  </channel>
+  <channel id="DAZN US 27">
+    <display-name>DAZN US 27</display-name>
+    <display-name>DAZN US 27: Walker vs. Rocha @ 5 Dec 02:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN US 28">
+    <display-name>DAZN US 28</display-name>
+    <display-name>DAZN US 28: Oktagon Roma: 30 Years @ 5 Dec 02:50 PM ET</display-name>
+  </channel>
+  <channel id="DAZN US 29">
+    <display-name>DAZN US 29</display-name>
+    <display-name>DAZN US 29: Zaragoza vs. Breogán @ 5 Dec 03:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN US 30">
+    <display-name>DAZN US 30</display-name>
+    <display-name>DAZN US 30: Póvoa vs. Oliveirense @ 5 Dec 04:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN US 31">
+    <display-name>DAZN US 31</display-name>
+    <display-name>DAZN US 31: PPL Miami - Day 3 @ 5 Dec 04:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN US 32">
+    <display-name>DAZN US 32</display-name>
+    <display-name>DAZN US 32: Benavidez vs. Cieslak @ 5 Dec 06:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN US 33">
+    <display-name>DAZN US 33</display-name>
+    <display-name>DAZN US 33: Benavidez vs. Cieslak (en Espanol) @ 5 Dec 06:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN US 34">
+    <display-name>DAZN US 34</display-name>
+    <display-name>DAZN US 34: Benavidez vs. Cieslak: Prelims @ 5 Dec 06:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN US 35">
+    <display-name>DAZN US 35</display-name>
+    <display-name>DAZN US 35: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 36">
+    <display-name>DAZN US 36</display-name>
+    <display-name>DAZN US 36: National Havoc Robot League 2026 - Finals – Prime Time Show @ 5 Dec 07:00 PM ET</display-name>
+  </channel>
+  <channel id="DAZN US 37">
+    <display-name>DAZN US 37</display-name>
+    <display-name>DAZN US 37: MLTT - Week 7: New York Slice vs. Bay Area Blasters @ 5 Dec 10:30 PM ET</display-name>
+  </channel>
+  <channel id="DAZN US 38">
+    <display-name>DAZN US 38</display-name>
+    <display-name>DAZN US 38: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 39">
+    <display-name>DAZN US 39</display-name>
+    <display-name>DAZN US 39: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 40">
+    <display-name>DAZN US 40</display-name>
+    <display-name>DAZN US 40: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 41">
+    <display-name>DAZN US 41</display-name>
+    <display-name>DAZN US 41: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 42">
+    <display-name>DAZN US 42</display-name>
+    <display-name>DAZN US 42: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 43">
+    <display-name>DAZN US 43</display-name>
+    <display-name>DAZN US 43: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 44">
+    <display-name>DAZN US 44</display-name>
+    <display-name>DAZN US 44: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 45">
+    <display-name>DAZN US 45</display-name>
+    <display-name>DAZN US 45: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 46">
+    <display-name>DAZN US 46</display-name>
+    <display-name>DAZN US 46: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 47">
+    <display-name>DAZN US 47</display-name>
+    <display-name>DAZN US 47: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 48">
+    <display-name>DAZN US 48</display-name>
+    <display-name>DAZN US 48: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 49">
+    <display-name>DAZN US 49</display-name>
+    <display-name>DAZN US 49: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 50">
+    <display-name>DAZN US 50</display-name>
+    <display-name>DAZN US 50: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 51">
+    <display-name>DAZN US 51</display-name>
+    <display-name>DAZN US 51: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 52">
+    <display-name>DAZN US 52</display-name>
+    <display-name>DAZN US 52: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 53">
+    <display-name>DAZN US 53</display-name>
+    <display-name>DAZN US 53: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 54">
+    <display-name>DAZN US 54</display-name>
+    <display-name>DAZN US 54: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 55">
+    <display-name>DAZN US 55</display-name>
+    <display-name>DAZN US 55: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 56">
+    <display-name>DAZN US 56</display-name>
+    <display-name>DAZN US 56: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 57">
+    <display-name>DAZN US 57</display-name>
+    <display-name>DAZN US 57: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 58">
+    <display-name>DAZN US 58</display-name>
+    <display-name>DAZN US 58: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 59">
+    <display-name>DAZN US 59</display-name>
+    <display-name>DAZN US 59: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 60">
+    <display-name>DAZN US 60</display-name>
+    <display-name>DAZN US 60: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 61">
+    <display-name>DAZN US 61</display-name>
+    <display-name>DAZN US 61: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 62">
+    <display-name>DAZN US 62</display-name>
+    <display-name>DAZN US 62: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 63">
+    <display-name>DAZN US 63</display-name>
+    <display-name>DAZN US 63: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 64">
+    <display-name>DAZN US 64</display-name>
+    <display-name>DAZN US 64: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 65">
+    <display-name>DAZN US 65</display-name>
+    <display-name>DAZN US 65: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 66">
+    <display-name>DAZN US 66</display-name>
+    <display-name>DAZN US 66: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 67">
+    <display-name>DAZN US 67</display-name>
+    <display-name>DAZN US 67: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 68">
+    <display-name>DAZN US 68</display-name>
+    <display-name>DAZN US 68: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 69">
+    <display-name>DAZN US 69</display-name>
+    <display-name>DAZN US 69: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 70">
+    <display-name>DAZN US 70</display-name>
+    <display-name>DAZN US 70: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 71">
+    <display-name>DAZN US 71</display-name>
+    <display-name>DAZN US 71: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 72">
+    <display-name>DAZN US 72</display-name>
+    <display-name>DAZN US 72: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 73">
+    <display-name>DAZN US 73</display-name>
+    <display-name>DAZN US 73: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 74">
+    <display-name>DAZN US 74</display-name>
+    <display-name>DAZN US 74: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 75">
+    <display-name>DAZN US 75</display-name>
+    <display-name>DAZN US 75: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 76">
+    <display-name>DAZN US 76</display-name>
+    <display-name>DAZN US 76: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 77">
+    <display-name>DAZN US 77</display-name>
+    <display-name>DAZN US 77: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 78">
+    <display-name>DAZN US 78</display-name>
+    <display-name>DAZN US 78: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 79">
+    <display-name>DAZN US 79</display-name>
+    <display-name>DAZN US 79: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 80">
+    <display-name>DAZN US 80</display-name>
+    <display-name>DAZN US 80: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 81">
+    <display-name>DAZN US 81</display-name>
+    <display-name>DAZN US 81: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 82">
+    <display-name>DAZN US 82</display-name>
+    <display-name>DAZN US 82: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 83">
+    <display-name>DAZN US 83</display-name>
+    <display-name>DAZN US 83: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 84">
+    <display-name>DAZN US 84</display-name>
+    <display-name>DAZN US 84: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 85">
+    <display-name>DAZN US 85</display-name>
+    <display-name>DAZN US 85: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 86">
+    <display-name>DAZN US 86</display-name>
+    <display-name>DAZN US 86: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 87">
+    <display-name>DAZN US 87</display-name>
+    <display-name>DAZN US 87: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 88">
+    <display-name>DAZN US 88</display-name>
+    <display-name>DAZN US 88: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 89">
+    <display-name>DAZN US 89</display-name>
+    <display-name>DAZN US 89: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 90">
+    <display-name>DAZN US 90</display-name>
+    <display-name>DAZN US 90: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 91">
+    <display-name>DAZN US 91</display-name>
+    <display-name>DAZN US 91: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 92">
+    <display-name>DAZN US 92</display-name>
+    <display-name>DAZN US 92: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 93">
+    <display-name>DAZN US 93</display-name>
+    <display-name>DAZN US 93: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 94">
+    <display-name>DAZN US 94</display-name>
+    <display-name>DAZN US 94: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 95">
+    <display-name>DAZN US 95</display-name>
+    <display-name>DAZN US 95: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 96">
+    <display-name>DAZN US 96</display-name>
+    <display-name>DAZN US 96: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 97">
+    <display-name>DAZN US 97</display-name>
+    <display-name>DAZN US 97: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 98">
+    <display-name>DAZN US 98</display-name>
+    <display-name>DAZN US 98: NO EVENT</display-name>
+  </channel>
+  <channel id="DAZN US 99">
+    <display-name>DAZN US 99</display-name>
+    <display-name>DAZN US 99: NO EVENT</display-name>
+  </channel>
   <channel id="EPL 01">
     <display-name>EPL 01</display-name>
     <display-name>EPL01: Chelsea 12:30 Liverpool 05/12</display-name>
@@ -1427,6 +2227,1217 @@
     <display-name>Stan AU 50</display-name>
     <display-name>Stan AU 50: NO EVENT</display-name>
   </channel>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN UK 01">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN UK 02">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN UK 03">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN UK 04">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN UK 05">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN UK 06">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN UK 07">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN UK 08">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN UK 09">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN UK 10">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206013000 +0000" channel="DAZN UK 100">
+    <title lang="en">Live in 9 hours</title>
+    <desc lang="en">Gonzaga vs. UCLA starts Sun 06 Dec 8:30 PM</desc>
+  </programme>
+  <programme start="20261206013000 +0000" stop="20261206033000 +0000" channel="DAZN UK 100">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Gonzaga vs. UCLA starts Sun 06 Dec 8:30 PM</desc>
+  </programme>
+  <programme start="20261206033000 +0000" stop="20261206053000 +0000" channel="DAZN UK 100">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Gonzaga vs. UCLA starts Sun 06 Dec 8:30 PM</desc>
+  </programme>
+  <programme start="20261206053000 +0000" stop="20261206073000 +0000" channel="DAZN UK 100">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Gonzaga vs. UCLA starts Sun 06 Dec 8:30 PM</desc>
+  </programme>
+  <programme start="20261206073000 +0000" stop="20261206093000 +0000" channel="DAZN UK 100">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Gonzaga vs. UCLA starts Sun 06 Dec 8:30 PM</desc>
+  </programme>
+  <programme start="20261206093000 +0000" stop="20261206130000 +0000" channel="DAZN UK 100">
+    <title lang="en">Gonzaga vs. UCLA ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 8:30 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206130000 +0000" stop="20261207010000 +0000" channel="DAZN UK 100">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN UK 11">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN UK 12">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN UK 13">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN UK 14">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN UK 15">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN UK 16">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN UK 17">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN UK 18">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN UK 19">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN UK 20">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN UK 21">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN UK 22">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN UK 23">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN UK 24">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN UK 25">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN UK 26">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN UK 27">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN UK 28">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN UK 29">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN UK 30">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN UK 31">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN UK 32">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN UK 33">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN UK 34">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206011500 +0000" channel="DAZN UK 35">
+    <title lang="en">OKTAGON 99: Aras vs. Flores ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 8:45 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206011500 +0000" stop="20261207010000 +0000" channel="DAZN UK 35">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206013000 +0000" channel="DAZN UK 36">
+    <title lang="en">Papua New Guinea vs. Ghana ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 9:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206013000 +0000" stop="20261207010000 +0000" channel="DAZN UK 36">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206013000 +0000" channel="DAZN UK 37">
+    <title lang="en">South Africa vs. Uzbekistan ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 9:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206013000 +0000" stop="20261207010000 +0000" channel="DAZN UK 37">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206013000 +0000" channel="DAZN UK 38">
+    <title lang="en">Memphis @ Baylor ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 9:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206013000 +0000" stop="20261207010000 +0000" channel="DAZN UK 38">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206013000 +0000" channel="DAZN UK 39">
+    <title lang="en">SENSHI 34 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 9:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206013000 +0000" stop="20261207010000 +0000" channel="DAZN UK 39">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206013000 +0000" channel="DAZN UK 40">
+    <title lang="en">Ohio State @ Rutgers ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 9:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206013000 +0000" stop="20261207010000 +0000" channel="DAZN UK 40">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206013000 +0000" channel="DAZN UK 41">
+    <title lang="en">Força Lleida vs. Tenerife ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 9:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206013000 +0000" stop="20261207010000 +0000" channel="DAZN UK 41">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206013000 +0000" channel="DAZN UK 42">
+    <title lang="en">Chinese Taipei vs. Ecuador ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 9:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206013000 +0000" stop="20261207010000 +0000" channel="DAZN UK 42">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206013000 +0000" channel="DAZN UK 43">
+    <title lang="en">Arizona @ St. John's ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 9:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206013000 +0000" stop="20261207010000 +0000" channel="DAZN UK 43">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206013000 +0000" channel="DAZN UK 44">
+    <title lang="en">Saint Quentin vs. Nanterre 92 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 9:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206013000 +0000" stop="20261207010000 +0000" channel="DAZN UK 44">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206013000 +0000" channel="DAZN UK 45">
+    <title lang="en">Thunder Bay, ON - Day 5 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Men’s Quarter-Finals · Sun 06 Dec 9:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206013000 +0000" stop="20261207010000 +0000" channel="DAZN UK 45">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206013000 +0000" channel="DAZN UK 46">
+    <title lang="en">Louisville vs. Michigan ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 9:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206013000 +0000" stop="20261207010000 +0000" channel="DAZN UK 46">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206013000 +0000" channel="DAZN UK 47">
+    <title lang="en">Arizona State @ Oklahoma ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 9:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206013000 +0000" stop="20261207010000 +0000" channel="DAZN UK 47">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206013000 +0000" channel="DAZN UK 48">
+    <title lang="en">ACC Championship: Wake Forest vs. Miami ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 9:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206013000 +0000" stop="20261207010000 +0000" channel="DAZN UK 48">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206013000 +0000" channel="DAZN UK 49">
+    <title lang="en">Walker vs. Rocha: Prelims ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 9:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206013000 +0000" stop="20261207010000 +0000" channel="DAZN UK 49">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206013000 +0000" channel="DAZN UK 50">
+    <title lang="en">MAC Championship: Toledo vs. Buffalo ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 9:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206013000 +0000" stop="20261207010000 +0000" channel="DAZN UK 50">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206014500 +0000" channel="DAZN UK 51">
+    <title lang="en">Frosinone vs. Inter ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 9:15 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206014500 +0000" stop="20261207010000 +0000" channel="DAZN UK 51">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206020000 +0000" channel="DAZN UK 52">
+    <title lang="en">Le Mans vs. Chorale Roanne ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 9:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206020000 +0000" stop="20261207010000 +0000" channel="DAZN UK 52">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206020000 +0000" channel="DAZN UK 53">
+    <title lang="en">Boulazac vs. Nancy ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 9:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206020000 +0000" stop="20261207010000 +0000" channel="DAZN UK 53">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206020000 +0000" channel="DAZN UK 54">
+    <title lang="en">Tofaş vs. Galatasaray ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 9:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206020000 +0000" stop="20261207010000 +0000" channel="DAZN UK 54">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206023000 +0000" channel="DAZN UK 55">
+    <title lang="en">Braga vs. Benfica ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 10:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206023000 +0000" stop="20261207010000 +0000" channel="DAZN UK 55">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206023000 +0000" channel="DAZN UK 56">
+    <title lang="en">Red Wings @ Bruins ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 10:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206023000 +0000" stop="20261207010000 +0000" channel="DAZN UK 56">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206023000 +0000" channel="DAZN UK 57">
+    <title lang="en">Limoges vs. Cholet ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 10:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206023000 +0000" stop="20261207010000 +0000" channel="DAZN UK 57">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206023000 +0000" channel="DAZN UK 58">
+    <title lang="en">MMA Bushido 106: Frankfurt, Germany ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 10:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206023000 +0000" stop="20261207010000 +0000" channel="DAZN UK 58">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206023000 +0000" channel="DAZN UK 59">
+    <title lang="en">Gravelines-Dunkerque vs. Élan Chalon ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 10:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206023000 +0000" stop="20261207010000 +0000" channel="DAZN UK 59">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206023000 +0000" channel="DAZN UK 60">
+    <title lang="en">Panthers @ Canadiens ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 10:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206023000 +0000" stop="20261207010000 +0000" channel="DAZN UK 60">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206030000 +0000" channel="DAZN UK 61">
+    <title lang="en">Obradoiro vs. Bilbao ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 10:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206030000 +0000" stop="20261207010000 +0000" channel="DAZN UK 61">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206033000 +0000" channel="DAZN UK 62">
+    <title lang="en">TCU @ Notre Dame ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 11:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206033000 +0000" stop="20261207010000 +0000" channel="DAZN UK 62">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206033000 +0000" channel="DAZN UK 63">
+    <title lang="en">Walker vs. Rocha ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 11:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206033000 +0000" stop="20261207010000 +0000" channel="DAZN UK 63">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206033000 +0000" channel="DAZN UK 64">
+    <title lang="en">Oklahoma vs. Michigan ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 11:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206033000 +0000" stop="20261207010000 +0000" channel="DAZN UK 64">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206033000 +0000" channel="DAZN UK 65">
+    <title lang="en">Blue Jackets @ Predators ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 11:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206033000 +0000" stop="20261207010000 +0000" channel="DAZN UK 65">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206033000 +0000" channel="DAZN UK 66">
+    <title lang="en">Indiana @ Northwestern ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 11:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206033000 +0000" stop="20261207010000 +0000" channel="DAZN UK 66">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206040000 +0000" channel="DAZN UK 67">
+    <title lang="en">Bourg vs. Dijon ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 11:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206040000 +0000" stop="20261207010000 +0000" channel="DAZN UK 67">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206040000 +0000" channel="DAZN UK 68">
+    <title lang="en">Drake @ Michigan State ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 11:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206040000 +0000" stop="20261207010000 +0000" channel="DAZN UK 68">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206041500 +0000" channel="DAZN UK 69">
+    <title lang="en">Napoli vs. Lecce ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 11:45 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206041500 +0000" stop="20261207010000 +0000" channel="DAZN UK 69">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206042000 +0000" channel="DAZN UK 70">
+    <title lang="en">Oktagon Roma: 30 Years ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 11:50 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206042000 +0000" stop="20261207010000 +0000" channel="DAZN UK 70">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206043000 +0000" channel="DAZN UK 71">
+    <title lang="en">Zaragoza vs. Breogán ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 12:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206043000 +0000" stop="20261207010000 +0000" channel="DAZN UK 71">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206043000 +0000" channel="DAZN UK 72">
+    <title lang="en">Devils @ Penguins ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 12:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206043000 +0000" stop="20261207010000 +0000" channel="DAZN UK 72">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206013000 +0000" channel="DAZN UK 73">
+    <title lang="en">Live in 1 hour</title>
+    <desc lang="en">Capitals @ Flames starts Sun 06 Dec 12:30 PM</desc>
+  </programme>
+  <programme start="20261206013000 +0000" stop="20261206050000 +0000" channel="DAZN UK 73">
+    <title lang="en">Capitals @ Flames ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 12:30 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206050000 +0000" stop="20261207010000 +0000" channel="DAZN UK 73">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206020000 +0000" channel="DAZN UK 74">
+    <title lang="en">Live in 1 hour</title>
+    <desc lang="en">USC @ Oregon starts Sun 06 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261206020000 +0000" stop="20261206053000 +0000" channel="DAZN UK 74">
+    <title lang="en">USC @ Oregon ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 1:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206053000 +0000" stop="20261207010000 +0000" channel="DAZN UK 74">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206020000 +0000" channel="DAZN UK 75">
+    <title lang="en">Live in 1 hour</title>
+    <desc lang="en">Póvoa vs. Oliveirense starts Sun 06 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261206020000 +0000" stop="20261206053000 +0000" channel="DAZN UK 75">
+    <title lang="en">Póvoa vs. Oliveirense ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 1:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206053000 +0000" stop="20261207010000 +0000" channel="DAZN UK 75">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206020000 +0000" channel="DAZN UK 76">
+    <title lang="en">Live in 1 hour</title>
+    <desc lang="en">SEC Championship: Texas vs. Georgia starts Sun 06 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261206020000 +0000" stop="20261206053000 +0000" channel="DAZN UK 76">
+    <title lang="en">SEC Championship: Texas vs. Georgia ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 1:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206053000 +0000" stop="20261207010000 +0000" channel="DAZN UK 76">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206020000 +0000" channel="DAZN UK 77">
+    <title lang="en">Live in 1 hour</title>
+    <desc lang="en">PPL Miami starts Sun 06 Dec 1:00 PM · Day 3</desc>
+  </programme>
+  <programme start="20261206020000 +0000" stop="20261206053000 +0000" channel="DAZN UK 77">
+    <title lang="en">PPL Miami ᴸᶦᵛᵉ</title>
+    <desc lang="en">Day 3 · Sun 06 Dec 1:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206053000 +0000" stop="20261207010000 +0000" channel="DAZN UK 77">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206020000 +0000" channel="DAZN UK 78">
+    <title lang="en">Live in 1 hour</title>
+    <desc lang="en">Thunder Bay, ON - Day 5 starts Sun 06 Dec 1:00 PM · Women’s Quarter-Finals</desc>
+  </programme>
+  <programme start="20261206020000 +0000" stop="20261206053000 +0000" channel="DAZN UK 78">
+    <title lang="en">Thunder Bay, ON - Day 5 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Women’s Quarter-Finals · Sun 06 Dec 1:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206053000 +0000" stop="20261207010000 +0000" channel="DAZN UK 78">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206023000 +0000" channel="DAZN UK 79">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">UConn @ Maryland starts Sun 06 Dec 1:30 PM</desc>
+  </programme>
+  <programme start="20261206023000 +0000" stop="20261206060000 +0000" channel="DAZN UK 79">
+    <title lang="en">UConn @ Maryland ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 1:30 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206060000 +0000" stop="20261207010000 +0000" channel="DAZN UK 79">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206023000 +0000" channel="DAZN UK 80">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Virginia Tech @ West Virginia starts Sun 06 Dec 1:30 PM</desc>
+  </programme>
+  <programme start="20261206023000 +0000" stop="20261206060000 +0000" channel="DAZN UK 80">
+    <title lang="en">Virginia Tech @ West Virginia ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 1:30 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206060000 +0000" stop="20261207010000 +0000" channel="DAZN UK 80">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206013000 +0000" channel="DAZN UK 81">
+    <title lang="en">Live in 3 hours</title>
+    <desc lang="en">Texas State @ Houston starts Sun 06 Dec 2:30 PM</desc>
+  </programme>
+  <programme start="20261206013000 +0000" stop="20261206033000 +0000" channel="DAZN UK 81">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Texas State @ Houston starts Sun 06 Dec 2:30 PM</desc>
+  </programme>
+  <programme start="20261206033000 +0000" stop="20261206070000 +0000" channel="DAZN UK 81">
+    <title lang="en">Texas State @ Houston ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 2:30 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206070000 +0000" stop="20261207010000 +0000" channel="DAZN UK 81">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206020000 +0000" channel="DAZN UK 82">
+    <title lang="en">Live in 3 hours</title>
+    <desc lang="en">USC @ Washington starts Sun 06 Dec 3:00 PM</desc>
+  </programme>
+  <programme start="20261206020000 +0000" stop="20261206040000 +0000" channel="DAZN UK 82">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">USC @ Washington starts Sun 06 Dec 3:00 PM</desc>
+  </programme>
+  <programme start="20261206040000 +0000" stop="20261206073000 +0000" channel="DAZN UK 82">
+    <title lang="en">USC @ Washington ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 3:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206073000 +0000" stop="20261207010000 +0000" channel="DAZN UK 82">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206020000 +0000" channel="DAZN UK 83">
+    <title lang="en">Live in 3 hours</title>
+    <desc lang="en">Benavidez vs. Cieslak (Polish Commentary) starts Sun 06 Dec 3:00 PM</desc>
+  </programme>
+  <programme start="20261206020000 +0000" stop="20261206040000 +0000" channel="DAZN UK 83">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Benavidez vs. Cieslak (Polish Commentary) starts Sun 06 Dec 3:00 PM</desc>
+  </programme>
+  <programme start="20261206040000 +0000" stop="20261206073000 +0000" channel="DAZN UK 83">
+    <title lang="en">Benavidez vs. Cieslak (Polish Commentary) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 3:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206073000 +0000" stop="20261207010000 +0000" channel="DAZN UK 83">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206020000 +0000" channel="DAZN UK 84">
+    <title lang="en">Live in 3 hours</title>
+    <desc lang="en">Benavidez vs. Cieslak starts Sun 06 Dec 3:00 PM</desc>
+  </programme>
+  <programme start="20261206020000 +0000" stop="20261206040000 +0000" channel="DAZN UK 84">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Benavidez vs. Cieslak starts Sun 06 Dec 3:00 PM</desc>
+  </programme>
+  <programme start="20261206040000 +0000" stop="20261206073000 +0000" channel="DAZN UK 84">
+    <title lang="en">Benavidez vs. Cieslak ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 3:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206073000 +0000" stop="20261207010000 +0000" channel="DAZN UK 84">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206020000 +0000" channel="DAZN UK 85">
+    <title lang="en">Live in 3 hours</title>
+    <desc lang="en">Benavidez vs. Cieslak: Prelims starts Sun 06 Dec 3:00 PM</desc>
+  </programme>
+  <programme start="20261206020000 +0000" stop="20261206040000 +0000" channel="DAZN UK 85">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Benavidez vs. Cieslak: Prelims starts Sun 06 Dec 3:00 PM</desc>
+  </programme>
+  <programme start="20261206040000 +0000" stop="20261206073000 +0000" channel="DAZN UK 85">
+    <title lang="en">Benavidez vs. Cieslak: Prelims ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 3:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206073000 +0000" stop="20261207010000 +0000" channel="DAZN UK 85">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206020000 +0000" channel="DAZN UK 86">
+    <title lang="en">Live in 3 hours</title>
+    <desc lang="en">Nebraska @ Iowa starts Sun 06 Dec 3:00 PM</desc>
+  </programme>
+  <programme start="20261206020000 +0000" stop="20261206040000 +0000" channel="DAZN UK 86">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Nebraska @ Iowa starts Sun 06 Dec 3:00 PM</desc>
+  </programme>
+  <programme start="20261206040000 +0000" stop="20261206073000 +0000" channel="DAZN UK 86">
+    <title lang="en">Nebraska @ Iowa ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 3:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206073000 +0000" stop="20261207010000 +0000" channel="DAZN UK 86">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206030000 +0000" channel="DAZN UK 87">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">National Havoc Robot League 2026 starts Sun 06 Dec 4:00 PM · Finals – Prime Time Show</desc>
+  </programme>
+  <programme start="20261206030000 +0000" stop="20261206050000 +0000" channel="DAZN UK 87">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">National Havoc Robot League 2026 starts Sun 06 Dec 4:00 PM · Finals – Prime Time Show</desc>
+  </programme>
+  <programme start="20261206050000 +0000" stop="20261206083000 +0000" channel="DAZN UK 87">
+    <title lang="en">National Havoc Robot League 2026 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Finals – Prime Time Show · Sun 06 Dec 4:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206083000 +0000" stop="20261207010000 +0000" channel="DAZN UK 87">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206030000 +0000" channel="DAZN UK 88">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Maple Leafs @ Hurricanes starts Sun 06 Dec 4:00 PM</desc>
+  </programme>
+  <programme start="20261206030000 +0000" stop="20261206050000 +0000" channel="DAZN UK 88">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Maple Leafs @ Hurricanes starts Sun 06 Dec 4:00 PM</desc>
+  </programme>
+  <programme start="20261206050000 +0000" stop="20261206083000 +0000" channel="DAZN UK 88">
+    <title lang="en">Maple Leafs @ Hurricanes ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 4:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206083000 +0000" stop="20261207010000 +0000" channel="DAZN UK 88">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206030000 +0000" channel="DAZN UK 89">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">MLTT starts Sun 06 Dec 4:00 PM · Week 7: Texas Smash vs. Princeton Revolution</desc>
+  </programme>
+  <programme start="20261206030000 +0000" stop="20261206050000 +0000" channel="DAZN UK 89">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">MLTT starts Sun 06 Dec 4:00 PM · Week 7: Texas Smash vs. Princeton Revolution</desc>
+  </programme>
+  <programme start="20261206050000 +0000" stop="20261206083000 +0000" channel="DAZN UK 89">
+    <title lang="en">MLTT ᴸᶦᵛᵉ</title>
+    <desc lang="en">Week 7: Texas Smash vs. Princeton Revolution · Sun 06 Dec 4:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206083000 +0000" stop="20261207010000 +0000" channel="DAZN UK 89">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206030000 +0000" channel="DAZN UK 90">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Jets @ Golden Knights starts Sun 06 Dec 4:00 PM</desc>
+  </programme>
+  <programme start="20261206030000 +0000" stop="20261206050000 +0000" channel="DAZN UK 90">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Jets @ Golden Knights starts Sun 06 Dec 4:00 PM</desc>
+  </programme>
+  <programme start="20261206050000 +0000" stop="20261206083000 +0000" channel="DAZN UK 90">
+    <title lang="en">Jets @ Golden Knights ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 4:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206083000 +0000" stop="20261207010000 +0000" channel="DAZN UK 90">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206030000 +0000" channel="DAZN UK 91">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Lightning @ Senators starts Sun 06 Dec 4:00 PM</desc>
+  </programme>
+  <programme start="20261206030000 +0000" stop="20261206050000 +0000" channel="DAZN UK 91">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Lightning @ Senators starts Sun 06 Dec 4:00 PM</desc>
+  </programme>
+  <programme start="20261206050000 +0000" stop="20261206083000 +0000" channel="DAZN UK 91">
+    <title lang="en">Lightning @ Senators ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 4:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206083000 +0000" stop="20261207010000 +0000" channel="DAZN UK 91">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206020000 +0000" channel="DAZN UK 92">
+    <title lang="en">Live in 5 hours</title>
+    <desc lang="en">Purdue @ Iowa State starts Sun 06 Dec 5:00 PM</desc>
+  </programme>
+  <programme start="20261206020000 +0000" stop="20261206040000 +0000" channel="DAZN UK 92">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Purdue @ Iowa State starts Sun 06 Dec 5:00 PM</desc>
+  </programme>
+  <programme start="20261206040000 +0000" stop="20261206060000 +0000" channel="DAZN UK 92">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Purdue @ Iowa State starts Sun 06 Dec 5:00 PM</desc>
+  </programme>
+  <programme start="20261206060000 +0000" stop="20261206093000 +0000" channel="DAZN UK 92">
+    <title lang="en">Purdue @ Iowa State ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 5:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206093000 +0000" stop="20261207010000 +0000" channel="DAZN UK 92">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206020000 +0000" channel="DAZN UK 93">
+    <title lang="en">Live in 5 hours</title>
+    <desc lang="en">American Championship: North Texas vs. UTSA starts Sun 06 Dec 5:00 PM</desc>
+  </programme>
+  <programme start="20261206020000 +0000" stop="20261206040000 +0000" channel="DAZN UK 93">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">American Championship: North Texas vs. UTSA starts Sun 06 Dec 5:00 PM</desc>
+  </programme>
+  <programme start="20261206040000 +0000" stop="20261206060000 +0000" channel="DAZN UK 93">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">American Championship: North Texas vs. UTSA starts Sun 06 Dec 5:00 PM</desc>
+  </programme>
+  <programme start="20261206060000 +0000" stop="20261206093000 +0000" channel="DAZN UK 93">
+    <title lang="en">American Championship: North Texas vs. UTSA ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 5:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206093000 +0000" stop="20261207010000 +0000" channel="DAZN UK 93">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206020000 +0000" channel="DAZN UK 94">
+    <title lang="en">Live in 5 hours</title>
+    <desc lang="en">Big Ten Championship: Indiana vs. UCLA starts Sun 06 Dec 5:00 PM</desc>
+  </programme>
+  <programme start="20261206020000 +0000" stop="20261206040000 +0000" channel="DAZN UK 94">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Big Ten Championship: Indiana vs. UCLA starts Sun 06 Dec 5:00 PM</desc>
+  </programme>
+  <programme start="20261206040000 +0000" stop="20261206060000 +0000" channel="DAZN UK 94">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Big Ten Championship: Indiana vs. UCLA starts Sun 06 Dec 5:00 PM</desc>
+  </programme>
+  <programme start="20261206060000 +0000" stop="20261206093000 +0000" channel="DAZN UK 94">
+    <title lang="en">Big Ten Championship: Indiana vs. UCLA ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 5:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206093000 +0000" stop="20261207010000 +0000" channel="DAZN UK 94">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206020000 +0000" channel="DAZN UK 95">
+    <title lang="en">Live in 5 hours</title>
+    <desc lang="en">Flyers @ Wild starts Sun 06 Dec 5:00 PM</desc>
+  </programme>
+  <programme start="20261206020000 +0000" stop="20261206040000 +0000" channel="DAZN UK 95">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Flyers @ Wild starts Sun 06 Dec 5:00 PM</desc>
+  </programme>
+  <programme start="20261206040000 +0000" stop="20261206060000 +0000" channel="DAZN UK 95">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Flyers @ Wild starts Sun 06 Dec 5:00 PM</desc>
+  </programme>
+  <programme start="20261206060000 +0000" stop="20261206093000 +0000" channel="DAZN UK 95">
+    <title lang="en">Flyers @ Wild ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 5:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206093000 +0000" stop="20261207010000 +0000" channel="DAZN UK 95">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206020000 +0000" channel="DAZN UK 96">
+    <title lang="en">Live in 5 hours</title>
+    <desc lang="en">Thunder Bay, ON - Day 5 starts Sun 06 Dec 5:00 PM · Men’s &amp; Women’s Semi-Finals</desc>
+  </programme>
+  <programme start="20261206020000 +0000" stop="20261206040000 +0000" channel="DAZN UK 96">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Thunder Bay, ON - Day 5 starts Sun 06 Dec 5:00 PM · Men’s &amp; Women’s Semi-Finals</desc>
+  </programme>
+  <programme start="20261206040000 +0000" stop="20261206060000 +0000" channel="DAZN UK 96">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Thunder Bay, ON - Day 5 starts Sun 06 Dec 5:00 PM · Men’s &amp; Women’s Semi-Finals</desc>
+  </programme>
+  <programme start="20261206060000 +0000" stop="20261206093000 +0000" channel="DAZN UK 96">
+    <title lang="en">Thunder Bay, ON - Day 5 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Men’s &amp; Women’s Semi-Finals · Sun 06 Dec 5:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206093000 +0000" stop="20261207010000 +0000" channel="DAZN UK 96">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206020000 +0000" channel="DAZN UK 97">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Stars @ Canucks starts Sun 06 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261206020000 +0000" stop="20261206040000 +0000" channel="DAZN UK 97">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Stars @ Canucks starts Sun 06 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261206040000 +0000" stop="20261206060000 +0000" channel="DAZN UK 97">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Stars @ Canucks starts Sun 06 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261206060000 +0000" stop="20261206080000 +0000" channel="DAZN UK 97">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Stars @ Canucks starts Sun 06 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261206080000 +0000" stop="20261206113000 +0000" channel="DAZN UK 97">
+    <title lang="en">Stars @ Canucks ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 7:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206113000 +0000" stop="20261207010000 +0000" channel="DAZN UK 97">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206020000 +0000" channel="DAZN UK 98">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Mammoth @ Kings starts Sun 06 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261206020000 +0000" stop="20261206040000 +0000" channel="DAZN UK 98">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Mammoth @ Kings starts Sun 06 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261206040000 +0000" stop="20261206060000 +0000" channel="DAZN UK 98">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Mammoth @ Kings starts Sun 06 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261206060000 +0000" stop="20261206080000 +0000" channel="DAZN UK 98">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Mammoth @ Kings starts Sun 06 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261206080000 +0000" stop="20261206113000 +0000" channel="DAZN UK 98">
+    <title lang="en">Mammoth @ Kings ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 7:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206113000 +0000" stop="20261207010000 +0000" channel="DAZN UK 98">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206023000 +0000" channel="DAZN UK 99">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">MLTT starts Sun 06 Dec 7:30 PM · Week 7: New York Slice vs. Bay Area Blasters</desc>
+  </programme>
+  <programme start="20261206023000 +0000" stop="20261206043000 +0000" channel="DAZN UK 99">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">MLTT starts Sun 06 Dec 7:30 PM · Week 7: New York Slice vs. Bay Area Blasters</desc>
+  </programme>
+  <programme start="20261206043000 +0000" stop="20261206063000 +0000" channel="DAZN UK 99">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">MLTT starts Sun 06 Dec 7:30 PM · Week 7: New York Slice vs. Bay Area Blasters</desc>
+  </programme>
+  <programme start="20261206063000 +0000" stop="20261206083000 +0000" channel="DAZN UK 99">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">MLTT starts Sun 06 Dec 7:30 PM · Week 7: New York Slice vs. Bay Area Blasters</desc>
+  </programme>
+  <programme start="20261206083000 +0000" stop="20261206120000 +0000" channel="DAZN UK 99">
+    <title lang="en">MLTT ᴸᶦᵛᵉ</title>
+    <desc lang="en">Week 7: New York Slice vs. Bay Area Blasters · Sun 06 Dec 7:30 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206120000 +0000" stop="20261207010000 +0000" channel="DAZN UK 99">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 01">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 02">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 03">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 04">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 05">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 06">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 07">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 08">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 09">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 10">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 100">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 11">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 12">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 13">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 14">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 15">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 16">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 17">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 18">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 19">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 20">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 21">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 22">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 23">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 24">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 25">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 26">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 27">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 28">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 29">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 30">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 31">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206023000 +0000" channel="DAZN US 32">
+    <title lang="en">Benavidez vs. Cieslak ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 10:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206023000 +0000" stop="20261207010000 +0000" channel="DAZN US 32">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206023000 +0000" channel="DAZN US 33">
+    <title lang="en">Benavidez vs. Cieslak (en Espanol) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 10:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206023000 +0000" stop="20261207010000 +0000" channel="DAZN US 33">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206023000 +0000" channel="DAZN US 34">
+    <title lang="en">Benavidez vs. Cieslak: Prelims ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 06 Dec 10:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206023000 +0000" stop="20261207010000 +0000" channel="DAZN US 34">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 35">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206033000 +0000" channel="DAZN US 36">
+    <title lang="en">National Havoc Robot League 2026 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Finals – Prime Time Show · Sun 06 Dec 11:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206033000 +0000" stop="20261207010000 +0000" channel="DAZN US 36">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206013000 +0000" channel="DAZN US 37">
+    <title lang="en">Live in 3 hours</title>
+    <desc lang="en">MLTT starts Sun 06 Dec 2:30 PM · Week 7: New York Slice vs. Bay Area Blasters</desc>
+  </programme>
+  <programme start="20261206013000 +0000" stop="20261206033000 +0000" channel="DAZN US 37">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">MLTT starts Sun 06 Dec 2:30 PM · Week 7: New York Slice vs. Bay Area Blasters</desc>
+  </programme>
+  <programme start="20261206033000 +0000" stop="20261206070000 +0000" channel="DAZN US 37">
+    <title lang="en">MLTT ᴸᶦᵛᵉ</title>
+    <desc lang="en">Week 7: New York Slice vs. Bay Area Blasters · Sun 06 Dec 2:30 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206070000 +0000" stop="20261207010000 +0000" channel="DAZN US 37">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 38">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 39">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 40">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 41">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 42">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 43">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 44">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 45">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 46">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 47">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 48">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 49">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 50">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 51">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 52">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 53">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 54">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 55">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 56">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 57">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 58">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 59">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 60">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 61">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 62">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 63">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 64">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 65">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 66">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 67">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 68">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 69">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 70">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 71">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 72">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 73">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 74">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 75">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 76">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 77">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 78">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 79">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 80">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 81">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 82">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 83">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 84">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 85">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 86">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 87">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 88">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 89">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 90">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 91">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 92">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 93">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 94">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 95">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 96">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 97">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 98">
+    <title lang="en">No Event Today</title>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="DAZN US 99">
+    <title lang="en">No Event Today</title>
+  </programme>
   <programme start="20261206010000 +0000" stop="20261207010000 +0000" channel="EPL 01">
     <title lang="en">No Event Today</title>
   </programme>
