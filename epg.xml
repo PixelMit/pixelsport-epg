@@ -1365,7 +1365,7 @@
   </channel>
   <channel id="LIVE EVENT 01">
     <display-name>LIVE EVENT 01</display-name>
-    <display-name>LIVE EVENT 01 - 10am UFC Fight Night Adesanya v Kopylov</display-name>
+    <display-name>LIVE EVENT 01 - 9am Snowbird Outlaw Nationals Brandenton</display-name>
   </channel>
   <channel id="LIVE EVENT 02">
     <display-name>LIVE EVENT 02</display-name>
@@ -1377,11 +1377,11 @@
   </channel>
   <channel id="LIVE EVENT 04">
     <display-name>LIVE EVENT 04</display-name>
-    <display-name>LIVE EVENT 04 - Big Time Boxing - Puerto Rico</display-name>
+    <display-name>LIVE EVENT 04 - 5:30pm Fury FC</display-name>
   </channel>
   <channel id="LIVE EVENT 05">
     <display-name>LIVE EVENT 05</display-name>
-    <display-name>LIVE EVENT 05 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 05 - 9pm 559 Fights 129</display-name>
   </channel>
   <channel id="LIVE EVENT 06">
     <display-name>LIVE EVENT 06</display-name>
@@ -4893,8 +4893,37 @@
   <programme start="20261206020000 +0000" stop="20261207020000 +0000" channel="Kayo AU 50">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261206020000 +0000" stop="20261207020000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261206020000 +0000" stop="20261206040000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Snowbird Outlaw Nationals Brandenton starts Mon 07 Dec 1:00 AM</desc>
+  </programme>
+  <programme start="20261206040000 +0000" stop="20261206060000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Snowbird Outlaw Nationals Brandenton starts Mon 07 Dec 1:00 AM</desc>
+  </programme>
+  <programme start="20261206060000 +0000" stop="20261206080000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Snowbird Outlaw Nationals Brandenton starts Mon 07 Dec 1:00 AM</desc>
+  </programme>
+  <programme start="20261206080000 +0000" stop="20261206100000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Snowbird Outlaw Nationals Brandenton starts Mon 07 Dec 1:00 AM</desc>
+  </programme>
+  <programme start="20261206100000 +0000" stop="20261206120000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Snowbird Outlaw Nationals Brandenton starts Mon 07 Dec 1:00 AM</desc>
+  </programme>
+  <programme start="20261206120000 +0000" stop="20261206140000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Snowbird Outlaw Nationals Brandenton starts Mon 07 Dec 1:00 AM</desc>
+  </programme>
+  <programme start="20261206140000 +0000" stop="20261206170000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Snowbird Outlaw Nationals Brandenton ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 07 Dec 1:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261206170000 +0000" stop="20261207020000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261206020000 +0000" stop="20261206030000 +0000" channel="LIVE EVENT 02">
     <title lang="en">Live in 21 hours</title>
@@ -4948,12 +4977,61 @@
   <programme start="20261206020000 +0000" stop="20261207020000 +0000" channel="LIVE EVENT 03">
     <title lang="en">(HD) Benavidez v Cieslak</title>
   </programme>
-  <programme start="20261206020000 +0000" stop="20261207020000 +0000" channel="LIVE EVENT 04">
-    <title lang="en">Big Time Boxing</title>
-    <desc lang="en">Puerto Rico</desc>
+  <programme start="20261206020000 +0000" stop="20261206023000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 21 hours</title>
+    <desc lang="en">Fury FC starts Mon 07 Dec 9:30 AM</desc>
+  </programme>
+  <programme start="20261206023000 +0000" stop="20261206043000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">Fury FC starts Mon 07 Dec 9:30 AM</desc>
+  </programme>
+  <programme start="20261206043000 +0000" stop="20261206063000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Fury FC starts Mon 07 Dec 9:30 AM</desc>
+  </programme>
+  <programme start="20261206063000 +0000" stop="20261206083000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Fury FC starts Mon 07 Dec 9:30 AM</desc>
+  </programme>
+  <programme start="20261206083000 +0000" stop="20261206103000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Fury FC starts Mon 07 Dec 9:30 AM</desc>
+  </programme>
+  <programme start="20261206103000 +0000" stop="20261206123000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Fury FC starts Mon 07 Dec 9:30 AM</desc>
+  </programme>
+  <programme start="20261206123000 +0000" stop="20261206143000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Fury FC starts Mon 07 Dec 9:30 AM</desc>
+  </programme>
+  <programme start="20261206143000 +0000" stop="20261206163000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Fury FC starts Mon 07 Dec 9:30 AM</desc>
+  </programme>
+  <programme start="20261206163000 +0000" stop="20261206183000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Fury FC starts Mon 07 Dec 9:30 AM</desc>
+  </programme>
+  <programme start="20261206183000 +0000" stop="20261206203000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Fury FC starts Mon 07 Dec 9:30 AM</desc>
+  </programme>
+  <programme start="20261206203000 +0000" stop="20261206223000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Fury FC starts Mon 07 Dec 9:30 AM</desc>
+  </programme>
+  <programme start="20261206223000 +0000" stop="20261207013000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Fury FC ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 07 Dec 9:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261207013000 +0000" stop="20261207020000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261206020000 +0000" stop="20261207020000 +0000" channel="LIVE EVENT 05">
-    <title lang="en">No Event Today</title>
+    <title lang="en">Next: 559 Fights 129</title>
+    <desc lang="en">559 Fights 129 · Mon 07 Dec 1:00 PM</desc>
   </programme>
   <programme start="20261206020000 +0000" stop="20261207020000 +0000" channel="LIVE EVENT 06">
     <title lang="en">No Event Today</title>
