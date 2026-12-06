@@ -1525,15 +1525,15 @@
   </channel>
   <channel id="NBA 05">
     <display-name>NBA 05</display-name>
-    <display-name>NBA 05: NO EVENT</display-name>
+    <display-name>NBA 05: Lakers vs. Thunder @ 6 Dec 06:58 PM ET</display-name>
   </channel>
   <channel id="NBA 06">
     <display-name>NBA 06</display-name>
-    <display-name>NBA 06: NO EVENT</display-name>
+    <display-name>NBA 06: Clippers vs. Timberwolves @ 6 Dec 06:58 PM ET</display-name>
   </channel>
   <channel id="NBA 07">
     <display-name>NBA 07</display-name>
-    <display-name>NBA 07: NO EVENT</display-name>
+    <display-name>NBA 07: Kings vs. Nuggets @ 6 Dec 08:58 PM ET</display-name>
   </channel>
   <channel id="NBA 08">
     <display-name>NBA 08</display-name>
@@ -6710,14 +6710,105 @@
   <programme start="20261207012800 +0000" stop="20261207130000 +0000" channel="NBA 04">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261206130000 +0000" stop="20261207130000 +0000" channel="NBA 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20261206130000 +0000" stop="20261206135800 +0000" channel="NBA 05">
+    <title lang="en">Live in 11 hours</title>
+    <desc lang="en">Lakers vs. Thunder starts Mon 07 Dec 10:58 AM</desc>
   </programme>
-  <programme start="20261206130000 +0000" stop="20261207130000 +0000" channel="NBA 06">
-    <title lang="en">No Event Today</title>
+  <programme start="20261206135800 +0000" stop="20261206155800 +0000" channel="NBA 05">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Lakers vs. Thunder starts Mon 07 Dec 10:58 AM</desc>
   </programme>
-  <programme start="20261206130000 +0000" stop="20261207130000 +0000" channel="NBA 07">
-    <title lang="en">No Event Today</title>
+  <programme start="20261206155800 +0000" stop="20261206175800 +0000" channel="NBA 05">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Lakers vs. Thunder starts Mon 07 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261206175800 +0000" stop="20261206195800 +0000" channel="NBA 05">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Lakers vs. Thunder starts Mon 07 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261206195800 +0000" stop="20261206215800 +0000" channel="NBA 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Lakers vs. Thunder starts Mon 07 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261206215800 +0000" stop="20261206235800 +0000" channel="NBA 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Lakers vs. Thunder starts Mon 07 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261206235800 +0000" stop="20261207022800 +0000" channel="NBA 05">
+    <title lang="en">Lakers vs. Thunder ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 07 Dec 10:58 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261207022800 +0000" stop="20261207130000 +0000" channel="NBA 05">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206130000 +0000" stop="20261206135800 +0000" channel="NBA 06">
+    <title lang="en">Live in 11 hours</title>
+    <desc lang="en">Clippers vs. Timberwolves starts Mon 07 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261206135800 +0000" stop="20261206155800 +0000" channel="NBA 06">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Clippers vs. Timberwolves starts Mon 07 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261206155800 +0000" stop="20261206175800 +0000" channel="NBA 06">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Clippers vs. Timberwolves starts Mon 07 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261206175800 +0000" stop="20261206195800 +0000" channel="NBA 06">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Clippers vs. Timberwolves starts Mon 07 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261206195800 +0000" stop="20261206215800 +0000" channel="NBA 06">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Clippers vs. Timberwolves starts Mon 07 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261206215800 +0000" stop="20261206235800 +0000" channel="NBA 06">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Clippers vs. Timberwolves starts Mon 07 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261206235800 +0000" stop="20261207022800 +0000" channel="NBA 06">
+    <title lang="en">Clippers vs. Timberwolves ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 07 Dec 10:58 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261207022800 +0000" stop="20261207130000 +0000" channel="NBA 06">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261206130000 +0000" stop="20261206135800 +0000" channel="NBA 07">
+    <title lang="en">Live in 13 hours</title>
+    <desc lang="en">Kings vs. Nuggets starts Mon 07 Dec 12:58 PM</desc>
+  </programme>
+  <programme start="20261206135800 +0000" stop="20261206155800 +0000" channel="NBA 07">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Kings vs. Nuggets starts Mon 07 Dec 12:58 PM</desc>
+  </programme>
+  <programme start="20261206155800 +0000" stop="20261206175800 +0000" channel="NBA 07">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Kings vs. Nuggets starts Mon 07 Dec 12:58 PM</desc>
+  </programme>
+  <programme start="20261206175800 +0000" stop="20261206195800 +0000" channel="NBA 07">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Kings vs. Nuggets starts Mon 07 Dec 12:58 PM</desc>
+  </programme>
+  <programme start="20261206195800 +0000" stop="20261206215800 +0000" channel="NBA 07">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Kings vs. Nuggets starts Mon 07 Dec 12:58 PM</desc>
+  </programme>
+  <programme start="20261206215800 +0000" stop="20261206235800 +0000" channel="NBA 07">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Kings vs. Nuggets starts Mon 07 Dec 12:58 PM</desc>
+  </programme>
+  <programme start="20261206235800 +0000" stop="20261207015800 +0000" channel="NBA 07">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Kings vs. Nuggets starts Mon 07 Dec 12:58 PM</desc>
+  </programme>
+  <programme start="20261207015800 +0000" stop="20261207042800 +0000" channel="NBA 07">
+    <title lang="en">Kings vs. Nuggets ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 07 Dec 12:58 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261207042800 +0000" stop="20261207130000 +0000" channel="NBA 07">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261206130000 +0000" stop="20261207130000 +0000" channel="NBA 08">
     <title lang="en">No Event Today</title>
