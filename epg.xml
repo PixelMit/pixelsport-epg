@@ -1365,7 +1365,7 @@
   </channel>
   <channel id="LIVE EVENT 01">
     <display-name>LIVE EVENT 01</display-name>
-    <display-name>LIVE EVENT 01 - 9am Snowbird Outlaw Nationals Brandenton</display-name>
+    <display-name>LIVE EVENT 01 - 8pm WWE Monday Night RAW</display-name>
   </channel>
   <channel id="LIVE EVENT 02">
     <display-name>LIVE EVENT 02</display-name>
@@ -4080,7 +4080,8 @@
     <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261207010000 +0000" stop="20261208010000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">No Event Today</title>
+    <title lang="en">Next: WWE Monday Night RAW</title>
+    <desc lang="en">WWE Monday Night RAW · Tue 08 Dec 12:00 PM</desc>
   </programme>
   <programme start="20261207010000 +0000" stop="20261208010000 +0000" channel="LIVE EVENT 02">
     <title lang="en">No Event Today</title>
