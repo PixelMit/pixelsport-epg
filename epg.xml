@@ -1377,11 +1377,11 @@
   </channel>
   <channel id="LIVE EVENT 04">
     <display-name>LIVE EVENT 04</display-name>
-    <display-name>LIVE EVENT 04 - 5:30pm Fury FC</display-name>
+    <display-name>LIVE EVENT 04 - NO EVENT</display-name>
   </channel>
   <channel id="LIVE EVENT 05">
     <display-name>LIVE EVENT 05</display-name>
-    <display-name>LIVE EVENT 05 - 9pm 559 Fights 129</display-name>
+    <display-name>LIVE EVENT 05 - NO EVENT</display-name>
   </channel>
   <channel id="LIVE EVENT 06">
     <display-name>LIVE EVENT 06</display-name>
@@ -4047,15 +4047,10 @@
     <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261207040000 +0000" stop="20261208040000 +0000" channel="LIVE EVENT 04">
-    <title lang="en">Signing off</title>
+    <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261207040000 +0000" stop="20261207050000 +0000" channel="LIVE EVENT 05">
-    <title lang="en">559 Fights 129 ᴸᶦᵛᵉ</title>
-    <desc lang="en">Mon 07 Dec 1:00 PM</desc>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20261207050000 +0000" stop="20261208040000 +0000" channel="LIVE EVENT 05">
-    <title lang="en">Signing off</title>
+  <programme start="20261207040000 +0000" stop="20261208040000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261207040000 +0000" stop="20261208040000 +0000" channel="LIVE EVENT 06">
     <title lang="en">No Event Today</title>
