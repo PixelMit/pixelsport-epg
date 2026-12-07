@@ -2509,27 +2509,27 @@
   </channel>
   <channel id="Paramount+ AU 01">
     <display-name>Paramount+ AU 01</display-name>
-    <display-name>Paramount+ AU 01: NO EVENT</display-name>
+    <display-name>Paramount+ AU 01: Pakhtakor vs. Tractor FC @ 8 Dec 12:45 AM Sydney</display-name>
   </channel>
   <channel id="Paramount+ AU 02">
     <display-name>Paramount+ AU 02</display-name>
-    <display-name>Paramount+ AU 02: NO EVENT</display-name>
+    <display-name>Paramount+ AU 02: Al Qadsiah Club vs. Al Shamal SC @ 8 Dec 03:00 AM Sydney</display-name>
   </channel>
   <channel id="Paramount+ AU 03">
     <display-name>Paramount+ AU 03</display-name>
-    <display-name>Paramount+ AU 03: NO EVENT</display-name>
+    <display-name>Paramount+ AU 03: Al Wasl FC vs. Al Ittihad Club @ 8 Dec 03:00 AM Sydney</display-name>
   </channel>
   <channel id="Paramount+ AU 04">
     <display-name>Paramount+ AU 04</display-name>
-    <display-name>Paramount+ AU 04: NO EVENT</display-name>
+    <display-name>Paramount+ AU 04: Al Hilal SFC vs. Al Ain FC @ 8 Dec 05:15 AM Sydney</display-name>
   </channel>
   <channel id="Paramount+ AU 05">
     <display-name>Paramount+ AU 05</display-name>
-    <display-name>Paramount+ AU 05: NO EVENT</display-name>
+    <display-name>Paramount+ AU 05: Al Sadd SC vs. Air Force SC @ 8 Dec 05:15 AM Sydney</display-name>
   </channel>
   <channel id="Paramount+ AU 06">
     <display-name>Paramount+ AU 06</display-name>
-    <display-name>Paramount+ AU 06: NO EVENT</display-name>
+    <display-name>Paramount+ AU 06: Esteghlal FC vs. PFC Neftchi @ 8 Dec 05:15 AM Sydney</display-name>
   </channel>
   <channel id="Paramount+ AU 07">
     <display-name>Paramount+ AU 07</display-name>
@@ -2709,35 +2709,35 @@
   </channel>
   <channel id="Stan AU 01">
     <display-name>Stan AU 01</display-name>
-    <display-name>Stan AU 01: Newcastle United v Sunderland - Premier League Matchweek 14 2026/2027 @ 7 Dec 12:00 AM Sydney</display-name>
+    <display-name>Stan AU 01: Third Round Draw - FA Cup 2026/27 @ 8 Dec 05:35 AM Sydney</display-name>
   </channel>
   <channel id="Stan AU 02">
     <display-name>Stan AU 02</display-name>
-    <display-name>Stan AU 02: Everton v Fulham - Premier League Matchweek 14 2026/2027 @ 7 Dec 12:50 AM Sydney</display-name>
+    <display-name>Stan AU 02: Guiseley v Notts County - FA Cup 2026/2027 @ 8 Dec 06:20 AM Sydney</display-name>
   </channel>
   <channel id="Stan AU 03">
     <display-name>Stan AU 03</display-name>
-    <display-name>Stan AU 03: Fylde v Luton Town - FA Cup 2026/2027 @ 7 Dec 01:20 AM Sydney</display-name>
+    <display-name>Stan AU 03: NO EVENT</display-name>
   </channel>
   <channel id="Stan AU 04">
     <display-name>Stan AU 04</display-name>
-    <display-name>Stan AU 04: Sale v Exeter - PREM Rugby Round 6 2026/27 @ 7 Dec 01:55 AM Sydney</display-name>
+    <display-name>Stan AU 04: NO EVENT</display-name>
   </channel>
   <channel id="Stan AU 05">
     <display-name>Stan AU 05</display-name>
-    <display-name>Stan AU 05: Crewe Alexandra v Plymouth Argyle - FA Cup 2026/2027 @ 7 Dec 02:05 AM Sydney</display-name>
+    <display-name>Stan AU 05: NO EVENT</display-name>
   </channel>
   <channel id="Stan AU 06">
     <display-name>Stan AU 06</display-name>
-    <display-name>Stan AU 06: Tottenham Hotspur v Arsenal - Premier League Matchweek 14 2026/2027 @ 7 Dec 03:20 AM Sydney</display-name>
+    <display-name>Stan AU 06: NO EVENT</display-name>
   </channel>
   <channel id="Stan AU 07">
     <display-name>Stan AU 07</display-name>
-    <display-name>Stan AU 07: Plymouth Parkway v Barnet - FA Cup 2026/2027 @ 7 Dec 04:20 AM Sydney</display-name>
+    <display-name>Stan AU 07: NO EVENT</display-name>
   </channel>
   <channel id="Stan AU 08">
     <display-name>Stan AU 08</display-name>
-    <display-name>Stan AU 08: PL Weekend Wrap: Matchweek 14 - Dec 7 @ 7 Dec 06:00 AM Sydney</display-name>
+    <display-name>Stan AU 08: NO EVENT</display-name>
   </channel>
   <channel id="Stan AU 09">
     <display-name>Stan AU 09</display-name>
@@ -6247,23 +6247,109 @@
   <programme start="20261207130000 +0000" stop="20261208130000 +0000" channel="Paramount+ 99">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261207130000 +0000" stop="20261208130000 +0000" channel="Paramount+ AU 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261207130000 +0000" stop="20261207134500 +0000" channel="Paramount+ AU 01">
+    <title lang="en">Live in 1 hour</title>
+    <desc lang="en">Pakhtakor vs. Tractor FC starts Tue 08 Dec 12:45 AM</desc>
   </programme>
-  <programme start="20261207130000 +0000" stop="20261208130000 +0000" channel="Paramount+ AU 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261207134500 +0000" stop="20261207154000 +0000" channel="Paramount+ AU 01">
+    <title lang="en">Pakhtakor vs. Tractor FC ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 08 Dec 12:45 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261207130000 +0000" stop="20261208130000 +0000" channel="Paramount+ AU 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261207154000 +0000" stop="20261208130000 +0000" channel="Paramount+ AU 01">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261207130000 +0000" stop="20261208130000 +0000" channel="Paramount+ AU 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261207130000 +0000" stop="20261207140000 +0000" channel="Paramount+ AU 02">
+    <title lang="en">Live in 3 hours</title>
+    <desc lang="en">Al Qadsiah Club vs. Al Shamal SC starts Tue 08 Dec 3:00 AM</desc>
   </programme>
-  <programme start="20261207130000 +0000" stop="20261208130000 +0000" channel="Paramount+ AU 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="Paramount+ AU 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Al Qadsiah Club vs. Al Shamal SC starts Tue 08 Dec 3:00 AM</desc>
   </programme>
-  <programme start="20261207130000 +0000" stop="20261208130000 +0000" channel="Paramount+ AU 06">
-    <title lang="en">No Event Today</title>
+  <programme start="20261207160000 +0000" stop="20261207175500 +0000" channel="Paramount+ AU 02">
+    <title lang="en">Al Qadsiah Club vs. Al Shamal SC ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 08 Dec 3:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261207175500 +0000" stop="20261208130000 +0000" channel="Paramount+ AU 02">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261207130000 +0000" stop="20261207140000 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 3 hours</title>
+    <desc lang="en">Al Wasl FC vs. Al Ittihad Club starts Tue 08 Dec 3:00 AM</desc>
+  </programme>
+  <programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Al Wasl FC vs. Al Ittihad Club starts Tue 08 Dec 3:00 AM</desc>
+  </programme>
+  <programme start="20261207160000 +0000" stop="20261207175500 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Al Wasl FC vs. Al Ittihad Club ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 08 Dec 3:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261207175500 +0000" stop="20261208130000 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261207130000 +0000" stop="20261207141500 +0000" channel="Paramount+ AU 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Al Hilal SFC vs. Al Ain FC starts Tue 08 Dec 5:15 AM</desc>
+  </programme>
+  <programme start="20261207141500 +0000" stop="20261207161500 +0000" channel="Paramount+ AU 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Al Hilal SFC vs. Al Ain FC starts Tue 08 Dec 5:15 AM</desc>
+  </programme>
+  <programme start="20261207161500 +0000" stop="20261207181500 +0000" channel="Paramount+ AU 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Al Hilal SFC vs. Al Ain FC starts Tue 08 Dec 5:15 AM</desc>
+  </programme>
+  <programme start="20261207181500 +0000" stop="20261207201000 +0000" channel="Paramount+ AU 04">
+    <title lang="en">Al Hilal SFC vs. Al Ain FC ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 08 Dec 5:15 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261207201000 +0000" stop="20261208130000 +0000" channel="Paramount+ AU 04">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261207130000 +0000" stop="20261207141500 +0000" channel="Paramount+ AU 05">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Al Sadd SC vs. Air Force SC starts Tue 08 Dec 5:15 AM</desc>
+  </programme>
+  <programme start="20261207141500 +0000" stop="20261207161500 +0000" channel="Paramount+ AU 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Al Sadd SC vs. Air Force SC starts Tue 08 Dec 5:15 AM</desc>
+  </programme>
+  <programme start="20261207161500 +0000" stop="20261207181500 +0000" channel="Paramount+ AU 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Al Sadd SC vs. Air Force SC starts Tue 08 Dec 5:15 AM</desc>
+  </programme>
+  <programme start="20261207181500 +0000" stop="20261207201000 +0000" channel="Paramount+ AU 05">
+    <title lang="en">Al Sadd SC vs. Air Force SC ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 08 Dec 5:15 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261207201000 +0000" stop="20261208130000 +0000" channel="Paramount+ AU 05">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261207130000 +0000" stop="20261207141500 +0000" channel="Paramount+ AU 06">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Esteghlal FC vs. PFC Neftchi starts Tue 08 Dec 5:15 AM</desc>
+  </programme>
+  <programme start="20261207141500 +0000" stop="20261207161500 +0000" channel="Paramount+ AU 06">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Esteghlal FC vs. PFC Neftchi starts Tue 08 Dec 5:15 AM</desc>
+  </programme>
+  <programme start="20261207161500 +0000" stop="20261207181500 +0000" channel="Paramount+ AU 06">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Esteghlal FC vs. PFC Neftchi starts Tue 08 Dec 5:15 AM</desc>
+  </programme>
+  <programme start="20261207181500 +0000" stop="20261207201000 +0000" channel="Paramount+ AU 06">
+    <title lang="en">Esteghlal FC vs. PFC Neftchi ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 08 Dec 5:15 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261207201000 +0000" stop="20261208130000 +0000" channel="Paramount+ AU 06">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261207130000 +0000" stop="20261208130000 +0000" channel="Paramount+ AU 07">
     <title lang="en">No Event Today</title>
@@ -6397,11 +6483,49 @@
   <programme start="20261207130000 +0000" stop="20261208130000 +0000" channel="Paramount+ AU 50">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261207130000 +0000" stop="20261208130000 +0000" channel="Stan AU 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261207130000 +0000" stop="20261207143500 +0000" channel="Stan AU 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Third Round Draw starts Tue 08 Dec 5:35 AM · FA Cup 2026/27</desc>
   </programme>
-  <programme start="20261207130000 +0000" stop="20261208130000 +0000" channel="Stan AU 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261207143500 +0000" stop="20261207163500 +0000" channel="Stan AU 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Third Round Draw starts Tue 08 Dec 5:35 AM · FA Cup 2026/27</desc>
+  </programme>
+  <programme start="20261207163500 +0000" stop="20261207183500 +0000" channel="Stan AU 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Third Round Draw starts Tue 08 Dec 5:35 AM · FA Cup 2026/27</desc>
+  </programme>
+  <programme start="20261207183500 +0000" stop="20261207203000 +0000" channel="Stan AU 01">
+    <title lang="en">Third Round Draw ᴸᶦᵛᵉ</title>
+    <desc lang="en">FA Cup 2026/27 · Tue 08 Dec 5:35 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261207203000 +0000" stop="20261208130000 +0000" channel="Stan AU 01">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261207130000 +0000" stop="20261207132000 +0000" channel="Stan AU 02">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Guiseley v Notts County starts Tue 08 Dec 6:20 AM · FA Cup 2026/2027</desc>
+  </programme>
+  <programme start="20261207132000 +0000" stop="20261207152000 +0000" channel="Stan AU 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Guiseley v Notts County starts Tue 08 Dec 6:20 AM · FA Cup 2026/2027</desc>
+  </programme>
+  <programme start="20261207152000 +0000" stop="20261207172000 +0000" channel="Stan AU 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Guiseley v Notts County starts Tue 08 Dec 6:20 AM · FA Cup 2026/2027</desc>
+  </programme>
+  <programme start="20261207172000 +0000" stop="20261207192000 +0000" channel="Stan AU 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Guiseley v Notts County starts Tue 08 Dec 6:20 AM · FA Cup 2026/2027</desc>
+  </programme>
+  <programme start="20261207192000 +0000" stop="20261207211500 +0000" channel="Stan AU 02">
+    <title lang="en">Guiseley v Notts County ᴸᶦᵛᵉ</title>
+    <desc lang="en">FA Cup 2026/2027 · Tue 08 Dec 6:20 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261207211500 +0000" stop="20261208130000 +0000" channel="Stan AU 02">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261207130000 +0000" stop="20261208130000 +0000" channel="Stan AU 03">
     <title lang="en">No Event Today</title>
