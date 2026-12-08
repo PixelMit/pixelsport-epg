@@ -1509,19 +1509,19 @@
   </channel>
   <channel id="NBA 01">
     <display-name>NBA 01</display-name>
-    <display-name>NBA 01: Heat vs. Pacers @ 7 Dec 06:58 PM ET</display-name>
+    <display-name>NBA 01: Celtics vs. Hawks @ 8 Dec 06:28 PM ET</display-name>
   </channel>
   <channel id="NBA 02">
     <display-name>NBA 02</display-name>
-    <display-name>NBA 02: Hornets vs. Raptors @ 7 Dec 07:28 PM ET</display-name>
+    <display-name>NBA 02: Spurs vs. Grizzlies @ 8 Dec 09:28 PM ET</display-name>
   </channel>
   <channel id="NBA 03">
     <display-name>NBA 03</display-name>
-    <display-name>NBA 03: Nets vs. Bulls @ 7 Dec 07:58 PM ET</display-name>
+    <display-name>NBA 03: NO EVENT</display-name>
   </channel>
   <channel id="NBA 04">
     <display-name>NBA 04</display-name>
-    <display-name>NBA 04: Warriors vs. Pelicans @ 7 Dec 07:58 PM ET</display-name>
+    <display-name>NBA 04: NO EVENT</display-name>
   </channel>
   <channel id="NBA 05">
     <display-name>NBA 05</display-name>
@@ -5910,11 +5910,69 @@
   <programme start="20261208140000 +0000" stop="20261209140000 +0000" channel="LIVE EVENT 36">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261208140000 +0000" stop="20261209140000 +0000" channel="NBA 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261208140000 +0000" stop="20261208152800 +0000" channel="NBA 01">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Celtics vs. Hawks starts Wed 09 Dec 10:28 AM</desc>
   </programme>
-  <programme start="20261208140000 +0000" stop="20261209140000 +0000" channel="NBA 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261208152800 +0000" stop="20261208172800 +0000" channel="NBA 01">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Celtics vs. Hawks starts Wed 09 Dec 10:28 AM</desc>
+  </programme>
+  <programme start="20261208172800 +0000" stop="20261208192800 +0000" channel="NBA 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Celtics vs. Hawks starts Wed 09 Dec 10:28 AM</desc>
+  </programme>
+  <programme start="20261208192800 +0000" stop="20261208212800 +0000" channel="NBA 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Celtics vs. Hawks starts Wed 09 Dec 10:28 AM</desc>
+  </programme>
+  <programme start="20261208212800 +0000" stop="20261208232800 +0000" channel="NBA 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Celtics vs. Hawks starts Wed 09 Dec 10:28 AM</desc>
+  </programme>
+  <programme start="20261208232800 +0000" stop="20261209015800 +0000" channel="NBA 01">
+    <title lang="en">Celtics vs. Hawks ᴸᶦᵛᵉ</title>
+    <desc lang="en">Wed 09 Dec 10:28 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261209015800 +0000" stop="20261209140000 +0000" channel="NBA 01">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261208140000 +0000" stop="20261208142800 +0000" channel="NBA 02">
+    <title lang="en">Live in 13 hours</title>
+    <desc lang="en">Spurs vs. Grizzlies starts Wed 09 Dec 1:28 PM</desc>
+  </programme>
+  <programme start="20261208142800 +0000" stop="20261208162800 +0000" channel="NBA 02">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Spurs vs. Grizzlies starts Wed 09 Dec 1:28 PM</desc>
+  </programme>
+  <programme start="20261208162800 +0000" stop="20261208182800 +0000" channel="NBA 02">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Spurs vs. Grizzlies starts Wed 09 Dec 1:28 PM</desc>
+  </programme>
+  <programme start="20261208182800 +0000" stop="20261208202800 +0000" channel="NBA 02">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Spurs vs. Grizzlies starts Wed 09 Dec 1:28 PM</desc>
+  </programme>
+  <programme start="20261208202800 +0000" stop="20261208222800 +0000" channel="NBA 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Spurs vs. Grizzlies starts Wed 09 Dec 1:28 PM</desc>
+  </programme>
+  <programme start="20261208222800 +0000" stop="20261209002800 +0000" channel="NBA 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Spurs vs. Grizzlies starts Wed 09 Dec 1:28 PM</desc>
+  </programme>
+  <programme start="20261209002800 +0000" stop="20261209022800 +0000" channel="NBA 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Spurs vs. Grizzlies starts Wed 09 Dec 1:28 PM</desc>
+  </programme>
+  <programme start="20261209022800 +0000" stop="20261209045800 +0000" channel="NBA 02">
+    <title lang="en">Spurs vs. Grizzlies ᴸᶦᵛᵉ</title>
+    <desc lang="en">Wed 09 Dec 1:28 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261209045800 +0000" stop="20261209140000 +0000" channel="NBA 02">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261208140000 +0000" stop="20261209140000 +0000" channel="NBA 03">
     <title lang="en">No Event Today</title>
