@@ -1365,7 +1365,7 @@
   </channel>
   <channel id="LIVE EVENT 01">
     <display-name>LIVE EVENT 01</display-name>
-    <display-name>LIVE EVENT 01 - 8pm WWE Monday Night RAW</display-name>
+    <display-name>LIVE EVENT 01 - NO EVENT</display-name>
   </channel>
   <channel id="LIVE EVENT 02">
     <display-name>LIVE EVENT 02</display-name>
@@ -4046,7 +4046,7 @@
     <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261208050000 +0000" stop="20261209050000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Signing off</title>
+    <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261208050000 +0000" stop="20261209050000 +0000" channel="LIVE EVENT 02">
     <title lang="en">No Event Today</title>
