@@ -1709,23 +1709,23 @@
   </channel>
   <channel id="NFL Game Pass 01">
     <display-name>NFL Game Pass 01</display-name>
-    <display-name>NFL Game Pass 01: Dallas Cowboys vs. Seattle Seahawks @ 7 Dec 08:15 PM ET</display-name>
+    <display-name>NFL Game Pass 01: Minnesota Vikings vs New England Patriots @ Dec 10 08:15 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 02">
     <display-name>NFL Game Pass 02</display-name>
-    <display-name>NFL Game Pass 02: [4K] Dallas Cowboys vs. Seattle Seahawks @ 7 Dec 08:15 PM ET</display-name>
+    <display-name>NFL Game Pass 02: [4K] Minnesota Vikings vs New England Patriots @ Dec 10 08:15 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 03">
     <display-name>NFL Game Pass 03</display-name>
-    <display-name>NFL Game Pass 03: Manningcast | MNF with Peyton &amp; Eli: Cowboys @ Seahawks @ 7 Dec 08:00 PM ET</display-name>
+    <display-name>NFL Game Pass 03: Minnesota Vikings vs New England Patriots @ Dec 10 08:15 PM ET - Prime Feed</display-name>
   </channel>
   <channel id="NFL Game Pass 04">
     <display-name>NFL Game Pass 04</display-name>
-    <display-name>NFL Game Pass 04: MNF Playbook | Cowboys @ Seahawks @ 7 Dec 08:00 PM ET</display-name>
+    <display-name>NFL Game Pass 04: Vikings @ Patriots (Prime Vision with Next Gen Stats) @ Dec 10 08:15 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 05">
     <display-name>NFL Game Pass 05</display-name>
-    <display-name>NFL Game Pass 05: Dallas Cowboys vs. Seattle Seahawks @ 7 Dec 08:15 PM ET - Special Feed</display-name>
+    <display-name>NFL Game Pass 05: Minnesota Vikings vs New England Patriots @ Dec 10 08:15 PM ET - Special Feed</display-name>
   </channel>
   <channel id="NFL Game Pass 06">
     <display-name>NFL Game Pass 06</display-name>
@@ -7141,20 +7141,145 @@
   <programme start="20261210160000 +0000" stop="20261211160000 +0000" channel="NBA League Pass 30">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261210160000 +0000" stop="20261211160000 +0000" channel="NFL Game Pass 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261210160000 +0000" stop="20261210171500 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Minnesota Vikings vs New England Patriots starts Fri 11 Dec 12:15 PM</desc>
   </programme>
-  <programme start="20261210160000 +0000" stop="20261211160000 +0000" channel="NFL Game Pass 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261210171500 +0000" stop="20261210191500 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Minnesota Vikings vs New England Patriots starts Fri 11 Dec 12:15 PM</desc>
   </programme>
-  <programme start="20261210160000 +0000" stop="20261211160000 +0000" channel="NFL Game Pass 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261210191500 +0000" stop="20261210211500 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Minnesota Vikings vs New England Patriots starts Fri 11 Dec 12:15 PM</desc>
   </programme>
-  <programme start="20261210160000 +0000" stop="20261211160000 +0000" channel="NFL Game Pass 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261210211500 +0000" stop="20261210231500 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Minnesota Vikings vs New England Patriots starts Fri 11 Dec 12:15 PM</desc>
   </programme>
-  <programme start="20261210160000 +0000" stop="20261211160000 +0000" channel="NFL Game Pass 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20261210231500 +0000" stop="20261211011500 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Minnesota Vikings vs New England Patriots starts Fri 11 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261211011500 +0000" stop="20261211044500 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Minnesota Vikings vs New England Patriots ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 11 Dec 12:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261211044500 +0000" stop="20261211160000 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261210160000 +0000" stop="20261210171500 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">[4K] Minnesota Vikings vs New England Patriots starts Fri 11 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261210171500 +0000" stop="20261210191500 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">[4K] Minnesota Vikings vs New England Patriots starts Fri 11 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261210191500 +0000" stop="20261210211500 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">[4K] Minnesota Vikings vs New England Patriots starts Fri 11 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261210211500 +0000" stop="20261210231500 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">[4K] Minnesota Vikings vs New England Patriots starts Fri 11 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261210231500 +0000" stop="20261211011500 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">[4K] Minnesota Vikings vs New England Patriots starts Fri 11 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261211011500 +0000" stop="20261211044500 +0000" channel="NFL Game Pass 02">
+    <title lang="en">[4K] Minnesota Vikings vs New England Patriots ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 11 Dec 12:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261211044500 +0000" stop="20261211160000 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261210160000 +0000" stop="20261210171500 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Minnesota Vikings vs New England Patriots starts Fri 11 Dec 12:15 PM · Prime Feed</desc>
+  </programme>
+  <programme start="20261210171500 +0000" stop="20261210191500 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Minnesota Vikings vs New England Patriots starts Fri 11 Dec 12:15 PM · Prime Feed</desc>
+  </programme>
+  <programme start="20261210191500 +0000" stop="20261210211500 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Minnesota Vikings vs New England Patriots starts Fri 11 Dec 12:15 PM · Prime Feed</desc>
+  </programme>
+  <programme start="20261210211500 +0000" stop="20261210231500 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Minnesota Vikings vs New England Patriots starts Fri 11 Dec 12:15 PM · Prime Feed</desc>
+  </programme>
+  <programme start="20261210231500 +0000" stop="20261211011500 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Minnesota Vikings vs New England Patriots starts Fri 11 Dec 12:15 PM · Prime Feed</desc>
+  </programme>
+  <programme start="20261211011500 +0000" stop="20261211044500 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Minnesota Vikings vs New England Patriots ᴸᶦᵛᵉ</title>
+    <desc lang="en">Prime Feed · Fri 11 Dec 12:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261211044500 +0000" stop="20261211160000 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261210160000 +0000" stop="20261210171500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Vikings @ Patriots (Prime Vision with Next Gen Stats) starts Fri 11 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261210171500 +0000" stop="20261210191500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Vikings @ Patriots (Prime Vision with Next Gen Stats) starts Fri 11 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261210191500 +0000" stop="20261210211500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Vikings @ Patriots (Prime Vision with Next Gen Stats) starts Fri 11 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261210211500 +0000" stop="20261210231500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Vikings @ Patriots (Prime Vision with Next Gen Stats) starts Fri 11 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261210231500 +0000" stop="20261211011500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Vikings @ Patriots (Prime Vision with Next Gen Stats) starts Fri 11 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261211011500 +0000" stop="20261211044500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Vikings @ Patriots (Prime Vision with Next Gen Stats) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 11 Dec 12:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261211044500 +0000" stop="20261211160000 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261210160000 +0000" stop="20261210171500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Minnesota Vikings vs New England Patriots starts Fri 11 Dec 12:15 PM · Special Feed</desc>
+  </programme>
+  <programme start="20261210171500 +0000" stop="20261210191500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Minnesota Vikings vs New England Patriots starts Fri 11 Dec 12:15 PM · Special Feed</desc>
+  </programme>
+  <programme start="20261210191500 +0000" stop="20261210211500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Minnesota Vikings vs New England Patriots starts Fri 11 Dec 12:15 PM · Special Feed</desc>
+  </programme>
+  <programme start="20261210211500 +0000" stop="20261210231500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Minnesota Vikings vs New England Patriots starts Fri 11 Dec 12:15 PM · Special Feed</desc>
+  </programme>
+  <programme start="20261210231500 +0000" stop="20261211011500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Minnesota Vikings vs New England Patriots starts Fri 11 Dec 12:15 PM · Special Feed</desc>
+  </programme>
+  <programme start="20261211011500 +0000" stop="20261211044500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Minnesota Vikings vs New England Patriots ᴸᶦᵛᵉ</title>
+    <desc lang="en">Special Feed · Fri 11 Dec 12:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261211044500 +0000" stop="20261211160000 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261210160000 +0000" stop="20261211160000 +0000" channel="NFL Game Pass 06">
     <title lang="en">No Event Today</title>
