@@ -1365,11 +1365,11 @@
   </channel>
   <channel id="LIVE EVENT 01">
     <display-name>LIVE EVENT 01</display-name>
-    <display-name>LIVE EVENT 01 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 01 - 1:30pm Huni v TKV</display-name>
   </channel>
   <channel id="LIVE EVENT 02">
     <display-name>LIVE EVENT 02</display-name>
-    <display-name>LIVE EVENT 02 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 02 - 8pm Diaz v Chaves</display-name>
   </channel>
   <channel id="LIVE EVENT 03">
     <display-name>LIVE EVENT 03</display-name>
@@ -4097,11 +4097,94 @@
   <programme start="20261210030000 +0000" stop="20261211030000 +0000" channel="Kayo AU 50">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261210030000 +0000" stop="20261211030000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261210030000 +0000" stop="20261210043000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Huni v TKV starts Fri 11 Dec 5:30 AM</desc>
   </programme>
-  <programme start="20261210030000 +0000" stop="20261211030000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261210043000 +0000" stop="20261210063000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Huni v TKV starts Fri 11 Dec 5:30 AM</desc>
+  </programme>
+  <programme start="20261210063000 +0000" stop="20261210083000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Huni v TKV starts Fri 11 Dec 5:30 AM</desc>
+  </programme>
+  <programme start="20261210083000 +0000" stop="20261210103000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Huni v TKV starts Fri 11 Dec 5:30 AM</desc>
+  </programme>
+  <programme start="20261210103000 +0000" stop="20261210123000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Huni v TKV starts Fri 11 Dec 5:30 AM</desc>
+  </programme>
+  <programme start="20261210123000 +0000" stop="20261210143000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Huni v TKV starts Fri 11 Dec 5:30 AM</desc>
+  </programme>
+  <programme start="20261210143000 +0000" stop="20261210163000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Huni v TKV starts Fri 11 Dec 5:30 AM</desc>
+  </programme>
+  <programme start="20261210163000 +0000" stop="20261210183000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Huni v TKV starts Fri 11 Dec 5:30 AM</desc>
+  </programme>
+  <programme start="20261210183000 +0000" stop="20261210213000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Huni v TKV ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 11 Dec 5:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261210213000 +0000" stop="20261211030000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261210030000 +0000" stop="20261210050000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 22 hours</title>
+    <desc lang="en">Diaz v Chaves starts Fri 11 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261210050000 +0000" stop="20261210070000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">Diaz v Chaves starts Fri 11 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261210070000 +0000" stop="20261210090000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Diaz v Chaves starts Fri 11 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261210090000 +0000" stop="20261210110000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Diaz v Chaves starts Fri 11 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261210110000 +0000" stop="20261210130000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Diaz v Chaves starts Fri 11 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261210130000 +0000" stop="20261210150000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Diaz v Chaves starts Fri 11 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261210150000 +0000" stop="20261210170000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Diaz v Chaves starts Fri 11 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261210170000 +0000" stop="20261210190000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Diaz v Chaves starts Fri 11 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261210190000 +0000" stop="20261210210000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Diaz v Chaves starts Fri 11 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261210210000 +0000" stop="20261210230000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Diaz v Chaves starts Fri 11 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261210230000 +0000" stop="20261211010000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Diaz v Chaves starts Fri 11 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261211010000 +0000" stop="20261211030000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Diaz v Chaves ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 11 Dec 12:00 PM</desc>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261210030000 +0000" stop="20261211030000 +0000" channel="LIVE EVENT 03">
     <title lang="en">No Event Today</title>
