@@ -1373,27 +1373,27 @@
   </channel>
   <channel id="LIVE EVENT 03">
     <display-name>LIVE EVENT 03</display-name>
-    <display-name>LIVE EVENT 03 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 03 - 6pm Fury v Joshua</display-name>
   </channel>
   <channel id="LIVE EVENT 04">
     <display-name>LIVE EVENT 04</display-name>
-    <display-name>LIVE EVENT 04 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 04 - (HD) Fury v Joshua</display-name>
   </channel>
   <channel id="LIVE EVENT 05">
     <display-name>LIVE EVENT 05</display-name>
-    <display-name>LIVE EVENT 05 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 05 - 7pm BKFC 97 Henry v Collard</display-name>
   </channel>
   <channel id="LIVE EVENT 06">
     <display-name>LIVE EVENT 06</display-name>
-    <display-name>LIVE EVENT 06 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 06 - 8pm GCW Home for the Hellidays</display-name>
   </channel>
   <channel id="LIVE EVENT 07">
     <display-name>LIVE EVENT 07</display-name>
-    <display-name>LIVE EVENT 07 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 07 - 9pm Gamebred FC</display-name>
   </channel>
   <channel id="LIVE EVENT 08">
     <display-name>LIVE EVENT 08</display-name>
-    <display-name>LIVE EVENT 08 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 08 - 7:30pm USAC Night of Champions</display-name>
   </channel>
   <channel id="LIVE EVENT 09">
     <display-name>LIVE EVENT 09</display-name>
@@ -4415,23 +4415,256 @@
   <programme start="20261211040000 +0000" stop="20261212030000 +0000" channel="LIVE EVENT 02">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261211030000 +0000" stop="20261212030000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261211030000 +0000" stop="20261211050000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">Fury v Joshua starts Sat 12 Dec 10:00 AM</desc>
+  </programme>
+  <programme start="20261211050000 +0000" stop="20261211070000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Fury v Joshua starts Sat 12 Dec 10:00 AM</desc>
+  </programme>
+  <programme start="20261211070000 +0000" stop="20261211090000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Fury v Joshua starts Sat 12 Dec 10:00 AM</desc>
+  </programme>
+  <programme start="20261211090000 +0000" stop="20261211110000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Fury v Joshua starts Sat 12 Dec 10:00 AM</desc>
+  </programme>
+  <programme start="20261211110000 +0000" stop="20261211130000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Fury v Joshua starts Sat 12 Dec 10:00 AM</desc>
+  </programme>
+  <programme start="20261211130000 +0000" stop="20261211150000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Fury v Joshua starts Sat 12 Dec 10:00 AM</desc>
+  </programme>
+  <programme start="20261211150000 +0000" stop="20261211170000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Fury v Joshua starts Sat 12 Dec 10:00 AM</desc>
+  </programme>
+  <programme start="20261211170000 +0000" stop="20261211190000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Fury v Joshua starts Sat 12 Dec 10:00 AM</desc>
+  </programme>
+  <programme start="20261211190000 +0000" stop="20261211210000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Fury v Joshua starts Sat 12 Dec 10:00 AM</desc>
+  </programme>
+  <programme start="20261211210000 +0000" stop="20261211230000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Fury v Joshua starts Sat 12 Dec 10:00 AM</desc>
+  </programme>
+  <programme start="20261211230000 +0000" stop="20261212020000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Fury v Joshua ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 12 Dec 10:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261212020000 +0000" stop="20261212030000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261211030000 +0000" stop="20261212030000 +0000" channel="LIVE EVENT 04">
-    <title lang="en">No Event Today</title>
+    <title lang="en">(HD) Fury v Joshua</title>
   </programme>
-  <programme start="20261211030000 +0000" stop="20261212030000 +0000" channel="LIVE EVENT 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20261211030000 +0000" stop="20261211040000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 21 hours</title>
+    <desc lang="en">BKFC 97 Henry v Collard starts Sat 12 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261211030000 +0000" stop="20261212030000 +0000" channel="LIVE EVENT 06">
-    <title lang="en">No Event Today</title>
+  <programme start="20261211040000 +0000" stop="20261211060000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">BKFC 97 Henry v Collard starts Sat 12 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261211030000 +0000" stop="20261212030000 +0000" channel="LIVE EVENT 07">
-    <title lang="en">No Event Today</title>
+  <programme start="20261211060000 +0000" stop="20261211080000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">BKFC 97 Henry v Collard starts Sat 12 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261211030000 +0000" stop="20261212030000 +0000" channel="LIVE EVENT 08">
-    <title lang="en">No Event Today</title>
+  <programme start="20261211080000 +0000" stop="20261211100000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">BKFC 97 Henry v Collard starts Sat 12 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261211100000 +0000" stop="20261211120000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">BKFC 97 Henry v Collard starts Sat 12 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261211120000 +0000" stop="20261211140000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">BKFC 97 Henry v Collard starts Sat 12 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261211140000 +0000" stop="20261211160000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">BKFC 97 Henry v Collard starts Sat 12 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261211160000 +0000" stop="20261211180000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">BKFC 97 Henry v Collard starts Sat 12 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261211180000 +0000" stop="20261211200000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">BKFC 97 Henry v Collard starts Sat 12 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261211200000 +0000" stop="20261211220000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">BKFC 97 Henry v Collard starts Sat 12 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261211220000 +0000" stop="20261212000000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">BKFC 97 Henry v Collard starts Sat 12 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261212000000 +0000" stop="20261212030000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">BKFC 97 Henry v Collard ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 12 Dec 11:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261211030000 +0000" stop="20261211050000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 22 hours</title>
+    <desc lang="en">GCW Home for the Hellidays starts Sat 12 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261211050000 +0000" stop="20261211070000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">GCW Home for the Hellidays starts Sat 12 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261211070000 +0000" stop="20261211090000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">GCW Home for the Hellidays starts Sat 12 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261211090000 +0000" stop="20261211110000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">GCW Home for the Hellidays starts Sat 12 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261211110000 +0000" stop="20261211130000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">GCW Home for the Hellidays starts Sat 12 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261211130000 +0000" stop="20261211150000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">GCW Home for the Hellidays starts Sat 12 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261211150000 +0000" stop="20261211170000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">GCW Home for the Hellidays starts Sat 12 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261211170000 +0000" stop="20261211190000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">GCW Home for the Hellidays starts Sat 12 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261211190000 +0000" stop="20261211210000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">GCW Home for the Hellidays starts Sat 12 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261211210000 +0000" stop="20261211230000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">GCW Home for the Hellidays starts Sat 12 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261211230000 +0000" stop="20261212010000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">GCW Home for the Hellidays starts Sat 12 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261212010000 +0000" stop="20261212030000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">GCW Home for the Hellidays ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 12 Dec 12:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261211030000 +0000" stop="20261211040000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 23 hours</title>
+    <desc lang="en">Gamebred FC starts Sat 12 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261211040000 +0000" stop="20261211060000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 22 hours</title>
+    <desc lang="en">Gamebred FC starts Sat 12 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261211060000 +0000" stop="20261211080000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">Gamebred FC starts Sat 12 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261211080000 +0000" stop="20261211100000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Gamebred FC starts Sat 12 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261211100000 +0000" stop="20261211120000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Gamebred FC starts Sat 12 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261211120000 +0000" stop="20261211140000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Gamebred FC starts Sat 12 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261211140000 +0000" stop="20261211160000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Gamebred FC starts Sat 12 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261211160000 +0000" stop="20261211180000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Gamebred FC starts Sat 12 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261211180000 +0000" stop="20261211200000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Gamebred FC starts Sat 12 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261211200000 +0000" stop="20261211220000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Gamebred FC starts Sat 12 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261211220000 +0000" stop="20261212000000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Gamebred FC starts Sat 12 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261212000000 +0000" stop="20261212020000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Gamebred FC starts Sat 12 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261212020000 +0000" stop="20261212030000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Gamebred FC ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 12 Dec 1:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261211030000 +0000" stop="20261211043000 +0000" channel="LIVE EVENT 08">
+    <title lang="en">Live in 22 hours</title>
+    <desc lang="en">USAC Night of Champions starts Sat 12 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261211043000 +0000" stop="20261211063000 +0000" channel="LIVE EVENT 08">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">USAC Night of Champions starts Sat 12 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261211063000 +0000" stop="20261211083000 +0000" channel="LIVE EVENT 08">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">USAC Night of Champions starts Sat 12 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261211083000 +0000" stop="20261211103000 +0000" channel="LIVE EVENT 08">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">USAC Night of Champions starts Sat 12 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261211103000 +0000" stop="20261211123000 +0000" channel="LIVE EVENT 08">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">USAC Night of Champions starts Sat 12 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261211123000 +0000" stop="20261211143000 +0000" channel="LIVE EVENT 08">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">USAC Night of Champions starts Sat 12 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261211143000 +0000" stop="20261211163000 +0000" channel="LIVE EVENT 08">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">USAC Night of Champions starts Sat 12 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261211163000 +0000" stop="20261211183000 +0000" channel="LIVE EVENT 08">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">USAC Night of Champions starts Sat 12 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261211183000 +0000" stop="20261211203000 +0000" channel="LIVE EVENT 08">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">USAC Night of Champions starts Sat 12 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261211203000 +0000" stop="20261211223000 +0000" channel="LIVE EVENT 08">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">USAC Night of Champions starts Sat 12 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261211223000 +0000" stop="20261212003000 +0000" channel="LIVE EVENT 08">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">USAC Night of Champions starts Sat 12 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261212003000 +0000" stop="20261212030000 +0000" channel="LIVE EVENT 08">
+    <title lang="en">USAC Night of Champions ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 12 Dec 11:30 AM</desc>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261211030000 +0000" stop="20261212030000 +0000" channel="LIVE EVENT 09">
     <title lang="en">No Event Today</title>
