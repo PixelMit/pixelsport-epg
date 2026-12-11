@@ -1365,7 +1365,7 @@
   </channel>
   <channel id="LIVE EVENT 01">
     <display-name>LIVE EVENT 01</display-name>
-    <display-name>LIVE EVENT 01 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 01 - 6pm Fury v Joshua - Special Feed</display-name>
   </channel>
   <channel id="LIVE EVENT 02">
     <display-name>LIVE EVENT 02</display-name>
@@ -1397,11 +1397,11 @@
   </channel>
   <channel id="LIVE EVENT 09">
     <display-name>LIVE EVENT 09</display-name>
-    <display-name>LIVE EVENT 09 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 09 - 6pm Fury v Joshua - Backup Feed 1</display-name>
   </channel>
   <channel id="LIVE EVENT 10">
     <display-name>LIVE EVENT 10</display-name>
-    <display-name>LIVE EVENT 10 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 10 - 6pm Fury v Joshua - Backup Feed 2</display-name>
   </channel>
   <channel id="LIVE EVENT 11">
     <display-name>LIVE EVENT 11</display-name>
@@ -4839,8 +4839,18 @@
   <programme start="20261211220000 +0000" stop="20261212220000 +0000" channel="Kayo AU 50">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261211220000 +0000" stop="20261212220000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261211220000 +0000" stop="20261211230000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 1 hour</title>
+    <desc lang="en">Fury v Joshua starts Sat 12 Dec 10:00 AM · Special Feed</desc>
+  </programme>
+  <programme start="20261211230000 +0000" stop="20261212020000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Fury v Joshua ᴸᶦᵛᵉ</title>
+    <desc lang="en">Special Feed · Sat 12 Dec 10:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261212020000 +0000" stop="20261212220000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Next: Fury v Joshua</title>
+    <desc lang="en">Fury v Joshua · Sun 13 Dec 10:00 AM</desc>
   </programme>
   <programme start="20261211220000 +0000" stop="20261212220000 +0000" channel="LIVE EVENT 02">
     <title lang="en">Signing off</title>
@@ -4920,11 +4930,31 @@
   <programme start="20261212033000 +0000" stop="20261212220000 +0000" channel="LIVE EVENT 08">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261211220000 +0000" stop="20261212220000 +0000" channel="LIVE EVENT 09">
-    <title lang="en">No Event Today</title>
+  <programme start="20261211220000 +0000" stop="20261211230000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Live in 1 hour</title>
+    <desc lang="en">Fury v Joshua starts Sat 12 Dec 10:00 AM · Backup Feed 1</desc>
   </programme>
-  <programme start="20261211220000 +0000" stop="20261212220000 +0000" channel="LIVE EVENT 10">
-    <title lang="en">No Event Today</title>
+  <programme start="20261211230000 +0000" stop="20261212020000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Fury v Joshua ᴸᶦᵛᵉ</title>
+    <desc lang="en">Backup Feed 1 · Sat 12 Dec 10:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261212020000 +0000" stop="20261212220000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Next: Fury v Joshua</title>
+    <desc lang="en">Fury v Joshua · Sun 13 Dec 10:00 AM</desc>
+  </programme>
+  <programme start="20261211220000 +0000" stop="20261211230000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Live in 1 hour</title>
+    <desc lang="en">Fury v Joshua starts Sat 12 Dec 10:00 AM · Backup Feed 2</desc>
+  </programme>
+  <programme start="20261211230000 +0000" stop="20261212020000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Fury v Joshua ᴸᶦᵛᵉ</title>
+    <desc lang="en">Backup Feed 2 · Sat 12 Dec 10:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261212020000 +0000" stop="20261212220000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Next: Fury v Joshua</title>
+    <desc lang="en">Fury v Joshua · Sun 13 Dec 10:00 AM</desc>
   </programme>
   <programme start="20261211220000 +0000" stop="20261212220000 +0000" channel="LIVE EVENT 11">
     <title lang="en">No Event Today</title>
