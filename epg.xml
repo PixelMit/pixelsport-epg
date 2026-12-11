@@ -1365,7 +1365,7 @@
   </channel>
   <channel id="LIVE EVENT 01">
     <display-name>LIVE EVENT 01</display-name>
-    <display-name>LIVE EVENT 01 - 1:30pm Huni v TKV</display-name>
+    <display-name>LIVE EVENT 01 - 8:30am ONE Friday Fights 182 Dedduanglek v Dotsenko</display-name>
   </channel>
   <channel id="LIVE EVENT 02">
     <display-name>LIVE EVENT 02</display-name>
@@ -4497,7 +4497,40 @@
   <programme start="20261211010000 +0000" stop="20261212010000 +0000" channel="Kayo AU 50">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261211010000 +0000" stop="20261212010000 +0000" channel="LIVE EVENT 01">
+  <programme start="20261211010000 +0000" stop="20261211013000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 13 hours</title>
+    <desc lang="en">ONE Friday Fights 182 Dedduanglek v Dotsenko starts Sat 12 Dec 12:30 AM</desc>
+  </programme>
+  <programme start="20261211013000 +0000" stop="20261211033000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">ONE Friday Fights 182 Dedduanglek v Dotsenko starts Sat 12 Dec 12:30 AM</desc>
+  </programme>
+  <programme start="20261211033000 +0000" stop="20261211053000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">ONE Friday Fights 182 Dedduanglek v Dotsenko starts Sat 12 Dec 12:30 AM</desc>
+  </programme>
+  <programme start="20261211053000 +0000" stop="20261211073000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">ONE Friday Fights 182 Dedduanglek v Dotsenko starts Sat 12 Dec 12:30 AM</desc>
+  </programme>
+  <programme start="20261211073000 +0000" stop="20261211093000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">ONE Friday Fights 182 Dedduanglek v Dotsenko starts Sat 12 Dec 12:30 AM</desc>
+  </programme>
+  <programme start="20261211093000 +0000" stop="20261211113000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">ONE Friday Fights 182 Dedduanglek v Dotsenko starts Sat 12 Dec 12:30 AM</desc>
+  </programme>
+  <programme start="20261211113000 +0000" stop="20261211133000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">ONE Friday Fights 182 Dedduanglek v Dotsenko starts Sat 12 Dec 12:30 AM</desc>
+  </programme>
+  <programme start="20261211133000 +0000" stop="20261211163000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">ONE Friday Fights 182 Dedduanglek v Dotsenko ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 12 Dec 12:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261211163000 +0000" stop="20261212010000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Signing off</title>
   </programme>
   <programme start="20261211010000 +0000" stop="20261211040000 +0000" channel="LIVE EVENT 02">
