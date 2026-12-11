@@ -1369,7 +1369,7 @@
   </channel>
   <channel id="LIVE EVENT 02">
     <display-name>LIVE EVENT 02</display-name>
-    <display-name>LIVE EVENT 02 - 8pm Diaz v Chaves</display-name>
+    <display-name>LIVE EVENT 02 - 1:30pm Ares 46</display-name>
   </channel>
   <channel id="LIVE EVENT 03">
     <display-name>LIVE EVENT 03</display-name>
@@ -4298,7 +4298,44 @@
   <programme start="20261211163000 +0000" stop="20261212040000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261211040000 +0000" stop="20261212040000 +0000" channel="LIVE EVENT 02">
+  <programme start="20261211040000 +0000" stop="20261211043000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 15 hours</title>
+    <desc lang="en">Ares 46 starts Sat 12 Dec 5:30 AM</desc>
+  </programme>
+  <programme start="20261211043000 +0000" stop="20261211063000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Ares 46 starts Sat 12 Dec 5:30 AM</desc>
+  </programme>
+  <programme start="20261211063000 +0000" stop="20261211083000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Ares 46 starts Sat 12 Dec 5:30 AM</desc>
+  </programme>
+  <programme start="20261211083000 +0000" stop="20261211103000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Ares 46 starts Sat 12 Dec 5:30 AM</desc>
+  </programme>
+  <programme start="20261211103000 +0000" stop="20261211123000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Ares 46 starts Sat 12 Dec 5:30 AM</desc>
+  </programme>
+  <programme start="20261211123000 +0000" stop="20261211143000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Ares 46 starts Sat 12 Dec 5:30 AM</desc>
+  </programme>
+  <programme start="20261211143000 +0000" stop="20261211163000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Ares 46 starts Sat 12 Dec 5:30 AM</desc>
+  </programme>
+  <programme start="20261211163000 +0000" stop="20261211183000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Ares 46 starts Sat 12 Dec 5:30 AM</desc>
+  </programme>
+  <programme start="20261211183000 +0000" stop="20261211213000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Ares 46 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 12 Dec 5:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261211213000 +0000" stop="20261212040000 +0000" channel="LIVE EVENT 02">
     <title lang="en">Signing off</title>
   </programme>
   <programme start="20261211040000 +0000" stop="20261211050000 +0000" channel="LIVE EVENT 03">
