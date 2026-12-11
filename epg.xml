@@ -1509,47 +1509,47 @@
   </channel>
   <channel id="NBA 01">
     <display-name>NBA 01</display-name>
-    <display-name>NBA 01: Bulls vs. Magic @ 10 Dec 06:58 PM ET</display-name>
+    <display-name>NBA 01: Spurs vs. Celtics @ 11 Dec 06:58 PM ET</display-name>
   </channel>
   <channel id="NBA 02">
     <display-name>NBA 02</display-name>
-    <display-name>NBA 02: Pacers vs. Wizards @ 10 Dec 06:58 PM ET</display-name>
+    <display-name>NBA 02: NO EVENT</display-name>
   </channel>
   <channel id="NBA 03">
     <display-name>NBA 03</display-name>
-    <display-name>NBA 03: Pistons vs. 76ers @ 10 Dec 06:58 PM ET</display-name>
+    <display-name>NBA 03: NO EVENT</display-name>
   </channel>
   <channel id="NBA 04">
     <display-name>NBA 04</display-name>
-    <display-name>NBA 04: Knicks vs. Hornets @ 10 Dec 06:58 PM ET</display-name>
+    <display-name>NBA 04: NO EVENT</display-name>
   </channel>
   <channel id="NBA 05">
     <display-name>NBA 05</display-name>
-    <display-name>NBA 05: Cavaliers vs. Heat @ 10 Dec 07:28 PM ET</display-name>
+    <display-name>NBA 05: NO EVENT</display-name>
   </channel>
   <channel id="NBA 06">
     <display-name>NBA 06</display-name>
-    <display-name>NBA 06: Pelicans vs. Nets @ 10 Dec 07:28 PM ET</display-name>
+    <display-name>NBA 06: NO EVENT</display-name>
   </channel>
   <channel id="NBA 07">
     <display-name>NBA 07</display-name>
-    <display-name>NBA 07: Raptors vs. Bucks @ 10 Dec 07:58 PM ET</display-name>
+    <display-name>NBA 07: NO EVENT</display-name>
   </channel>
   <channel id="NBA 08">
     <display-name>NBA 08</display-name>
-    <display-name>NBA 08: Trail Blazers vs. Mavericks @ 10 Dec 07:58 PM ET</display-name>
+    <display-name>NBA 08: NO EVENT</display-name>
   </channel>
   <channel id="NBA 09">
     <display-name>NBA 09</display-name>
-    <display-name>NBA 09: Thunder vs. Suns @ 10 Dec 08:58 PM ET</display-name>
+    <display-name>NBA 09: NO EVENT</display-name>
   </channel>
   <channel id="NBA 10">
     <display-name>NBA 10</display-name>
-    <display-name>NBA 10: Jazz vs. Lakers @ 10 Dec 09:58 PM ET</display-name>
+    <display-name>NBA 10: NO EVENT</display-name>
   </channel>
   <channel id="NBA 11">
     <display-name>NBA 11</display-name>
-    <display-name>NBA 11: Rockets vs. Clippers @ 10 Dec 10:28 PM ET</display-name>
+    <display-name>NBA 11: NO EVENT</display-name>
   </channel>
   <channel id="NBA 12">
     <display-name>NBA 12</display-name>
@@ -6129,8 +6129,37 @@
   <programme start="20261211120000 +0000" stop="20261212120000 +0000" channel="LIVE EVENT 36">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261211120000 +0000" stop="20261212120000 +0000" channel="NBA 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261211120000 +0000" stop="20261211135800 +0000" channel="NBA 01">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Spurs vs. Celtics starts Sat 12 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261211135800 +0000" stop="20261211155800 +0000" channel="NBA 01">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Spurs vs. Celtics starts Sat 12 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261211155800 +0000" stop="20261211175800 +0000" channel="NBA 01">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Spurs vs. Celtics starts Sat 12 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261211175800 +0000" stop="20261211195800 +0000" channel="NBA 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Spurs vs. Celtics starts Sat 12 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261211195800 +0000" stop="20261211215800 +0000" channel="NBA 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Spurs vs. Celtics starts Sat 12 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261211215800 +0000" stop="20261211235800 +0000" channel="NBA 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Spurs vs. Celtics starts Sat 12 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261211235800 +0000" stop="20261212022800 +0000" channel="NBA 01">
+    <title lang="en">Spurs vs. Celtics ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 12 Dec 10:58 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261212022800 +0000" stop="20261212120000 +0000" channel="NBA 01">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261211120000 +0000" stop="20261212120000 +0000" channel="NBA 02">
     <title lang="en">No Event Today</title>
