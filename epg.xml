@@ -1381,7 +1381,7 @@
   </channel>
   <channel id="LIVE EVENT 05">
     <display-name>LIVE EVENT 05</display-name>
-    <display-name>LIVE EVENT 05 - 7pm BKFC 97 Henry v Collard</display-name>
+    <display-name>LIVE EVENT 05 - 12/2pm Glory Collision 10</display-name>
   </channel>
   <channel id="LIVE EVENT 06">
     <display-name>LIVE EVENT 06</display-name>
@@ -1389,7 +1389,7 @@
   </channel>
   <channel id="LIVE EVENT 07">
     <display-name>LIVE EVENT 07</display-name>
-    <display-name>LIVE EVENT 07 - 9pm Gamebred FC</display-name>
+    <display-name>LIVE EVENT 07 - 7pm GCW Deck the Halls with Light Tubes</display-name>
   </channel>
   <channel id="LIVE EVENT 08">
     <display-name>LIVE EVENT 08</display-name>
@@ -4324,7 +4324,44 @@
   <programme start="20261212191500 +0000" stop="20261213040000 +0000" channel="LIVE EVENT 04">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261212040000 +0000" stop="20261213040000 +0000" channel="LIVE EVENT 05">
+  <programme start="20261212040000 +0000" stop="20261212050000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 15 hours</title>
+    <desc lang="en">12/ Glory Collision 10 starts Sun 13 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261212050000 +0000" stop="20261212070000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">12/ Glory Collision 10 starts Sun 13 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261212070000 +0000" stop="20261212090000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">12/ Glory Collision 10 starts Sun 13 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261212090000 +0000" stop="20261212110000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">12/ Glory Collision 10 starts Sun 13 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261212110000 +0000" stop="20261212130000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">12/ Glory Collision 10 starts Sun 13 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261212130000 +0000" stop="20261212150000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">12/ Glory Collision 10 starts Sun 13 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261212150000 +0000" stop="20261212170000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">12/ Glory Collision 10 starts Sun 13 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261212170000 +0000" stop="20261212190000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">12/ Glory Collision 10 starts Sun 13 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261212190000 +0000" stop="20261212220000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">12/ Glory Collision 10 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 13 Dec 6:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261212220000 +0000" stop="20261213040000 +0000" channel="LIVE EVENT 05">
     <title lang="en">Signing off</title>
   </programme>
   <programme start="20261212040000 +0000" stop="20261212060000 +0000" channel="LIVE EVENT 06">
@@ -4367,12 +4404,52 @@
   <programme start="20261212230000 +0000" stop="20261213040000 +0000" channel="LIVE EVENT 06">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261212040000 +0000" stop="20261212050000 +0000" channel="LIVE EVENT 07">
-    <title lang="en">Gamebred FC ᴸᶦᵛᵉ</title>
-    <desc lang="en">Sat 12 Dec 1:00 PM</desc>
+  <programme start="20261212040000 +0000" stop="20261212060000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">GCW Deck the Halls with Light Tubes starts Sun 13 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261212060000 +0000" stop="20261212080000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">GCW Deck the Halls with Light Tubes starts Sun 13 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261212080000 +0000" stop="20261212100000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">GCW Deck the Halls with Light Tubes starts Sun 13 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261212100000 +0000" stop="20261212120000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">GCW Deck the Halls with Light Tubes starts Sun 13 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261212120000 +0000" stop="20261212140000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">GCW Deck the Halls with Light Tubes starts Sun 13 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261212140000 +0000" stop="20261212160000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">GCW Deck the Halls with Light Tubes starts Sun 13 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261212160000 +0000" stop="20261212180000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">GCW Deck the Halls with Light Tubes starts Sun 13 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261212180000 +0000" stop="20261212200000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">GCW Deck the Halls with Light Tubes starts Sun 13 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261212200000 +0000" stop="20261212220000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">GCW Deck the Halls with Light Tubes starts Sun 13 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261212220000 +0000" stop="20261213000000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">GCW Deck the Halls with Light Tubes starts Sun 13 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261213000000 +0000" stop="20261213030000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">GCW Deck the Halls with Light Tubes ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 13 Dec 11:00 AM</desc>
     <category lang="en">Live</category>
   </programme>
-  <programme start="20261212050000 +0000" stop="20261213040000 +0000" channel="LIVE EVENT 07">
+  <programme start="20261213030000 +0000" stop="20261213040000 +0000" channel="LIVE EVENT 07">
     <title lang="en">Signing off</title>
   </programme>
   <programme start="20261212040000 +0000" stop="20261212060000 +0000" channel="LIVE EVENT 08">
