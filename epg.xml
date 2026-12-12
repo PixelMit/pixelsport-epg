@@ -1369,15 +1369,15 @@
   </channel>
   <channel id="LIVE EVENT 02">
     <display-name>LIVE EVENT 02</display-name>
-    <display-name>LIVE EVENT 02 - 1:30pm Ares 46</display-name>
+    <display-name>LIVE EVENT 02 - (HD) UFC 335 Oliveira v Lopes</display-name>
   </channel>
   <channel id="LIVE EVENT 03">
     <display-name>LIVE EVENT 03</display-name>
-    <display-name>LIVE EVENT 03 - 6pm Fury v Joshua</display-name>
+    <display-name>LIVE EVENT 03 - 7am WWE Wrestlepalooza</display-name>
   </channel>
   <channel id="LIVE EVENT 04">
     <display-name>LIVE EVENT 04</display-name>
-    <display-name>LIVE EVENT 04 - (HD) Fury v Joshua</display-name>
+    <display-name>LIVE EVENT 04 - 11:15am Soro v Liddard</display-name>
   </channel>
   <channel id="LIVE EVENT 05">
     <display-name>LIVE EVENT 05</display-name>
@@ -1385,7 +1385,7 @@
   </channel>
   <channel id="LIVE EVENT 06">
     <display-name>LIVE EVENT 06</display-name>
-    <display-name>LIVE EVENT 06 - 8pm GCW Home for the Hellidays</display-name>
+    <display-name>LIVE EVENT 06 - 3pm WOW 35</display-name>
   </channel>
   <channel id="LIVE EVENT 07">
     <display-name>LIVE EVENT 07</display-name>
@@ -1393,15 +1393,15 @@
   </channel>
   <channel id="LIVE EVENT 08">
     <display-name>LIVE EVENT 08</display-name>
-    <display-name>LIVE EVENT 08 - 7:30pm USAC Night of Champions</display-name>
+    <display-name>LIVE EVENT 08 - 7pm Prelims Lara v Tszyu</display-name>
   </channel>
   <channel id="LIVE EVENT 09">
     <display-name>LIVE EVENT 09</display-name>
-    <display-name>LIVE EVENT 09 - 6pm Fury v Joshua - Backup Feed 1</display-name>
+    <display-name>LIVE EVENT 09 - 9pm Lara v Tszyu</display-name>
   </channel>
   <channel id="LIVE EVENT 10">
     <display-name>LIVE EVENT 10</display-name>
-    <display-name>LIVE EVENT 10 - 6pm Fury v Joshua - Backup Feed 2</display-name>
+    <display-name>LIVE EVENT 10 - 8pm Championship Enduro Series</display-name>
   </channel>
   <channel id="LIVE EVENT 11">
     <display-name>LIVE EVENT 11</display-name>
@@ -4393,23 +4393,117 @@
     <title lang="en">Signing off</title>
   </programme>
   <programme start="20261212030000 +0000" stop="20261213030000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">(HD) UFC 335 Oliveira v Lopes</title>
+  </programme>
+  <programme start="20261212030000 +0000" stop="20261212040000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 9 hours</title>
+    <desc lang="en">WWE Wrestlepalooza starts Sat 12 Dec 11:00 PM</desc>
+  </programme>
+  <programme start="20261212040000 +0000" stop="20261212060000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">WWE Wrestlepalooza starts Sat 12 Dec 11:00 PM</desc>
+  </programme>
+  <programme start="20261212060000 +0000" stop="20261212080000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">WWE Wrestlepalooza starts Sat 12 Dec 11:00 PM</desc>
+  </programme>
+  <programme start="20261212080000 +0000" stop="20261212100000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">WWE Wrestlepalooza starts Sat 12 Dec 11:00 PM</desc>
+  </programme>
+  <programme start="20261212100000 +0000" stop="20261212120000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">WWE Wrestlepalooza starts Sat 12 Dec 11:00 PM</desc>
+  </programme>
+  <programme start="20261212120000 +0000" stop="20261212150000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">WWE Wrestlepalooza ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 12 Dec 11:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261212150000 +0000" stop="20261213030000 +0000" channel="LIVE EVENT 03">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261212030000 +0000" stop="20261213030000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Signing off</title>
+  <programme start="20261212030000 +0000" stop="20261212041500 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Soro v Liddard starts Sun 13 Dec 3:15 AM</desc>
   </programme>
-  <programme start="20261212030000 +0000" stop="20261213030000 +0000" channel="LIVE EVENT 04">
-    <title lang="en">(HD) Fury v Joshua</title>
+  <programme start="20261212041500 +0000" stop="20261212061500 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Soro v Liddard starts Sun 13 Dec 3:15 AM</desc>
+  </programme>
+  <programme start="20261212061500 +0000" stop="20261212081500 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Soro v Liddard starts Sun 13 Dec 3:15 AM</desc>
+  </programme>
+  <programme start="20261212081500 +0000" stop="20261212101500 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Soro v Liddard starts Sun 13 Dec 3:15 AM</desc>
+  </programme>
+  <programme start="20261212101500 +0000" stop="20261212121500 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Soro v Liddard starts Sun 13 Dec 3:15 AM</desc>
+  </programme>
+  <programme start="20261212121500 +0000" stop="20261212141500 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Soro v Liddard starts Sun 13 Dec 3:15 AM</desc>
+  </programme>
+  <programme start="20261212141500 +0000" stop="20261212161500 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Soro v Liddard starts Sun 13 Dec 3:15 AM</desc>
+  </programme>
+  <programme start="20261212161500 +0000" stop="20261212191500 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Soro v Liddard ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 13 Dec 3:15 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261212191500 +0000" stop="20261213030000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261212030000 +0000" stop="20261213030000 +0000" channel="LIVE EVENT 05">
     <title lang="en">Signing off</title>
   </programme>
   <programme start="20261212030000 +0000" stop="20261212040000 +0000" channel="LIVE EVENT 06">
-    <title lang="en">GCW Home for the Hellidays ᴸᶦᵛᵉ</title>
-    <desc lang="en">Sat 12 Dec 12:00 PM</desc>
+    <title lang="en">Live in 17 hours</title>
+    <desc lang="en">WOW 35 starts Sun 13 Dec 7:00 AM</desc>
+  </programme>
+  <programme start="20261212040000 +0000" stop="20261212060000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">WOW 35 starts Sun 13 Dec 7:00 AM</desc>
+  </programme>
+  <programme start="20261212060000 +0000" stop="20261212080000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">WOW 35 starts Sun 13 Dec 7:00 AM</desc>
+  </programme>
+  <programme start="20261212080000 +0000" stop="20261212100000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">WOW 35 starts Sun 13 Dec 7:00 AM</desc>
+  </programme>
+  <programme start="20261212100000 +0000" stop="20261212120000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">WOW 35 starts Sun 13 Dec 7:00 AM</desc>
+  </programme>
+  <programme start="20261212120000 +0000" stop="20261212140000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">WOW 35 starts Sun 13 Dec 7:00 AM</desc>
+  </programme>
+  <programme start="20261212140000 +0000" stop="20261212160000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">WOW 35 starts Sun 13 Dec 7:00 AM</desc>
+  </programme>
+  <programme start="20261212160000 +0000" stop="20261212180000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">WOW 35 starts Sun 13 Dec 7:00 AM</desc>
+  </programme>
+  <programme start="20261212180000 +0000" stop="20261212200000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">WOW 35 starts Sun 13 Dec 7:00 AM</desc>
+  </programme>
+  <programme start="20261212200000 +0000" stop="20261212230000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">WOW 35 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 13 Dec 7:00 AM</desc>
     <category lang="en">Live</category>
   </programme>
-  <programme start="20261212040000 +0000" stop="20261213030000 +0000" channel="LIVE EVENT 06">
+  <programme start="20261212230000 +0000" stop="20261213030000 +0000" channel="LIVE EVENT 06">
     <title lang="en">Signing off</title>
   </programme>
   <programme start="20261212030000 +0000" stop="20261212050000 +0000" channel="LIVE EVENT 07">
@@ -4420,109 +4514,156 @@
   <programme start="20261212050000 +0000" stop="20261213030000 +0000" channel="LIVE EVENT 07">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261212030000 +0000" stop="20261212033000 +0000" channel="LIVE EVENT 08">
-    <title lang="en">USAC Night of Champions ᴸᶦᵛᵉ</title>
-    <desc lang="en">Sat 12 Dec 11:30 AM</desc>
-    <category lang="en">Live</category>
+  <programme start="20261212030000 +0000" stop="20261212040000 +0000" channel="LIVE EVENT 08">
+    <title lang="en">Live in 21 hours</title>
+    <desc lang="en">Prelims Lara v Tszyu starts Sun 13 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261212033000 +0000" stop="20261213030000 +0000" channel="LIVE EVENT 08">
-    <title lang="en">Signing off</title>
-  </programme>
-  <programme start="20261212030000 +0000" stop="20261212050000 +0000" channel="LIVE EVENT 09">
+  <programme start="20261212040000 +0000" stop="20261212060000 +0000" channel="LIVE EVENT 08">
     <title lang="en">Live in 20 hours</title>
-    <desc lang="en">Fury v Joshua starts Sun 13 Dec 10:00 AM · Backup Feed 1</desc>
+    <desc lang="en">Prelims Lara v Tszyu starts Sun 13 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261212050000 +0000" stop="20261212070000 +0000" channel="LIVE EVENT 09">
+  <programme start="20261212060000 +0000" stop="20261212080000 +0000" channel="LIVE EVENT 08">
     <title lang="en">Live in 18 hours</title>
-    <desc lang="en">Fury v Joshua starts Sun 13 Dec 10:00 AM · Backup Feed 1</desc>
+    <desc lang="en">Prelims Lara v Tszyu starts Sun 13 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261212070000 +0000" stop="20261212090000 +0000" channel="LIVE EVENT 09">
+  <programme start="20261212080000 +0000" stop="20261212100000 +0000" channel="LIVE EVENT 08">
     <title lang="en">Live in 16 hours</title>
-    <desc lang="en">Fury v Joshua starts Sun 13 Dec 10:00 AM · Backup Feed 1</desc>
+    <desc lang="en">Prelims Lara v Tszyu starts Sun 13 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261212090000 +0000" stop="20261212110000 +0000" channel="LIVE EVENT 09">
+  <programme start="20261212100000 +0000" stop="20261212120000 +0000" channel="LIVE EVENT 08">
     <title lang="en">Live in 14 hours</title>
-    <desc lang="en">Fury v Joshua starts Sun 13 Dec 10:00 AM · Backup Feed 1</desc>
+    <desc lang="en">Prelims Lara v Tszyu starts Sun 13 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261212110000 +0000" stop="20261212130000 +0000" channel="LIVE EVENT 09">
+  <programme start="20261212120000 +0000" stop="20261212140000 +0000" channel="LIVE EVENT 08">
     <title lang="en">Live in 12 hours</title>
-    <desc lang="en">Fury v Joshua starts Sun 13 Dec 10:00 AM · Backup Feed 1</desc>
+    <desc lang="en">Prelims Lara v Tszyu starts Sun 13 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261212130000 +0000" stop="20261212150000 +0000" channel="LIVE EVENT 09">
+  <programme start="20261212140000 +0000" stop="20261212160000 +0000" channel="LIVE EVENT 08">
     <title lang="en">Live in 10 hours</title>
-    <desc lang="en">Fury v Joshua starts Sun 13 Dec 10:00 AM · Backup Feed 1</desc>
+    <desc lang="en">Prelims Lara v Tszyu starts Sun 13 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261212150000 +0000" stop="20261212170000 +0000" channel="LIVE EVENT 09">
+  <programme start="20261212160000 +0000" stop="20261212180000 +0000" channel="LIVE EVENT 08">
     <title lang="en">Live in 8 hours</title>
-    <desc lang="en">Fury v Joshua starts Sun 13 Dec 10:00 AM · Backup Feed 1</desc>
+    <desc lang="en">Prelims Lara v Tszyu starts Sun 13 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261212170000 +0000" stop="20261212190000 +0000" channel="LIVE EVENT 09">
+  <programme start="20261212180000 +0000" stop="20261212200000 +0000" channel="LIVE EVENT 08">
     <title lang="en">Live in 6 hours</title>
-    <desc lang="en">Fury v Joshua starts Sun 13 Dec 10:00 AM · Backup Feed 1</desc>
+    <desc lang="en">Prelims Lara v Tszyu starts Sun 13 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261212190000 +0000" stop="20261212210000 +0000" channel="LIVE EVENT 09">
+  <programme start="20261212200000 +0000" stop="20261212220000 +0000" channel="LIVE EVENT 08">
     <title lang="en">Live in 4 hours</title>
-    <desc lang="en">Fury v Joshua starts Sun 13 Dec 10:00 AM · Backup Feed 1</desc>
+    <desc lang="en">Prelims Lara v Tszyu starts Sun 13 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261212210000 +0000" stop="20261212230000 +0000" channel="LIVE EVENT 09">
+  <programme start="20261212220000 +0000" stop="20261213000000 +0000" channel="LIVE EVENT 08">
     <title lang="en">Live in 2 hours</title>
-    <desc lang="en">Fury v Joshua starts Sun 13 Dec 10:00 AM · Backup Feed 1</desc>
+    <desc lang="en">Prelims Lara v Tszyu starts Sun 13 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261212230000 +0000" stop="20261213020000 +0000" channel="LIVE EVENT 09">
-    <title lang="en">Fury v Joshua ᴸᶦᵛᵉ</title>
-    <desc lang="en">Backup Feed 1 · Sun 13 Dec 10:00 AM</desc>
+  <programme start="20261213000000 +0000" stop="20261213030000 +0000" channel="LIVE EVENT 08">
+    <title lang="en">Prelims Lara v Tszyu ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 13 Dec 11:00 AM</desc>
     <category lang="en">Live</category>
+  </programme>
+  <programme start="20261212030000 +0000" stop="20261212040000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Live in 23 hours</title>
+    <desc lang="en">Lara v Tszyu starts Sun 13 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261212040000 +0000" stop="20261212060000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Live in 22 hours</title>
+    <desc lang="en">Lara v Tszyu starts Sun 13 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261212060000 +0000" stop="20261212080000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">Lara v Tszyu starts Sun 13 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261212080000 +0000" stop="20261212100000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Lara v Tszyu starts Sun 13 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261212100000 +0000" stop="20261212120000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Lara v Tszyu starts Sun 13 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261212120000 +0000" stop="20261212140000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Lara v Tszyu starts Sun 13 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261212140000 +0000" stop="20261212160000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Lara v Tszyu starts Sun 13 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261212160000 +0000" stop="20261212180000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Lara v Tszyu starts Sun 13 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261212180000 +0000" stop="20261212200000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Lara v Tszyu starts Sun 13 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261212200000 +0000" stop="20261212220000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Lara v Tszyu starts Sun 13 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261212220000 +0000" stop="20261213000000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Lara v Tszyu starts Sun 13 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261213000000 +0000" stop="20261213020000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Lara v Tszyu starts Sun 13 Dec 1:00 PM</desc>
   </programme>
   <programme start="20261213020000 +0000" stop="20261213030000 +0000" channel="LIVE EVENT 09">
-    <title lang="en">Signing off</title>
-  </programme>
-  <programme start="20261212030000 +0000" stop="20261212050000 +0000" channel="LIVE EVENT 10">
-    <title lang="en">Live in 20 hours</title>
-    <desc lang="en">Fury v Joshua starts Sun 13 Dec 10:00 AM · Backup Feed 2</desc>
-  </programme>
-  <programme start="20261212050000 +0000" stop="20261212070000 +0000" channel="LIVE EVENT 10">
-    <title lang="en">Live in 18 hours</title>
-    <desc lang="en">Fury v Joshua starts Sun 13 Dec 10:00 AM · Backup Feed 2</desc>
-  </programme>
-  <programme start="20261212070000 +0000" stop="20261212090000 +0000" channel="LIVE EVENT 10">
-    <title lang="en">Live in 16 hours</title>
-    <desc lang="en">Fury v Joshua starts Sun 13 Dec 10:00 AM · Backup Feed 2</desc>
-  </programme>
-  <programme start="20261212090000 +0000" stop="20261212110000 +0000" channel="LIVE EVENT 10">
-    <title lang="en">Live in 14 hours</title>
-    <desc lang="en">Fury v Joshua starts Sun 13 Dec 10:00 AM · Backup Feed 2</desc>
-  </programme>
-  <programme start="20261212110000 +0000" stop="20261212130000 +0000" channel="LIVE EVENT 10">
-    <title lang="en">Live in 12 hours</title>
-    <desc lang="en">Fury v Joshua starts Sun 13 Dec 10:00 AM · Backup Feed 2</desc>
-  </programme>
-  <programme start="20261212130000 +0000" stop="20261212150000 +0000" channel="LIVE EVENT 10">
-    <title lang="en">Live in 10 hours</title>
-    <desc lang="en">Fury v Joshua starts Sun 13 Dec 10:00 AM · Backup Feed 2</desc>
-  </programme>
-  <programme start="20261212150000 +0000" stop="20261212170000 +0000" channel="LIVE EVENT 10">
-    <title lang="en">Live in 8 hours</title>
-    <desc lang="en">Fury v Joshua starts Sun 13 Dec 10:00 AM · Backup Feed 2</desc>
-  </programme>
-  <programme start="20261212170000 +0000" stop="20261212190000 +0000" channel="LIVE EVENT 10">
-    <title lang="en">Live in 6 hours</title>
-    <desc lang="en">Fury v Joshua starts Sun 13 Dec 10:00 AM · Backup Feed 2</desc>
-  </programme>
-  <programme start="20261212190000 +0000" stop="20261212210000 +0000" channel="LIVE EVENT 10">
-    <title lang="en">Live in 4 hours</title>
-    <desc lang="en">Fury v Joshua starts Sun 13 Dec 10:00 AM · Backup Feed 2</desc>
-  </programme>
-  <programme start="20261212210000 +0000" stop="20261212230000 +0000" channel="LIVE EVENT 10">
-    <title lang="en">Live in 2 hours</title>
-    <desc lang="en">Fury v Joshua starts Sun 13 Dec 10:00 AM · Backup Feed 2</desc>
-  </programme>
-  <programme start="20261212230000 +0000" stop="20261213020000 +0000" channel="LIVE EVENT 10">
-    <title lang="en">Fury v Joshua ᴸᶦᵛᵉ</title>
-    <desc lang="en">Backup Feed 2 · Sun 13 Dec 10:00 AM</desc>
+    <title lang="en">Lara v Tszyu ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 13 Dec 1:00 PM</desc>
     <category lang="en">Live</category>
   </programme>
-  <programme start="20261213020000 +0000" stop="20261213030000 +0000" channel="LIVE EVENT 10">
-    <title lang="en">Signing off</title>
+  <programme start="20261212030000 +0000" stop="20261212050000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Live in 22 hours</title>
+    <desc lang="en">Championship Enduro Series starts Sun 13 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261212050000 +0000" stop="20261212070000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">Championship Enduro Series starts Sun 13 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261212070000 +0000" stop="20261212090000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Championship Enduro Series starts Sun 13 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261212090000 +0000" stop="20261212110000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Championship Enduro Series starts Sun 13 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261212110000 +0000" stop="20261212130000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Championship Enduro Series starts Sun 13 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261212130000 +0000" stop="20261212150000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Championship Enduro Series starts Sun 13 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261212150000 +0000" stop="20261212170000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Championship Enduro Series starts Sun 13 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261212170000 +0000" stop="20261212190000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Championship Enduro Series starts Sun 13 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261212190000 +0000" stop="20261212210000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Championship Enduro Series starts Sun 13 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261212210000 +0000" stop="20261212230000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Championship Enduro Series starts Sun 13 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261212230000 +0000" stop="20261213010000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Championship Enduro Series starts Sun 13 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261213010000 +0000" stop="20261213030000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Championship Enduro Series ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 13 Dec 12:00 PM</desc>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261212030000 +0000" stop="20261213030000 +0000" channel="LIVE EVENT 11">
     <title lang="en">No Event Today</title>
