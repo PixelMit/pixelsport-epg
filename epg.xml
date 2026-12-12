@@ -1082,19 +1082,19 @@
   </channel>
   <channel id="EPL 01">
     <display-name>EPL 01</display-name>
-    <display-name>EPL01:</display-name>
+    <display-name>EPL01: Fulham 15:00 Brentford 12/12</display-name>
   </channel>
   <channel id="EPL 02">
     <display-name>EPL 02</display-name>
-    <display-name>EPL02:</display-name>
+    <display-name>EPL02: Ipswich 15:00 Newcastle Utd 12/12</display-name>
   </channel>
   <channel id="EPL 03">
     <display-name>EPL 03</display-name>
-    <display-name>EPL03:</display-name>
+    <display-name>EPL03: Liverpool 15:00 Leeds 12/12</display-name>
   </channel>
   <channel id="EPL 04">
     <display-name>EPL 04</display-name>
-    <display-name>EPL04:</display-name>
+    <display-name>EPL04: Man City 17:30 Chelsea 12/12</display-name>
   </channel>
   <channel id="EPL 05">
     <display-name>EPL 05</display-name>
@@ -3717,17 +3717,105 @@
   <programme start="20261212080000 +0000" stop="20261213080000 +0000" channel="DAZN US 99">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261212080000 +0000" stop="20261213080000 +0000" channel="EPL 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261212080000 +0000" stop="20261212090000 +0000" channel="EPL 01">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Fulham v Brentford starts Sun 13 Dec 2:00 AM</desc>
   </programme>
-  <programme start="20261212080000 +0000" stop="20261213080000 +0000" channel="EPL 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261212090000 +0000" stop="20261212110000 +0000" channel="EPL 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Fulham v Brentford starts Sun 13 Dec 2:00 AM</desc>
   </programme>
-  <programme start="20261212080000 +0000" stop="20261213080000 +0000" channel="EPL 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261212110000 +0000" stop="20261212130000 +0000" channel="EPL 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Fulham v Brentford starts Sun 13 Dec 2:00 AM</desc>
   </programme>
-  <programme start="20261212080000 +0000" stop="20261213080000 +0000" channel="EPL 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261212130000 +0000" stop="20261212150000 +0000" channel="EPL 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Fulham v Brentford starts Sun 13 Dec 2:00 AM</desc>
+  </programme>
+  <programme start="20261212150000 +0000" stop="20261212165500 +0000" channel="EPL 01">
+    <title lang="en">Fulham v Brentford ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 13 Dec 2:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261212165500 +0000" stop="20261213080000 +0000" channel="EPL 01">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261212080000 +0000" stop="20261212090000 +0000" channel="EPL 02">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Ipswich v Newcastle Utd starts Sun 13 Dec 2:00 AM</desc>
+  </programme>
+  <programme start="20261212090000 +0000" stop="20261212110000 +0000" channel="EPL 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Ipswich v Newcastle Utd starts Sun 13 Dec 2:00 AM</desc>
+  </programme>
+  <programme start="20261212110000 +0000" stop="20261212130000 +0000" channel="EPL 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Ipswich v Newcastle Utd starts Sun 13 Dec 2:00 AM</desc>
+  </programme>
+  <programme start="20261212130000 +0000" stop="20261212150000 +0000" channel="EPL 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Ipswich v Newcastle Utd starts Sun 13 Dec 2:00 AM</desc>
+  </programme>
+  <programme start="20261212150000 +0000" stop="20261212165500 +0000" channel="EPL 02">
+    <title lang="en">Ipswich v Newcastle Utd ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 13 Dec 2:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261212165500 +0000" stop="20261213080000 +0000" channel="EPL 02">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261212080000 +0000" stop="20261212090000 +0000" channel="EPL 03">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Liverpool v Leeds starts Sun 13 Dec 2:00 AM</desc>
+  </programme>
+  <programme start="20261212090000 +0000" stop="20261212110000 +0000" channel="EPL 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Liverpool v Leeds starts Sun 13 Dec 2:00 AM</desc>
+  </programme>
+  <programme start="20261212110000 +0000" stop="20261212130000 +0000" channel="EPL 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Liverpool v Leeds starts Sun 13 Dec 2:00 AM</desc>
+  </programme>
+  <programme start="20261212130000 +0000" stop="20261212150000 +0000" channel="EPL 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Liverpool v Leeds starts Sun 13 Dec 2:00 AM</desc>
+  </programme>
+  <programme start="20261212150000 +0000" stop="20261212165500 +0000" channel="EPL 03">
+    <title lang="en">Liverpool v Leeds ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 13 Dec 2:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261212165500 +0000" stop="20261213080000 +0000" channel="EPL 03">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261212080000 +0000" stop="20261212093000 +0000" channel="EPL 04">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Man City v Chelsea starts Sun 13 Dec 4:30 AM</desc>
+  </programme>
+  <programme start="20261212093000 +0000" stop="20261212113000 +0000" channel="EPL 04">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Man City v Chelsea starts Sun 13 Dec 4:30 AM</desc>
+  </programme>
+  <programme start="20261212113000 +0000" stop="20261212133000 +0000" channel="EPL 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Man City v Chelsea starts Sun 13 Dec 4:30 AM</desc>
+  </programme>
+  <programme start="20261212133000 +0000" stop="20261212153000 +0000" channel="EPL 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Man City v Chelsea starts Sun 13 Dec 4:30 AM</desc>
+  </programme>
+  <programme start="20261212153000 +0000" stop="20261212173000 +0000" channel="EPL 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Man City v Chelsea starts Sun 13 Dec 4:30 AM</desc>
+  </programme>
+  <programme start="20261212173000 +0000" stop="20261212192500 +0000" channel="EPL 04">
+    <title lang="en">Man City v Chelsea ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 13 Dec 4:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261212192500 +0000" stop="20261213080000 +0000" channel="EPL 04">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261212080000 +0000" stop="20261213080000 +0000" channel="EPL 05">
     <title lang="en">No Event Today</title>
