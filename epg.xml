@@ -1365,7 +1365,7 @@
   </channel>
   <channel id="LIVE EVENT 01">
     <display-name>LIVE EVENT 01</display-name>
-    <display-name>LIVE EVENT 01 - 6pm Fury v Joshua - Special Feed</display-name>
+    <display-name>LIVE EVENT 01 - 5pm UFC 335 UFC 335 Oliveira v Lopes</display-name>
   </channel>
   <channel id="LIVE EVENT 02">
     <display-name>LIVE EVENT 02</display-name>
@@ -2109,19 +2109,19 @@
   </channel>
   <channel id="Paramount+ 01">
     <display-name>Paramount+ 01</display-name>
-    <display-name>Paramount+ 01: cbssportshq: Morning Boxscore @ 11 Dec 10:00 AM ET</display-name>
+    <display-name>Paramount+ 01: cbssportshq: Scoreboard Final @ 12 Dec 07:00 AM ET</display-name>
   </channel>
   <channel id="Paramount+ 02">
     <display-name>Paramount+ 02</display-name>
-    <display-name>Paramount+ 02: cbssportshq: What 2 Watch @ 11 Dec 12:00 PM ET</display-name>
+    <display-name>Paramount+ 02: English Football League: Preston North End vs. Middlesbrough @ 12 Dec 08:20 AM ET</display-name>
   </channel>
   <channel id="Paramount+ 03">
     <display-name>Paramount+ 03</display-name>
-    <display-name>Paramount+ 03: UFC: UFC 335: Weigh-In Desk Show @ 11 Dec 12:50 PM ET</display-name>
+    <display-name>Paramount+ 03: English Football League: Stoke City vs. West Bromwich Albion @ 12 Dec 08:20 AM ET</display-name>
   </channel>
   <channel id="Paramount+ 04">
     <display-name>Paramount+ 04</display-name>
-    <display-name>Paramount+ 04: cbssportshq: Just Football @ 11 Dec 01:00 PM ET</display-name>
+    <display-name>Paramount+ 04: English Football League: Chesterfield vs. Grimsby Town @ 12 Dec 08:20 AM ET</display-name>
   </channel>
   <channel id="Paramount+ 05">
     <display-name>Paramount+ 05</display-name>
@@ -4080,41 +4080,38 @@
   <programme start="20261212100000 +0000" stop="20261213100000 +0000" channel="Kayo AU 50">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261212100000 +0000" stop="20261212110000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Live in 13 hours</title>
-    <desc lang="en">Fury v Joshua starts Sun 13 Dec 10:00 AM · Special Feed</desc>
-  </programme>
-  <programme start="20261212110000 +0000" stop="20261212130000 +0000" channel="LIVE EVENT 01">
+  <programme start="20261212100000 +0000" stop="20261212120000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Live in 12 hours</title>
-    <desc lang="en">Fury v Joshua starts Sun 13 Dec 10:00 AM · Special Feed</desc>
+    <desc lang="en">UFC 335 UFC 335 Oliveira v Lopes starts Sun 13 Dec 9:00 AM</desc>
   </programme>
-  <programme start="20261212130000 +0000" stop="20261212150000 +0000" channel="LIVE EVENT 01">
+  <programme start="20261212120000 +0000" stop="20261212140000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Live in 10 hours</title>
-    <desc lang="en">Fury v Joshua starts Sun 13 Dec 10:00 AM · Special Feed</desc>
+    <desc lang="en">UFC 335 UFC 335 Oliveira v Lopes starts Sun 13 Dec 9:00 AM</desc>
   </programme>
-  <programme start="20261212150000 +0000" stop="20261212170000 +0000" channel="LIVE EVENT 01">
+  <programme start="20261212140000 +0000" stop="20261212160000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Live in 8 hours</title>
-    <desc lang="en">Fury v Joshua starts Sun 13 Dec 10:00 AM · Special Feed</desc>
+    <desc lang="en">UFC 335 UFC 335 Oliveira v Lopes starts Sun 13 Dec 9:00 AM</desc>
   </programme>
-  <programme start="20261212170000 +0000" stop="20261212190000 +0000" channel="LIVE EVENT 01">
+  <programme start="20261212160000 +0000" stop="20261212180000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Live in 6 hours</title>
-    <desc lang="en">Fury v Joshua starts Sun 13 Dec 10:00 AM · Special Feed</desc>
+    <desc lang="en">UFC 335 UFC 335 Oliveira v Lopes starts Sun 13 Dec 9:00 AM</desc>
   </programme>
-  <programme start="20261212190000 +0000" stop="20261212210000 +0000" channel="LIVE EVENT 01">
+  <programme start="20261212180000 +0000" stop="20261212200000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Live in 4 hours</title>
-    <desc lang="en">Fury v Joshua starts Sun 13 Dec 10:00 AM · Special Feed</desc>
+    <desc lang="en">UFC 335 UFC 335 Oliveira v Lopes starts Sun 13 Dec 9:00 AM</desc>
   </programme>
-  <programme start="20261212210000 +0000" stop="20261212230000 +0000" channel="LIVE EVENT 01">
+  <programme start="20261212200000 +0000" stop="20261212220000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Live in 2 hours</title>
-    <desc lang="en">Fury v Joshua starts Sun 13 Dec 10:00 AM · Special Feed</desc>
+    <desc lang="en">UFC 335 UFC 335 Oliveira v Lopes starts Sun 13 Dec 9:00 AM</desc>
   </programme>
-  <programme start="20261212230000 +0000" stop="20261213020000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Fury v Joshua ᴸᶦᵛᵉ</title>
-    <desc lang="en">Special Feed · Sun 13 Dec 10:00 AM</desc>
+  <programme start="20261212220000 +0000" stop="20261213030000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">UFC 335 UFC 335 Oliveira v Lopes ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 13 Dec 9:00 AM</desc>
     <category lang="en">Live</category>
   </programme>
-  <programme start="20261213020000 +0000" stop="20261213100000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Signing off</title>
+  <programme start="20261213030000 +0000" stop="20261213100000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Next: UFC 335 UFC 335 Oliveira v Lopes</title>
+    <desc lang="en">UFC 335 UFC 335 Oliveira v Lopes · Mon 14 Dec 9:00 AM</desc>
   </programme>
   <programme start="20261212100000 +0000" stop="20261213100000 +0000" channel="LIVE EVENT 02">
     <title lang="en">(HD) UFC 335 Oliveira v Lopes</title>
@@ -4891,17 +4888,65 @@
   <programme start="20261212100000 +0000" stop="20261213100000 +0000" channel="PPV EVENT 40">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261212100000 +0000" stop="20261213100000 +0000" channel="Paramount+ 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261212100000 +0000" stop="20261212120000 +0000" channel="Paramount+ 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">cbssportshq: Scoreboard Final starts Sat 12 Dec 11:00 PM</desc>
   </programme>
-  <programme start="20261212100000 +0000" stop="20261213100000 +0000" channel="Paramount+ 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261212120000 +0000" stop="20261212153000 +0000" channel="Paramount+ 01">
+    <title lang="en">cbssportshq: Scoreboard Final ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 12 Dec 11:00 PM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261212100000 +0000" stop="20261213100000 +0000" channel="Paramount+ 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261212153000 +0000" stop="20261213100000 +0000" channel="Paramount+ 01">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261212100000 +0000" stop="20261213100000 +0000" channel="Paramount+ 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261212100000 +0000" stop="20261212112000 +0000" channel="Paramount+ 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">English Football League: Preston North End vs. Middlesbrough starts Sun 13 Dec 12:20 AM</desc>
+  </programme>
+  <programme start="20261212112000 +0000" stop="20261212132000 +0000" channel="Paramount+ 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">English Football League: Preston North End vs. Middlesbrough starts Sun 13 Dec 12:20 AM</desc>
+  </programme>
+  <programme start="20261212132000 +0000" stop="20261212165000 +0000" channel="Paramount+ 02">
+    <title lang="en">English Football League: Preston North End vs. Middlesbrough ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 13 Dec 12:20 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261212165000 +0000" stop="20261213100000 +0000" channel="Paramount+ 02">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261212100000 +0000" stop="20261212112000 +0000" channel="Paramount+ 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">English Football League: Stoke City vs. West Bromwich Albion starts Sun 13 Dec 12:20 AM</desc>
+  </programme>
+  <programme start="20261212112000 +0000" stop="20261212132000 +0000" channel="Paramount+ 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">English Football League: Stoke City vs. West Bromwich Albion starts Sun 13 Dec 12:20 AM</desc>
+  </programme>
+  <programme start="20261212132000 +0000" stop="20261212165000 +0000" channel="Paramount+ 03">
+    <title lang="en">English Football League: Stoke City vs. West Bromwich Albion ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 13 Dec 12:20 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261212165000 +0000" stop="20261213100000 +0000" channel="Paramount+ 03">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261212100000 +0000" stop="20261212112000 +0000" channel="Paramount+ 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">English Football League: Chesterfield vs. Grimsby Town starts Sun 13 Dec 12:20 AM</desc>
+  </programme>
+  <programme start="20261212112000 +0000" stop="20261212132000 +0000" channel="Paramount+ 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">English Football League: Chesterfield vs. Grimsby Town starts Sun 13 Dec 12:20 AM</desc>
+  </programme>
+  <programme start="20261212132000 +0000" stop="20261212165000 +0000" channel="Paramount+ 04">
+    <title lang="en">English Football League: Chesterfield vs. Grimsby Town ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 13 Dec 12:20 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261212165000 +0000" stop="20261213100000 +0000" channel="Paramount+ 04">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261212100000 +0000" stop="20261213100000 +0000" channel="Paramount+ 05">
     <title lang="en">No Event Today</title>
