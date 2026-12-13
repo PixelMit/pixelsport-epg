@@ -1365,11 +1365,11 @@
   </channel>
   <channel id="LIVE EVENT 01">
     <display-name>LIVE EVENT 01</display-name>
-    <display-name>LIVE EVENT 01 - 5pm UFC 335 UFC 335 Oliveira v Lopes</display-name>
+    <display-name>LIVE EVENT 01 - 8pm Anthony Pettis FC 27</display-name>
   </channel>
   <channel id="LIVE EVENT 02">
     <display-name>LIVE EVENT 02</display-name>
-    <display-name>LIVE EVENT 02 - (HD) UFC 335 Oliveira v Lopes</display-name>
+    <display-name>LIVE EVENT 02 - NO EVENT</display-name>
   </channel>
   <channel id="LIVE EVENT 03">
     <display-name>LIVE EVENT 03</display-name>
@@ -4243,52 +4243,57 @@
   <programme start="20261213050000 +0000" stop="20261214050000 +0000" channel="Kayo AU 50">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261213050000 +0000" stop="20261213060000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Live in 17 hours</title>
-    <desc lang="en">UFC 335 UFC 335 Oliveira v Lopes starts Mon 14 Dec 9:00 AM</desc>
+  <programme start="20261213050000 +0000" stop="20261213070000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">Anthony Pettis FC 27 starts Mon 14 Dec 12:00 PM</desc>
   </programme>
-  <programme start="20261213060000 +0000" stop="20261213080000 +0000" channel="LIVE EVENT 01">
+  <programme start="20261213070000 +0000" stop="20261213090000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Anthony Pettis FC 27 starts Mon 14 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261213090000 +0000" stop="20261213110000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Live in 16 hours</title>
-    <desc lang="en">UFC 335 UFC 335 Oliveira v Lopes starts Mon 14 Dec 9:00 AM</desc>
+    <desc lang="en">Anthony Pettis FC 27 starts Mon 14 Dec 12:00 PM</desc>
   </programme>
-  <programme start="20261213080000 +0000" stop="20261213100000 +0000" channel="LIVE EVENT 01">
+  <programme start="20261213110000 +0000" stop="20261213130000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Live in 14 hours</title>
-    <desc lang="en">UFC 335 UFC 335 Oliveira v Lopes starts Mon 14 Dec 9:00 AM</desc>
+    <desc lang="en">Anthony Pettis FC 27 starts Mon 14 Dec 12:00 PM</desc>
   </programme>
-  <programme start="20261213100000 +0000" stop="20261213120000 +0000" channel="LIVE EVENT 01">
+  <programme start="20261213130000 +0000" stop="20261213150000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Live in 12 hours</title>
-    <desc lang="en">UFC 335 UFC 335 Oliveira v Lopes starts Mon 14 Dec 9:00 AM</desc>
+    <desc lang="en">Anthony Pettis FC 27 starts Mon 14 Dec 12:00 PM</desc>
   </programme>
-  <programme start="20261213120000 +0000" stop="20261213140000 +0000" channel="LIVE EVENT 01">
+  <programme start="20261213150000 +0000" stop="20261213170000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Live in 10 hours</title>
-    <desc lang="en">UFC 335 UFC 335 Oliveira v Lopes starts Mon 14 Dec 9:00 AM</desc>
+    <desc lang="en">Anthony Pettis FC 27 starts Mon 14 Dec 12:00 PM</desc>
   </programme>
-  <programme start="20261213140000 +0000" stop="20261213160000 +0000" channel="LIVE EVENT 01">
+  <programme start="20261213170000 +0000" stop="20261213190000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Live in 8 hours</title>
-    <desc lang="en">UFC 335 UFC 335 Oliveira v Lopes starts Mon 14 Dec 9:00 AM</desc>
+    <desc lang="en">Anthony Pettis FC 27 starts Mon 14 Dec 12:00 PM</desc>
   </programme>
-  <programme start="20261213160000 +0000" stop="20261213180000 +0000" channel="LIVE EVENT 01">
+  <programme start="20261213190000 +0000" stop="20261213210000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Live in 6 hours</title>
-    <desc lang="en">UFC 335 UFC 335 Oliveira v Lopes starts Mon 14 Dec 9:00 AM</desc>
+    <desc lang="en">Anthony Pettis FC 27 starts Mon 14 Dec 12:00 PM</desc>
   </programme>
-  <programme start="20261213180000 +0000" stop="20261213200000 +0000" channel="LIVE EVENT 01">
+  <programme start="20261213210000 +0000" stop="20261213230000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Live in 4 hours</title>
-    <desc lang="en">UFC 335 UFC 335 Oliveira v Lopes starts Mon 14 Dec 9:00 AM</desc>
+    <desc lang="en">Anthony Pettis FC 27 starts Mon 14 Dec 12:00 PM</desc>
   </programme>
-  <programme start="20261213200000 +0000" stop="20261213220000 +0000" channel="LIVE EVENT 01">
+  <programme start="20261213230000 +0000" stop="20261214010000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Live in 2 hours</title>
-    <desc lang="en">UFC 335 UFC 335 Oliveira v Lopes starts Mon 14 Dec 9:00 AM</desc>
+    <desc lang="en">Anthony Pettis FC 27 starts Mon 14 Dec 12:00 PM</desc>
   </programme>
-  <programme start="20261213220000 +0000" stop="20261214030000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">UFC 335 UFC 335 Oliveira v Lopes ᴸᶦᵛᵉ</title>
-    <desc lang="en">Mon 14 Dec 9:00 AM</desc>
+  <programme start="20261214010000 +0000" stop="20261214040000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Anthony Pettis FC 27 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 14 Dec 12:00 PM</desc>
     <category lang="en">Live</category>
   </programme>
-  <programme start="20261214030000 +0000" stop="20261214050000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Signing off</title>
+  <programme start="20261214040000 +0000" stop="20261214050000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Next: Anthony Pettis FC 27</title>
+    <desc lang="en">Anthony Pettis FC 27 · Tue 15 Dec 12:00 PM</desc>
   </programme>
   <programme start="20261213050000 +0000" stop="20261214050000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">(HD) UFC 335 Oliveira v Lopes</title>
+    <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261213050000 +0000" stop="20261214050000 +0000" channel="LIVE EVENT 03">
     <title lang="en">No Event Today</title>
