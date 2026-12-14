@@ -1365,11 +1365,11 @@
   </channel>
   <channel id="LIVE EVENT 01">
     <display-name>LIVE EVENT 01</display-name>
-    <display-name>LIVE EVENT 01 - 8pm Anthony Pettis FC 27</display-name>
+    <display-name>LIVE EVENT 01 - 6am WWE Monday Night RAW Live from Perth</display-name>
   </channel>
   <channel id="LIVE EVENT 02">
     <display-name>LIVE EVENT 02</display-name>
-    <display-name>LIVE EVENT 02 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 02 - 8pm WWE Monday Night RAW John Cena Classic</display-name>
   </channel>
   <channel id="LIVE EVENT 03">
     <display-name>LIVE EVENT 03</display-name>
@@ -3981,56 +3981,77 @@
     <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261214040000 +0000" stop="20261214050000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Live in 21 hours</title>
-    <desc lang="en">Anthony Pettis FC 27 starts Tue 15 Dec 12:00 PM</desc>
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">WWE Monday Night RAW Live from Perth starts Mon 14 Dec 10:00 PM</desc>
   </programme>
   <programme start="20261214050000 +0000" stop="20261214070000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Live in 20 hours</title>
-    <desc lang="en">Anthony Pettis FC 27 starts Tue 15 Dec 12:00 PM</desc>
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">WWE Monday Night RAW Live from Perth starts Mon 14 Dec 10:00 PM</desc>
   </programme>
   <programme start="20261214070000 +0000" stop="20261214090000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Live in 18 hours</title>
-    <desc lang="en">Anthony Pettis FC 27 starts Tue 15 Dec 12:00 PM</desc>
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">WWE Monday Night RAW Live from Perth starts Mon 14 Dec 10:00 PM</desc>
   </programme>
   <programme start="20261214090000 +0000" stop="20261214110000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Live in 16 hours</title>
-    <desc lang="en">Anthony Pettis FC 27 starts Tue 15 Dec 12:00 PM</desc>
-  </programme>
-  <programme start="20261214110000 +0000" stop="20261214130000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Live in 14 hours</title>
-    <desc lang="en">Anthony Pettis FC 27 starts Tue 15 Dec 12:00 PM</desc>
-  </programme>
-  <programme start="20261214130000 +0000" stop="20261214150000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Live in 12 hours</title>
-    <desc lang="en">Anthony Pettis FC 27 starts Tue 15 Dec 12:00 PM</desc>
-  </programme>
-  <programme start="20261214150000 +0000" stop="20261214170000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Live in 10 hours</title>
-    <desc lang="en">Anthony Pettis FC 27 starts Tue 15 Dec 12:00 PM</desc>
-  </programme>
-  <programme start="20261214170000 +0000" stop="20261214190000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Live in 8 hours</title>
-    <desc lang="en">Anthony Pettis FC 27 starts Tue 15 Dec 12:00 PM</desc>
-  </programme>
-  <programme start="20261214190000 +0000" stop="20261214210000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Live in 6 hours</title>
-    <desc lang="en">Anthony Pettis FC 27 starts Tue 15 Dec 12:00 PM</desc>
-  </programme>
-  <programme start="20261214210000 +0000" stop="20261214230000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Live in 4 hours</title>
-    <desc lang="en">Anthony Pettis FC 27 starts Tue 15 Dec 12:00 PM</desc>
-  </programme>
-  <programme start="20261214230000 +0000" stop="20261215010000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Live in 2 hours</title>
-    <desc lang="en">Anthony Pettis FC 27 starts Tue 15 Dec 12:00 PM</desc>
+    <desc lang="en">WWE Monday Night RAW Live from Perth starts Mon 14 Dec 10:00 PM</desc>
   </programme>
-  <programme start="20261215010000 +0000" stop="20261215040000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Anthony Pettis FC 27 ᴸᶦᵛᵉ</title>
-    <desc lang="en">Tue 15 Dec 12:00 PM</desc>
+  <programme start="20261214110000 +0000" stop="20261214140000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">WWE Monday Night RAW Live from Perth ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 14 Dec 10:00 PM</desc>
     <category lang="en">Live</category>
   </programme>
-  <programme start="20261214040000 +0000" stop="20261215040000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261214140000 +0000" stop="20261215040000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261214040000 +0000" stop="20261214050000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 21 hours</title>
+    <desc lang="en">WWE Monday Night RAW John Cena Classic starts Tue 15 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261214050000 +0000" stop="20261214070000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">WWE Monday Night RAW John Cena Classic starts Tue 15 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261214070000 +0000" stop="20261214090000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">WWE Monday Night RAW John Cena Classic starts Tue 15 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261214090000 +0000" stop="20261214110000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">WWE Monday Night RAW John Cena Classic starts Tue 15 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261214110000 +0000" stop="20261214130000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">WWE Monday Night RAW John Cena Classic starts Tue 15 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261214130000 +0000" stop="20261214150000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">WWE Monday Night RAW John Cena Classic starts Tue 15 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261214150000 +0000" stop="20261214170000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">WWE Monday Night RAW John Cena Classic starts Tue 15 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261214170000 +0000" stop="20261214190000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">WWE Monday Night RAW John Cena Classic starts Tue 15 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261214190000 +0000" stop="20261214210000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">WWE Monday Night RAW John Cena Classic starts Tue 15 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261214210000 +0000" stop="20261214230000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">WWE Monday Night RAW John Cena Classic starts Tue 15 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261214230000 +0000" stop="20261215010000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">WWE Monday Night RAW John Cena Classic starts Tue 15 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261215010000 +0000" stop="20261215040000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">WWE Monday Night RAW John Cena Classic ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 15 Dec 12:00 PM</desc>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261214040000 +0000" stop="20261215040000 +0000" channel="LIVE EVENT 03">
     <title lang="en">No Event Today</title>
