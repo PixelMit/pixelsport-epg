@@ -682,43 +682,43 @@
   </channel>
   <channel id="DAZN US 01">
     <display-name>DAZN US 01</display-name>
-    <display-name>DAZN US 01: Jessica Benson Show @ 14 Dec 09:00 AM ET</display-name>
+    <display-name>DAZN US 01: Jessica Benson Show @ 15 Dec 09:00 AM ET</display-name>
   </channel>
   <channel id="DAZN US 02">
     <display-name>DAZN US 02</display-name>
-    <display-name>DAZN US 02: Gary Parrish Show @ 14 Dec 11:00 AM ET</display-name>
+    <display-name>DAZN US 02: Gary Parrish Show @ 15 Dec 11:00 AM ET</display-name>
   </channel>
   <channel id="DAZN US 03">
     <display-name>DAZN US 03</display-name>
-    <display-name>DAZN US 03: La Dazoneta @ 14 Dec 11:00 AM ET</display-name>
+    <display-name>DAZN US 03: Angry Ginge vs. Gymskin: Launch Press Conference @ 15 Dec 12:00 PM ET</display-name>
   </channel>
   <channel id="DAZN US 04">
     <display-name>DAZN US 04</display-name>
-    <display-name>DAZN US 04: Leverkusen vs. Köln @ 14 Dec 12:00 PM ET</display-name>
+    <display-name>DAZN US 04: Salon Vilpas vs. AEK BC @ 15 Dec 12:30 PM ET</display-name>
   </channel>
   <channel id="DAZN US 05">
     <display-name>DAZN US 05</display-name>
-    <display-name>DAZN US 05: Chris Vernon Show @ 14 Dec 01:00 PM ET</display-name>
+    <display-name>DAZN US 05: Fabrizio Responde (in Spanish) @ 15 Dec 01:00 PM ET</display-name>
   </channel>
   <channel id="DAZN US 06">
     <display-name>DAZN US 06</display-name>
-    <display-name>DAZN US 06: Grizz Beat @ 14 Dec 03:00 PM ET</display-name>
+    <display-name>DAZN US 06: Chris Vernon Show @ 15 Dec 01:00 PM ET</display-name>
   </channel>
   <channel id="DAZN US 07">
     <display-name>DAZN US 07</display-name>
-    <display-name>DAZN US 07: NO EVENT</display-name>
+    <display-name>DAZN US 07: Legia Warszawa vs. Cibona @ 15 Dec 02:00 PM ET</display-name>
   </channel>
   <channel id="DAZN US 08">
     <display-name>DAZN US 08</display-name>
-    <display-name>DAZN US 08: NO EVENT</display-name>
+    <display-name>DAZN US 08: Pallacanestro Reggiana vs. Unicaja @ 15 Dec 02:00 PM ET</display-name>
   </channel>
   <channel id="DAZN US 09">
     <display-name>DAZN US 09</display-name>
-    <display-name>DAZN US 09: NO EVENT</display-name>
+    <display-name>DAZN US 09: SIG Strasbourg vs. Galatasaray MCT Technic @ 15 Dec 02:00 PM ET</display-name>
   </channel>
   <channel id="DAZN US 10">
     <display-name>DAZN US 10</display-name>
-    <display-name>DAZN US 10: NO EVENT</display-name>
+    <display-name>DAZN US 10: Oliveirense vs. CA Queluz @ 15 Dec 03:15 PM ET</display-name>
   </channel>
   <channel id="DAZN US 100">
     <display-name>DAZN US 100</display-name>
@@ -3417,35 +3417,193 @@
   <programme start="20261215130000 +0000" stop="20261216130000 +0000" channel="DAZN UK 99">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261215130000 +0000" stop="20261216130000 +0000" channel="DAZN US 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261215130000 +0000" stop="20261215140000 +0000" channel="DAZN US 01">
+    <title lang="en">Live in 1 hour</title>
+    <desc lang="en">Jessica Benson Show starts Wed 16 Dec 1:00 AM</desc>
   </programme>
-  <programme start="20261215130000 +0000" stop="20261216130000 +0000" channel="DAZN US 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261215140000 +0000" stop="20261215173000 +0000" channel="DAZN US 01">
+    <title lang="en">Jessica Benson Show ᴸᶦᵛᵉ</title>
+    <desc lang="en">Wed 16 Dec 1:00 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261215130000 +0000" stop="20261216130000 +0000" channel="DAZN US 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261215173000 +0000" stop="20261216130000 +0000" channel="DAZN US 01">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261215130000 +0000" stop="20261216130000 +0000" channel="DAZN US 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261215130000 +0000" stop="20261215140000 +0000" channel="DAZN US 02">
+    <title lang="en">Live in 3 hours</title>
+    <desc lang="en">Gary Parrish Show starts Wed 16 Dec 3:00 AM</desc>
   </programme>
-  <programme start="20261215130000 +0000" stop="20261216130000 +0000" channel="DAZN US 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20261215140000 +0000" stop="20261215160000 +0000" channel="DAZN US 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Gary Parrish Show starts Wed 16 Dec 3:00 AM</desc>
   </programme>
-  <programme start="20261215130000 +0000" stop="20261216130000 +0000" channel="DAZN US 06">
-    <title lang="en">No Event Today</title>
+  <programme start="20261215160000 +0000" stop="20261215193000 +0000" channel="DAZN US 02">
+    <title lang="en">Gary Parrish Show ᴸᶦᵛᵉ</title>
+    <desc lang="en">Wed 16 Dec 3:00 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261215130000 +0000" stop="20261216130000 +0000" channel="DAZN US 07">
-    <title lang="en">No Event Today</title>
+  <programme start="20261215193000 +0000" stop="20261216130000 +0000" channel="DAZN US 02">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261215130000 +0000" stop="20261216130000 +0000" channel="DAZN US 08">
-    <title lang="en">No Event Today</title>
+  <programme start="20261215130000 +0000" stop="20261215150000 +0000" channel="DAZN US 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Angry Ginge vs. Gymskin: Launch Press Conference starts Wed 16 Dec 4:00 AM</desc>
   </programme>
-  <programme start="20261215130000 +0000" stop="20261216130000 +0000" channel="DAZN US 09">
-    <title lang="en">No Event Today</title>
+  <programme start="20261215150000 +0000" stop="20261215170000 +0000" channel="DAZN US 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Angry Ginge vs. Gymskin: Launch Press Conference starts Wed 16 Dec 4:00 AM</desc>
   </programme>
-  <programme start="20261215130000 +0000" stop="20261216130000 +0000" channel="DAZN US 10">
-    <title lang="en">No Event Today</title>
+  <programme start="20261215170000 +0000" stop="20261215203000 +0000" channel="DAZN US 03">
+    <title lang="en">Angry Ginge vs. Gymskin: Launch Press Conference ᴸᶦᵛᵉ</title>
+    <desc lang="en">Wed 16 Dec 4:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261215203000 +0000" stop="20261216130000 +0000" channel="DAZN US 03">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261215130000 +0000" stop="20261215133000 +0000" channel="DAZN US 04">
+    <title lang="en">Live in 5 hours</title>
+    <desc lang="en">Salon Vilpas vs. AEK BC starts Wed 16 Dec 4:30 AM</desc>
+  </programme>
+  <programme start="20261215133000 +0000" stop="20261215153000 +0000" channel="DAZN US 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Salon Vilpas vs. AEK BC starts Wed 16 Dec 4:30 AM</desc>
+  </programme>
+  <programme start="20261215153000 +0000" stop="20261215173000 +0000" channel="DAZN US 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Salon Vilpas vs. AEK BC starts Wed 16 Dec 4:30 AM</desc>
+  </programme>
+  <programme start="20261215173000 +0000" stop="20261215210000 +0000" channel="DAZN US 04">
+    <title lang="en">Salon Vilpas vs. AEK BC ᴸᶦᵛᵉ</title>
+    <desc lang="en">Wed 16 Dec 4:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261215210000 +0000" stop="20261216130000 +0000" channel="DAZN US 04">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261215130000 +0000" stop="20261215140000 +0000" channel="DAZN US 05">
+    <title lang="en">Live in 5 hours</title>
+    <desc lang="en">Fabrizio Responde (in Spanish) starts Wed 16 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261215140000 +0000" stop="20261215160000 +0000" channel="DAZN US 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Fabrizio Responde (in Spanish) starts Wed 16 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261215160000 +0000" stop="20261215180000 +0000" channel="DAZN US 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Fabrizio Responde (in Spanish) starts Wed 16 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261215180000 +0000" stop="20261215213000 +0000" channel="DAZN US 05">
+    <title lang="en">Fabrizio Responde (in Spanish) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Wed 16 Dec 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261215213000 +0000" stop="20261216130000 +0000" channel="DAZN US 05">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261215130000 +0000" stop="20261215140000 +0000" channel="DAZN US 06">
+    <title lang="en">Live in 5 hours</title>
+    <desc lang="en">Chris Vernon Show starts Wed 16 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261215140000 +0000" stop="20261215160000 +0000" channel="DAZN US 06">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Chris Vernon Show starts Wed 16 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261215160000 +0000" stop="20261215180000 +0000" channel="DAZN US 06">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Chris Vernon Show starts Wed 16 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261215180000 +0000" stop="20261215213000 +0000" channel="DAZN US 06">
+    <title lang="en">Chris Vernon Show ᴸᶦᵛᵉ</title>
+    <desc lang="en">Wed 16 Dec 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261215213000 +0000" stop="20261216130000 +0000" channel="DAZN US 06">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261215130000 +0000" stop="20261215150000 +0000" channel="DAZN US 07">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Legia Warszawa vs. Cibona starts Wed 16 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261215150000 +0000" stop="20261215170000 +0000" channel="DAZN US 07">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Legia Warszawa vs. Cibona starts Wed 16 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261215170000 +0000" stop="20261215190000 +0000" channel="DAZN US 07">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Legia Warszawa vs. Cibona starts Wed 16 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261215190000 +0000" stop="20261215223000 +0000" channel="DAZN US 07">
+    <title lang="en">Legia Warszawa vs. Cibona ᴸᶦᵛᵉ</title>
+    <desc lang="en">Wed 16 Dec 6:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261215223000 +0000" stop="20261216130000 +0000" channel="DAZN US 07">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261215130000 +0000" stop="20261215150000 +0000" channel="DAZN US 08">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Pallacanestro Reggiana vs. Unicaja starts Wed 16 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261215150000 +0000" stop="20261215170000 +0000" channel="DAZN US 08">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Pallacanestro Reggiana vs. Unicaja starts Wed 16 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261215170000 +0000" stop="20261215190000 +0000" channel="DAZN US 08">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Pallacanestro Reggiana vs. Unicaja starts Wed 16 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261215190000 +0000" stop="20261215223000 +0000" channel="DAZN US 08">
+    <title lang="en">Pallacanestro Reggiana vs. Unicaja ᴸᶦᵛᵉ</title>
+    <desc lang="en">Wed 16 Dec 6:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261215223000 +0000" stop="20261216130000 +0000" channel="DAZN US 08">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261215130000 +0000" stop="20261215150000 +0000" channel="DAZN US 09">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">SIG Strasbourg vs. Galatasaray MCT Technic starts Wed 16 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261215150000 +0000" stop="20261215170000 +0000" channel="DAZN US 09">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">SIG Strasbourg vs. Galatasaray MCT Technic starts Wed 16 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261215170000 +0000" stop="20261215190000 +0000" channel="DAZN US 09">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">SIG Strasbourg vs. Galatasaray MCT Technic starts Wed 16 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261215190000 +0000" stop="20261215223000 +0000" channel="DAZN US 09">
+    <title lang="en">SIG Strasbourg vs. Galatasaray MCT Technic ᴸᶦᵛᵉ</title>
+    <desc lang="en">Wed 16 Dec 6:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261215223000 +0000" stop="20261216130000 +0000" channel="DAZN US 09">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261215130000 +0000" stop="20261215141500 +0000" channel="DAZN US 10">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Oliveirense vs. CA Queluz starts Wed 16 Dec 7:15 AM</desc>
+  </programme>
+  <programme start="20261215141500 +0000" stop="20261215161500 +0000" channel="DAZN US 10">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Oliveirense vs. CA Queluz starts Wed 16 Dec 7:15 AM</desc>
+  </programme>
+  <programme start="20261215161500 +0000" stop="20261215181500 +0000" channel="DAZN US 10">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Oliveirense vs. CA Queluz starts Wed 16 Dec 7:15 AM</desc>
+  </programme>
+  <programme start="20261215181500 +0000" stop="20261215201500 +0000" channel="DAZN US 10">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Oliveirense vs. CA Queluz starts Wed 16 Dec 7:15 AM</desc>
+  </programme>
+  <programme start="20261215201500 +0000" stop="20261215234500 +0000" channel="DAZN US 10">
+    <title lang="en">Oliveirense vs. CA Queluz ᴸᶦᵛᵉ</title>
+    <desc lang="en">Wed 16 Dec 7:15 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261215234500 +0000" stop="20261216130000 +0000" channel="DAZN US 10">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261215130000 +0000" stop="20261216130000 +0000" channel="DAZN US 100">
     <title lang="en">No Event Today</title>
