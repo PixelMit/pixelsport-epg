@@ -1369,7 +1369,7 @@
   </channel>
   <channel id="LIVE EVENT 02">
     <display-name>LIVE EVENT 02</display-name>
-    <display-name>LIVE EVENT 02 - 8pm WWE Monday Night RAW John Cena Classic</display-name>
+    <display-name>LIVE EVENT 02 - NO EVENT</display-name>
   </channel>
   <channel id="LIVE EVENT 03">
     <display-name>LIVE EVENT 03</display-name>
@@ -4088,7 +4088,7 @@
     <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261215040000 +0000" stop="20261216040000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Signing off</title>
+    <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261215040000 +0000" stop="20261216040000 +0000" channel="LIVE EVENT 03">
     <title lang="en">No Event Today</title>
