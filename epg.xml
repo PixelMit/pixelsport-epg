@@ -1509,131 +1509,131 @@
   </channel>
   <channel id="NBA 01">
     <display-name>NBA 01</display-name>
-    <display-name>NBA 01: Spurs vs. Cavaliers @ 15 Dec 07:58 PM ET</display-name>
+    <display-name>NBA 01: Celtics vs Wizards (Celtics In-Arena) @ 16 Dec 07:00 PM ET</display-name>
   </channel>
   <channel id="NBA 02">
     <display-name>NBA 02</display-name>
-    <display-name>NBA 02: Nuggets vs. Trail Blazers @ 15 Dec 10:58 PM ET</display-name>
+    <display-name>NBA 02: Celtics vs Wizards (Wizards In-Arena) @ 16 Dec 07:00 PM ET</display-name>
   </channel>
   <channel id="NBA 03">
     <display-name>NBA 03</display-name>
-    <display-name>NBA 03: NO EVENT</display-name>
+    <display-name>NBA 03: Hornets vs Clippers (Hornets In-Arena) @ 16 Dec 07:00 PM ET</display-name>
   </channel>
   <channel id="NBA 04">
     <display-name>NBA 04</display-name>
-    <display-name>NBA 04: NO EVENT</display-name>
+    <display-name>NBA 04: Hornets vs Clippers (Clippers In-Arena) @ 16 Dec 07:00 PM ET</display-name>
   </channel>
   <channel id="NBA 05">
     <display-name>NBA 05</display-name>
-    <display-name>NBA 05: NO EVENT</display-name>
+    <display-name>NBA 05: Pistons vs Suns (Pistons In-Arena) @ 16 Dec 07:00 PM ET</display-name>
   </channel>
   <channel id="NBA 06">
     <display-name>NBA 06</display-name>
-    <display-name>NBA 06: NO EVENT</display-name>
+    <display-name>NBA 06: Pistons vs Suns (Suns In-Arena) @ 16 Dec 07:00 PM ET</display-name>
   </channel>
   <channel id="NBA 07">
     <display-name>NBA 07</display-name>
-    <display-name>NBA 07: NO EVENT</display-name>
+    <display-name>NBA 07: Magic vs Cavaliers (Magic In-Arena) @ 16 Dec 07:00 PM ET</display-name>
   </channel>
   <channel id="NBA 08">
     <display-name>NBA 08</display-name>
-    <display-name>NBA 08: NO EVENT</display-name>
+    <display-name>NBA 08: Magic vs Cavaliers (Cavaliers In-Arena) @ 16 Dec 07:00 PM ET</display-name>
   </channel>
   <channel id="NBA 09">
     <display-name>NBA 09</display-name>
-    <display-name>NBA 09: NO EVENT</display-name>
+    <display-name>NBA 09: Pacers vs Warriors (Pacers In-Arena) @ 16 Dec 07:00 PM ET</display-name>
   </channel>
   <channel id="NBA 10">
     <display-name>NBA 10</display-name>
-    <display-name>NBA 10: NO EVENT</display-name>
+    <display-name>NBA 10: Pacers vs Warriors (Warriors In-Arena) @ 16 Dec 07:00 PM ET</display-name>
   </channel>
   <channel id="NBA 11">
     <display-name>NBA 11</display-name>
-    <display-name>NBA 11: NO EVENT</display-name>
+    <display-name>NBA 11: Nets vs Mavericks (Nets In-Arena) @ 16 Dec 07:30 PM ET</display-name>
   </channel>
   <channel id="NBA 12">
     <display-name>NBA 12</display-name>
-    <display-name>NBA 12: NO EVENT</display-name>
+    <display-name>NBA 12: Nets vs Mavericks (Mavericks In-Arena) @ 16 Dec 07:30 PM ET</display-name>
   </channel>
   <channel id="NBA 13">
     <display-name>NBA 13</display-name>
-    <display-name>NBA 13: NO EVENT</display-name>
+    <display-name>NBA 13: Raptors vs Spurs (Raptors In-Arena) @ 16 Dec 07:30 PM ET</display-name>
   </channel>
   <channel id="NBA 14">
     <display-name>NBA 14</display-name>
-    <display-name>NBA 14: NO EVENT</display-name>
+    <display-name>NBA 14: Raptors vs Spurs (Spurs In-Arena) @ 16 Dec 07:30 PM ET</display-name>
   </channel>
   <channel id="NBA 15">
     <display-name>NBA 15</display-name>
-    <display-name>NBA 15: NO EVENT</display-name>
+    <display-name>NBA 15: Grizzlies vs Heat (Grizzlies In-Arena) @ 16 Dec 08:00 PM ET</display-name>
   </channel>
   <channel id="NBA 16">
     <display-name>NBA 16</display-name>
-    <display-name>NBA 16: NO EVENT</display-name>
+    <display-name>NBA 16: Grizzlies vs Heat (Heat In-Arena) @ 16 Dec 08:00 PM ET</display-name>
   </channel>
   <channel id="NBA 17">
     <display-name>NBA 17</display-name>
-    <display-name>NBA 17: NO EVENT</display-name>
+    <display-name>NBA 17: Bulls vs Jazz (Bulls In-Arena) @ 16 Dec 08:00 PM ET</display-name>
   </channel>
   <channel id="NBA 18">
     <display-name>NBA 18</display-name>
-    <display-name>NBA 18: NO EVENT</display-name>
+    <display-name>NBA 18: Bulls vs Jazz (Jazz In-Arena) @ 16 Dec 08:00 PM ET</display-name>
   </channel>
   <channel id="NBA 19">
     <display-name>NBA 19</display-name>
-    <display-name>NBA 19: NO EVENT</display-name>
+    <display-name>NBA 19: Pelicans vs Knicks (Pelicans In-Arena) @ 16 Dec 08:00 PM ET</display-name>
   </channel>
   <channel id="NBA 20">
     <display-name>NBA 20</display-name>
-    <display-name>NBA 20: NO EVENT</display-name>
+    <display-name>NBA 20: Pelicans vs Knicks (Knicks In-Arena) @ 16 Dec 08:00 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 01">
     <display-name>NBA League Pass 01</display-name>
-    <display-name>NBA League Pass 01: Cavaliers vs Spurs (Spurs In-Arena) @ 15 Dec 08:00 PM ET</display-name>
+    <display-name>NBA League Pass 01: Cavaliers vs. Magic @ 16 Dec 06:58 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 02">
     <display-name>NBA League Pass 02</display-name>
-    <display-name>NBA League Pass 02: Trail Blazers vs Nuggets (Nuggets In-Arena) @ 15 Dec 11:00 PM ET</display-name>
+    <display-name>NBA League Pass 02: Warriors vs. Pacers @ 16 Dec 06:58 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 03">
     <display-name>NBA League Pass 03</display-name>
-    <display-name>NBA League Pass 03: NO EVENT</display-name>
+    <display-name>NBA League Pass 03: Suns vs. Pistons @ 16 Dec 06:58 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 04">
     <display-name>NBA League Pass 04</display-name>
-    <display-name>NBA League Pass 04: NO EVENT</display-name>
+    <display-name>NBA League Pass 04: Clippers vs. Hornets @ 16 Dec 06:58 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 05">
     <display-name>NBA League Pass 05</display-name>
-    <display-name>NBA League Pass 05: NO EVENT</display-name>
+    <display-name>NBA League Pass 05: Wizards vs. Celtics @ 16 Dec 06:58 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 06">
     <display-name>NBA League Pass 06</display-name>
-    <display-name>NBA League Pass 06: NO EVENT</display-name>
+    <display-name>NBA League Pass 06: Mavericks vs. Nets @ 16 Dec 07:28 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 07">
     <display-name>NBA League Pass 07</display-name>
-    <display-name>NBA League Pass 07: NO EVENT</display-name>
+    <display-name>NBA League Pass 07: Spurs vs. Raptors @ 16 Dec 07:28 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 08">
     <display-name>NBA League Pass 08</display-name>
-    <display-name>NBA League Pass 08: NO EVENT</display-name>
+    <display-name>NBA League Pass 08: Jazz vs. Bulls @ 16 Dec 07:58 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 09">
     <display-name>NBA League Pass 09</display-name>
-    <display-name>NBA League Pass 09: NO EVENT</display-name>
+    <display-name>NBA League Pass 09: Knicks vs. Pelicans @ 16 Dec 07:58 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 10">
     <display-name>NBA League Pass 10</display-name>
-    <display-name>NBA League Pass 10: NO EVENT</display-name>
+    <display-name>NBA League Pass 10: Heat vs. Grizzlies @ 16 Dec 07:58 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 11">
     <display-name>NBA League Pass 11</display-name>
-    <display-name>NBA League Pass 11: NO EVENT</display-name>
+    <display-name>NBA League Pass 11: Kings vs. Thunder @ 16 Dec 07:58 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 12">
     <display-name>NBA League Pass 12</display-name>
-    <display-name>NBA League Pass 12: NO EVENT</display-name>
+    <display-name>NBA League Pass 12: Bucks vs. Rockets @ 16 Dec 08:28 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 13">
     <display-name>NBA League Pass 13</display-name>
@@ -1653,43 +1653,43 @@
   </channel>
   <channel id="NBA League Pass 17">
     <display-name>NBA League Pass 17</display-name>
-    <display-name>NBA League Pass 17: NO EVENT</display-name>
+    <display-name>NBA League Pass 17: Bulls vs Jazz (Bulls In-Arena) @ 16 Dec 08:00 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 18">
     <display-name>NBA League Pass 18</display-name>
-    <display-name>NBA League Pass 18: NO EVENT</display-name>
+    <display-name>NBA League Pass 18: Bulls vs Jazz (Jazz In-Arena) @ 16 Dec 08:00 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 19">
     <display-name>NBA League Pass 19</display-name>
-    <display-name>NBA League Pass 19: NO EVENT</display-name>
+    <display-name>NBA League Pass 19: Pelicans vs Knicks (Pelicans In-Arena) @ 16 Dec 08:00 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 20">
     <display-name>NBA League Pass 20</display-name>
-    <display-name>NBA League Pass 20: NO EVENT</display-name>
+    <display-name>NBA League Pass 20: Pelicans vs Knicks (Knicks In-Arena) @ 16 Dec 08:00 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 21">
     <display-name>NBA League Pass 21</display-name>
-    <display-name>NBA League Pass 21: NO EVENT</display-name>
+    <display-name>NBA League Pass 21: Thunder vs Kings (Thunder In-Arena) @ 16 Dec 08:00 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 22">
     <display-name>NBA League Pass 22</display-name>
-    <display-name>NBA League Pass 22: NO EVENT</display-name>
+    <display-name>NBA League Pass 22: Thunder vs Kings (Kings In-Arena) @ 16 Dec 08:00 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 23">
     <display-name>NBA League Pass 23</display-name>
-    <display-name>NBA League Pass 23: NO EVENT</display-name>
+    <display-name>NBA League Pass 23: Rockets vs Bucks (Rockets In-Arena) @ 16 Dec 08:30 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 24">
     <display-name>NBA League Pass 24</display-name>
-    <display-name>NBA League Pass 24: NO EVENT</display-name>
+    <display-name>NBA League Pass 24: Rockets vs Bucks (Bucks In-Arena) @ 16 Dec 08:30 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 25">
     <display-name>NBA League Pass 25</display-name>
-    <display-name>NBA League Pass 25: NO EVENT</display-name>
+    <display-name>NBA League Pass 25: Timberwolves vs Lakers (Timberwolves In-Arena) @ 16 Dec 09:30 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 26">
     <display-name>NBA League Pass 26</display-name>
-    <display-name>NBA League Pass 26: NO EVENT</display-name>
+    <display-name>NBA League Pass 26: Timberwolves vs Lakers (Lakers In-Arena) @ 16 Dec 09:30 PM ET</display-name>
   </channel>
   <channel id="NBA League Pass 27">
     <display-name>NBA League Pass 27</display-name>
@@ -4733,101 +4733,777 @@
   <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="LIVE EVENT 36">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261216170000 +0000" stop="20261216180000 +0000" channel="NBA 01">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Celtics vs Wizards (Celtics In-Arena) starts Thu 17 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261216180000 +0000" stop="20261216200000 +0000" channel="NBA 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Celtics vs Wizards (Celtics In-Arena) starts Thu 17 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261216200000 +0000" stop="20261216220000 +0000" channel="NBA 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Celtics vs Wizards (Celtics In-Arena) starts Thu 17 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261216220000 +0000" stop="20261217000000 +0000" channel="NBA 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Celtics vs Wizards (Celtics In-Arena) starts Thu 17 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20261217000000 +0000" stop="20261217023000 +0000" channel="NBA 01">
+    <title lang="en">Celtics vs Wizards (Celtics In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 11:00 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA 06">
-    <title lang="en">No Event Today</title>
+  <programme start="20261217023000 +0000" stop="20261217170000 +0000" channel="NBA 01">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA 07">
-    <title lang="en">No Event Today</title>
+  <programme start="20261216170000 +0000" stop="20261216180000 +0000" channel="NBA 02">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Celtics vs Wizards (Wizards In-Arena) starts Thu 17 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA 08">
-    <title lang="en">No Event Today</title>
+  <programme start="20261216180000 +0000" stop="20261216200000 +0000" channel="NBA 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Celtics vs Wizards (Wizards In-Arena) starts Thu 17 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA 09">
-    <title lang="en">No Event Today</title>
+  <programme start="20261216200000 +0000" stop="20261216220000 +0000" channel="NBA 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Celtics vs Wizards (Wizards In-Arena) starts Thu 17 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA 10">
-    <title lang="en">No Event Today</title>
+  <programme start="20261216220000 +0000" stop="20261217000000 +0000" channel="NBA 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Celtics vs Wizards (Wizards In-Arena) starts Thu 17 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA 11">
-    <title lang="en">No Event Today</title>
+  <programme start="20261217000000 +0000" stop="20261217023000 +0000" channel="NBA 02">
+    <title lang="en">Celtics vs Wizards (Wizards In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 11:00 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA 12">
-    <title lang="en">No Event Today</title>
+  <programme start="20261217023000 +0000" stop="20261217170000 +0000" channel="NBA 02">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA 13">
-    <title lang="en">No Event Today</title>
+  <programme start="20261216170000 +0000" stop="20261216180000 +0000" channel="NBA 03">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Hornets vs Clippers (Hornets In-Arena) starts Thu 17 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA 14">
-    <title lang="en">No Event Today</title>
+  <programme start="20261216180000 +0000" stop="20261216200000 +0000" channel="NBA 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Hornets vs Clippers (Hornets In-Arena) starts Thu 17 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA 15">
-    <title lang="en">No Event Today</title>
+  <programme start="20261216200000 +0000" stop="20261216220000 +0000" channel="NBA 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Hornets vs Clippers (Hornets In-Arena) starts Thu 17 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA 16">
-    <title lang="en">No Event Today</title>
+  <programme start="20261216220000 +0000" stop="20261217000000 +0000" channel="NBA 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Hornets vs Clippers (Hornets In-Arena) starts Thu 17 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA 17">
-    <title lang="en">No Event Today</title>
+  <programme start="20261217000000 +0000" stop="20261217023000 +0000" channel="NBA 03">
+    <title lang="en">Hornets vs Clippers (Hornets In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 11:00 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA 18">
-    <title lang="en">No Event Today</title>
+  <programme start="20261217023000 +0000" stop="20261217170000 +0000" channel="NBA 03">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA 19">
-    <title lang="en">No Event Today</title>
+  <programme start="20261216170000 +0000" stop="20261216180000 +0000" channel="NBA 04">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Hornets vs Clippers (Clippers In-Arena) starts Thu 17 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA 20">
-    <title lang="en">No Event Today</title>
+  <programme start="20261216180000 +0000" stop="20261216200000 +0000" channel="NBA 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Hornets vs Clippers (Clippers In-Arena) starts Thu 17 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA League Pass 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261216200000 +0000" stop="20261216220000 +0000" channel="NBA 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Hornets vs Clippers (Clippers In-Arena) starts Thu 17 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA League Pass 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261216220000 +0000" stop="20261217000000 +0000" channel="NBA 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Hornets vs Clippers (Clippers In-Arena) starts Thu 17 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA League Pass 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261217000000 +0000" stop="20261217023000 +0000" channel="NBA 04">
+    <title lang="en">Hornets vs Clippers (Clippers In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 11:00 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA League Pass 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261217023000 +0000" stop="20261217170000 +0000" channel="NBA 04">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA League Pass 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20261216170000 +0000" stop="20261216180000 +0000" channel="NBA 05">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Pistons vs Suns (Pistons In-Arena) starts Thu 17 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA League Pass 06">
-    <title lang="en">No Event Today</title>
+  <programme start="20261216180000 +0000" stop="20261216200000 +0000" channel="NBA 05">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Pistons vs Suns (Pistons In-Arena) starts Thu 17 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA League Pass 07">
-    <title lang="en">No Event Today</title>
+  <programme start="20261216200000 +0000" stop="20261216220000 +0000" channel="NBA 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Pistons vs Suns (Pistons In-Arena) starts Thu 17 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA League Pass 08">
-    <title lang="en">No Event Today</title>
+  <programme start="20261216220000 +0000" stop="20261217000000 +0000" channel="NBA 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Pistons vs Suns (Pistons In-Arena) starts Thu 17 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA League Pass 09">
-    <title lang="en">No Event Today</title>
+  <programme start="20261217000000 +0000" stop="20261217023000 +0000" channel="NBA 05">
+    <title lang="en">Pistons vs Suns (Pistons In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 11:00 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA League Pass 10">
-    <title lang="en">No Event Today</title>
+  <programme start="20261217023000 +0000" stop="20261217170000 +0000" channel="NBA 05">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA League Pass 11">
-    <title lang="en">No Event Today</title>
+  <programme start="20261216170000 +0000" stop="20261216180000 +0000" channel="NBA 06">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Pistons vs Suns (Suns In-Arena) starts Thu 17 Dec 11:00 AM</desc>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA League Pass 12">
-    <title lang="en">No Event Today</title>
+  <programme start="20261216180000 +0000" stop="20261216200000 +0000" channel="NBA 06">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Pistons vs Suns (Suns In-Arena) starts Thu 17 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261216200000 +0000" stop="20261216220000 +0000" channel="NBA 06">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Pistons vs Suns (Suns In-Arena) starts Thu 17 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261216220000 +0000" stop="20261217000000 +0000" channel="NBA 06">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Pistons vs Suns (Suns In-Arena) starts Thu 17 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261217000000 +0000" stop="20261217023000 +0000" channel="NBA 06">
+    <title lang="en">Pistons vs Suns (Suns In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 11:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261217023000 +0000" stop="20261217170000 +0000" channel="NBA 06">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216180000 +0000" channel="NBA 07">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Magic vs Cavaliers (Magic In-Arena) starts Thu 17 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261216180000 +0000" stop="20261216200000 +0000" channel="NBA 07">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Magic vs Cavaliers (Magic In-Arena) starts Thu 17 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261216200000 +0000" stop="20261216220000 +0000" channel="NBA 07">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Magic vs Cavaliers (Magic In-Arena) starts Thu 17 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261216220000 +0000" stop="20261217000000 +0000" channel="NBA 07">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Magic vs Cavaliers (Magic In-Arena) starts Thu 17 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261217000000 +0000" stop="20261217023000 +0000" channel="NBA 07">
+    <title lang="en">Magic vs Cavaliers (Magic In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 11:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261217023000 +0000" stop="20261217170000 +0000" channel="NBA 07">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216180000 +0000" channel="NBA 08">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Magic vs Cavaliers (Cavaliers In-Arena) starts Thu 17 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261216180000 +0000" stop="20261216200000 +0000" channel="NBA 08">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Magic vs Cavaliers (Cavaliers In-Arena) starts Thu 17 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261216200000 +0000" stop="20261216220000 +0000" channel="NBA 08">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Magic vs Cavaliers (Cavaliers In-Arena) starts Thu 17 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261216220000 +0000" stop="20261217000000 +0000" channel="NBA 08">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Magic vs Cavaliers (Cavaliers In-Arena) starts Thu 17 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261217000000 +0000" stop="20261217023000 +0000" channel="NBA 08">
+    <title lang="en">Magic vs Cavaliers (Cavaliers In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 11:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261217023000 +0000" stop="20261217170000 +0000" channel="NBA 08">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216180000 +0000" channel="NBA 09">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Pacers vs Warriors (Pacers In-Arena) starts Thu 17 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261216180000 +0000" stop="20261216200000 +0000" channel="NBA 09">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Pacers vs Warriors (Pacers In-Arena) starts Thu 17 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261216200000 +0000" stop="20261216220000 +0000" channel="NBA 09">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Pacers vs Warriors (Pacers In-Arena) starts Thu 17 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261216220000 +0000" stop="20261217000000 +0000" channel="NBA 09">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Pacers vs Warriors (Pacers In-Arena) starts Thu 17 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261217000000 +0000" stop="20261217023000 +0000" channel="NBA 09">
+    <title lang="en">Pacers vs Warriors (Pacers In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 11:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261217023000 +0000" stop="20261217170000 +0000" channel="NBA 09">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216180000 +0000" channel="NBA 10">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Pacers vs Warriors (Warriors In-Arena) starts Thu 17 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261216180000 +0000" stop="20261216200000 +0000" channel="NBA 10">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Pacers vs Warriors (Warriors In-Arena) starts Thu 17 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261216200000 +0000" stop="20261216220000 +0000" channel="NBA 10">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Pacers vs Warriors (Warriors In-Arena) starts Thu 17 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261216220000 +0000" stop="20261217000000 +0000" channel="NBA 10">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Pacers vs Warriors (Warriors In-Arena) starts Thu 17 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261217000000 +0000" stop="20261217023000 +0000" channel="NBA 10">
+    <title lang="en">Pacers vs Warriors (Warriors In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 11:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261217023000 +0000" stop="20261217170000 +0000" channel="NBA 10">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216183000 +0000" channel="NBA 11">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Nets vs Mavericks (Nets In-Arena) starts Thu 17 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261216183000 +0000" stop="20261216203000 +0000" channel="NBA 11">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Nets vs Mavericks (Nets In-Arena) starts Thu 17 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261216203000 +0000" stop="20261216223000 +0000" channel="NBA 11">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Nets vs Mavericks (Nets In-Arena) starts Thu 17 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261216223000 +0000" stop="20261217003000 +0000" channel="NBA 11">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Nets vs Mavericks (Nets In-Arena) starts Thu 17 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261217003000 +0000" stop="20261217030000 +0000" channel="NBA 11">
+    <title lang="en">Nets vs Mavericks (Nets In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 11:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261217030000 +0000" stop="20261217170000 +0000" channel="NBA 11">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216183000 +0000" channel="NBA 12">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Nets vs Mavericks (Mavericks In-Arena) starts Thu 17 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261216183000 +0000" stop="20261216203000 +0000" channel="NBA 12">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Nets vs Mavericks (Mavericks In-Arena) starts Thu 17 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261216203000 +0000" stop="20261216223000 +0000" channel="NBA 12">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Nets vs Mavericks (Mavericks In-Arena) starts Thu 17 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261216223000 +0000" stop="20261217003000 +0000" channel="NBA 12">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Nets vs Mavericks (Mavericks In-Arena) starts Thu 17 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261217003000 +0000" stop="20261217030000 +0000" channel="NBA 12">
+    <title lang="en">Nets vs Mavericks (Mavericks In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 11:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261217030000 +0000" stop="20261217170000 +0000" channel="NBA 12">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216183000 +0000" channel="NBA 13">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Raptors vs Spurs (Raptors In-Arena) starts Thu 17 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261216183000 +0000" stop="20261216203000 +0000" channel="NBA 13">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Raptors vs Spurs (Raptors In-Arena) starts Thu 17 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261216203000 +0000" stop="20261216223000 +0000" channel="NBA 13">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Raptors vs Spurs (Raptors In-Arena) starts Thu 17 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261216223000 +0000" stop="20261217003000 +0000" channel="NBA 13">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Raptors vs Spurs (Raptors In-Arena) starts Thu 17 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261217003000 +0000" stop="20261217030000 +0000" channel="NBA 13">
+    <title lang="en">Raptors vs Spurs (Raptors In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 11:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261217030000 +0000" stop="20261217170000 +0000" channel="NBA 13">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216183000 +0000" channel="NBA 14">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Raptors vs Spurs (Spurs In-Arena) starts Thu 17 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261216183000 +0000" stop="20261216203000 +0000" channel="NBA 14">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Raptors vs Spurs (Spurs In-Arena) starts Thu 17 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261216203000 +0000" stop="20261216223000 +0000" channel="NBA 14">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Raptors vs Spurs (Spurs In-Arena) starts Thu 17 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261216223000 +0000" stop="20261217003000 +0000" channel="NBA 14">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Raptors vs Spurs (Spurs In-Arena) starts Thu 17 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261217003000 +0000" stop="20261217030000 +0000" channel="NBA 14">
+    <title lang="en">Raptors vs Spurs (Spurs In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 11:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261217030000 +0000" stop="20261217170000 +0000" channel="NBA 14">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216190000 +0000" channel="NBA 15">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Grizzlies vs Heat (Grizzlies In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261216190000 +0000" stop="20261216210000 +0000" channel="NBA 15">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Grizzlies vs Heat (Grizzlies In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261216210000 +0000" stop="20261216230000 +0000" channel="NBA 15">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Grizzlies vs Heat (Grizzlies In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261216230000 +0000" stop="20261217010000 +0000" channel="NBA 15">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Grizzlies vs Heat (Grizzlies In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261217010000 +0000" stop="20261217033000 +0000" channel="NBA 15">
+    <title lang="en">Grizzlies vs Heat (Grizzlies In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 12:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261217033000 +0000" stop="20261217170000 +0000" channel="NBA 15">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216190000 +0000" channel="NBA 16">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Grizzlies vs Heat (Heat In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261216190000 +0000" stop="20261216210000 +0000" channel="NBA 16">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Grizzlies vs Heat (Heat In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261216210000 +0000" stop="20261216230000 +0000" channel="NBA 16">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Grizzlies vs Heat (Heat In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261216230000 +0000" stop="20261217010000 +0000" channel="NBA 16">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Grizzlies vs Heat (Heat In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261217010000 +0000" stop="20261217033000 +0000" channel="NBA 16">
+    <title lang="en">Grizzlies vs Heat (Heat In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 12:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261217033000 +0000" stop="20261217170000 +0000" channel="NBA 16">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216190000 +0000" channel="NBA 17">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Bulls vs Jazz (Bulls In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261216190000 +0000" stop="20261216210000 +0000" channel="NBA 17">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Bulls vs Jazz (Bulls In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261216210000 +0000" stop="20261216230000 +0000" channel="NBA 17">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Bulls vs Jazz (Bulls In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261216230000 +0000" stop="20261217010000 +0000" channel="NBA 17">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Bulls vs Jazz (Bulls In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261217010000 +0000" stop="20261217033000 +0000" channel="NBA 17">
+    <title lang="en">Bulls vs Jazz (Bulls In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 12:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261217033000 +0000" stop="20261217170000 +0000" channel="NBA 17">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216190000 +0000" channel="NBA 18">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Bulls vs Jazz (Jazz In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261216190000 +0000" stop="20261216210000 +0000" channel="NBA 18">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Bulls vs Jazz (Jazz In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261216210000 +0000" stop="20261216230000 +0000" channel="NBA 18">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Bulls vs Jazz (Jazz In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261216230000 +0000" stop="20261217010000 +0000" channel="NBA 18">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Bulls vs Jazz (Jazz In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261217010000 +0000" stop="20261217033000 +0000" channel="NBA 18">
+    <title lang="en">Bulls vs Jazz (Jazz In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 12:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261217033000 +0000" stop="20261217170000 +0000" channel="NBA 18">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216190000 +0000" channel="NBA 19">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Pelicans vs Knicks (Pelicans In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261216190000 +0000" stop="20261216210000 +0000" channel="NBA 19">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Pelicans vs Knicks (Pelicans In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261216210000 +0000" stop="20261216230000 +0000" channel="NBA 19">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Pelicans vs Knicks (Pelicans In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261216230000 +0000" stop="20261217010000 +0000" channel="NBA 19">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Pelicans vs Knicks (Pelicans In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261217010000 +0000" stop="20261217033000 +0000" channel="NBA 19">
+    <title lang="en">Pelicans vs Knicks (Pelicans In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 12:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261217033000 +0000" stop="20261217170000 +0000" channel="NBA 19">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216190000 +0000" channel="NBA 20">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Pelicans vs Knicks (Knicks In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261216190000 +0000" stop="20261216210000 +0000" channel="NBA 20">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Pelicans vs Knicks (Knicks In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261216210000 +0000" stop="20261216230000 +0000" channel="NBA 20">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Pelicans vs Knicks (Knicks In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261216230000 +0000" stop="20261217010000 +0000" channel="NBA 20">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Pelicans vs Knicks (Knicks In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261217010000 +0000" stop="20261217033000 +0000" channel="NBA 20">
+    <title lang="en">Pelicans vs Knicks (Knicks In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 12:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261217033000 +0000" stop="20261217170000 +0000" channel="NBA 20">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216175800 +0000" channel="NBA League Pass 01">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Cavaliers vs. Magic starts Thu 17 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261216175800 +0000" stop="20261216195800 +0000" channel="NBA League Pass 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Cavaliers vs. Magic starts Thu 17 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261216195800 +0000" stop="20261216215800 +0000" channel="NBA League Pass 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Cavaliers vs. Magic starts Thu 17 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261216215800 +0000" stop="20261216235800 +0000" channel="NBA League Pass 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Cavaliers vs. Magic starts Thu 17 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261216235800 +0000" stop="20261217022800 +0000" channel="NBA League Pass 01">
+    <title lang="en">Cavaliers vs. Magic ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 10:58 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261217022800 +0000" stop="20261217170000 +0000" channel="NBA League Pass 01">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216175800 +0000" channel="NBA League Pass 02">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Warriors vs. Pacers starts Thu 17 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261216175800 +0000" stop="20261216195800 +0000" channel="NBA League Pass 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Warriors vs. Pacers starts Thu 17 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261216195800 +0000" stop="20261216215800 +0000" channel="NBA League Pass 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Warriors vs. Pacers starts Thu 17 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261216215800 +0000" stop="20261216235800 +0000" channel="NBA League Pass 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Warriors vs. Pacers starts Thu 17 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261216235800 +0000" stop="20261217022800 +0000" channel="NBA League Pass 02">
+    <title lang="en">Warriors vs. Pacers ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 10:58 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261217022800 +0000" stop="20261217170000 +0000" channel="NBA League Pass 02">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216175800 +0000" channel="NBA League Pass 03">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Suns vs. Pistons starts Thu 17 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261216175800 +0000" stop="20261216195800 +0000" channel="NBA League Pass 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Suns vs. Pistons starts Thu 17 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261216195800 +0000" stop="20261216215800 +0000" channel="NBA League Pass 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Suns vs. Pistons starts Thu 17 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261216215800 +0000" stop="20261216235800 +0000" channel="NBA League Pass 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Suns vs. Pistons starts Thu 17 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261216235800 +0000" stop="20261217022800 +0000" channel="NBA League Pass 03">
+    <title lang="en">Suns vs. Pistons ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 10:58 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261217022800 +0000" stop="20261217170000 +0000" channel="NBA League Pass 03">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216175800 +0000" channel="NBA League Pass 04">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Clippers vs. Hornets starts Thu 17 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261216175800 +0000" stop="20261216195800 +0000" channel="NBA League Pass 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Clippers vs. Hornets starts Thu 17 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261216195800 +0000" stop="20261216215800 +0000" channel="NBA League Pass 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Clippers vs. Hornets starts Thu 17 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261216215800 +0000" stop="20261216235800 +0000" channel="NBA League Pass 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Clippers vs. Hornets starts Thu 17 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261216235800 +0000" stop="20261217022800 +0000" channel="NBA League Pass 04">
+    <title lang="en">Clippers vs. Hornets ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 10:58 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261217022800 +0000" stop="20261217170000 +0000" channel="NBA League Pass 04">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216175800 +0000" channel="NBA League Pass 05">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Wizards vs. Celtics starts Thu 17 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261216175800 +0000" stop="20261216195800 +0000" channel="NBA League Pass 05">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Wizards vs. Celtics starts Thu 17 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261216195800 +0000" stop="20261216215800 +0000" channel="NBA League Pass 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Wizards vs. Celtics starts Thu 17 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261216215800 +0000" stop="20261216235800 +0000" channel="NBA League Pass 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Wizards vs. Celtics starts Thu 17 Dec 10:58 AM</desc>
+  </programme>
+  <programme start="20261216235800 +0000" stop="20261217022800 +0000" channel="NBA League Pass 05">
+    <title lang="en">Wizards vs. Celtics ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 10:58 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261217022800 +0000" stop="20261217170000 +0000" channel="NBA League Pass 05">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216182800 +0000" channel="NBA League Pass 06">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Mavericks vs. Nets starts Thu 17 Dec 11:28 AM</desc>
+  </programme>
+  <programme start="20261216182800 +0000" stop="20261216202800 +0000" channel="NBA League Pass 06">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Mavericks vs. Nets starts Thu 17 Dec 11:28 AM</desc>
+  </programme>
+  <programme start="20261216202800 +0000" stop="20261216222800 +0000" channel="NBA League Pass 06">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Mavericks vs. Nets starts Thu 17 Dec 11:28 AM</desc>
+  </programme>
+  <programme start="20261216222800 +0000" stop="20261217002800 +0000" channel="NBA League Pass 06">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Mavericks vs. Nets starts Thu 17 Dec 11:28 AM</desc>
+  </programme>
+  <programme start="20261217002800 +0000" stop="20261217025800 +0000" channel="NBA League Pass 06">
+    <title lang="en">Mavericks vs. Nets ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 11:28 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261217025800 +0000" stop="20261217170000 +0000" channel="NBA League Pass 06">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216182800 +0000" channel="NBA League Pass 07">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Spurs vs. Raptors starts Thu 17 Dec 11:28 AM</desc>
+  </programme>
+  <programme start="20261216182800 +0000" stop="20261216202800 +0000" channel="NBA League Pass 07">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Spurs vs. Raptors starts Thu 17 Dec 11:28 AM</desc>
+  </programme>
+  <programme start="20261216202800 +0000" stop="20261216222800 +0000" channel="NBA League Pass 07">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Spurs vs. Raptors starts Thu 17 Dec 11:28 AM</desc>
+  </programme>
+  <programme start="20261216222800 +0000" stop="20261217002800 +0000" channel="NBA League Pass 07">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Spurs vs. Raptors starts Thu 17 Dec 11:28 AM</desc>
+  </programme>
+  <programme start="20261217002800 +0000" stop="20261217025800 +0000" channel="NBA League Pass 07">
+    <title lang="en">Spurs vs. Raptors ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 11:28 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261217025800 +0000" stop="20261217170000 +0000" channel="NBA League Pass 07">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216185800 +0000" channel="NBA League Pass 08">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Jazz vs. Bulls starts Thu 17 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261216185800 +0000" stop="20261216205800 +0000" channel="NBA League Pass 08">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Jazz vs. Bulls starts Thu 17 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261216205800 +0000" stop="20261216225800 +0000" channel="NBA League Pass 08">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Jazz vs. Bulls starts Thu 17 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261216225800 +0000" stop="20261217005800 +0000" channel="NBA League Pass 08">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Jazz vs. Bulls starts Thu 17 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261217005800 +0000" stop="20261217032800 +0000" channel="NBA League Pass 08">
+    <title lang="en">Jazz vs. Bulls ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 11:58 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261217032800 +0000" stop="20261217170000 +0000" channel="NBA League Pass 08">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216185800 +0000" channel="NBA League Pass 09">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Knicks vs. Pelicans starts Thu 17 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261216185800 +0000" stop="20261216205800 +0000" channel="NBA League Pass 09">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Knicks vs. Pelicans starts Thu 17 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261216205800 +0000" stop="20261216225800 +0000" channel="NBA League Pass 09">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Knicks vs. Pelicans starts Thu 17 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261216225800 +0000" stop="20261217005800 +0000" channel="NBA League Pass 09">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Knicks vs. Pelicans starts Thu 17 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261217005800 +0000" stop="20261217032800 +0000" channel="NBA League Pass 09">
+    <title lang="en">Knicks vs. Pelicans ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 11:58 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261217032800 +0000" stop="20261217170000 +0000" channel="NBA League Pass 09">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216185800 +0000" channel="NBA League Pass 10">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Heat vs. Grizzlies starts Thu 17 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261216185800 +0000" stop="20261216205800 +0000" channel="NBA League Pass 10">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Heat vs. Grizzlies starts Thu 17 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261216205800 +0000" stop="20261216225800 +0000" channel="NBA League Pass 10">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Heat vs. Grizzlies starts Thu 17 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261216225800 +0000" stop="20261217005800 +0000" channel="NBA League Pass 10">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Heat vs. Grizzlies starts Thu 17 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261217005800 +0000" stop="20261217032800 +0000" channel="NBA League Pass 10">
+    <title lang="en">Heat vs. Grizzlies ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 11:58 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261217032800 +0000" stop="20261217170000 +0000" channel="NBA League Pass 10">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216185800 +0000" channel="NBA League Pass 11">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Kings vs. Thunder starts Thu 17 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261216185800 +0000" stop="20261216205800 +0000" channel="NBA League Pass 11">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Kings vs. Thunder starts Thu 17 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261216205800 +0000" stop="20261216225800 +0000" channel="NBA League Pass 11">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Kings vs. Thunder starts Thu 17 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261216225800 +0000" stop="20261217005800 +0000" channel="NBA League Pass 11">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Kings vs. Thunder starts Thu 17 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261217005800 +0000" stop="20261217032800 +0000" channel="NBA League Pass 11">
+    <title lang="en">Kings vs. Thunder ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 11:58 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261217032800 +0000" stop="20261217170000 +0000" channel="NBA League Pass 11">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216172800 +0000" channel="NBA League Pass 12">
+    <title lang="en">Live in 9 hours</title>
+    <desc lang="en">Bucks vs. Rockets starts Thu 17 Dec 12:28 PM</desc>
+  </programme>
+  <programme start="20261216172800 +0000" stop="20261216192800 +0000" channel="NBA League Pass 12">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Bucks vs. Rockets starts Thu 17 Dec 12:28 PM</desc>
+  </programme>
+  <programme start="20261216192800 +0000" stop="20261216212800 +0000" channel="NBA League Pass 12">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Bucks vs. Rockets starts Thu 17 Dec 12:28 PM</desc>
+  </programme>
+  <programme start="20261216212800 +0000" stop="20261216232800 +0000" channel="NBA League Pass 12">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Bucks vs. Rockets starts Thu 17 Dec 12:28 PM</desc>
+  </programme>
+  <programme start="20261216232800 +0000" stop="20261217012800 +0000" channel="NBA League Pass 12">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Bucks vs. Rockets starts Thu 17 Dec 12:28 PM</desc>
+  </programme>
+  <programme start="20261217012800 +0000" stop="20261217035800 +0000" channel="NBA League Pass 12">
+    <title lang="en">Bucks vs. Rockets ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 12:28 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261217035800 +0000" stop="20261217170000 +0000" channel="NBA League Pass 12">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA League Pass 13">
     <title lang="en">No Event Today</title>
@@ -4841,35 +5517,261 @@
   <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA League Pass 16">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA League Pass 17">
-    <title lang="en">No Event Today</title>
+  <programme start="20261216170000 +0000" stop="20261216190000 +0000" channel="NBA League Pass 17">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Bulls vs Jazz (Bulls In-Arena) starts Thu 17 Dec 12:00 PM</desc>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA League Pass 18">
-    <title lang="en">No Event Today</title>
+  <programme start="20261216190000 +0000" stop="20261216210000 +0000" channel="NBA League Pass 17">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Bulls vs Jazz (Bulls In-Arena) starts Thu 17 Dec 12:00 PM</desc>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA League Pass 19">
-    <title lang="en">No Event Today</title>
+  <programme start="20261216210000 +0000" stop="20261216230000 +0000" channel="NBA League Pass 17">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Bulls vs Jazz (Bulls In-Arena) starts Thu 17 Dec 12:00 PM</desc>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA League Pass 20">
-    <title lang="en">No Event Today</title>
+  <programme start="20261216230000 +0000" stop="20261217010000 +0000" channel="NBA League Pass 17">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Bulls vs Jazz (Bulls In-Arena) starts Thu 17 Dec 12:00 PM</desc>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA League Pass 21">
-    <title lang="en">No Event Today</title>
+  <programme start="20261217010000 +0000" stop="20261217033000 +0000" channel="NBA League Pass 17">
+    <title lang="en">Bulls vs Jazz (Bulls In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 12:00 PM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA League Pass 22">
-    <title lang="en">No Event Today</title>
+  <programme start="20261217033000 +0000" stop="20261217170000 +0000" channel="NBA League Pass 17">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA League Pass 23">
-    <title lang="en">No Event Today</title>
+  <programme start="20261216170000 +0000" stop="20261216190000 +0000" channel="NBA League Pass 18">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Bulls vs Jazz (Jazz In-Arena) starts Thu 17 Dec 12:00 PM</desc>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA League Pass 24">
-    <title lang="en">No Event Today</title>
+  <programme start="20261216190000 +0000" stop="20261216210000 +0000" channel="NBA League Pass 18">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Bulls vs Jazz (Jazz In-Arena) starts Thu 17 Dec 12:00 PM</desc>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA League Pass 25">
-    <title lang="en">No Event Today</title>
+  <programme start="20261216210000 +0000" stop="20261216230000 +0000" channel="NBA League Pass 18">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Bulls vs Jazz (Jazz In-Arena) starts Thu 17 Dec 12:00 PM</desc>
   </programme>
-  <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA League Pass 26">
-    <title lang="en">No Event Today</title>
+  <programme start="20261216230000 +0000" stop="20261217010000 +0000" channel="NBA League Pass 18">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Bulls vs Jazz (Jazz In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261217010000 +0000" stop="20261217033000 +0000" channel="NBA League Pass 18">
+    <title lang="en">Bulls vs Jazz (Jazz In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 12:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261217033000 +0000" stop="20261217170000 +0000" channel="NBA League Pass 18">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216190000 +0000" channel="NBA League Pass 19">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Pelicans vs Knicks (Pelicans In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261216190000 +0000" stop="20261216210000 +0000" channel="NBA League Pass 19">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Pelicans vs Knicks (Pelicans In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261216210000 +0000" stop="20261216230000 +0000" channel="NBA League Pass 19">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Pelicans vs Knicks (Pelicans In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261216230000 +0000" stop="20261217010000 +0000" channel="NBA League Pass 19">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Pelicans vs Knicks (Pelicans In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261217010000 +0000" stop="20261217033000 +0000" channel="NBA League Pass 19">
+    <title lang="en">Pelicans vs Knicks (Pelicans In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 12:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261217033000 +0000" stop="20261217170000 +0000" channel="NBA League Pass 19">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216190000 +0000" channel="NBA League Pass 20">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Pelicans vs Knicks (Knicks In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261216190000 +0000" stop="20261216210000 +0000" channel="NBA League Pass 20">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Pelicans vs Knicks (Knicks In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261216210000 +0000" stop="20261216230000 +0000" channel="NBA League Pass 20">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Pelicans vs Knicks (Knicks In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261216230000 +0000" stop="20261217010000 +0000" channel="NBA League Pass 20">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Pelicans vs Knicks (Knicks In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261217010000 +0000" stop="20261217033000 +0000" channel="NBA League Pass 20">
+    <title lang="en">Pelicans vs Knicks (Knicks In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 12:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261217033000 +0000" stop="20261217170000 +0000" channel="NBA League Pass 20">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216190000 +0000" channel="NBA League Pass 21">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Thunder vs Kings (Thunder In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261216190000 +0000" stop="20261216210000 +0000" channel="NBA League Pass 21">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Thunder vs Kings (Thunder In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261216210000 +0000" stop="20261216230000 +0000" channel="NBA League Pass 21">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Thunder vs Kings (Thunder In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261216230000 +0000" stop="20261217010000 +0000" channel="NBA League Pass 21">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Thunder vs Kings (Thunder In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261217010000 +0000" stop="20261217033000 +0000" channel="NBA League Pass 21">
+    <title lang="en">Thunder vs Kings (Thunder In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 12:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261217033000 +0000" stop="20261217170000 +0000" channel="NBA League Pass 21">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216190000 +0000" channel="NBA League Pass 22">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Thunder vs Kings (Kings In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261216190000 +0000" stop="20261216210000 +0000" channel="NBA League Pass 22">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Thunder vs Kings (Kings In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261216210000 +0000" stop="20261216230000 +0000" channel="NBA League Pass 22">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Thunder vs Kings (Kings In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261216230000 +0000" stop="20261217010000 +0000" channel="NBA League Pass 22">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Thunder vs Kings (Kings In-Arena) starts Thu 17 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261217010000 +0000" stop="20261217033000 +0000" channel="NBA League Pass 22">
+    <title lang="en">Thunder vs Kings (Kings In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 12:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261217033000 +0000" stop="20261217170000 +0000" channel="NBA League Pass 22">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216173000 +0000" channel="NBA League Pass 23">
+    <title lang="en">Live in 9 hours</title>
+    <desc lang="en">Rockets vs Bucks (Rockets In-Arena) starts Thu 17 Dec 12:30 PM</desc>
+  </programme>
+  <programme start="20261216173000 +0000" stop="20261216193000 +0000" channel="NBA League Pass 23">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Rockets vs Bucks (Rockets In-Arena) starts Thu 17 Dec 12:30 PM</desc>
+  </programme>
+  <programme start="20261216193000 +0000" stop="20261216213000 +0000" channel="NBA League Pass 23">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Rockets vs Bucks (Rockets In-Arena) starts Thu 17 Dec 12:30 PM</desc>
+  </programme>
+  <programme start="20261216213000 +0000" stop="20261216233000 +0000" channel="NBA League Pass 23">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Rockets vs Bucks (Rockets In-Arena) starts Thu 17 Dec 12:30 PM</desc>
+  </programme>
+  <programme start="20261216233000 +0000" stop="20261217013000 +0000" channel="NBA League Pass 23">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Rockets vs Bucks (Rockets In-Arena) starts Thu 17 Dec 12:30 PM</desc>
+  </programme>
+  <programme start="20261217013000 +0000" stop="20261217040000 +0000" channel="NBA League Pass 23">
+    <title lang="en">Rockets vs Bucks (Rockets In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 12:30 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261217040000 +0000" stop="20261217170000 +0000" channel="NBA League Pass 23">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216173000 +0000" channel="NBA League Pass 24">
+    <title lang="en">Live in 9 hours</title>
+    <desc lang="en">Rockets vs Bucks (Bucks In-Arena) starts Thu 17 Dec 12:30 PM</desc>
+  </programme>
+  <programme start="20261216173000 +0000" stop="20261216193000 +0000" channel="NBA League Pass 24">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Rockets vs Bucks (Bucks In-Arena) starts Thu 17 Dec 12:30 PM</desc>
+  </programme>
+  <programme start="20261216193000 +0000" stop="20261216213000 +0000" channel="NBA League Pass 24">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Rockets vs Bucks (Bucks In-Arena) starts Thu 17 Dec 12:30 PM</desc>
+  </programme>
+  <programme start="20261216213000 +0000" stop="20261216233000 +0000" channel="NBA League Pass 24">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Rockets vs Bucks (Bucks In-Arena) starts Thu 17 Dec 12:30 PM</desc>
+  </programme>
+  <programme start="20261216233000 +0000" stop="20261217013000 +0000" channel="NBA League Pass 24">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Rockets vs Bucks (Bucks In-Arena) starts Thu 17 Dec 12:30 PM</desc>
+  </programme>
+  <programme start="20261217013000 +0000" stop="20261217040000 +0000" channel="NBA League Pass 24">
+    <title lang="en">Rockets vs Bucks (Bucks In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 12:30 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261217040000 +0000" stop="20261217170000 +0000" channel="NBA League Pass 24">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216183000 +0000" channel="NBA League Pass 25">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Timberwolves vs Lakers (Timberwolves In-Arena) starts Thu 17 Dec 1:30 PM</desc>
+  </programme>
+  <programme start="20261216183000 +0000" stop="20261216203000 +0000" channel="NBA League Pass 25">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Timberwolves vs Lakers (Timberwolves In-Arena) starts Thu 17 Dec 1:30 PM</desc>
+  </programme>
+  <programme start="20261216203000 +0000" stop="20261216223000 +0000" channel="NBA League Pass 25">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Timberwolves vs Lakers (Timberwolves In-Arena) starts Thu 17 Dec 1:30 PM</desc>
+  </programme>
+  <programme start="20261216223000 +0000" stop="20261217003000 +0000" channel="NBA League Pass 25">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Timberwolves vs Lakers (Timberwolves In-Arena) starts Thu 17 Dec 1:30 PM</desc>
+  </programme>
+  <programme start="20261217003000 +0000" stop="20261217023000 +0000" channel="NBA League Pass 25">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Timberwolves vs Lakers (Timberwolves In-Arena) starts Thu 17 Dec 1:30 PM</desc>
+  </programme>
+  <programme start="20261217023000 +0000" stop="20261217050000 +0000" channel="NBA League Pass 25">
+    <title lang="en">Timberwolves vs Lakers (Timberwolves In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 1:30 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261217050000 +0000" stop="20261217170000 +0000" channel="NBA League Pass 25">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216183000 +0000" channel="NBA League Pass 26">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Timberwolves vs Lakers (Lakers In-Arena) starts Thu 17 Dec 1:30 PM</desc>
+  </programme>
+  <programme start="20261216183000 +0000" stop="20261216203000 +0000" channel="NBA League Pass 26">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Timberwolves vs Lakers (Lakers In-Arena) starts Thu 17 Dec 1:30 PM</desc>
+  </programme>
+  <programme start="20261216203000 +0000" stop="20261216223000 +0000" channel="NBA League Pass 26">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Timberwolves vs Lakers (Lakers In-Arena) starts Thu 17 Dec 1:30 PM</desc>
+  </programme>
+  <programme start="20261216223000 +0000" stop="20261217003000 +0000" channel="NBA League Pass 26">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Timberwolves vs Lakers (Lakers In-Arena) starts Thu 17 Dec 1:30 PM</desc>
+  </programme>
+  <programme start="20261217003000 +0000" stop="20261217023000 +0000" channel="NBA League Pass 26">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Timberwolves vs Lakers (Lakers In-Arena) starts Thu 17 Dec 1:30 PM</desc>
+  </programme>
+  <programme start="20261217023000 +0000" stop="20261217050000 +0000" channel="NBA League Pass 26">
+    <title lang="en">Timberwolves vs Lakers (Lakers In-Arena) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 1:30 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261217050000 +0000" stop="20261217170000 +0000" channel="NBA League Pass 26">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261216170000 +0000" stop="20261217170000 +0000" channel="NBA League Pass 27">
     <title lang="en">No Event Today</title>
