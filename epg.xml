@@ -682,43 +682,43 @@
   </channel>
   <channel id="DAZN US 01">
     <display-name>DAZN US 01</display-name>
-    <display-name>DAZN US 01: Jessica Benson Show @ 15 Dec 09:00 AM ET</display-name>
+    <display-name>DAZN US 01: Jessica Benson Show @ 16 Dec 09:00 AM ET</display-name>
   </channel>
   <channel id="DAZN US 02">
     <display-name>DAZN US 02</display-name>
-    <display-name>DAZN US 02: Gary Parrish Show @ 15 Dec 11:00 AM ET</display-name>
+    <display-name>DAZN US 02: Gary Parrish Show @ 16 Dec 11:00 AM ET</display-name>
   </channel>
   <channel id="DAZN US 03">
     <display-name>DAZN US 03</display-name>
-    <display-name>DAZN US 03: Angry Ginge vs. Gymskin: Launch Press Conference @ 15 Dec 12:00 PM ET</display-name>
+    <display-name>DAZN US 03: Falco-Vulcano Szombathely vs. Windrose Giants Antwerp @ 16 Dec 12:00 PM ET</display-name>
   </channel>
   <channel id="DAZN US 04">
     <display-name>DAZN US 04</display-name>
-    <display-name>DAZN US 04: Salon Vilpas vs. AEK BC @ 15 Dec 12:30 PM ET</display-name>
+    <display-name>DAZN US 04: BK KVIS Pardubice vs. BC Juventus Utena @ 16 Dec 12:00 PM ET</display-name>
   </channel>
   <channel id="DAZN US 05">
     <display-name>DAZN US 05</display-name>
-    <display-name>DAZN US 05: Fabrizio Responde (in Spanish) @ 15 Dec 01:00 PM ET</display-name>
+    <display-name>DAZN US 05: Chris Vernon Show @ 16 Dec 01:00 PM ET</display-name>
   </channel>
   <channel id="DAZN US 06">
     <display-name>DAZN US 06</display-name>
-    <display-name>DAZN US 06: Chris Vernon Show @ 15 Dec 01:00 PM ET</display-name>
+    <display-name>DAZN US 06: Telekom Baskets Bonn vs. Asisa Joventut @ 16 Dec 02:00 PM ET</display-name>
   </channel>
   <channel id="DAZN US 07">
     <display-name>DAZN US 07</display-name>
-    <display-name>DAZN US 07: Legia Warszawa vs. Cibona @ 15 Dec 02:00 PM ET</display-name>
+    <display-name>DAZN US 07: FC Porto vs. Bnei Penlink Herzliya @ 16 Dec 02:30 PM ET</display-name>
   </channel>
   <channel id="DAZN US 08">
     <display-name>DAZN US 08</display-name>
-    <display-name>DAZN US 08: Pallacanestro Reggiana vs. Unicaja @ 15 Dec 02:00 PM ET</display-name>
+    <display-name>DAZN US 08: DeMoor vs. Arlovski: Press Conference @ 16 Dec 06:00 PM ET</display-name>
   </channel>
   <channel id="DAZN US 09">
     <display-name>DAZN US 09</display-name>
-    <display-name>DAZN US 09: SIG Strasbourg vs. Galatasaray MCT Technic @ 15 Dec 02:00 PM ET</display-name>
+    <display-name>DAZN US 09: NO EVENT</display-name>
   </channel>
   <channel id="DAZN US 10">
     <display-name>DAZN US 10</display-name>
-    <display-name>DAZN US 10: Oliveirense vs. CA Queluz @ 15 Dec 03:15 PM ET</display-name>
+    <display-name>DAZN US 10: NO EVENT</display-name>
   </channel>
   <channel id="DAZN US 100">
     <display-name>DAZN US 100</display-name>
@@ -3432,29 +3432,237 @@
   <programme start="20261216080000 +0000" stop="20261217080000 +0000" channel="DAZN UK 99">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261216080000 +0000" stop="20261217080000 +0000" channel="DAZN US 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261216080000 +0000" stop="20261216100000 +0000" channel="DAZN US 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Jessica Benson Show starts Thu 17 Dec 1:00 AM</desc>
   </programme>
-  <programme start="20261216080000 +0000" stop="20261217080000 +0000" channel="DAZN US 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261216100000 +0000" stop="20261216120000 +0000" channel="DAZN US 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Jessica Benson Show starts Thu 17 Dec 1:00 AM</desc>
   </programme>
-  <programme start="20261216080000 +0000" stop="20261217080000 +0000" channel="DAZN US 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261216120000 +0000" stop="20261216140000 +0000" channel="DAZN US 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Jessica Benson Show starts Thu 17 Dec 1:00 AM</desc>
   </programme>
-  <programme start="20261216080000 +0000" stop="20261217080000 +0000" channel="DAZN US 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261216140000 +0000" stop="20261216173000 +0000" channel="DAZN US 01">
+    <title lang="en">Jessica Benson Show ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 1:00 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261216080000 +0000" stop="20261217080000 +0000" channel="DAZN US 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20261216173000 +0000" stop="20261217080000 +0000" channel="DAZN US 01">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261216080000 +0000" stop="20261217080000 +0000" channel="DAZN US 06">
-    <title lang="en">No Event Today</title>
+  <programme start="20261216080000 +0000" stop="20261216100000 +0000" channel="DAZN US 02">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Gary Parrish Show starts Thu 17 Dec 3:00 AM</desc>
   </programme>
-  <programme start="20261216080000 +0000" stop="20261217080000 +0000" channel="DAZN US 07">
-    <title lang="en">No Event Today</title>
+  <programme start="20261216100000 +0000" stop="20261216120000 +0000" channel="DAZN US 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Gary Parrish Show starts Thu 17 Dec 3:00 AM</desc>
   </programme>
-  <programme start="20261216080000 +0000" stop="20261217080000 +0000" channel="DAZN US 08">
-    <title lang="en">No Event Today</title>
+  <programme start="20261216120000 +0000" stop="20261216140000 +0000" channel="DAZN US 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Gary Parrish Show starts Thu 17 Dec 3:00 AM</desc>
+  </programme>
+  <programme start="20261216140000 +0000" stop="20261216160000 +0000" channel="DAZN US 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Gary Parrish Show starts Thu 17 Dec 3:00 AM</desc>
+  </programme>
+  <programme start="20261216160000 +0000" stop="20261216193000 +0000" channel="DAZN US 02">
+    <title lang="en">Gary Parrish Show ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 3:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261216193000 +0000" stop="20261217080000 +0000" channel="DAZN US 02">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216080000 +0000" stop="20261216090000 +0000" channel="DAZN US 03">
+    <title lang="en">Live in 9 hours</title>
+    <desc lang="en">Falco-Vulcano Szombathely vs. Windrose Giants Antwerp starts Thu 17 Dec 4:00 AM</desc>
+  </programme>
+  <programme start="20261216090000 +0000" stop="20261216110000 +0000" channel="DAZN US 03">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Falco-Vulcano Szombathely vs. Windrose Giants Antwerp starts Thu 17 Dec 4:00 AM</desc>
+  </programme>
+  <programme start="20261216110000 +0000" stop="20261216130000 +0000" channel="DAZN US 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Falco-Vulcano Szombathely vs. Windrose Giants Antwerp starts Thu 17 Dec 4:00 AM</desc>
+  </programme>
+  <programme start="20261216130000 +0000" stop="20261216150000 +0000" channel="DAZN US 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Falco-Vulcano Szombathely vs. Windrose Giants Antwerp starts Thu 17 Dec 4:00 AM</desc>
+  </programme>
+  <programme start="20261216150000 +0000" stop="20261216170000 +0000" channel="DAZN US 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Falco-Vulcano Szombathely vs. Windrose Giants Antwerp starts Thu 17 Dec 4:00 AM</desc>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216203000 +0000" channel="DAZN US 03">
+    <title lang="en">Falco-Vulcano Szombathely vs. Windrose Giants Antwerp ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 4:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261216203000 +0000" stop="20261217080000 +0000" channel="DAZN US 03">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216080000 +0000" stop="20261216090000 +0000" channel="DAZN US 04">
+    <title lang="en">Live in 9 hours</title>
+    <desc lang="en">BK KVIS Pardubice vs. BC Juventus Utena starts Thu 17 Dec 4:00 AM</desc>
+  </programme>
+  <programme start="20261216090000 +0000" stop="20261216110000 +0000" channel="DAZN US 04">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">BK KVIS Pardubice vs. BC Juventus Utena starts Thu 17 Dec 4:00 AM</desc>
+  </programme>
+  <programme start="20261216110000 +0000" stop="20261216130000 +0000" channel="DAZN US 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">BK KVIS Pardubice vs. BC Juventus Utena starts Thu 17 Dec 4:00 AM</desc>
+  </programme>
+  <programme start="20261216130000 +0000" stop="20261216150000 +0000" channel="DAZN US 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">BK KVIS Pardubice vs. BC Juventus Utena starts Thu 17 Dec 4:00 AM</desc>
+  </programme>
+  <programme start="20261216150000 +0000" stop="20261216170000 +0000" channel="DAZN US 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">BK KVIS Pardubice vs. BC Juventus Utena starts Thu 17 Dec 4:00 AM</desc>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216203000 +0000" channel="DAZN US 04">
+    <title lang="en">BK KVIS Pardubice vs. BC Juventus Utena ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 4:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261216203000 +0000" stop="20261217080000 +0000" channel="DAZN US 04">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216080000 +0000" stop="20261216100000 +0000" channel="DAZN US 05">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Chris Vernon Show starts Thu 17 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261216100000 +0000" stop="20261216120000 +0000" channel="DAZN US 05">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Chris Vernon Show starts Thu 17 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261216120000 +0000" stop="20261216140000 +0000" channel="DAZN US 05">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Chris Vernon Show starts Thu 17 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261216140000 +0000" stop="20261216160000 +0000" channel="DAZN US 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Chris Vernon Show starts Thu 17 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261216160000 +0000" stop="20261216180000 +0000" channel="DAZN US 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Chris Vernon Show starts Thu 17 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261216180000 +0000" stop="20261216213000 +0000" channel="DAZN US 05">
+    <title lang="en">Chris Vernon Show ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261216213000 +0000" stop="20261217080000 +0000" channel="DAZN US 05">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216080000 +0000" stop="20261216090000 +0000" channel="DAZN US 06">
+    <title lang="en">Live in 11 hours</title>
+    <desc lang="en">Telekom Baskets Bonn vs. Asisa Joventut starts Thu 17 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261216090000 +0000" stop="20261216110000 +0000" channel="DAZN US 06">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Telekom Baskets Bonn vs. Asisa Joventut starts Thu 17 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261216110000 +0000" stop="20261216130000 +0000" channel="DAZN US 06">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Telekom Baskets Bonn vs. Asisa Joventut starts Thu 17 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261216130000 +0000" stop="20261216150000 +0000" channel="DAZN US 06">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Telekom Baskets Bonn vs. Asisa Joventut starts Thu 17 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261216150000 +0000" stop="20261216170000 +0000" channel="DAZN US 06">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Telekom Baskets Bonn vs. Asisa Joventut starts Thu 17 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216190000 +0000" channel="DAZN US 06">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Telekom Baskets Bonn vs. Asisa Joventut starts Thu 17 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261216190000 +0000" stop="20261216223000 +0000" channel="DAZN US 06">
+    <title lang="en">Telekom Baskets Bonn vs. Asisa Joventut ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 6:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261216223000 +0000" stop="20261217080000 +0000" channel="DAZN US 06">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216080000 +0000" stop="20261216093000 +0000" channel="DAZN US 07">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">FC Porto vs. Bnei Penlink Herzliya starts Thu 17 Dec 6:30 AM</desc>
+  </programme>
+  <programme start="20261216093000 +0000" stop="20261216113000 +0000" channel="DAZN US 07">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">FC Porto vs. Bnei Penlink Herzliya starts Thu 17 Dec 6:30 AM</desc>
+  </programme>
+  <programme start="20261216113000 +0000" stop="20261216133000 +0000" channel="DAZN US 07">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">FC Porto vs. Bnei Penlink Herzliya starts Thu 17 Dec 6:30 AM</desc>
+  </programme>
+  <programme start="20261216133000 +0000" stop="20261216153000 +0000" channel="DAZN US 07">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">FC Porto vs. Bnei Penlink Herzliya starts Thu 17 Dec 6:30 AM</desc>
+  </programme>
+  <programme start="20261216153000 +0000" stop="20261216173000 +0000" channel="DAZN US 07">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">FC Porto vs. Bnei Penlink Herzliya starts Thu 17 Dec 6:30 AM</desc>
+  </programme>
+  <programme start="20261216173000 +0000" stop="20261216193000 +0000" channel="DAZN US 07">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">FC Porto vs. Bnei Penlink Herzliya starts Thu 17 Dec 6:30 AM</desc>
+  </programme>
+  <programme start="20261216193000 +0000" stop="20261216230000 +0000" channel="DAZN US 07">
+    <title lang="en">FC Porto vs. Bnei Penlink Herzliya ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 6:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261216230000 +0000" stop="20261217080000 +0000" channel="DAZN US 07">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261216080000 +0000" stop="20261216090000 +0000" channel="DAZN US 08">
+    <title lang="en">Live in 15 hours</title>
+    <desc lang="en">DeMoor vs. Arlovski: Press Conference starts Thu 17 Dec 10:00 AM</desc>
+  </programme>
+  <programme start="20261216090000 +0000" stop="20261216110000 +0000" channel="DAZN US 08">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">DeMoor vs. Arlovski: Press Conference starts Thu 17 Dec 10:00 AM</desc>
+  </programme>
+  <programme start="20261216110000 +0000" stop="20261216130000 +0000" channel="DAZN US 08">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">DeMoor vs. Arlovski: Press Conference starts Thu 17 Dec 10:00 AM</desc>
+  </programme>
+  <programme start="20261216130000 +0000" stop="20261216150000 +0000" channel="DAZN US 08">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">DeMoor vs. Arlovski: Press Conference starts Thu 17 Dec 10:00 AM</desc>
+  </programme>
+  <programme start="20261216150000 +0000" stop="20261216170000 +0000" channel="DAZN US 08">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">DeMoor vs. Arlovski: Press Conference starts Thu 17 Dec 10:00 AM</desc>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216190000 +0000" channel="DAZN US 08">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">DeMoor vs. Arlovski: Press Conference starts Thu 17 Dec 10:00 AM</desc>
+  </programme>
+  <programme start="20261216190000 +0000" stop="20261216210000 +0000" channel="DAZN US 08">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">DeMoor vs. Arlovski: Press Conference starts Thu 17 Dec 10:00 AM</desc>
+  </programme>
+  <programme start="20261216210000 +0000" stop="20261216230000 +0000" channel="DAZN US 08">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">DeMoor vs. Arlovski: Press Conference starts Thu 17 Dec 10:00 AM</desc>
+  </programme>
+  <programme start="20261216230000 +0000" stop="20261217023000 +0000" channel="DAZN US 08">
+    <title lang="en">DeMoor vs. Arlovski: Press Conference ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 17 Dec 10:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261217023000 +0000" stop="20261217080000 +0000" channel="DAZN US 08">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261216080000 +0000" stop="20261217080000 +0000" channel="DAZN US 09">
     <title lang="en">No Event Today</title>
