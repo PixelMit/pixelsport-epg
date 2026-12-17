@@ -1365,7 +1365,7 @@
   </channel>
   <channel id="LIVE EVENT 01">
     <display-name>LIVE EVENT 01</display-name>
-    <display-name>LIVE EVENT 01 - 8pm WWE Worlds Collide DOOMSDAY</display-name>
+    <display-name>LIVE EVENT 01 - 10pm XFC 55</display-name>
   </channel>
   <channel id="LIVE EVENT 02">
     <display-name>LIVE EVENT 02</display-name>
@@ -4137,8 +4137,58 @@
   <programme start="20261217040000 +0000" stop="20261218040000 +0000" channel="Kayo AU 50">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261217040000 +0000" stop="20261218040000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Signing off</title>
+  <programme start="20261217040000 +0000" stop="20261217050000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 23 hours</title>
+    <desc lang="en">XFC 55 starts Fri 18 Dec 2:00 PM</desc>
+  </programme>
+  <programme start="20261217050000 +0000" stop="20261217070000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 22 hours</title>
+    <desc lang="en">XFC 55 starts Fri 18 Dec 2:00 PM</desc>
+  </programme>
+  <programme start="20261217070000 +0000" stop="20261217090000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">XFC 55 starts Fri 18 Dec 2:00 PM</desc>
+  </programme>
+  <programme start="20261217090000 +0000" stop="20261217110000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">XFC 55 starts Fri 18 Dec 2:00 PM</desc>
+  </programme>
+  <programme start="20261217110000 +0000" stop="20261217130000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">XFC 55 starts Fri 18 Dec 2:00 PM</desc>
+  </programme>
+  <programme start="20261217130000 +0000" stop="20261217150000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">XFC 55 starts Fri 18 Dec 2:00 PM</desc>
+  </programme>
+  <programme start="20261217150000 +0000" stop="20261217170000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">XFC 55 starts Fri 18 Dec 2:00 PM</desc>
+  </programme>
+  <programme start="20261217170000 +0000" stop="20261217190000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">XFC 55 starts Fri 18 Dec 2:00 PM</desc>
+  </programme>
+  <programme start="20261217190000 +0000" stop="20261217210000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">XFC 55 starts Fri 18 Dec 2:00 PM</desc>
+  </programme>
+  <programme start="20261217210000 +0000" stop="20261217230000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">XFC 55 starts Fri 18 Dec 2:00 PM</desc>
+  </programme>
+  <programme start="20261217230000 +0000" stop="20261218010000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">XFC 55 starts Fri 18 Dec 2:00 PM</desc>
+  </programme>
+  <programme start="20261218010000 +0000" stop="20261218030000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">XFC 55 starts Fri 18 Dec 2:00 PM</desc>
+  </programme>
+  <programme start="20261218030000 +0000" stop="20261218040000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">XFC 55 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 18 Dec 2:00 PM</desc>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261217040000 +0000" stop="20261218040000 +0000" channel="LIVE EVENT 02">
     <title lang="en">No Event Today</title>
