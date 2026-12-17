@@ -1709,23 +1709,23 @@
   </channel>
   <channel id="NFL Game Pass 01">
     <display-name>NFL Game Pass 01</display-name>
-    <display-name>NFL Game Pass 01: NO EVENT</display-name>
+    <display-name>NFL Game Pass 01: San Francisco 49ers vs Los Angeles Chargers @ Dec 17 08:15 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 02">
     <display-name>NFL Game Pass 02</display-name>
-    <display-name>NFL Game Pass 02: NO EVENT</display-name>
+    <display-name>NFL Game Pass 02: San Francisco 49ers vs Los Angeles Chargers @ Dec 17 08:15 PM ET - Prime Feed</display-name>
   </channel>
   <channel id="NFL Game Pass 03">
     <display-name>NFL Game Pass 03</display-name>
-    <display-name>NFL Game Pass 03: NO EVENT</display-name>
+    <display-name>NFL Game Pass 03: [4K] San Francisco 49ers vs Los Angeles Chargers @ Dec 17 08:15 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 04">
     <display-name>NFL Game Pass 04</display-name>
-    <display-name>NFL Game Pass 04: NO EVENT</display-name>
+    <display-name>NFL Game Pass 04: 49ers @ Chargers (Prime Vision with Next Gen Stats) @ Dec 17 08:15 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 05">
     <display-name>NFL Game Pass 05</display-name>
-    <display-name>NFL Game Pass 05: NO EVENT</display-name>
+    <display-name>NFL Game Pass 05: San Francisco 49ers vs Los Angeles Chargers @ Dec 17 08:15 PM ET - Special Feed</display-name>
   </channel>
   <channel id="NFL Game Pass 06">
     <display-name>NFL Game Pass 06</display-name>
@@ -5368,20 +5368,145 @@
   <programme start="20261217170000 +0000" stop="20261218170000 +0000" channel="NBA League Pass 30">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261217170000 +0000" stop="20261218170000 +0000" channel="NFL Game Pass 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261217170000 +0000" stop="20261217171500 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Live in 9 hours</title>
+    <desc lang="en">San Francisco 49ers vs Los Angeles Chargers starts Fri 18 Dec 12:15 PM</desc>
   </programme>
-  <programme start="20261217170000 +0000" stop="20261218170000 +0000" channel="NFL Game Pass 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261217171500 +0000" stop="20261217191500 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">San Francisco 49ers vs Los Angeles Chargers starts Fri 18 Dec 12:15 PM</desc>
   </programme>
-  <programme start="20261217170000 +0000" stop="20261218170000 +0000" channel="NFL Game Pass 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261217191500 +0000" stop="20261217211500 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">San Francisco 49ers vs Los Angeles Chargers starts Fri 18 Dec 12:15 PM</desc>
   </programme>
-  <programme start="20261217170000 +0000" stop="20261218170000 +0000" channel="NFL Game Pass 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261217211500 +0000" stop="20261217231500 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">San Francisco 49ers vs Los Angeles Chargers starts Fri 18 Dec 12:15 PM</desc>
   </programme>
-  <programme start="20261217170000 +0000" stop="20261218170000 +0000" channel="NFL Game Pass 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20261217231500 +0000" stop="20261218011500 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">San Francisco 49ers vs Los Angeles Chargers starts Fri 18 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261218011500 +0000" stop="20261218044500 +0000" channel="NFL Game Pass 01">
+    <title lang="en">San Francisco 49ers vs Los Angeles Chargers ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 18 Dec 12:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261218044500 +0000" stop="20261218170000 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261217170000 +0000" stop="20261217171500 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 9 hours</title>
+    <desc lang="en">San Francisco 49ers vs Los Angeles Chargers starts Fri 18 Dec 12:15 PM · Prime Feed</desc>
+  </programme>
+  <programme start="20261217171500 +0000" stop="20261217191500 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">San Francisco 49ers vs Los Angeles Chargers starts Fri 18 Dec 12:15 PM · Prime Feed</desc>
+  </programme>
+  <programme start="20261217191500 +0000" stop="20261217211500 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">San Francisco 49ers vs Los Angeles Chargers starts Fri 18 Dec 12:15 PM · Prime Feed</desc>
+  </programme>
+  <programme start="20261217211500 +0000" stop="20261217231500 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">San Francisco 49ers vs Los Angeles Chargers starts Fri 18 Dec 12:15 PM · Prime Feed</desc>
+  </programme>
+  <programme start="20261217231500 +0000" stop="20261218011500 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">San Francisco 49ers vs Los Angeles Chargers starts Fri 18 Dec 12:15 PM · Prime Feed</desc>
+  </programme>
+  <programme start="20261218011500 +0000" stop="20261218044500 +0000" channel="NFL Game Pass 02">
+    <title lang="en">San Francisco 49ers vs Los Angeles Chargers ᴸᶦᵛᵉ</title>
+    <desc lang="en">Prime Feed · Fri 18 Dec 12:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261218044500 +0000" stop="20261218170000 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261217170000 +0000" stop="20261217171500 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Live in 9 hours</title>
+    <desc lang="en">[4K] San Francisco 49ers vs Los Angeles Chargers starts Fri 18 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261217171500 +0000" stop="20261217191500 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">[4K] San Francisco 49ers vs Los Angeles Chargers starts Fri 18 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261217191500 +0000" stop="20261217211500 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">[4K] San Francisco 49ers vs Los Angeles Chargers starts Fri 18 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261217211500 +0000" stop="20261217231500 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">[4K] San Francisco 49ers vs Los Angeles Chargers starts Fri 18 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261217231500 +0000" stop="20261218011500 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">[4K] San Francisco 49ers vs Los Angeles Chargers starts Fri 18 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261218011500 +0000" stop="20261218044500 +0000" channel="NFL Game Pass 03">
+    <title lang="en">[4K] San Francisco 49ers vs Los Angeles Chargers ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 18 Dec 12:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261218044500 +0000" stop="20261218170000 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261217170000 +0000" stop="20261217171500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 9 hours</title>
+    <desc lang="en">49ers @ Chargers (Prime Vision with Next Gen Stats) starts Fri 18 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261217171500 +0000" stop="20261217191500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">49ers @ Chargers (Prime Vision with Next Gen Stats) starts Fri 18 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261217191500 +0000" stop="20261217211500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">49ers @ Chargers (Prime Vision with Next Gen Stats) starts Fri 18 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261217211500 +0000" stop="20261217231500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">49ers @ Chargers (Prime Vision with Next Gen Stats) starts Fri 18 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261217231500 +0000" stop="20261218011500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">49ers @ Chargers (Prime Vision with Next Gen Stats) starts Fri 18 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261218011500 +0000" stop="20261218044500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">49ers @ Chargers (Prime Vision with Next Gen Stats) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 18 Dec 12:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261218044500 +0000" stop="20261218170000 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261217170000 +0000" stop="20261217171500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Live in 9 hours</title>
+    <desc lang="en">San Francisco 49ers vs Los Angeles Chargers starts Fri 18 Dec 12:15 PM · Special Feed</desc>
+  </programme>
+  <programme start="20261217171500 +0000" stop="20261217191500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">San Francisco 49ers vs Los Angeles Chargers starts Fri 18 Dec 12:15 PM · Special Feed</desc>
+  </programme>
+  <programme start="20261217191500 +0000" stop="20261217211500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">San Francisco 49ers vs Los Angeles Chargers starts Fri 18 Dec 12:15 PM · Special Feed</desc>
+  </programme>
+  <programme start="20261217211500 +0000" stop="20261217231500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">San Francisco 49ers vs Los Angeles Chargers starts Fri 18 Dec 12:15 PM · Special Feed</desc>
+  </programme>
+  <programme start="20261217231500 +0000" stop="20261218011500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">San Francisco 49ers vs Los Angeles Chargers starts Fri 18 Dec 12:15 PM · Special Feed</desc>
+  </programme>
+  <programme start="20261218011500 +0000" stop="20261218044500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">San Francisco 49ers vs Los Angeles Chargers ᴸᶦᵛᵉ</title>
+    <desc lang="en">Special Feed · Fri 18 Dec 12:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261218044500 +0000" stop="20261218170000 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261217170000 +0000" stop="20261218170000 +0000" channel="NFL Game Pass 06">
     <title lang="en">No Event Today</title>
