@@ -1365,23 +1365,23 @@
   </channel>
   <channel id="LIVE EVENT 01">
     <display-name>LIVE EVENT 01</display-name>
-    <display-name>LIVE EVENT 01 - 10pm XFC 55</display-name>
+    <display-name>LIVE EVENT 01 - 8:30am ONE Friday Fights 183 Jaradchai v Bosi</display-name>
   </channel>
   <channel id="LIVE EVENT 02">
     <display-name>LIVE EVENT 02</display-name>
-    <display-name>LIVE EVENT 02 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 02 - 5pm Prelims DeMoor v Arlovski</display-name>
   </channel>
   <channel id="LIVE EVENT 03">
     <display-name>LIVE EVENT 03</display-name>
-    <display-name>LIVE EVENT 03 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 03 - 8pm Demoor v Arlovski</display-name>
   </channel>
   <channel id="LIVE EVENT 04">
     <display-name>LIVE EVENT 04</display-name>
-    <display-name>LIVE EVENT 04 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 04 - 9pm ONE Fight Night 50 Bravo v Kouyate</display-name>
   </channel>
   <channel id="LIVE EVENT 05">
     <display-name>LIVE EVENT 05</display-name>
-    <display-name>LIVE EVENT 05 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 05 - 11pm Inka MMA 64</display-name>
   </channel>
   <channel id="LIVE EVENT 06">
     <display-name>LIVE EVENT 06</display-name>
@@ -4044,25 +4044,230 @@
   <programme start="20261218050000 +0000" stop="20261219050000 +0000" channel="Kayo AU 50">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261218050000 +0000" stop="20261218060000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">XFC 55 ᴸᶦᵛᵉ</title>
-    <desc lang="en">Fri 18 Dec 2:00 PM</desc>
+  <programme start="20261218050000 +0000" stop="20261218053000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 9 hours</title>
+    <desc lang="en">ONE Friday Fights 183 Jaradchai v Bosi starts Sat 19 Dec 12:30 AM</desc>
+  </programme>
+  <programme start="20261218053000 +0000" stop="20261218073000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">ONE Friday Fights 183 Jaradchai v Bosi starts Sat 19 Dec 12:30 AM</desc>
+  </programme>
+  <programme start="20261218073000 +0000" stop="20261218093000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">ONE Friday Fights 183 Jaradchai v Bosi starts Sat 19 Dec 12:30 AM</desc>
+  </programme>
+  <programme start="20261218093000 +0000" stop="20261218113000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">ONE Friday Fights 183 Jaradchai v Bosi starts Sat 19 Dec 12:30 AM</desc>
+  </programme>
+  <programme start="20261218113000 +0000" stop="20261218133000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">ONE Friday Fights 183 Jaradchai v Bosi starts Sat 19 Dec 12:30 AM</desc>
+  </programme>
+  <programme start="20261218133000 +0000" stop="20261218163000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">ONE Friday Fights 183 Jaradchai v Bosi ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 19 Dec 12:30 AM</desc>
     <category lang="en">Live</category>
   </programme>
-  <programme start="20261218060000 +0000" stop="20261219050000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Signing off</title>
+  <programme start="20261218163000 +0000" stop="20261219050000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Next: ONE Friday Fights 183 Jaradchai v Bosi</title>
+    <desc lang="en">ONE Friday Fights 183 Jaradchai v Bosi · Sun 20 Dec 12:30 AM</desc>
   </programme>
-  <programme start="20261218050000 +0000" stop="20261219050000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261218050000 +0000" stop="20261218060000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 17 hours</title>
+    <desc lang="en">Prelims DeMoor v Arlovski starts Sat 19 Dec 9:00 AM</desc>
   </programme>
-  <programme start="20261218050000 +0000" stop="20261219050000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261218060000 +0000" stop="20261218080000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Prelims DeMoor v Arlovski starts Sat 19 Dec 9:00 AM</desc>
   </programme>
-  <programme start="20261218050000 +0000" stop="20261219050000 +0000" channel="LIVE EVENT 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261218080000 +0000" stop="20261218100000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Prelims DeMoor v Arlovski starts Sat 19 Dec 9:00 AM</desc>
   </programme>
-  <programme start="20261218050000 +0000" stop="20261219050000 +0000" channel="LIVE EVENT 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20261218100000 +0000" stop="20261218120000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Prelims DeMoor v Arlovski starts Sat 19 Dec 9:00 AM</desc>
+  </programme>
+  <programme start="20261218120000 +0000" stop="20261218140000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Prelims DeMoor v Arlovski starts Sat 19 Dec 9:00 AM</desc>
+  </programme>
+  <programme start="20261218140000 +0000" stop="20261218160000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Prelims DeMoor v Arlovski starts Sat 19 Dec 9:00 AM</desc>
+  </programme>
+  <programme start="20261218160000 +0000" stop="20261218180000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Prelims DeMoor v Arlovski starts Sat 19 Dec 9:00 AM</desc>
+  </programme>
+  <programme start="20261218180000 +0000" stop="20261218200000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Prelims DeMoor v Arlovski starts Sat 19 Dec 9:00 AM</desc>
+  </programme>
+  <programme start="20261218200000 +0000" stop="20261218220000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Prelims DeMoor v Arlovski starts Sat 19 Dec 9:00 AM</desc>
+  </programme>
+  <programme start="20261218220000 +0000" stop="20261219010000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Prelims DeMoor v Arlovski ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 19 Dec 9:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261219010000 +0000" stop="20261219050000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Next: Prelims DeMoor v Arlovski</title>
+    <desc lang="en">Prelims DeMoor v Arlovski · Sun 20 Dec 9:00 AM</desc>
+  </programme>
+  <programme start="20261218050000 +0000" stop="20261218070000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">Demoor v Arlovski starts Sat 19 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261218070000 +0000" stop="20261218090000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Demoor v Arlovski starts Sat 19 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261218090000 +0000" stop="20261218110000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Demoor v Arlovski starts Sat 19 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261218110000 +0000" stop="20261218130000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Demoor v Arlovski starts Sat 19 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261218130000 +0000" stop="20261218150000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Demoor v Arlovski starts Sat 19 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261218150000 +0000" stop="20261218170000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Demoor v Arlovski starts Sat 19 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261218170000 +0000" stop="20261218190000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Demoor v Arlovski starts Sat 19 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261218190000 +0000" stop="20261218210000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Demoor v Arlovski starts Sat 19 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261218210000 +0000" stop="20261218230000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Demoor v Arlovski starts Sat 19 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261218230000 +0000" stop="20261219010000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Demoor v Arlovski starts Sat 19 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261219010000 +0000" stop="20261219040000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Demoor v Arlovski ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 19 Dec 12:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261219040000 +0000" stop="20261219050000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Next: Demoor v Arlovski</title>
+    <desc lang="en">Demoor v Arlovski · Sun 20 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261218050000 +0000" stop="20261218060000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 21 hours</title>
+    <desc lang="en">ONE Fight Night 50 Bravo v Kouyate starts Sat 19 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261218060000 +0000" stop="20261218080000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">ONE Fight Night 50 Bravo v Kouyate starts Sat 19 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261218080000 +0000" stop="20261218100000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">ONE Fight Night 50 Bravo v Kouyate starts Sat 19 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261218100000 +0000" stop="20261218120000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">ONE Fight Night 50 Bravo v Kouyate starts Sat 19 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261218120000 +0000" stop="20261218140000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">ONE Fight Night 50 Bravo v Kouyate starts Sat 19 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261218140000 +0000" stop="20261218160000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">ONE Fight Night 50 Bravo v Kouyate starts Sat 19 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261218160000 +0000" stop="20261218180000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">ONE Fight Night 50 Bravo v Kouyate starts Sat 19 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261218180000 +0000" stop="20261218200000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">ONE Fight Night 50 Bravo v Kouyate starts Sat 19 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261218200000 +0000" stop="20261218220000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">ONE Fight Night 50 Bravo v Kouyate starts Sat 19 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261218220000 +0000" stop="20261219000000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">ONE Fight Night 50 Bravo v Kouyate starts Sat 19 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261219000000 +0000" stop="20261219020000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">ONE Fight Night 50 Bravo v Kouyate starts Sat 19 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261219020000 +0000" stop="20261219050000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">ONE Fight Night 50 Bravo v Kouyate ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 19 Dec 1:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261218050000 +0000" stop="20261218060000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 23 hours</title>
+    <desc lang="en">Inka MMA 64 starts Sat 19 Dec 3:00 PM</desc>
+  </programme>
+  <programme start="20261218060000 +0000" stop="20261218080000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 22 hours</title>
+    <desc lang="en">Inka MMA 64 starts Sat 19 Dec 3:00 PM</desc>
+  </programme>
+  <programme start="20261218080000 +0000" stop="20261218100000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">Inka MMA 64 starts Sat 19 Dec 3:00 PM</desc>
+  </programme>
+  <programme start="20261218100000 +0000" stop="20261218120000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Inka MMA 64 starts Sat 19 Dec 3:00 PM</desc>
+  </programme>
+  <programme start="20261218120000 +0000" stop="20261218140000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Inka MMA 64 starts Sat 19 Dec 3:00 PM</desc>
+  </programme>
+  <programme start="20261218140000 +0000" stop="20261218160000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Inka MMA 64 starts Sat 19 Dec 3:00 PM</desc>
+  </programme>
+  <programme start="20261218160000 +0000" stop="20261218180000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Inka MMA 64 starts Sat 19 Dec 3:00 PM</desc>
+  </programme>
+  <programme start="20261218180000 +0000" stop="20261218200000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Inka MMA 64 starts Sat 19 Dec 3:00 PM</desc>
+  </programme>
+  <programme start="20261218200000 +0000" stop="20261218220000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Inka MMA 64 starts Sat 19 Dec 3:00 PM</desc>
+  </programme>
+  <programme start="20261218220000 +0000" stop="20261219000000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Inka MMA 64 starts Sat 19 Dec 3:00 PM</desc>
+  </programme>
+  <programme start="20261219000000 +0000" stop="20261219020000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Inka MMA 64 starts Sat 19 Dec 3:00 PM</desc>
+  </programme>
+  <programme start="20261219020000 +0000" stop="20261219040000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Inka MMA 64 starts Sat 19 Dec 3:00 PM</desc>
+  </programme>
+  <programme start="20261219040000 +0000" stop="20261219050000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Inka MMA 64 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 19 Dec 3:00 PM</desc>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261218050000 +0000" stop="20261219050000 +0000" channel="LIVE EVENT 06">
     <title lang="en">No Event Today</title>
