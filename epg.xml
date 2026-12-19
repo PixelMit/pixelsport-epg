@@ -1669,19 +1669,19 @@
   </channel>
   <channel id="NBA League Pass 21">
     <display-name>NBA League Pass 21</display-name>
-    <display-name>NBA League Pass 21: Timberwolves vs Lakers (Timberwolves In-Arena) @ 18 Dec 08:00 PM ET</display-name>
+    <display-name>NBA League Pass 21: NO EVENT</display-name>
   </channel>
   <channel id="NBA League Pass 22">
     <display-name>NBA League Pass 22</display-name>
-    <display-name>NBA League Pass 22: Timberwolves vs Lakers (Lakers In-Arena) @ 18 Dec 08:00 PM ET</display-name>
+    <display-name>NBA League Pass 22: NO EVENT</display-name>
   </channel>
   <channel id="NBA League Pass 23">
     <display-name>NBA League Pass 23</display-name>
-    <display-name>NBA League Pass 23: Spurs vs Bulls (Spurs In-Arena) @ 18 Dec 08:00 PM ET</display-name>
+    <display-name>NBA League Pass 23: NO EVENT</display-name>
   </channel>
   <channel id="NBA League Pass 24">
     <display-name>NBA League Pass 24</display-name>
-    <display-name>NBA League Pass 24: Spurs vs Bulls (Bulls In-Arena) @ 18 Dec 08:00 PM ET</display-name>
+    <display-name>NBA League Pass 24: NO EVENT</display-name>
   </channel>
   <channel id="NBA League Pass 25">
     <display-name>NBA League Pass 25</display-name>
@@ -1709,23 +1709,23 @@
   </channel>
   <channel id="NFL Game Pass 01">
     <display-name>NFL Game Pass 01</display-name>
-    <display-name>NFL Game Pass 01: San Francisco 49ers vs Los Angeles Chargers @ Dec 17 08:15 PM ET</display-name>
+    <display-name>NFL Game Pass 01: Seattle Seahawks vs Philadelphia Eagles @ Dec 19 05:00 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 02">
     <display-name>NFL Game Pass 02</display-name>
-    <display-name>NFL Game Pass 02: San Francisco 49ers vs Los Angeles Chargers @ Dec 17 08:15 PM ET - Prime Feed</display-name>
+    <display-name>NFL Game Pass 02: Chicago Bears vs Buffalo Bills @ Dec 19 08:20 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 03">
     <display-name>NFL Game Pass 03</display-name>
-    <display-name>NFL Game Pass 03: [4K] San Francisco 49ers vs Los Angeles Chargers @ Dec 17 08:15 PM ET</display-name>
+    <display-name>NFL Game Pass 03:</display-name>
   </channel>
   <channel id="NFL Game Pass 04">
     <display-name>NFL Game Pass 04</display-name>
-    <display-name>NFL Game Pass 04: 49ers @ Chargers (Prime Vision with Next Gen Stats) @ Dec 17 08:15 PM ET</display-name>
+    <display-name>NFL Game Pass 04:</display-name>
   </channel>
   <channel id="NFL Game Pass 05">
     <display-name>NFL Game Pass 05</display-name>
-    <display-name>NFL Game Pass 05: San Francisco 49ers vs Los Angeles Chargers @ Dec 17 08:15 PM ET - Special Feed</display-name>
+    <display-name>NFL Game Pass 05:</display-name>
   </channel>
   <channel id="NFL Game Pass 06">
     <display-name>NFL Game Pass 06</display-name>
@@ -7249,11 +7249,61 @@
   <programme start="20261219150000 +0000" stop="20261220150000 +0000" channel="NBA League Pass 30">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261219150000 +0000" stop="20261220150000 +0000" channel="NFL Game Pass 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261219150000 +0000" stop="20261219160000 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Seattle Seahawks vs Philadelphia Eagles starts Sun 20 Dec 9:00 AM</desc>
   </programme>
-  <programme start="20261219150000 +0000" stop="20261220150000 +0000" channel="NFL Game Pass 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261219160000 +0000" stop="20261219180000 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Seattle Seahawks vs Philadelphia Eagles starts Sun 20 Dec 9:00 AM</desc>
+  </programme>
+  <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Seattle Seahawks vs Philadelphia Eagles starts Sun 20 Dec 9:00 AM</desc>
+  </programme>
+  <programme start="20261219200000 +0000" stop="20261219220000 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Seattle Seahawks vs Philadelphia Eagles starts Sun 20 Dec 9:00 AM</desc>
+  </programme>
+  <programme start="20261219220000 +0000" stop="20261220013000 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Seattle Seahawks vs Philadelphia Eagles ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 20 Dec 9:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261220013000 +0000" stop="20261220150000 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219152000 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 11 hours</title>
+    <desc lang="en">Chicago Bears vs Buffalo Bills starts Sun 20 Dec 12:20 PM</desc>
+  </programme>
+  <programme start="20261219152000 +0000" stop="20261219172000 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Chicago Bears vs Buffalo Bills starts Sun 20 Dec 12:20 PM</desc>
+  </programme>
+  <programme start="20261219172000 +0000" stop="20261219192000 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Chicago Bears vs Buffalo Bills starts Sun 20 Dec 12:20 PM</desc>
+  </programme>
+  <programme start="20261219192000 +0000" stop="20261219212000 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Chicago Bears vs Buffalo Bills starts Sun 20 Dec 12:20 PM</desc>
+  </programme>
+  <programme start="20261219212000 +0000" stop="20261219232000 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Chicago Bears vs Buffalo Bills starts Sun 20 Dec 12:20 PM</desc>
+  </programme>
+  <programme start="20261219232000 +0000" stop="20261220012000 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Chicago Bears vs Buffalo Bills starts Sun 20 Dec 12:20 PM</desc>
+  </programme>
+  <programme start="20261220012000 +0000" stop="20261220045000 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Chicago Bears vs Buffalo Bills ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 20 Dec 12:20 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261220045000 +0000" stop="20261220150000 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261219150000 +0000" stop="20261220150000 +0000" channel="NFL Game Pass 03">
     <title lang="en">No Event Today</title>
