@@ -1365,51 +1365,51 @@
   </channel>
   <channel id="LIVE EVENT 01">
     <display-name>LIVE EVENT 01</display-name>
-    <display-name>LIVE EVENT 01 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 01 -  5am ZFN 05 Insu v Pereira</display-name>
   </channel>
   <channel id="LIVE EVENT 02">
     <display-name>LIVE EVENT 02</display-name>
-    <display-name>LIVE EVENT 02 - 5pm Prelims DeMoor v Arlovski</display-name>
+    <display-name>LIVE EVENT 02 - 8:10am Khyzhniak v Kongolo</display-name>
   </channel>
   <channel id="LIVE EVENT 03">
     <display-name>LIVE EVENT 03</display-name>
-    <display-name>LIVE EVENT 03 - 8pm Demoor v Arlovski</display-name>
+    <display-name>LIVE EVENT 03 - 11:30am/2pm Cacace v Ball</display-name>
   </channel>
   <channel id="LIVE EVENT 04">
     <display-name>LIVE EVENT 04</display-name>
-    <display-name>LIVE EVENT 04 - 9pm ONE Fight Night 50 Bravo v Kouyate</display-name>
+    <display-name>LIVE EVENT 04 - 2pm FSC 39</display-name>
   </channel>
   <channel id="LIVE EVENT 05">
     <display-name>LIVE EVENT 05</display-name>
-    <display-name>LIVE EVENT 05 - 11pm Inka MMA 64</display-name>
+    <display-name>LIVE EVENT 05 - 5:45pm Prelims Haney v Pario</display-name>
   </channel>
   <channel id="LIVE EVENT 06">
     <display-name>LIVE EVENT 06</display-name>
-    <display-name>LIVE EVENT 06 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 06 - 8pm Haney v Paro</display-name>
   </channel>
   <channel id="LIVE EVENT 07">
     <display-name>LIVE EVENT 07</display-name>
-    <display-name>LIVE EVENT 07 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 07 - 8pm AEW Worlds End</display-name>
   </channel>
   <channel id="LIVE EVENT 08">
     <display-name>LIVE EVENT 08</display-name>
-    <display-name>LIVE EVENT 08 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 08 - 8pm RAF 16 Chimaev v Evans</display-name>
   </channel>
   <channel id="LIVE EVENT 09">
     <display-name>LIVE EVENT 09</display-name>
-    <display-name>LIVE EVENT 09 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 09 - 8pm BKB 63 Nelson v Montgomery</display-name>
   </channel>
   <channel id="LIVE EVENT 10">
     <display-name>LIVE EVENT 10</display-name>
-    <display-name>LIVE EVENT 10 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 10 - 9pm Cage Fury FC 163</display-name>
   </channel>
   <channel id="LIVE EVENT 11">
     <display-name>LIVE EVENT 11</display-name>
-    <display-name>LIVE EVENT 11 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 11 - 11pm GCW Highest In The Room</display-name>
   </channel>
   <channel id="LIVE EVENT 12">
     <display-name>LIVE EVENT 12</display-name>
-    <display-name>LIVE EVENT 12 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 12 - 11:30pm Pancrase 369</display-name>
   </channel>
   <channel id="LIVE EVENT 13">
     <display-name>LIVE EVENT 13</display-name>
@@ -4095,221 +4095,509 @@
   <programme start="20261219060000 +0000" stop="20261220060000 +0000" channel="Kayo AU 50">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261219060000 +0000" stop="20261220060000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">No Event Today</title>
-  </programme>
-  <programme start="20261219060000 +0000" stop="20261219080000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 16 hours</title>
-    <desc lang="en">Prelims DeMoor v Arlovski starts Sun 20 Dec 9:00 AM</desc>
-  </programme>
-  <programme start="20261219080000 +0000" stop="20261219100000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 14 hours</title>
-    <desc lang="en">Prelims DeMoor v Arlovski starts Sun 20 Dec 9:00 AM</desc>
-  </programme>
-  <programme start="20261219100000 +0000" stop="20261219120000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 12 hours</title>
-    <desc lang="en">Prelims DeMoor v Arlovski starts Sun 20 Dec 9:00 AM</desc>
-  </programme>
-  <programme start="20261219120000 +0000" stop="20261219140000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 10 hours</title>
-    <desc lang="en">Prelims DeMoor v Arlovski starts Sun 20 Dec 9:00 AM</desc>
-  </programme>
-  <programme start="20261219140000 +0000" stop="20261219160000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 8 hours</title>
-    <desc lang="en">Prelims DeMoor v Arlovski starts Sun 20 Dec 9:00 AM</desc>
-  </programme>
-  <programme start="20261219160000 +0000" stop="20261219180000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 6 hours</title>
-    <desc lang="en">Prelims DeMoor v Arlovski starts Sun 20 Dec 9:00 AM</desc>
-  </programme>
-  <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="LIVE EVENT 02">
+  <programme start="20261219060000 +0000" stop="20261219080000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Live in 4 hours</title>
-    <desc lang="en">Prelims DeMoor v Arlovski starts Sun 20 Dec 9:00 AM</desc>
+    <desc lang="en">ZFN 05 Insu v Pereira starts Sat 19 Dec 9:00 PM</desc>
   </programme>
-  <programme start="20261219200000 +0000" stop="20261219220000 +0000" channel="LIVE EVENT 02">
+  <programme start="20261219080000 +0000" stop="20261219100000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Live in 2 hours</title>
-    <desc lang="en">Prelims DeMoor v Arlovski starts Sun 20 Dec 9:00 AM</desc>
+    <desc lang="en">ZFN 05 Insu v Pereira starts Sat 19 Dec 9:00 PM</desc>
   </programme>
-  <programme start="20261219220000 +0000" stop="20261220010000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Prelims DeMoor v Arlovski ᴸᶦᵛᵉ</title>
-    <desc lang="en">Sun 20 Dec 9:00 AM</desc>
+  <programme start="20261219100000 +0000" stop="20261219130000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">ZFN 05 Insu v Pereira ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 19 Dec 9:00 PM</desc>
     <category lang="en">Live</category>
   </programme>
-  <programme start="20261220010000 +0000" stop="20261220060000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Signing off</title>
+  <programme start="20261219130000 +0000" stop="20261220060000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Next: ZFN 05 Insu v Pereira</title>
+    <desc lang="en">ZFN 05 Insu v Pereira · Sun 20 Dec 9:00 PM</desc>
   </programme>
-  <programme start="20261219060000 +0000" stop="20261219070000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 19 hours</title>
-    <desc lang="en">Demoor v Arlovski starts Sun 20 Dec 12:00 PM</desc>
-  </programme>
-  <programme start="20261219070000 +0000" stop="20261219090000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 18 hours</title>
-    <desc lang="en">Demoor v Arlovski starts Sun 20 Dec 12:00 PM</desc>
-  </programme>
-  <programme start="20261219090000 +0000" stop="20261219110000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 16 hours</title>
-    <desc lang="en">Demoor v Arlovski starts Sun 20 Dec 12:00 PM</desc>
-  </programme>
-  <programme start="20261219110000 +0000" stop="20261219130000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 14 hours</title>
-    <desc lang="en">Demoor v Arlovski starts Sun 20 Dec 12:00 PM</desc>
-  </programme>
-  <programme start="20261219130000 +0000" stop="20261219150000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 12 hours</title>
-    <desc lang="en">Demoor v Arlovski starts Sun 20 Dec 12:00 PM</desc>
-  </programme>
-  <programme start="20261219150000 +0000" stop="20261219170000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 10 hours</title>
-    <desc lang="en">Demoor v Arlovski starts Sun 20 Dec 12:00 PM</desc>
-  </programme>
-  <programme start="20261219170000 +0000" stop="20261219190000 +0000" channel="LIVE EVENT 03">
+  <programme start="20261219060000 +0000" stop="20261219071000 +0000" channel="LIVE EVENT 02">
     <title lang="en">Live in 8 hours</title>
-    <desc lang="en">Demoor v Arlovski starts Sun 20 Dec 12:00 PM</desc>
+    <desc lang="en">Khyzhniak v Kongolo starts Sun 20 Dec 12:10 AM</desc>
   </programme>
-  <programme start="20261219190000 +0000" stop="20261219210000 +0000" channel="LIVE EVENT 03">
+  <programme start="20261219071000 +0000" stop="20261219091000 +0000" channel="LIVE EVENT 02">
     <title lang="en">Live in 6 hours</title>
-    <desc lang="en">Demoor v Arlovski starts Sun 20 Dec 12:00 PM</desc>
+    <desc lang="en">Khyzhniak v Kongolo starts Sun 20 Dec 12:10 AM</desc>
   </programme>
-  <programme start="20261219210000 +0000" stop="20261219230000 +0000" channel="LIVE EVENT 03">
+  <programme start="20261219091000 +0000" stop="20261219111000 +0000" channel="LIVE EVENT 02">
     <title lang="en">Live in 4 hours</title>
-    <desc lang="en">Demoor v Arlovski starts Sun 20 Dec 12:00 PM</desc>
+    <desc lang="en">Khyzhniak v Kongolo starts Sun 20 Dec 12:10 AM</desc>
   </programme>
-  <programme start="20261219230000 +0000" stop="20261220010000 +0000" channel="LIVE EVENT 03">
+  <programme start="20261219111000 +0000" stop="20261219131000 +0000" channel="LIVE EVENT 02">
     <title lang="en">Live in 2 hours</title>
-    <desc lang="en">Demoor v Arlovski starts Sun 20 Dec 12:00 PM</desc>
+    <desc lang="en">Khyzhniak v Kongolo starts Sun 20 Dec 12:10 AM</desc>
   </programme>
-  <programme start="20261220010000 +0000" stop="20261220040000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Demoor v Arlovski ᴸᶦᵛᵉ</title>
+  <programme start="20261219131000 +0000" stop="20261219161000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Khyzhniak v Kongolo ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 20 Dec 12:10 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261219161000 +0000" stop="20261220060000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Next: Khyzhniak v Kongolo</title>
+    <desc lang="en">Khyzhniak v Kongolo · Mon 21 Dec 12:10 AM</desc>
+  </programme>
+  <programme start="20261219060000 +0000" stop="20261219063000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 11 hours</title>
+    <desc lang="en">/2pm Cacace v Ball starts Sun 20 Dec 3:30 AM</desc>
+  </programme>
+  <programme start="20261219063000 +0000" stop="20261219083000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">/2pm Cacace v Ball starts Sun 20 Dec 3:30 AM</desc>
+  </programme>
+  <programme start="20261219083000 +0000" stop="20261219103000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">/2pm Cacace v Ball starts Sun 20 Dec 3:30 AM</desc>
+  </programme>
+  <programme start="20261219103000 +0000" stop="20261219123000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">/2pm Cacace v Ball starts Sun 20 Dec 3:30 AM</desc>
+  </programme>
+  <programme start="20261219123000 +0000" stop="20261219143000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">/2pm Cacace v Ball starts Sun 20 Dec 3:30 AM</desc>
+  </programme>
+  <programme start="20261219143000 +0000" stop="20261219163000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">/2pm Cacace v Ball starts Sun 20 Dec 3:30 AM</desc>
+  </programme>
+  <programme start="20261219163000 +0000" stop="20261219193000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">/2pm Cacace v Ball ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 20 Dec 3:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261219193000 +0000" stop="20261220060000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Next: /2pm Cacace v Ball</title>
+    <desc lang="en">/2pm Cacace v Ball · Mon 21 Dec 3:30 AM</desc>
+  </programme>
+  <programme start="20261219060000 +0000" stop="20261219070000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 13 hours</title>
+    <desc lang="en">FSC 39 starts Sun 20 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261219070000 +0000" stop="20261219090000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">FSC 39 starts Sun 20 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261219090000 +0000" stop="20261219110000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">FSC 39 starts Sun 20 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219130000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">FSC 39 starts Sun 20 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261219130000 +0000" stop="20261219150000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">FSC 39 starts Sun 20 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219170000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">FSC 39 starts Sun 20 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261219170000 +0000" stop="20261219190000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">FSC 39 starts Sun 20 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261219190000 +0000" stop="20261219220000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">FSC 39 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 20 Dec 6:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261219220000 +0000" stop="20261220060000 +0000" channel="LIVE EVENT 04">
+    <title lang="en">Next: FSC 39</title>
+    <desc lang="en">FSC 39 · Mon 21 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261219060000 +0000" stop="20261219064500 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 17 hours</title>
+    <desc lang="en">Prelims Haney v Pario starts Sun 20 Dec 9:45 AM</desc>
+  </programme>
+  <programme start="20261219064500 +0000" stop="20261219084500 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Prelims Haney v Pario starts Sun 20 Dec 9:45 AM</desc>
+  </programme>
+  <programme start="20261219084500 +0000" stop="20261219104500 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Prelims Haney v Pario starts Sun 20 Dec 9:45 AM</desc>
+  </programme>
+  <programme start="20261219104500 +0000" stop="20261219124500 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Prelims Haney v Pario starts Sun 20 Dec 9:45 AM</desc>
+  </programme>
+  <programme start="20261219124500 +0000" stop="20261219144500 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Prelims Haney v Pario starts Sun 20 Dec 9:45 AM</desc>
+  </programme>
+  <programme start="20261219144500 +0000" stop="20261219164500 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Prelims Haney v Pario starts Sun 20 Dec 9:45 AM</desc>
+  </programme>
+  <programme start="20261219164500 +0000" stop="20261219184500 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Prelims Haney v Pario starts Sun 20 Dec 9:45 AM</desc>
+  </programme>
+  <programme start="20261219184500 +0000" stop="20261219204500 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Prelims Haney v Pario starts Sun 20 Dec 9:45 AM</desc>
+  </programme>
+  <programme start="20261219204500 +0000" stop="20261219224500 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Prelims Haney v Pario starts Sun 20 Dec 9:45 AM</desc>
+  </programme>
+  <programme start="20261219224500 +0000" stop="20261220014500 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Prelims Haney v Pario ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 20 Dec 9:45 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261220014500 +0000" stop="20261220060000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">Next: Prelims Haney v Pario</title>
+    <desc lang="en">Prelims Haney v Pario · Mon 21 Dec 9:45 AM</desc>
+  </programme>
+  <programme start="20261219060000 +0000" stop="20261219070000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 19 hours</title>
+    <desc lang="en">Haney v Paro starts Sun 20 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261219070000 +0000" stop="20261219090000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Haney v Paro starts Sun 20 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261219090000 +0000" stop="20261219110000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Haney v Paro starts Sun 20 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219130000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Haney v Paro starts Sun 20 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261219130000 +0000" stop="20261219150000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Haney v Paro starts Sun 20 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219170000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Haney v Paro starts Sun 20 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261219170000 +0000" stop="20261219190000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Haney v Paro starts Sun 20 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261219190000 +0000" stop="20261219210000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Haney v Paro starts Sun 20 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261219210000 +0000" stop="20261219230000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Haney v Paro starts Sun 20 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261219230000 +0000" stop="20261220010000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Haney v Paro starts Sun 20 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261220010000 +0000" stop="20261220040000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Haney v Paro ᴸᶦᵛᵉ</title>
     <desc lang="en">Sun 20 Dec 12:00 PM</desc>
     <category lang="en">Live</category>
   </programme>
-  <programme start="20261220040000 +0000" stop="20261220060000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Signing off</title>
+  <programme start="20261220040000 +0000" stop="20261220060000 +0000" channel="LIVE EVENT 06">
+    <title lang="en">Next: Haney v Paro</title>
+    <desc lang="en">Haney v Paro · Mon 21 Dec 12:00 PM</desc>
   </programme>
-  <programme start="20261219060000 +0000" stop="20261219070000 +0000" channel="LIVE EVENT 04">
-    <title lang="en">ONE Fight Night 50 Bravo v Kouyate ᴸᶦᵛᵉ</title>
-    <desc lang="en">Sat 19 Dec 1:00 PM</desc>
+  <programme start="20261219060000 +0000" stop="20261219070000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 19 hours</title>
+    <desc lang="en">AEW Worlds End starts Sun 20 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261219070000 +0000" stop="20261219090000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">AEW Worlds End starts Sun 20 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261219090000 +0000" stop="20261219110000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">AEW Worlds End starts Sun 20 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219130000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">AEW Worlds End starts Sun 20 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261219130000 +0000" stop="20261219150000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">AEW Worlds End starts Sun 20 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219170000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">AEW Worlds End starts Sun 20 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261219170000 +0000" stop="20261219190000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">AEW Worlds End starts Sun 20 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261219190000 +0000" stop="20261219210000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">AEW Worlds End starts Sun 20 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261219210000 +0000" stop="20261219230000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">AEW Worlds End starts Sun 20 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261219230000 +0000" stop="20261220010000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">AEW Worlds End starts Sun 20 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261220010000 +0000" stop="20261220040000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">AEW Worlds End ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 20 Dec 12:00 PM</desc>
     <category lang="en">Live</category>
   </programme>
-  <programme start="20261219070000 +0000" stop="20261219080000 +0000" channel="LIVE EVENT 04">
+  <programme start="20261220040000 +0000" stop="20261220060000 +0000" channel="LIVE EVENT 07">
+    <title lang="en">Next: AEW Worlds End</title>
+    <desc lang="en">AEW Worlds End · Mon 21 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261219060000 +0000" stop="20261219070000 +0000" channel="LIVE EVENT 08">
     <title lang="en">Live in 19 hours</title>
-    <desc lang="en">ONE Fight Night 50 Bravo v Kouyate starts Sun 20 Dec 1:00 PM</desc>
+    <desc lang="en">RAF 16 Chimaev v Evans starts Sun 20 Dec 12:00 PM</desc>
   </programme>
-  <programme start="20261219080000 +0000" stop="20261219100000 +0000" channel="LIVE EVENT 04">
+  <programme start="20261219070000 +0000" stop="20261219090000 +0000" channel="LIVE EVENT 08">
     <title lang="en">Live in 18 hours</title>
-    <desc lang="en">ONE Fight Night 50 Bravo v Kouyate starts Sun 20 Dec 1:00 PM</desc>
+    <desc lang="en">RAF 16 Chimaev v Evans starts Sun 20 Dec 12:00 PM</desc>
   </programme>
-  <programme start="20261219100000 +0000" stop="20261219120000 +0000" channel="LIVE EVENT 04">
+  <programme start="20261219090000 +0000" stop="20261219110000 +0000" channel="LIVE EVENT 08">
     <title lang="en">Live in 16 hours</title>
-    <desc lang="en">ONE Fight Night 50 Bravo v Kouyate starts Sun 20 Dec 1:00 PM</desc>
+    <desc lang="en">RAF 16 Chimaev v Evans starts Sun 20 Dec 12:00 PM</desc>
   </programme>
-  <programme start="20261219120000 +0000" stop="20261219140000 +0000" channel="LIVE EVENT 04">
+  <programme start="20261219110000 +0000" stop="20261219130000 +0000" channel="LIVE EVENT 08">
     <title lang="en">Live in 14 hours</title>
-    <desc lang="en">ONE Fight Night 50 Bravo v Kouyate starts Sun 20 Dec 1:00 PM</desc>
+    <desc lang="en">RAF 16 Chimaev v Evans starts Sun 20 Dec 12:00 PM</desc>
   </programme>
-  <programme start="20261219140000 +0000" stop="20261219160000 +0000" channel="LIVE EVENT 04">
+  <programme start="20261219130000 +0000" stop="20261219150000 +0000" channel="LIVE EVENT 08">
     <title lang="en">Live in 12 hours</title>
-    <desc lang="en">ONE Fight Night 50 Bravo v Kouyate starts Sun 20 Dec 1:00 PM</desc>
+    <desc lang="en">RAF 16 Chimaev v Evans starts Sun 20 Dec 12:00 PM</desc>
   </programme>
-  <programme start="20261219160000 +0000" stop="20261219180000 +0000" channel="LIVE EVENT 04">
+  <programme start="20261219150000 +0000" stop="20261219170000 +0000" channel="LIVE EVENT 08">
     <title lang="en">Live in 10 hours</title>
-    <desc lang="en">ONE Fight Night 50 Bravo v Kouyate starts Sun 20 Dec 1:00 PM</desc>
+    <desc lang="en">RAF 16 Chimaev v Evans starts Sun 20 Dec 12:00 PM</desc>
   </programme>
-  <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="LIVE EVENT 04">
+  <programme start="20261219170000 +0000" stop="20261219190000 +0000" channel="LIVE EVENT 08">
     <title lang="en">Live in 8 hours</title>
-    <desc lang="en">ONE Fight Night 50 Bravo v Kouyate starts Sun 20 Dec 1:00 PM</desc>
+    <desc lang="en">RAF 16 Chimaev v Evans starts Sun 20 Dec 12:00 PM</desc>
   </programme>
-  <programme start="20261219200000 +0000" stop="20261219220000 +0000" channel="LIVE EVENT 04">
+  <programme start="20261219190000 +0000" stop="20261219210000 +0000" channel="LIVE EVENT 08">
     <title lang="en">Live in 6 hours</title>
-    <desc lang="en">ONE Fight Night 50 Bravo v Kouyate starts Sun 20 Dec 1:00 PM</desc>
+    <desc lang="en">RAF 16 Chimaev v Evans starts Sun 20 Dec 12:00 PM</desc>
   </programme>
-  <programme start="20261219220000 +0000" stop="20261220000000 +0000" channel="LIVE EVENT 04">
+  <programme start="20261219210000 +0000" stop="20261219230000 +0000" channel="LIVE EVENT 08">
     <title lang="en">Live in 4 hours</title>
-    <desc lang="en">ONE Fight Night 50 Bravo v Kouyate starts Sun 20 Dec 1:00 PM</desc>
+    <desc lang="en">RAF 16 Chimaev v Evans starts Sun 20 Dec 12:00 PM</desc>
   </programme>
-  <programme start="20261220000000 +0000" stop="20261220020000 +0000" channel="LIVE EVENT 04">
+  <programme start="20261219230000 +0000" stop="20261220010000 +0000" channel="LIVE EVENT 08">
     <title lang="en">Live in 2 hours</title>
-    <desc lang="en">ONE Fight Night 50 Bravo v Kouyate starts Sun 20 Dec 1:00 PM</desc>
+    <desc lang="en">RAF 16 Chimaev v Evans starts Sun 20 Dec 12:00 PM</desc>
   </programme>
-  <programme start="20261220020000 +0000" stop="20261220060000 +0000" channel="LIVE EVENT 04">
-    <title lang="en">ONE Fight Night 50 Bravo v Kouyate ᴸᶦᵛᵉ</title>
+  <programme start="20261220010000 +0000" stop="20261220040000 +0000" channel="LIVE EVENT 08">
+    <title lang="en">RAF 16 Chimaev v Evans ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 20 Dec 12:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261220040000 +0000" stop="20261220060000 +0000" channel="LIVE EVENT 08">
+    <title lang="en">Next: RAF 16 Chimaev v Evans</title>
+    <desc lang="en">RAF 16 Chimaev v Evans · Mon 21 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261219060000 +0000" stop="20261219070000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Live in 19 hours</title>
+    <desc lang="en">BKB 63 Nelson v Montgomery starts Sun 20 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261219070000 +0000" stop="20261219090000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">BKB 63 Nelson v Montgomery starts Sun 20 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261219090000 +0000" stop="20261219110000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">BKB 63 Nelson v Montgomery starts Sun 20 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219130000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">BKB 63 Nelson v Montgomery starts Sun 20 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261219130000 +0000" stop="20261219150000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">BKB 63 Nelson v Montgomery starts Sun 20 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219170000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">BKB 63 Nelson v Montgomery starts Sun 20 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261219170000 +0000" stop="20261219190000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">BKB 63 Nelson v Montgomery starts Sun 20 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261219190000 +0000" stop="20261219210000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">BKB 63 Nelson v Montgomery starts Sun 20 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261219210000 +0000" stop="20261219230000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">BKB 63 Nelson v Montgomery starts Sun 20 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261219230000 +0000" stop="20261220010000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">BKB 63 Nelson v Montgomery starts Sun 20 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261220010000 +0000" stop="20261220040000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">BKB 63 Nelson v Montgomery ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 20 Dec 12:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261220040000 +0000" stop="20261220060000 +0000" channel="LIVE EVENT 09">
+    <title lang="en">Next: BKB 63 Nelson v Montgomery</title>
+    <desc lang="en">BKB 63 Nelson v Montgomery · Mon 21 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261219060000 +0000" stop="20261219080000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">Cage Fury FC 163 starts Sun 20 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261219080000 +0000" stop="20261219100000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Cage Fury FC 163 starts Sun 20 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261219100000 +0000" stop="20261219120000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Cage Fury FC 163 starts Sun 20 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261219120000 +0000" stop="20261219140000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Cage Fury FC 163 starts Sun 20 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261219140000 +0000" stop="20261219160000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Cage Fury FC 163 starts Sun 20 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261219160000 +0000" stop="20261219180000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Cage Fury FC 163 starts Sun 20 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Cage Fury FC 163 starts Sun 20 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261219200000 +0000" stop="20261219220000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Cage Fury FC 163 starts Sun 20 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261219220000 +0000" stop="20261220000000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Cage Fury FC 163 starts Sun 20 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220020000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Cage Fury FC 163 starts Sun 20 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261220020000 +0000" stop="20261220050000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Cage Fury FC 163 ᴸᶦᵛᵉ</title>
     <desc lang="en">Sun 20 Dec 1:00 PM</desc>
     <category lang="en">Live</category>
   </programme>
-  <programme start="20261219060000 +0000" stop="20261219070000 +0000" channel="LIVE EVENT 05">
-    <title lang="en">Inka MMA 64 ᴸᶦᵛᵉ</title>
-    <desc lang="en">Sat 19 Dec 3:00 PM</desc>
-    <category lang="en">Live</category>
+  <programme start="20261220050000 +0000" stop="20261220060000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">Next: Cage Fury FC 163</title>
+    <desc lang="en">Cage Fury FC 163 · Mon 21 Dec 1:00 PM</desc>
   </programme>
-  <programme start="20261219070000 +0000" stop="20261219080000 +0000" channel="LIVE EVENT 05">
-    <title lang="en">Live in 21 hours</title>
-    <desc lang="en">Inka MMA 64 starts Sun 20 Dec 3:00 PM</desc>
+  <programme start="20261219060000 +0000" stop="20261219080000 +0000" channel="LIVE EVENT 11">
+    <title lang="en">Live in 22 hours</title>
+    <desc lang="en">GCW Highest In The Room starts Sun 20 Dec 3:00 PM</desc>
   </programme>
-  <programme start="20261219080000 +0000" stop="20261219100000 +0000" channel="LIVE EVENT 05">
+  <programme start="20261219080000 +0000" stop="20261219100000 +0000" channel="LIVE EVENT 11">
     <title lang="en">Live in 20 hours</title>
-    <desc lang="en">Inka MMA 64 starts Sun 20 Dec 3:00 PM</desc>
+    <desc lang="en">GCW Highest In The Room starts Sun 20 Dec 3:00 PM</desc>
   </programme>
-  <programme start="20261219100000 +0000" stop="20261219120000 +0000" channel="LIVE EVENT 05">
+  <programme start="20261219100000 +0000" stop="20261219120000 +0000" channel="LIVE EVENT 11">
     <title lang="en">Live in 18 hours</title>
-    <desc lang="en">Inka MMA 64 starts Sun 20 Dec 3:00 PM</desc>
+    <desc lang="en">GCW Highest In The Room starts Sun 20 Dec 3:00 PM</desc>
   </programme>
-  <programme start="20261219120000 +0000" stop="20261219140000 +0000" channel="LIVE EVENT 05">
+  <programme start="20261219120000 +0000" stop="20261219140000 +0000" channel="LIVE EVENT 11">
     <title lang="en">Live in 16 hours</title>
-    <desc lang="en">Inka MMA 64 starts Sun 20 Dec 3:00 PM</desc>
+    <desc lang="en">GCW Highest In The Room starts Sun 20 Dec 3:00 PM</desc>
   </programme>
-  <programme start="20261219140000 +0000" stop="20261219160000 +0000" channel="LIVE EVENT 05">
+  <programme start="20261219140000 +0000" stop="20261219160000 +0000" channel="LIVE EVENT 11">
     <title lang="en">Live in 14 hours</title>
-    <desc lang="en">Inka MMA 64 starts Sun 20 Dec 3:00 PM</desc>
+    <desc lang="en">GCW Highest In The Room starts Sun 20 Dec 3:00 PM</desc>
   </programme>
-  <programme start="20261219160000 +0000" stop="20261219180000 +0000" channel="LIVE EVENT 05">
+  <programme start="20261219160000 +0000" stop="20261219180000 +0000" channel="LIVE EVENT 11">
     <title lang="en">Live in 12 hours</title>
-    <desc lang="en">Inka MMA 64 starts Sun 20 Dec 3:00 PM</desc>
+    <desc lang="en">GCW Highest In The Room starts Sun 20 Dec 3:00 PM</desc>
   </programme>
-  <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="LIVE EVENT 05">
+  <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="LIVE EVENT 11">
     <title lang="en">Live in 10 hours</title>
-    <desc lang="en">Inka MMA 64 starts Sun 20 Dec 3:00 PM</desc>
+    <desc lang="en">GCW Highest In The Room starts Sun 20 Dec 3:00 PM</desc>
   </programme>
-  <programme start="20261219200000 +0000" stop="20261219220000 +0000" channel="LIVE EVENT 05">
+  <programme start="20261219200000 +0000" stop="20261219220000 +0000" channel="LIVE EVENT 11">
     <title lang="en">Live in 8 hours</title>
-    <desc lang="en">Inka MMA 64 starts Sun 20 Dec 3:00 PM</desc>
+    <desc lang="en">GCW Highest In The Room starts Sun 20 Dec 3:00 PM</desc>
   </programme>
-  <programme start="20261219220000 +0000" stop="20261220000000 +0000" channel="LIVE EVENT 05">
+  <programme start="20261219220000 +0000" stop="20261220000000 +0000" channel="LIVE EVENT 11">
     <title lang="en">Live in 6 hours</title>
-    <desc lang="en">Inka MMA 64 starts Sun 20 Dec 3:00 PM</desc>
+    <desc lang="en">GCW Highest In The Room starts Sun 20 Dec 3:00 PM</desc>
   </programme>
-  <programme start="20261220000000 +0000" stop="20261220020000 +0000" channel="LIVE EVENT 05">
+  <programme start="20261220000000 +0000" stop="20261220020000 +0000" channel="LIVE EVENT 11">
     <title lang="en">Live in 4 hours</title>
-    <desc lang="en">Inka MMA 64 starts Sun 20 Dec 3:00 PM</desc>
+    <desc lang="en">GCW Highest In The Room starts Sun 20 Dec 3:00 PM</desc>
   </programme>
-  <programme start="20261220020000 +0000" stop="20261220040000 +0000" channel="LIVE EVENT 05">
+  <programme start="20261220020000 +0000" stop="20261220040000 +0000" channel="LIVE EVENT 11">
     <title lang="en">Live in 2 hours</title>
-    <desc lang="en">Inka MMA 64 starts Sun 20 Dec 3:00 PM</desc>
+    <desc lang="en">GCW Highest In The Room starts Sun 20 Dec 3:00 PM</desc>
   </programme>
-  <programme start="20261220040000 +0000" stop="20261220060000 +0000" channel="LIVE EVENT 05">
-    <title lang="en">Inka MMA 64 ᴸᶦᵛᵉ</title>
+  <programme start="20261220040000 +0000" stop="20261220060000 +0000" channel="LIVE EVENT 11">
+    <title lang="en">GCW Highest In The Room ᴸᶦᵛᵉ</title>
     <desc lang="en">Sun 20 Dec 3:00 PM</desc>
     <category lang="en">Live</category>
   </programme>
-  <programme start="20261219060000 +0000" stop="20261220060000 +0000" channel="LIVE EVENT 06">
-    <title lang="en">No Event Today</title>
+  <programme start="20261219060000 +0000" stop="20261219063000 +0000" channel="LIVE EVENT 12">
+    <title lang="en">Live in 23 hours</title>
+    <desc lang="en">Pancrase 369 starts Sun 20 Dec 3:30 PM</desc>
   </programme>
-  <programme start="20261219060000 +0000" stop="20261220060000 +0000" channel="LIVE EVENT 07">
-    <title lang="en">No Event Today</title>
+  <programme start="20261219063000 +0000" stop="20261219083000 +0000" channel="LIVE EVENT 12">
+    <title lang="en">Live in 22 hours</title>
+    <desc lang="en">Pancrase 369 starts Sun 20 Dec 3:30 PM</desc>
   </programme>
-  <programme start="20261219060000 +0000" stop="20261220060000 +0000" channel="LIVE EVENT 08">
-    <title lang="en">No Event Today</title>
+  <programme start="20261219083000 +0000" stop="20261219103000 +0000" channel="LIVE EVENT 12">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">Pancrase 369 starts Sun 20 Dec 3:30 PM</desc>
   </programme>
-  <programme start="20261219060000 +0000" stop="20261220060000 +0000" channel="LIVE EVENT 09">
-    <title lang="en">No Event Today</title>
+  <programme start="20261219103000 +0000" stop="20261219123000 +0000" channel="LIVE EVENT 12">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Pancrase 369 starts Sun 20 Dec 3:30 PM</desc>
   </programme>
-  <programme start="20261219060000 +0000" stop="20261220060000 +0000" channel="LIVE EVENT 10">
-    <title lang="en">No Event Today</title>
+  <programme start="20261219123000 +0000" stop="20261219143000 +0000" channel="LIVE EVENT 12">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Pancrase 369 starts Sun 20 Dec 3:30 PM</desc>
   </programme>
-  <programme start="20261219060000 +0000" stop="20261220060000 +0000" channel="LIVE EVENT 11">
-    <title lang="en">No Event Today</title>
+  <programme start="20261219143000 +0000" stop="20261219163000 +0000" channel="LIVE EVENT 12">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Pancrase 369 starts Sun 20 Dec 3:30 PM</desc>
   </programme>
-  <programme start="20261219060000 +0000" stop="20261220060000 +0000" channel="LIVE EVENT 12">
-    <title lang="en">No Event Today</title>
+  <programme start="20261219163000 +0000" stop="20261219183000 +0000" channel="LIVE EVENT 12">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Pancrase 369 starts Sun 20 Dec 3:30 PM</desc>
+  </programme>
+  <programme start="20261219183000 +0000" stop="20261219203000 +0000" channel="LIVE EVENT 12">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Pancrase 369 starts Sun 20 Dec 3:30 PM</desc>
+  </programme>
+  <programme start="20261219203000 +0000" stop="20261219223000 +0000" channel="LIVE EVENT 12">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Pancrase 369 starts Sun 20 Dec 3:30 PM</desc>
+  </programme>
+  <programme start="20261219223000 +0000" stop="20261220003000 +0000" channel="LIVE EVENT 12">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Pancrase 369 starts Sun 20 Dec 3:30 PM</desc>
+  </programme>
+  <programme start="20261220003000 +0000" stop="20261220023000 +0000" channel="LIVE EVENT 12">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Pancrase 369 starts Sun 20 Dec 3:30 PM</desc>
+  </programme>
+  <programme start="20261220023000 +0000" stop="20261220043000 +0000" channel="LIVE EVENT 12">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Pancrase 369 starts Sun 20 Dec 3:30 PM</desc>
+  </programme>
+  <programme start="20261220043000 +0000" stop="20261220060000 +0000" channel="LIVE EVENT 12">
+    <title lang="en">Pancrase 369 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 20 Dec 3:30 PM</desc>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261219060000 +0000" stop="20261220060000 +0000" channel="LIVE EVENT 13">
     <title lang="en">No Event Today</title>
