@@ -1365,7 +1365,7 @@
   </channel>
   <channel id="LIVE EVENT 01">
     <display-name>LIVE EVENT 01</display-name>
-    <display-name>LIVE EVENT 01 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 01 - AEW Collision</display-name>
   </channel>
   <channel id="LIVE EVENT 02">
     <display-name>LIVE EVENT 02</display-name>
@@ -5091,7 +5091,7 @@
     <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261219200000 +0000" stop="20261220200000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">No Event Today</title>
+    <title lang="en">AEW Collision</title>
   </programme>
   <programme start="20261219200000 +0000" stop="20261219211000 +0000" channel="LIVE EVENT 02">
     <title lang="en">Live in 18 hours</title>
