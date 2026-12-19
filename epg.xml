@@ -1082,23 +1082,23 @@
   </channel>
   <channel id="EPL 01">
     <display-name>EPL 01</display-name>
-    <display-name>EPL01:</display-name>
+    <display-name>EPL01: Brentford 12:30 Newcastle Utd 19/12</display-name>
   </channel>
   <channel id="EPL 02">
     <display-name>EPL 02</display-name>
-    <display-name>EPL02:</display-name>
+    <display-name>EPL02: Bournemouth 15:00 Coventry 19/12</display-name>
   </channel>
   <channel id="EPL 03">
     <display-name>EPL 03</display-name>
-    <display-name>EPL03:</display-name>
+    <display-name>EPL03: Leeds 15:00 Fulham 19/12</display-name>
   </channel>
   <channel id="EPL 04">
     <display-name>EPL 04</display-name>
-    <display-name>EPL04:</display-name>
+    <display-name>EPL04: Man City 15:00 Hull 19/12</display-name>
   </channel>
   <channel id="EPL 05">
     <display-name>EPL 05</display-name>
-    <display-name>EPL05:</display-name>
+    <display-name>EPL05: Liverpool 17:30 Spurs 19/12</display-name>
   </channel>
   <channel id="EPL 06">
     <display-name>EPL 06</display-name>
@@ -3717,20 +3717,109 @@
   <programme start="20261219090000 +0000" stop="20261220090000 +0000" channel="DAZN US 99">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261219090000 +0000" stop="20261220090000 +0000" channel="EPL 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261219090000 +0000" stop="20261219103000 +0000" channel="EPL 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Brentford v Newcastle Utd starts Sat 19 Dec 11:30 PM</desc>
   </programme>
-  <programme start="20261219090000 +0000" stop="20261220090000 +0000" channel="EPL 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261219103000 +0000" stop="20261219123000 +0000" channel="EPL 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Brentford v Newcastle Utd starts Sat 19 Dec 11:30 PM</desc>
   </programme>
-  <programme start="20261219090000 +0000" stop="20261220090000 +0000" channel="EPL 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261219123000 +0000" stop="20261219142500 +0000" channel="EPL 01">
+    <title lang="en">Brentford v Newcastle Utd ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 19 Dec 11:30 PM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261219090000 +0000" stop="20261220090000 +0000" channel="EPL 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261219142500 +0000" stop="20261220090000 +0000" channel="EPL 01">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261219090000 +0000" stop="20261220090000 +0000" channel="EPL 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20261219090000 +0000" stop="20261219110000 +0000" channel="EPL 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Bournemouth v Coventry starts Sun 20 Dec 2:00 AM</desc>
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219130000 +0000" channel="EPL 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Bournemouth v Coventry starts Sun 20 Dec 2:00 AM</desc>
+  </programme>
+  <programme start="20261219130000 +0000" stop="20261219150000 +0000" channel="EPL 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Bournemouth v Coventry starts Sun 20 Dec 2:00 AM</desc>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219165500 +0000" channel="EPL 02">
+    <title lang="en">Bournemouth v Coventry ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 20 Dec 2:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261219165500 +0000" stop="20261220090000 +0000" channel="EPL 02">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261219090000 +0000" stop="20261219110000 +0000" channel="EPL 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Leeds v Fulham starts Sun 20 Dec 2:00 AM</desc>
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219130000 +0000" channel="EPL 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Leeds v Fulham starts Sun 20 Dec 2:00 AM</desc>
+  </programme>
+  <programme start="20261219130000 +0000" stop="20261219150000 +0000" channel="EPL 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Leeds v Fulham starts Sun 20 Dec 2:00 AM</desc>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219165500 +0000" channel="EPL 03">
+    <title lang="en">Leeds v Fulham ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 20 Dec 2:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261219165500 +0000" stop="20261220090000 +0000" channel="EPL 03">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261219090000 +0000" stop="20261219110000 +0000" channel="EPL 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Man City v Hull starts Sun 20 Dec 2:00 AM</desc>
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219130000 +0000" channel="EPL 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Man City v Hull starts Sun 20 Dec 2:00 AM</desc>
+  </programme>
+  <programme start="20261219130000 +0000" stop="20261219150000 +0000" channel="EPL 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Man City v Hull starts Sun 20 Dec 2:00 AM</desc>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219165500 +0000" channel="EPL 04">
+    <title lang="en">Man City v Hull ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 20 Dec 2:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261219165500 +0000" stop="20261220090000 +0000" channel="EPL 04">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261219090000 +0000" stop="20261219093000 +0000" channel="EPL 05">
+    <title lang="en">Live in 9 hours</title>
+    <desc lang="en">Liverpool v Spurs starts Sun 20 Dec 4:30 AM</desc>
+  </programme>
+  <programme start="20261219093000 +0000" stop="20261219113000 +0000" channel="EPL 05">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Liverpool v Spurs starts Sun 20 Dec 4:30 AM</desc>
+  </programme>
+  <programme start="20261219113000 +0000" stop="20261219133000 +0000" channel="EPL 05">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Liverpool v Spurs starts Sun 20 Dec 4:30 AM</desc>
+  </programme>
+  <programme start="20261219133000 +0000" stop="20261219153000 +0000" channel="EPL 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Liverpool v Spurs starts Sun 20 Dec 4:30 AM</desc>
+  </programme>
+  <programme start="20261219153000 +0000" stop="20261219173000 +0000" channel="EPL 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Liverpool v Spurs starts Sun 20 Dec 4:30 AM</desc>
+  </programme>
+  <programme start="20261219173000 +0000" stop="20261219192500 +0000" channel="EPL 05">
+    <title lang="en">Liverpool v Spurs ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 20 Dec 4:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261219192500 +0000" stop="20261220090000 +0000" channel="EPL 05">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261219090000 +0000" stop="20261220090000 +0000" channel="EPL 06">
     <title lang="en">No Event Today</title>
