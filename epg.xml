@@ -1369,7 +1369,7 @@
   </channel>
   <channel id="LIVE EVENT 02">
     <display-name>LIVE EVENT 02</display-name>
-    <display-name>LIVE EVENT 02 - 8:10am Khyzhniak v Kongolo</display-name>
+    <display-name>LIVE EVENT 02 - NO EVENT</display-name>
   </channel>
   <channel id="LIVE EVENT 03">
     <display-name>LIVE EVENT 03</display-name>
@@ -4483,41 +4483,8 @@
   <programme start="20261220000000 +0000" stop="20261221000000 +0000" channel="LIVE EVENT 01">
     <title lang="en">AEW Collision</title>
   </programme>
-  <programme start="20261220000000 +0000" stop="20261220011000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 14 hours</title>
-    <desc lang="en">Khyzhniak v Kongolo starts Mon 21 Dec 12:10 AM</desc>
-  </programme>
-  <programme start="20261220011000 +0000" stop="20261220031000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 12 hours</title>
-    <desc lang="en">Khyzhniak v Kongolo starts Mon 21 Dec 12:10 AM</desc>
-  </programme>
-  <programme start="20261220031000 +0000" stop="20261220051000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 10 hours</title>
-    <desc lang="en">Khyzhniak v Kongolo starts Mon 21 Dec 12:10 AM</desc>
-  </programme>
-  <programme start="20261220051000 +0000" stop="20261220071000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 8 hours</title>
-    <desc lang="en">Khyzhniak v Kongolo starts Mon 21 Dec 12:10 AM</desc>
-  </programme>
-  <programme start="20261220071000 +0000" stop="20261220091000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 6 hours</title>
-    <desc lang="en">Khyzhniak v Kongolo starts Mon 21 Dec 12:10 AM</desc>
-  </programme>
-  <programme start="20261220091000 +0000" stop="20261220111000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 4 hours</title>
-    <desc lang="en">Khyzhniak v Kongolo starts Mon 21 Dec 12:10 AM</desc>
-  </programme>
-  <programme start="20261220111000 +0000" stop="20261220131000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 2 hours</title>
-    <desc lang="en">Khyzhniak v Kongolo starts Mon 21 Dec 12:10 AM</desc>
-  </programme>
-  <programme start="20261220131000 +0000" stop="20261220161000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Khyzhniak v Kongolo ᴸᶦᵛᵉ</title>
-    <desc lang="en">Mon 21 Dec 12:10 AM</desc>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20261220161000 +0000" stop="20261221000000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Signing off</title>
+  <programme start="20261220000000 +0000" stop="20261221000000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261220000000 +0000" stop="20261220003000 +0000" channel="LIVE EVENT 03">
     <title lang="en">Live in 17 hours</title>
