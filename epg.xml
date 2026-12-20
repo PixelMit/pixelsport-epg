@@ -1401,7 +1401,7 @@
   </channel>
   <channel id="LIVE EVENT 10">
     <display-name>LIVE EVENT 10</display-name>
-    <display-name>LIVE EVENT 10 - 9pm Cage Fury FC 163</display-name>
+    <display-name>LIVE EVENT 10 - NO EVENT</display-name>
   </channel>
   <channel id="LIVE EVENT 11">
     <display-name>LIVE EVENT 11</display-name>
@@ -4403,59 +4403,8 @@
     <desc lang="en">Mon 21 Dec 12:00 PM</desc>
     <category lang="en">Live</category>
   </programme>
-  <programme start="20261220040000 +0000" stop="20261220050000 +0000" channel="LIVE EVENT 10">
-    <title lang="en">Cage Fury FC 163 ᴸᶦᵛᵉ</title>
-    <desc lang="en">Sun 20 Dec 1:00 PM</desc>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20261220050000 +0000" stop="20261220060000 +0000" channel="LIVE EVENT 10">
-    <title lang="en">Live in 21 hours</title>
-    <desc lang="en">Cage Fury FC 163 starts Mon 21 Dec 1:00 PM</desc>
-  </programme>
-  <programme start="20261220060000 +0000" stop="20261220080000 +0000" channel="LIVE EVENT 10">
-    <title lang="en">Live in 20 hours</title>
-    <desc lang="en">Cage Fury FC 163 starts Mon 21 Dec 1:00 PM</desc>
-  </programme>
-  <programme start="20261220080000 +0000" stop="20261220100000 +0000" channel="LIVE EVENT 10">
-    <title lang="en">Live in 18 hours</title>
-    <desc lang="en">Cage Fury FC 163 starts Mon 21 Dec 1:00 PM</desc>
-  </programme>
-  <programme start="20261220100000 +0000" stop="20261220120000 +0000" channel="LIVE EVENT 10">
-    <title lang="en">Live in 16 hours</title>
-    <desc lang="en">Cage Fury FC 163 starts Mon 21 Dec 1:00 PM</desc>
-  </programme>
-  <programme start="20261220120000 +0000" stop="20261220140000 +0000" channel="LIVE EVENT 10">
-    <title lang="en">Live in 14 hours</title>
-    <desc lang="en">Cage Fury FC 163 starts Mon 21 Dec 1:00 PM</desc>
-  </programme>
-  <programme start="20261220140000 +0000" stop="20261220160000 +0000" channel="LIVE EVENT 10">
-    <title lang="en">Live in 12 hours</title>
-    <desc lang="en">Cage Fury FC 163 starts Mon 21 Dec 1:00 PM</desc>
-  </programme>
-  <programme start="20261220160000 +0000" stop="20261220180000 +0000" channel="LIVE EVENT 10">
-    <title lang="en">Live in 10 hours</title>
-    <desc lang="en">Cage Fury FC 163 starts Mon 21 Dec 1:00 PM</desc>
-  </programme>
-  <programme start="20261220180000 +0000" stop="20261220200000 +0000" channel="LIVE EVENT 10">
-    <title lang="en">Live in 8 hours</title>
-    <desc lang="en">Cage Fury FC 163 starts Mon 21 Dec 1:00 PM</desc>
-  </programme>
-  <programme start="20261220200000 +0000" stop="20261220220000 +0000" channel="LIVE EVENT 10">
-    <title lang="en">Live in 6 hours</title>
-    <desc lang="en">Cage Fury FC 163 starts Mon 21 Dec 1:00 PM</desc>
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261221000000 +0000" channel="LIVE EVENT 10">
-    <title lang="en">Live in 4 hours</title>
-    <desc lang="en">Cage Fury FC 163 starts Mon 21 Dec 1:00 PM</desc>
-  </programme>
-  <programme start="20261221000000 +0000" stop="20261221020000 +0000" channel="LIVE EVENT 10">
-    <title lang="en">Live in 2 hours</title>
-    <desc lang="en">Cage Fury FC 163 starts Mon 21 Dec 1:00 PM</desc>
-  </programme>
-  <programme start="20261221020000 +0000" stop="20261221040000 +0000" channel="LIVE EVENT 10">
-    <title lang="en">Cage Fury FC 163 ᴸᶦᵛᵉ</title>
-    <desc lang="en">Mon 21 Dec 1:00 PM</desc>
-    <category lang="en">Live</category>
+  <programme start="20261220040000 +0000" stop="20261221040000 +0000" channel="LIVE EVENT 10">
+    <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261220040000 +0000" stop="20261220070000 +0000" channel="LIVE EVENT 11">
     <title lang="en">GCW Highest In The Room ᴸᶦᵛᵉ</title>
