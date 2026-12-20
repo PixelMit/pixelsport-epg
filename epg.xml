@@ -1082,23 +1082,23 @@
   </channel>
   <channel id="EPL 01">
     <display-name>EPL 01</display-name>
-    <display-name>EPL01: Brentford 12:30 Newcastle Utd 19/12</display-name>
+    <display-name>EPL01: Brighton 14:00 Ipswich 20/12</display-name>
   </channel>
   <channel id="EPL 02">
     <display-name>EPL 02</display-name>
-    <display-name>EPL02: Bournemouth 15:00 Coventry 19/12</display-name>
+    <display-name>EPL02: Notts Forest 14:00 Everton 20/12</display-name>
   </channel>
   <channel id="EPL 03">
     <display-name>EPL 03</display-name>
-    <display-name>EPL03: Leeds 15:00 Fulham 19/12</display-name>
+    <display-name>EPL03: Sunderland 14:00 Crystal Palace 20/12</display-name>
   </channel>
   <channel id="EPL 04">
     <display-name>EPL 04</display-name>
-    <display-name>EPL04: Man City 15:00 Hull 19/12</display-name>
+    <display-name>EPL04: Arsenal 16:30 Man Utd 20/12</display-name>
   </channel>
   <channel id="EPL 05">
     <display-name>EPL 05</display-name>
-    <display-name>EPL05: Liverpool 17:30 Spurs 19/12</display-name>
+    <display-name>EPL05:</display-name>
   </channel>
   <channel id="EPL 06">
     <display-name>EPL 06</display-name>
@@ -3717,17 +3717,89 @@
   <programme start="20261220090000 +0000" stop="20261221090000 +0000" channel="DAZN US 99">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261220090000 +0000" stop="20261221090000 +0000" channel="EPL 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261220090000 +0000" stop="20261220100000 +0000" channel="EPL 01">
+    <title lang="en">Live in 5 hours</title>
+    <desc lang="en">Brighton v Ipswich starts Mon 21 Dec 1:00 AM</desc>
   </programme>
-  <programme start="20261220090000 +0000" stop="20261221090000 +0000" channel="EPL 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261220100000 +0000" stop="20261220120000 +0000" channel="EPL 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Brighton v Ipswich starts Mon 21 Dec 1:00 AM</desc>
   </programme>
-  <programme start="20261220090000 +0000" stop="20261221090000 +0000" channel="EPL 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261220120000 +0000" stop="20261220140000 +0000" channel="EPL 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Brighton v Ipswich starts Mon 21 Dec 1:00 AM</desc>
   </programme>
-  <programme start="20261220090000 +0000" stop="20261221090000 +0000" channel="EPL 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261220140000 +0000" stop="20261220155500 +0000" channel="EPL 01">
+    <title lang="en">Brighton v Ipswich ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 21 Dec 1:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261220155500 +0000" stop="20261221090000 +0000" channel="EPL 01">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261220090000 +0000" stop="20261220100000 +0000" channel="EPL 02">
+    <title lang="en">Live in 5 hours</title>
+    <desc lang="en">Notts Forest v Everton starts Mon 21 Dec 1:00 AM</desc>
+  </programme>
+  <programme start="20261220100000 +0000" stop="20261220120000 +0000" channel="EPL 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Notts Forest v Everton starts Mon 21 Dec 1:00 AM</desc>
+  </programme>
+  <programme start="20261220120000 +0000" stop="20261220140000 +0000" channel="EPL 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Notts Forest v Everton starts Mon 21 Dec 1:00 AM</desc>
+  </programme>
+  <programme start="20261220140000 +0000" stop="20261220155500 +0000" channel="EPL 02">
+    <title lang="en">Notts Forest v Everton ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 21 Dec 1:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261220155500 +0000" stop="20261221090000 +0000" channel="EPL 02">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261220090000 +0000" stop="20261220100000 +0000" channel="EPL 03">
+    <title lang="en">Live in 5 hours</title>
+    <desc lang="en">Sunderland v Crystal Palace starts Mon 21 Dec 1:00 AM</desc>
+  </programme>
+  <programme start="20261220100000 +0000" stop="20261220120000 +0000" channel="EPL 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Sunderland v Crystal Palace starts Mon 21 Dec 1:00 AM</desc>
+  </programme>
+  <programme start="20261220120000 +0000" stop="20261220140000 +0000" channel="EPL 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Sunderland v Crystal Palace starts Mon 21 Dec 1:00 AM</desc>
+  </programme>
+  <programme start="20261220140000 +0000" stop="20261220155500 +0000" channel="EPL 03">
+    <title lang="en">Sunderland v Crystal Palace ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 21 Dec 1:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261220155500 +0000" stop="20261221090000 +0000" channel="EPL 03">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261220090000 +0000" stop="20261220103000 +0000" channel="EPL 04">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Arsenal v Man Utd starts Mon 21 Dec 3:30 AM</desc>
+  </programme>
+  <programme start="20261220103000 +0000" stop="20261220123000 +0000" channel="EPL 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Arsenal v Man Utd starts Mon 21 Dec 3:30 AM</desc>
+  </programme>
+  <programme start="20261220123000 +0000" stop="20261220143000 +0000" channel="EPL 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Arsenal v Man Utd starts Mon 21 Dec 3:30 AM</desc>
+  </programme>
+  <programme start="20261220143000 +0000" stop="20261220163000 +0000" channel="EPL 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Arsenal v Man Utd starts Mon 21 Dec 3:30 AM</desc>
+  </programme>
+  <programme start="20261220163000 +0000" stop="20261220182500 +0000" channel="EPL 04">
+    <title lang="en">Arsenal v Man Utd ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 21 Dec 3:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261220182500 +0000" stop="20261221090000 +0000" channel="EPL 04">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261220090000 +0000" stop="20261221090000 +0000" channel="EPL 05">
     <title lang="en">No Event Today</title>
