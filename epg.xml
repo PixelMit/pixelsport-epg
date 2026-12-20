@@ -1373,7 +1373,7 @@
   </channel>
   <channel id="LIVE EVENT 03">
     <display-name>LIVE EVENT 03</display-name>
-    <display-name>LIVE EVENT 03 - 11:30am/2pm Cacace v Ball</display-name>
+    <display-name>LIVE EVENT 03 - NO EVENT</display-name>
   </channel>
   <channel id="LIVE EVENT 04">
     <display-name>LIVE EVENT 04</display-name>
@@ -1381,7 +1381,7 @@
   </channel>
   <channel id="LIVE EVENT 05">
     <display-name>LIVE EVENT 05</display-name>
-    <display-name>LIVE EVENT 05 - 5:45pm Prelims Haney v Paro</display-name>
+    <display-name>LIVE EVENT 05 - NO EVENT</display-name>
   </channel>
   <channel id="LIVE EVENT 06">
     <display-name>LIVE EVENT 06</display-name>
@@ -4395,102 +4395,14 @@
   <programme start="20261220010000 +0000" stop="20261221010000 +0000" channel="LIVE EVENT 02">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261220010000 +0000" stop="20261220023000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 16 hours</title>
-    <desc lang="en">/2pm Cacace v Ball starts Mon 21 Dec 3:30 AM</desc>
-  </programme>
-  <programme start="20261220023000 +0000" stop="20261220043000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 14 hours</title>
-    <desc lang="en">/2pm Cacace v Ball starts Mon 21 Dec 3:30 AM</desc>
-  </programme>
-  <programme start="20261220043000 +0000" stop="20261220063000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 12 hours</title>
-    <desc lang="en">/2pm Cacace v Ball starts Mon 21 Dec 3:30 AM</desc>
-  </programme>
-  <programme start="20261220063000 +0000" stop="20261220083000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 10 hours</title>
-    <desc lang="en">/2pm Cacace v Ball starts Mon 21 Dec 3:30 AM</desc>
-  </programme>
-  <programme start="20261220083000 +0000" stop="20261220103000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 8 hours</title>
-    <desc lang="en">/2pm Cacace v Ball starts Mon 21 Dec 3:30 AM</desc>
-  </programme>
-  <programme start="20261220103000 +0000" stop="20261220123000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 6 hours</title>
-    <desc lang="en">/2pm Cacace v Ball starts Mon 21 Dec 3:30 AM</desc>
-  </programme>
-  <programme start="20261220123000 +0000" stop="20261220143000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 4 hours</title>
-    <desc lang="en">/2pm Cacace v Ball starts Mon 21 Dec 3:30 AM</desc>
-  </programme>
-  <programme start="20261220143000 +0000" stop="20261220163000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 2 hours</title>
-    <desc lang="en">/2pm Cacace v Ball starts Mon 21 Dec 3:30 AM</desc>
-  </programme>
-  <programme start="20261220163000 +0000" stop="20261220193000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">/2pm Cacace v Ball ᴸᶦᵛᵉ</title>
-    <desc lang="en">Mon 21 Dec 3:30 AM</desc>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20261220193000 +0000" stop="20261221010000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Signing off</title>
+  <programme start="20261220010000 +0000" stop="20261221010000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261220010000 +0000" stop="20261221010000 +0000" channel="LIVE EVENT 04">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261220010000 +0000" stop="20261220014500 +0000" channel="LIVE EVENT 05">
-    <title lang="en">Prelims Haney v Paro ᴸᶦᵛᵉ</title>
-    <desc lang="en">Sun 20 Dec 9:45 AM</desc>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20261220014500 +0000" stop="20261220024500 +0000" channel="LIVE EVENT 05">
-    <title lang="en">Live in 21 hours</title>
-    <desc lang="en">Prelims Haney v Paro starts Mon 21 Dec 9:45 AM</desc>
-  </programme>
-  <programme start="20261220024500 +0000" stop="20261220044500 +0000" channel="LIVE EVENT 05">
-    <title lang="en">Live in 20 hours</title>
-    <desc lang="en">Prelims Haney v Paro starts Mon 21 Dec 9:45 AM</desc>
-  </programme>
-  <programme start="20261220044500 +0000" stop="20261220064500 +0000" channel="LIVE EVENT 05">
-    <title lang="en">Live in 18 hours</title>
-    <desc lang="en">Prelims Haney v Paro starts Mon 21 Dec 9:45 AM</desc>
-  </programme>
-  <programme start="20261220064500 +0000" stop="20261220084500 +0000" channel="LIVE EVENT 05">
-    <title lang="en">Live in 16 hours</title>
-    <desc lang="en">Prelims Haney v Paro starts Mon 21 Dec 9:45 AM</desc>
-  </programme>
-  <programme start="20261220084500 +0000" stop="20261220104500 +0000" channel="LIVE EVENT 05">
-    <title lang="en">Live in 14 hours</title>
-    <desc lang="en">Prelims Haney v Paro starts Mon 21 Dec 9:45 AM</desc>
-  </programme>
-  <programme start="20261220104500 +0000" stop="20261220124500 +0000" channel="LIVE EVENT 05">
-    <title lang="en">Live in 12 hours</title>
-    <desc lang="en">Prelims Haney v Paro starts Mon 21 Dec 9:45 AM</desc>
-  </programme>
-  <programme start="20261220124500 +0000" stop="20261220144500 +0000" channel="LIVE EVENT 05">
-    <title lang="en">Live in 10 hours</title>
-    <desc lang="en">Prelims Haney v Paro starts Mon 21 Dec 9:45 AM</desc>
-  </programme>
-  <programme start="20261220144500 +0000" stop="20261220164500 +0000" channel="LIVE EVENT 05">
-    <title lang="en">Live in 8 hours</title>
-    <desc lang="en">Prelims Haney v Paro starts Mon 21 Dec 9:45 AM</desc>
-  </programme>
-  <programme start="20261220164500 +0000" stop="20261220184500 +0000" channel="LIVE EVENT 05">
-    <title lang="en">Live in 6 hours</title>
-    <desc lang="en">Prelims Haney v Paro starts Mon 21 Dec 9:45 AM</desc>
-  </programme>
-  <programme start="20261220184500 +0000" stop="20261220204500 +0000" channel="LIVE EVENT 05">
-    <title lang="en">Live in 4 hours</title>
-    <desc lang="en">Prelims Haney v Paro starts Mon 21 Dec 9:45 AM</desc>
-  </programme>
-  <programme start="20261220204500 +0000" stop="20261220224500 +0000" channel="LIVE EVENT 05">
-    <title lang="en">Live in 2 hours</title>
-    <desc lang="en">Prelims Haney v Paro starts Mon 21 Dec 9:45 AM</desc>
-  </programme>
-  <programme start="20261220224500 +0000" stop="20261221010000 +0000" channel="LIVE EVENT 05">
-    <title lang="en">Prelims Haney v Paro ᴸᶦᵛᵉ</title>
-    <desc lang="en">Mon 21 Dec 9:45 AM</desc>
-    <category lang="en">Live</category>
+  <programme start="20261220010000 +0000" stop="20261221010000 +0000" channel="LIVE EVENT 05">
+    <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261220010000 +0000" stop="20261220040000 +0000" channel="LIVE EVENT 06">
     <title lang="en">Haney v Paro ᴸᶦᵛᵉ</title>
