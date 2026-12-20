@@ -1405,11 +1405,11 @@
   </channel>
   <channel id="LIVE EVENT 11">
     <display-name>LIVE EVENT 11</display-name>
-    <display-name>LIVE EVENT 11 - 11pm GCW Highest In The Room</display-name>
+    <display-name>LIVE EVENT 11 - NO EVENT</display-name>
   </channel>
   <channel id="LIVE EVENT 12">
     <display-name>LIVE EVENT 12</display-name>
-    <display-name>LIVE EVENT 12 - 11:30pm Pancrase 369</display-name>
+    <display-name>LIVE EVENT 12 - NO EVENT</display-name>
   </channel>
   <channel id="LIVE EVENT 13">
     <display-name>LIVE EVENT 13</display-name>
@@ -1773,35 +1773,35 @@
   </channel>
   <channel id="NFL Multi Screen / HDR 01">
     <display-name>NFL Multi Screen / HDR 01</display-name>
-    <display-name>NFL Multi Screen / HDR 01: NO EVENT</display-name>
+    <display-name>NFL Multi Screen / HDR 01: NO @ TB, MIA @ GB, ATL @ WAS, RedZone @ 20 Dec 01:00 PM ET</display-name>
   </channel>
   <channel id="NFL Multi Screen / HDR 02">
     <display-name>NFL Multi Screen / HDR 02</display-name>
-    <display-name>NFL Multi Screen / HDR 02: NO EVENT</display-name>
+    <display-name>NFL Multi Screen / HDR 02: CIN @ CAR, BAL @ PIT, NO @ TB, RedZone @ 20 Dec 01:00 PM ET</display-name>
   </channel>
   <channel id="NFL Multi Screen / HDR 03">
     <display-name>NFL Multi Screen / HDR 03</display-name>
-    <display-name>NFL Multi Screen / HDR 03: NO EVENT</display-name>
+    <display-name>NFL Multi Screen / HDR 03: CIN @ CAR, NO @ TB, JAX @ HOU, IND @ TEN @ 20 Dec 01:00 PM ET</display-name>
   </channel>
   <channel id="NFL Multi Screen / HDR 04">
     <display-name>NFL Multi Screen / HDR 04</display-name>
-    <display-name>NFL Multi Screen / HDR 04: NO EVENT</display-name>
+    <display-name>NFL Multi Screen / HDR 04: BAL @ PIT, NO @ TB, JAX @ HOU, ATL @ WAS @ 20 Dec 01:00 PM ET</display-name>
   </channel>
   <channel id="NFL Multi Screen / HDR 05">
     <display-name>NFL Multi Screen / HDR 05</display-name>
-    <display-name>NFL Multi Screen / HDR 05: NO EVENT</display-name>
+    <display-name>NFL Multi Screen / HDR 05: CIN @ CAR, JAX @ HOU, MIA @ GB, RedZone @ 20 Dec 01:00 PM ET</display-name>
   </channel>
   <channel id="NFL Multi Screen / HDR 06">
     <display-name>NFL Multi Screen / HDR 06</display-name>
-    <display-name>NFL Multi Screen / HDR 06: NO EVENT</display-name>
+    <display-name>NFL Multi Screen / HDR 06: NO @ TB, JAX @ HOU, MIA @ GB, IND @ TEN @ 20 Dec 01:00 PM ET</display-name>
   </channel>
   <channel id="NFL Multi Screen / HDR 07">
     <display-name>NFL Multi Screen / HDR 07</display-name>
-    <display-name>NFL Multi Screen / HDR 07: NO EVENT</display-name>
+    <display-name>NFL Multi Screen / HDR 07: BAL @ PIT, MIA @ GB, IND @ TEN, RedZone @ 20 Dec 01:00 PM ET</display-name>
   </channel>
   <channel id="NFL Multi Screen / HDR 08">
     <display-name>NFL Multi Screen / HDR 08</display-name>
-    <display-name>NFL Multi Screen / HDR 08: NO EVENT</display-name>
+    <display-name>NFL Multi Screen / HDR 08: CIN @ CAR, BAL @ PIT, JAX @ HOU, RedZone @ 20 Dec 01:00 PM ET</display-name>
   </channel>
   <channel id="NFL Multi Screen / HDR 09">
     <display-name>NFL Multi Screen / HDR 09</display-name>
@@ -5158,65 +5158,11 @@
   <programme start="20261220180000 +0000" stop="20261221180000 +0000" channel="LIVE EVENT 10">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261220180000 +0000" stop="20261220200000 +0000" channel="LIVE EVENT 11">
-    <title lang="en">Live in 10 hours</title>
-    <desc lang="en">GCW Highest In The Room starts Mon 21 Dec 3:00 PM</desc>
+  <programme start="20261220180000 +0000" stop="20261221180000 +0000" channel="LIVE EVENT 11">
+    <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220220000 +0000" channel="LIVE EVENT 11">
-    <title lang="en">Live in 8 hours</title>
-    <desc lang="en">GCW Highest In The Room starts Mon 21 Dec 3:00 PM</desc>
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261221000000 +0000" channel="LIVE EVENT 11">
-    <title lang="en">Live in 6 hours</title>
-    <desc lang="en">GCW Highest In The Room starts Mon 21 Dec 3:00 PM</desc>
-  </programme>
-  <programme start="20261221000000 +0000" stop="20261221020000 +0000" channel="LIVE EVENT 11">
-    <title lang="en">Live in 4 hours</title>
-    <desc lang="en">GCW Highest In The Room starts Mon 21 Dec 3:00 PM</desc>
-  </programme>
-  <programme start="20261221020000 +0000" stop="20261221040000 +0000" channel="LIVE EVENT 11">
-    <title lang="en">Live in 2 hours</title>
-    <desc lang="en">GCW Highest In The Room starts Mon 21 Dec 3:00 PM</desc>
-  </programme>
-  <programme start="20261221040000 +0000" stop="20261221070000 +0000" channel="LIVE EVENT 11">
-    <title lang="en">GCW Highest In The Room ᴸᶦᵛᵉ</title>
-    <desc lang="en">Mon 21 Dec 3:00 PM</desc>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20261221070000 +0000" stop="20261221180000 +0000" channel="LIVE EVENT 11">
-    <title lang="en">Signing off</title>
-  </programme>
-  <programme start="20261220180000 +0000" stop="20261220183000 +0000" channel="LIVE EVENT 12">
-    <title lang="en">Live in 11 hours</title>
-    <desc lang="en">Pancrase 369 starts Mon 21 Dec 3:30 PM</desc>
-  </programme>
-  <programme start="20261220183000 +0000" stop="20261220203000 +0000" channel="LIVE EVENT 12">
-    <title lang="en">Live in 10 hours</title>
-    <desc lang="en">Pancrase 369 starts Mon 21 Dec 3:30 PM</desc>
-  </programme>
-  <programme start="20261220203000 +0000" stop="20261220223000 +0000" channel="LIVE EVENT 12">
-    <title lang="en">Live in 8 hours</title>
-    <desc lang="en">Pancrase 369 starts Mon 21 Dec 3:30 PM</desc>
-  </programme>
-  <programme start="20261220223000 +0000" stop="20261221003000 +0000" channel="LIVE EVENT 12">
-    <title lang="en">Live in 6 hours</title>
-    <desc lang="en">Pancrase 369 starts Mon 21 Dec 3:30 PM</desc>
-  </programme>
-  <programme start="20261221003000 +0000" stop="20261221023000 +0000" channel="LIVE EVENT 12">
-    <title lang="en">Live in 4 hours</title>
-    <desc lang="en">Pancrase 369 starts Mon 21 Dec 3:30 PM</desc>
-  </programme>
-  <programme start="20261221023000 +0000" stop="20261221043000 +0000" channel="LIVE EVENT 12">
-    <title lang="en">Live in 2 hours</title>
-    <desc lang="en">Pancrase 369 starts Mon 21 Dec 3:30 PM</desc>
-  </programme>
-  <programme start="20261221043000 +0000" stop="20261221073000 +0000" channel="LIVE EVENT 12">
-    <title lang="en">Pancrase 369 ᴸᶦᵛᵉ</title>
-    <desc lang="en">Mon 21 Dec 3:30 PM</desc>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20261221073000 +0000" stop="20261221180000 +0000" channel="LIVE EVENT 12">
-    <title lang="en">Signing off</title>
+  <programme start="20261220180000 +0000" stop="20261221180000 +0000" channel="LIVE EVENT 12">
+    <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261220180000 +0000" stop="20261221180000 +0000" channel="LIVE EVENT 13">
     <title lang="en">No Event Today</title>
@@ -6124,29 +6070,69 @@
   <programme start="20261220180000 +0000" stop="20261221180000 +0000" channel="NFL Game Pass 16">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261220180000 +0000" stop="20261221180000 +0000" channel="NFL Multi Screen / HDR 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261220180000 +0000" stop="20261220213000 +0000" channel="NFL Multi Screen / HDR 01">
+    <title lang="en">NO @ TB, MIA @ GB, ATL @ WAS, RedZone ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 21 Dec 5:00 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261220180000 +0000" stop="20261221180000 +0000" channel="NFL Multi Screen / HDR 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261220213000 +0000" stop="20261221180000 +0000" channel="NFL Multi Screen / HDR 01">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261220180000 +0000" stop="20261221180000 +0000" channel="NFL Multi Screen / HDR 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261220180000 +0000" stop="20261220213000 +0000" channel="NFL Multi Screen / HDR 02">
+    <title lang="en">CIN @ CAR, BAL @ PIT, NO @ TB, RedZone ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 21 Dec 5:00 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261220180000 +0000" stop="20261221180000 +0000" channel="NFL Multi Screen / HDR 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261220213000 +0000" stop="20261221180000 +0000" channel="NFL Multi Screen / HDR 02">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261220180000 +0000" stop="20261221180000 +0000" channel="NFL Multi Screen / HDR 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20261220180000 +0000" stop="20261220213000 +0000" channel="NFL Multi Screen / HDR 03">
+    <title lang="en">CIN @ CAR, NO @ TB, JAX @ HOU, IND @ TEN ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 21 Dec 5:00 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261220180000 +0000" stop="20261221180000 +0000" channel="NFL Multi Screen / HDR 06">
-    <title lang="en">No Event Today</title>
+  <programme start="20261220213000 +0000" stop="20261221180000 +0000" channel="NFL Multi Screen / HDR 03">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261220180000 +0000" stop="20261221180000 +0000" channel="NFL Multi Screen / HDR 07">
-    <title lang="en">No Event Today</title>
+  <programme start="20261220180000 +0000" stop="20261220213000 +0000" channel="NFL Multi Screen / HDR 04">
+    <title lang="en">BAL @ PIT, NO @ TB, JAX @ HOU, ATL @ WAS ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 21 Dec 5:00 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261220180000 +0000" stop="20261221180000 +0000" channel="NFL Multi Screen / HDR 08">
-    <title lang="en">No Event Today</title>
+  <programme start="20261220213000 +0000" stop="20261221180000 +0000" channel="NFL Multi Screen / HDR 04">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261220180000 +0000" stop="20261220213000 +0000" channel="NFL Multi Screen / HDR 05">
+    <title lang="en">CIN @ CAR, JAX @ HOU, MIA @ GB, RedZone ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 21 Dec 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261220213000 +0000" stop="20261221180000 +0000" channel="NFL Multi Screen / HDR 05">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261220180000 +0000" stop="20261220213000 +0000" channel="NFL Multi Screen / HDR 06">
+    <title lang="en">NO @ TB, JAX @ HOU, MIA @ GB, IND @ TEN ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 21 Dec 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261220213000 +0000" stop="20261221180000 +0000" channel="NFL Multi Screen / HDR 06">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261220180000 +0000" stop="20261220213000 +0000" channel="NFL Multi Screen / HDR 07">
+    <title lang="en">BAL @ PIT, MIA @ GB, IND @ TEN, RedZone ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 21 Dec 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261220213000 +0000" stop="20261221180000 +0000" channel="NFL Multi Screen / HDR 07">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261220180000 +0000" stop="20261220213000 +0000" channel="NFL Multi Screen / HDR 08">
+    <title lang="en">CIN @ CAR, BAL @ PIT, JAX @ HOU, RedZone ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 21 Dec 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261220213000 +0000" stop="20261221180000 +0000" channel="NFL Multi Screen / HDR 08">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261220180000 +0000" stop="20261221180000 +0000" channel="NFL Multi Screen / HDR 09">
     <title lang="en">No Event Today</title>
