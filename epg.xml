@@ -1365,7 +1365,7 @@
   </channel>
   <channel id="LIVE EVENT 01">
     <display-name>LIVE EVENT 01</display-name>
-    <display-name>LIVE EVENT 01 - 1pm Miller v Yoka</display-name>
+    <display-name>LIVE EVENT 01 - 7pm WWE Monday Night RAW</display-name>
   </channel>
   <channel id="LIVE EVENT 02">
     <display-name>LIVE EVENT 02</display-name>
@@ -4231,49 +4231,9 @@
   <programme start="20261221000000 +0000" stop="20261222000000 +0000" channel="Kayo AU 50">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261221000000 +0000" stop="20261221020000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Live in 18 hours</title>
-    <desc lang="en">Miller v Yoka starts Tue 22 Dec 5:00 AM</desc>
-  </programme>
-  <programme start="20261221020000 +0000" stop="20261221040000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Live in 16 hours</title>
-    <desc lang="en">Miller v Yoka starts Tue 22 Dec 5:00 AM</desc>
-  </programme>
-  <programme start="20261221040000 +0000" stop="20261221060000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Live in 14 hours</title>
-    <desc lang="en">Miller v Yoka starts Tue 22 Dec 5:00 AM</desc>
-  </programme>
-  <programme start="20261221060000 +0000" stop="20261221080000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Live in 12 hours</title>
-    <desc lang="en">Miller v Yoka starts Tue 22 Dec 5:00 AM</desc>
-  </programme>
-  <programme start="20261221080000 +0000" stop="20261221100000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Live in 10 hours</title>
-    <desc lang="en">Miller v Yoka starts Tue 22 Dec 5:00 AM</desc>
-  </programme>
-  <programme start="20261221100000 +0000" stop="20261221120000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Live in 8 hours</title>
-    <desc lang="en">Miller v Yoka starts Tue 22 Dec 5:00 AM</desc>
-  </programme>
-  <programme start="20261221120000 +0000" stop="20261221140000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Live in 6 hours</title>
-    <desc lang="en">Miller v Yoka starts Tue 22 Dec 5:00 AM</desc>
-  </programme>
-  <programme start="20261221140000 +0000" stop="20261221160000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Live in 4 hours</title>
-    <desc lang="en">Miller v Yoka starts Tue 22 Dec 5:00 AM</desc>
-  </programme>
-  <programme start="20261221160000 +0000" stop="20261221180000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Live in 2 hours</title>
-    <desc lang="en">Miller v Yoka starts Tue 22 Dec 5:00 AM</desc>
-  </programme>
-  <programme start="20261221180000 +0000" stop="20261221210000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Miller v Yoka ᴸᶦᵛᵉ</title>
-    <desc lang="en">Tue 22 Dec 5:00 AM</desc>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20261221210000 +0000" stop="20261222000000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Signing off</title>
+  <programme start="20261221000000 +0000" stop="20261222000000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Next: WWE Monday Night RAW</title>
+    <desc lang="en">WWE Monday Night RAW · Tue 22 Dec 11:00 AM</desc>
   </programme>
   <programme start="20261221000000 +0000" stop="20261221030000 +0000" channel="LIVE EVENT 02">
     <title lang="en">Bahamondes v Covington ᴸᶦᵛᵉ</title>
