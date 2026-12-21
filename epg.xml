@@ -1709,59 +1709,59 @@
   </channel>
   <channel id="NFL Game Pass 01">
     <display-name>NFL Game Pass 01</display-name>
-    <display-name>NFL Game Pass 01: NFL RedZone @ Dec 20 01:00 PM ET</display-name>
+    <display-name>NFL Game Pass 01: New England Patriots vs. Kansas City Chiefs @ 21 Dec 08:15 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 02">
     <display-name>NFL Game Pass 02</display-name>
-    <display-name>NFL Game Pass 02: Atlanta Falcons vs Washington Commanders @ Dec 20 01:00 PM ET</display-name>
+    <display-name>NFL Game Pass 02: [4K] New England Patriots vs. Kansas City Chiefs @ 21 Dec 08:15 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 03">
     <display-name>NFL Game Pass 03</display-name>
-    <display-name>NFL Game Pass 03: Baltimore Ravens vs Pittsburgh Steelers @ Dec 20 01:00 PM ET</display-name>
+    <display-name>NFL Game Pass 03: MNF Playbook with Next Gen Stats: New England Patriots vs. Kansas City Chiefs @ 21 Dec 08:15 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 04">
     <display-name>NFL Game Pass 04</display-name>
-    <display-name>NFL Game Pass 04: Cincinnati Bengals vs Carolina Panthers @ Dec 20 01:00 PM ET</display-name>
+    <display-name>NFL Game Pass 04: MNF with Peyton and Eli-New England Patriots vs. Kansas City Chiefs @ 21 Dec 08:15 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 05">
     <display-name>NFL Game Pass 05</display-name>
-    <display-name>NFL Game Pass 05: Cleveland Browns vs New York Giants @ Dec 20 01:00 PM ET</display-name>
+    <display-name>NFL Game Pass 05: MNF Field Pass with The Pat McAfee Show-New England Patriots vs. Kansas City Chiefs @ 21 Dec 08:15 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 06">
     <display-name>NFL Game Pass 06</display-name>
-    <display-name>NFL Game Pass 06: Indianapolis Colts vs Tennessee Titans @ Dec 20 01:00 PM ET</display-name>
+    <display-name>NFL Game Pass 06: NO EVENT</display-name>
   </channel>
   <channel id="NFL Game Pass 07">
     <display-name>NFL Game Pass 07</display-name>
-    <display-name>NFL Game Pass 07: Jacksonville Jaguars vs Houston Texans @ Dec 20 01:00 PM ET</display-name>
+    <display-name>NFL Game Pass 07: NO EVENT</display-name>
   </channel>
   <channel id="NFL Game Pass 08">
     <display-name>NFL Game Pass 08</display-name>
-    <display-name>NFL Game Pass 08: Miami Dolphins vs Green Bay Packers @ Dec 20 01:00 PM ET</display-name>
+    <display-name>NFL Game Pass 08: NO EVENT</display-name>
   </channel>
   <channel id="NFL Game Pass 09">
     <display-name>NFL Game Pass 09</display-name>
-    <display-name>NFL Game Pass 09: New Orleans Saints vs Tampa Bay Buccaneers @ Dec 20 01:00 PM ET</display-name>
+    <display-name>NFL Game Pass 09: NO EVENT</display-name>
   </channel>
   <channel id="NFL Game Pass 10">
     <display-name>NFL Game Pass 10</display-name>
-    <display-name>NFL Game Pass 10: New York Jets vs Arizona Cardinals @ Dec 20 04:05 PM ET</display-name>
+    <display-name>NFL Game Pass 10: NO EVENT</display-name>
   </channel>
   <channel id="NFL Game Pass 11">
     <display-name>NFL Game Pass 11</display-name>
-    <display-name>NFL Game Pass 11: Dallas Cowboys vs Los Angeles Rams @ Dec 20 04:25 PM ET</display-name>
+    <display-name>NFL Game Pass 11: NO EVENT</display-name>
   </channel>
   <channel id="NFL Game Pass 12">
     <display-name>NFL Game Pass 12</display-name>
-    <display-name>NFL Game Pass 12: Denver Broncos vs Las Vegas Raiders @ Dec 20 04:25 PM ET</display-name>
+    <display-name>NFL Game Pass 12: NO EVENT</display-name>
   </channel>
   <channel id="NFL Game Pass 13">
     <display-name>NFL Game Pass 13</display-name>
-    <display-name>NFL Game Pass 13: Detroit Lions vs Minnesota Vikings @ Dec 20 08:20 PM ET</display-name>
+    <display-name>NFL Game Pass 13: NO EVENT</display-name>
   </channel>
   <channel id="NFL Game Pass 14">
     <display-name>NFL Game Pass 14</display-name>
-    <display-name>NFL Game Pass 14: [4K] Detroit Lions vs Minnesota Vikings @ Dec 20 08:20 PM ET</display-name>
+    <display-name>NFL Game Pass 14: NO EVENT</display-name>
   </channel>
   <channel id="NFL Game Pass 15">
     <display-name>NFL Game Pass 15</display-name>
@@ -5599,20 +5599,165 @@
   <programme start="20261221140000 +0000" stop="20261222140000 +0000" channel="NBA League Pass 30">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261221140000 +0000" stop="20261222140000 +0000" channel="NFL Game Pass 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261221140000 +0000" stop="20261221151500 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">New England Patriots vs. Kansas City Chiefs starts Tue 22 Dec 12:15 PM</desc>
   </programme>
-  <programme start="20261221140000 +0000" stop="20261222140000 +0000" channel="NFL Game Pass 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261221151500 +0000" stop="20261221171500 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">New England Patriots vs. Kansas City Chiefs starts Tue 22 Dec 12:15 PM</desc>
   </programme>
-  <programme start="20261221140000 +0000" stop="20261222140000 +0000" channel="NFL Game Pass 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261221171500 +0000" stop="20261221191500 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">New England Patriots vs. Kansas City Chiefs starts Tue 22 Dec 12:15 PM</desc>
   </programme>
-  <programme start="20261221140000 +0000" stop="20261222140000 +0000" channel="NFL Game Pass 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261221191500 +0000" stop="20261221211500 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">New England Patriots vs. Kansas City Chiefs starts Tue 22 Dec 12:15 PM</desc>
   </programme>
-  <programme start="20261221140000 +0000" stop="20261222140000 +0000" channel="NFL Game Pass 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20261221211500 +0000" stop="20261221231500 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">New England Patriots vs. Kansas City Chiefs starts Tue 22 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261221231500 +0000" stop="20261222011500 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">New England Patriots vs. Kansas City Chiefs starts Tue 22 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261222011500 +0000" stop="20261222044500 +0000" channel="NFL Game Pass 01">
+    <title lang="en">New England Patriots vs. Kansas City Chiefs ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 22 Dec 12:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261222044500 +0000" stop="20261222140000 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261221140000 +0000" stop="20261221151500 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">[4K] New England Patriots vs. Kansas City Chiefs starts Tue 22 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261221151500 +0000" stop="20261221171500 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">[4K] New England Patriots vs. Kansas City Chiefs starts Tue 22 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261221171500 +0000" stop="20261221191500 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">[4K] New England Patriots vs. Kansas City Chiefs starts Tue 22 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261221191500 +0000" stop="20261221211500 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">[4K] New England Patriots vs. Kansas City Chiefs starts Tue 22 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261221211500 +0000" stop="20261221231500 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">[4K] New England Patriots vs. Kansas City Chiefs starts Tue 22 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261221231500 +0000" stop="20261222011500 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">[4K] New England Patriots vs. Kansas City Chiefs starts Tue 22 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261222011500 +0000" stop="20261222044500 +0000" channel="NFL Game Pass 02">
+    <title lang="en">[4K] New England Patriots vs. Kansas City Chiefs ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 22 Dec 12:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261222044500 +0000" stop="20261222140000 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261221140000 +0000" stop="20261221151500 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">MNF Playbook with Next Gen Stats: New England Patriots vs. Kansas City Chiefs starts Tue 22 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261221151500 +0000" stop="20261221171500 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">MNF Playbook with Next Gen Stats: New England Patriots vs. Kansas City Chiefs starts Tue 22 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261221171500 +0000" stop="20261221191500 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">MNF Playbook with Next Gen Stats: New England Patriots vs. Kansas City Chiefs starts Tue 22 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261221191500 +0000" stop="20261221211500 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">MNF Playbook with Next Gen Stats: New England Patriots vs. Kansas City Chiefs starts Tue 22 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261221211500 +0000" stop="20261221231500 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">MNF Playbook with Next Gen Stats: New England Patriots vs. Kansas City Chiefs starts Tue 22 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261221231500 +0000" stop="20261222011500 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">MNF Playbook with Next Gen Stats: New England Patriots vs. Kansas City Chiefs starts Tue 22 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261222011500 +0000" stop="20261222044500 +0000" channel="NFL Game Pass 03">
+    <title lang="en">MNF Playbook with Next Gen Stats: New England Patriots vs. Kansas City Chiefs ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 22 Dec 12:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261222044500 +0000" stop="20261222140000 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261221140000 +0000" stop="20261221151500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">MNF with Peyton and Eli-New England Patriots vs. Kansas City Chiefs starts Tue 22 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261221151500 +0000" stop="20261221171500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">MNF with Peyton and Eli-New England Patriots vs. Kansas City Chiefs starts Tue 22 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261221171500 +0000" stop="20261221191500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">MNF with Peyton and Eli-New England Patriots vs. Kansas City Chiefs starts Tue 22 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261221191500 +0000" stop="20261221211500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">MNF with Peyton and Eli-New England Patriots vs. Kansas City Chiefs starts Tue 22 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261221211500 +0000" stop="20261221231500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">MNF with Peyton and Eli-New England Patriots vs. Kansas City Chiefs starts Tue 22 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261221231500 +0000" stop="20261222011500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">MNF with Peyton and Eli-New England Patriots vs. Kansas City Chiefs starts Tue 22 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261222011500 +0000" stop="20261222044500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">MNF with Peyton and Eli-New England Patriots vs. Kansas City Chiefs ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 22 Dec 12:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261222044500 +0000" stop="20261222140000 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261221140000 +0000" stop="20261221151500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">MNF Field Pass with The Pat McAfee Show-New England Patriots vs. Kansas City Chiefs starts Tue 22 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261221151500 +0000" stop="20261221171500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">MNF Field Pass with The Pat McAfee Show-New England Patriots vs. Kansas City Chiefs starts Tue 22 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261221171500 +0000" stop="20261221191500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">MNF Field Pass with The Pat McAfee Show-New England Patriots vs. Kansas City Chiefs starts Tue 22 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261221191500 +0000" stop="20261221211500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">MNF Field Pass with The Pat McAfee Show-New England Patriots vs. Kansas City Chiefs starts Tue 22 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261221211500 +0000" stop="20261221231500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">MNF Field Pass with The Pat McAfee Show-New England Patriots vs. Kansas City Chiefs starts Tue 22 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261221231500 +0000" stop="20261222011500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">MNF Field Pass with The Pat McAfee Show-New England Patriots vs. Kansas City Chiefs starts Tue 22 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261222011500 +0000" stop="20261222044500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">MNF Field Pass with The Pat McAfee Show-New England Patriots vs. Kansas City Chiefs ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 22 Dec 12:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261222044500 +0000" stop="20261222140000 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261221140000 +0000" stop="20261222140000 +0000" channel="NFL Game Pass 06">
     <title lang="en">No Event Today</title>
