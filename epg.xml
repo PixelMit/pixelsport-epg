@@ -2109,43 +2109,43 @@
   </channel>
   <channel id="Paramount+ 01">
     <display-name>Paramount+ 01</display-name>
-    <display-name>Paramount+ 01: Serie A: Fiorentina vs. Bologna @ 20 Dec 07:20 AM ET</display-name>
+    <display-name>Paramount+ 01: cbssportshq: Morning Boxscore @ 21 Dec 10:00 AM ET</display-name>
   </channel>
   <channel id="Paramount+ 02">
     <display-name>Paramount+ 02</display-name>
-    <display-name>Paramount+ 02: Barclays Women's Super League: Man. City vs. Everton @ 20 Dec 07:50 AM ET</display-name>
+    <display-name>Paramount+ 02: cbssportshq: What 2 Watch @ 21 Dec 12:00 PM ET</display-name>
   </channel>
   <channel id="Paramount+ 03">
     <display-name>Paramount+ 03</display-name>
-    <display-name>Paramount+ 03: Barclays Women's Super League: Charlton Athletic vs. Arsenal @ 20 Dec 07:50 AM ET</display-name>
+    <display-name>Paramount+ 03: cbssportshq: Just Football @ 21 Dec 01:00 PM ET</display-name>
   </channel>
   <channel id="Paramount+ 04">
     <display-name>Paramount+ 04</display-name>
-    <display-name>Paramount+ 04: Scottish Professional Football League: Aberdeen vs. Celtic @ 20 Dec 07:55 AM ET</display-name>
+    <display-name>Paramount+ 04: cbssportshq: College Football Insiders @ 21 Dec 03:00 PM ET</display-name>
   </channel>
   <channel id="Paramount+ 05">
     <display-name>Paramount+ 05</display-name>
-    <display-name>Paramount+ 05: Serie A: Torino vs. Cagliari @ 20 Dec 09:50 AM ET</display-name>
+    <display-name>Paramount+ 05: cbssportshq: This Just In @ 21 Dec 04:00 PM ET</display-name>
   </channel>
   <channel id="Paramount+ 06">
     <display-name>Paramount+ 06</display-name>
-    <display-name>Paramount+ 06: Serie A: Venezia vs. Monza @ 20 Dec 09:50 AM ET</display-name>
+    <display-name>Paramount+ 06: cbssportshq: CBS Sports HQ Spotlight @ 21 Dec 05:00 PM ET</display-name>
   </channel>
   <channel id="Paramount+ 07">
     <display-name>Paramount+ 07</display-name>
-    <display-name>Paramount+ 07: Barclays Women's Super League: Liverpool vs. Crystal Palace @ 20 Dec 09:50 AM ET</display-name>
+    <display-name>Paramount+ 07: cbssportshq: Primetime Pregame LIVE @ 21 Dec 07:00 PM ET</display-name>
   </channel>
   <channel id="Paramount+ 08">
     <display-name>Paramount+ 08</display-name>
-    <display-name>Paramount+ 08: Barclays Women's Super League: West Ham United vs. Birmingham City @ 20 Dec 09:50 AM ET</display-name>
+    <display-name>Paramount+ 08: Concacaf Champions Cup: Concacaf Champions Cup Draw @ 21 Dec 08:00 PM ET</display-name>
   </channel>
   <channel id="Paramount+ 09">
     <display-name>Paramount+ 09</display-name>
-    <display-name>Paramount+ 09: Barclays Women's Super League: Man. United vs. Tottenham @ 20 Dec 10:00 AM ET</display-name>
+    <display-name>Paramount+ 09: Concacaf Champions Cup: Concacaf Champions Cup Draw - Spanish @ 21 Dec 08:00 PM ET</display-name>
   </channel>
   <channel id="Paramount+ 10">
     <display-name>Paramount+ 10</display-name>
-    <display-name>Paramount+ 10: Scottish Professional Football League: Rangers vs. Heart of Midlothian @ 20 Dec 10:25 AM ET</display-name>
+    <display-name>Paramount+ 10: cbssportshq: Scoreboard &amp; Highlights @ 21 Dec 09:00 PM ET</display-name>
   </channel>
   <channel id="Paramount+ 100">
     <display-name>Paramount+ 100</display-name>
@@ -2153,31 +2153,31 @@
   </channel>
   <channel id="Paramount+ 11">
     <display-name>Paramount+ 11</display-name>
-    <display-name>Paramount+ 11: cbssportshq: The NFL Today + @ 20 Dec 11:00 AM ET</display-name>
+    <display-name>Paramount+ 11: NO EVENT</display-name>
   </channel>
   <channel id="Paramount+ 12">
     <display-name>Paramount+ 12</display-name>
-    <display-name>Paramount+ 12: Serie A: Genoa vs. Udinese @ 20 Dec 12:50 PM ET</display-name>
+    <display-name>Paramount+ 12: NO EVENT</display-name>
   </channel>
   <channel id="Paramount+ 13">
     <display-name>Paramount+ 13</display-name>
-    <display-name>Paramount+ 13: cbssportshq: Gameday Pregame @ 20 Dec 01:00 PM ET</display-name>
+    <display-name>Paramount+ 13: NO EVENT</display-name>
   </channel>
   <channel id="Paramount+ 14">
     <display-name>Paramount+ 14</display-name>
-    <display-name>Paramount+ 14: cbssportshq: HQ Gameday Scoreboard @ 20 Dec 02:00 PM ET</display-name>
+    <display-name>Paramount+ 14: NO EVENT</display-name>
   </channel>
   <channel id="Paramount+ 15">
     <display-name>Paramount+ 15</display-name>
-    <display-name>Paramount+ 15: Serie A: Atalanta vs. Napoli @ 20 Dec 03:00 PM ET</display-name>
+    <display-name>Paramount+ 15: NO EVENT</display-name>
   </channel>
   <channel id="Paramount+ 16">
     <display-name>Paramount+ 16</display-name>
-    <display-name>Paramount+ 16: PBR: Unleash The Beast: PBR Chicago Day 2 @ 20 Dec 04:00 PM ET</display-name>
+    <display-name>Paramount+ 16: NO EVENT</display-name>
   </channel>
   <channel id="Paramount+ 17">
     <display-name>Paramount+ 17</display-name>
-    <display-name>Paramount+ 17: cbssportshq: The Postgame @ 20 Dec 08:00 PM ET</display-name>
+    <display-name>Paramount+ 17: NO EVENT</display-name>
   </channel>
   <channel id="Paramount+ 18">
     <display-name>Paramount+ 18</display-name>
@@ -4552,35 +4552,281 @@
   <programme start="20261221120000 +0000" stop="20261222120000 +0000" channel="PPV EVENT 40">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261221120000 +0000" stop="20261222120000 +0000" channel="Paramount+ 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261221120000 +0000" stop="20261221130000 +0000" channel="Paramount+ 01">
+    <title lang="en">Live in 3 hours</title>
+    <desc lang="en">cbssportshq: Morning Boxscore starts Tue 22 Dec 2:00 AM</desc>
   </programme>
-  <programme start="20261221120000 +0000" stop="20261222120000 +0000" channel="Paramount+ 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261221130000 +0000" stop="20261221150000 +0000" channel="Paramount+ 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">cbssportshq: Morning Boxscore starts Tue 22 Dec 2:00 AM</desc>
   </programme>
-  <programme start="20261221120000 +0000" stop="20261222120000 +0000" channel="Paramount+ 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261221150000 +0000" stop="20261221183000 +0000" channel="Paramount+ 01">
+    <title lang="en">cbssportshq: Morning Boxscore ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 22 Dec 2:00 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261221120000 +0000" stop="20261222120000 +0000" channel="Paramount+ 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261221183000 +0000" stop="20261222120000 +0000" channel="Paramount+ 01">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261221120000 +0000" stop="20261222120000 +0000" channel="Paramount+ 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20261221120000 +0000" stop="20261221130000 +0000" channel="Paramount+ 02">
+    <title lang="en">Live in 5 hours</title>
+    <desc lang="en">cbssportshq: What 2 Watch starts Tue 22 Dec 4:00 AM</desc>
   </programme>
-  <programme start="20261221120000 +0000" stop="20261222120000 +0000" channel="Paramount+ 06">
-    <title lang="en">No Event Today</title>
+  <programme start="20261221130000 +0000" stop="20261221150000 +0000" channel="Paramount+ 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">cbssportshq: What 2 Watch starts Tue 22 Dec 4:00 AM</desc>
   </programme>
-  <programme start="20261221120000 +0000" stop="20261222120000 +0000" channel="Paramount+ 07">
-    <title lang="en">No Event Today</title>
+  <programme start="20261221150000 +0000" stop="20261221170000 +0000" channel="Paramount+ 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">cbssportshq: What 2 Watch starts Tue 22 Dec 4:00 AM</desc>
   </programme>
-  <programme start="20261221120000 +0000" stop="20261222120000 +0000" channel="Paramount+ 08">
-    <title lang="en">No Event Today</title>
+  <programme start="20261221170000 +0000" stop="20261221203000 +0000" channel="Paramount+ 02">
+    <title lang="en">cbssportshq: What 2 Watch ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 22 Dec 4:00 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261221120000 +0000" stop="20261222120000 +0000" channel="Paramount+ 09">
-    <title lang="en">No Event Today</title>
+  <programme start="20261221203000 +0000" stop="20261222120000 +0000" channel="Paramount+ 02">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261221120000 +0000" stop="20261222120000 +0000" channel="Paramount+ 10">
-    <title lang="en">No Event Today</title>
+  <programme start="20261221120000 +0000" stop="20261221140000 +0000" channel="Paramount+ 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">cbssportshq: Just Football starts Tue 22 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261221140000 +0000" stop="20261221160000 +0000" channel="Paramount+ 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">cbssportshq: Just Football starts Tue 22 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261221160000 +0000" stop="20261221180000 +0000" channel="Paramount+ 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">cbssportshq: Just Football starts Tue 22 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261221180000 +0000" stop="20261221213000 +0000" channel="Paramount+ 03">
+    <title lang="en">cbssportshq: Just Football ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 22 Dec 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261221213000 +0000" stop="20261222120000 +0000" channel="Paramount+ 03">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261221120000 +0000" stop="20261221140000 +0000" channel="Paramount+ 04">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">cbssportshq: College Football Insiders starts Tue 22 Dec 7:00 AM</desc>
+  </programme>
+  <programme start="20261221140000 +0000" stop="20261221160000 +0000" channel="Paramount+ 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">cbssportshq: College Football Insiders starts Tue 22 Dec 7:00 AM</desc>
+  </programme>
+  <programme start="20261221160000 +0000" stop="20261221180000 +0000" channel="Paramount+ 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">cbssportshq: College Football Insiders starts Tue 22 Dec 7:00 AM</desc>
+  </programme>
+  <programme start="20261221180000 +0000" stop="20261221200000 +0000" channel="Paramount+ 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">cbssportshq: College Football Insiders starts Tue 22 Dec 7:00 AM</desc>
+  </programme>
+  <programme start="20261221200000 +0000" stop="20261221233000 +0000" channel="Paramount+ 04">
+    <title lang="en">cbssportshq: College Football Insiders ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 22 Dec 7:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261221233000 +0000" stop="20261222120000 +0000" channel="Paramount+ 04">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261221120000 +0000" stop="20261221130000 +0000" channel="Paramount+ 05">
+    <title lang="en">Live in 9 hours</title>
+    <desc lang="en">cbssportshq: This Just In starts Tue 22 Dec 8:00 AM</desc>
+  </programme>
+  <programme start="20261221130000 +0000" stop="20261221150000 +0000" channel="Paramount+ 05">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">cbssportshq: This Just In starts Tue 22 Dec 8:00 AM</desc>
+  </programme>
+  <programme start="20261221150000 +0000" stop="20261221170000 +0000" channel="Paramount+ 05">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">cbssportshq: This Just In starts Tue 22 Dec 8:00 AM</desc>
+  </programme>
+  <programme start="20261221170000 +0000" stop="20261221190000 +0000" channel="Paramount+ 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">cbssportshq: This Just In starts Tue 22 Dec 8:00 AM</desc>
+  </programme>
+  <programme start="20261221190000 +0000" stop="20261221210000 +0000" channel="Paramount+ 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">cbssportshq: This Just In starts Tue 22 Dec 8:00 AM</desc>
+  </programme>
+  <programme start="20261221210000 +0000" stop="20261222003000 +0000" channel="Paramount+ 05">
+    <title lang="en">cbssportshq: This Just In ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 22 Dec 8:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261222003000 +0000" stop="20261222120000 +0000" channel="Paramount+ 05">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261221120000 +0000" stop="20261221140000 +0000" channel="Paramount+ 06">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">cbssportshq: CBS Sports HQ Spotlight starts Tue 22 Dec 9:00 AM</desc>
+  </programme>
+  <programme start="20261221140000 +0000" stop="20261221160000 +0000" channel="Paramount+ 06">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">cbssportshq: CBS Sports HQ Spotlight starts Tue 22 Dec 9:00 AM</desc>
+  </programme>
+  <programme start="20261221160000 +0000" stop="20261221180000 +0000" channel="Paramount+ 06">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">cbssportshq: CBS Sports HQ Spotlight starts Tue 22 Dec 9:00 AM</desc>
+  </programme>
+  <programme start="20261221180000 +0000" stop="20261221200000 +0000" channel="Paramount+ 06">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">cbssportshq: CBS Sports HQ Spotlight starts Tue 22 Dec 9:00 AM</desc>
+  </programme>
+  <programme start="20261221200000 +0000" stop="20261221220000 +0000" channel="Paramount+ 06">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">cbssportshq: CBS Sports HQ Spotlight starts Tue 22 Dec 9:00 AM</desc>
+  </programme>
+  <programme start="20261221220000 +0000" stop="20261222013000 +0000" channel="Paramount+ 06">
+    <title lang="en">cbssportshq: CBS Sports HQ Spotlight ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 22 Dec 9:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261222013000 +0000" stop="20261222120000 +0000" channel="Paramount+ 06">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261221120000 +0000" stop="20261221140000 +0000" channel="Paramount+ 07">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">cbssportshq: Primetime Pregame LIVE starts Tue 22 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261221140000 +0000" stop="20261221160000 +0000" channel="Paramount+ 07">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">cbssportshq: Primetime Pregame LIVE starts Tue 22 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261221160000 +0000" stop="20261221180000 +0000" channel="Paramount+ 07">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">cbssportshq: Primetime Pregame LIVE starts Tue 22 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261221180000 +0000" stop="20261221200000 +0000" channel="Paramount+ 07">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">cbssportshq: Primetime Pregame LIVE starts Tue 22 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261221200000 +0000" stop="20261221220000 +0000" channel="Paramount+ 07">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">cbssportshq: Primetime Pregame LIVE starts Tue 22 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261221220000 +0000" stop="20261222000000 +0000" channel="Paramount+ 07">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">cbssportshq: Primetime Pregame LIVE starts Tue 22 Dec 11:00 AM</desc>
+  </programme>
+  <programme start="20261222000000 +0000" stop="20261222033000 +0000" channel="Paramount+ 07">
+    <title lang="en">cbssportshq: Primetime Pregame LIVE ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 22 Dec 11:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261222033000 +0000" stop="20261222120000 +0000" channel="Paramount+ 07">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261221120000 +0000" stop="20261221130000 +0000" channel="Paramount+ 08">
+    <title lang="en">Live in 13 hours</title>
+    <desc lang="en">Concacaf Champions Cup: Concacaf Champions Cup Draw starts Tue 22 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261221130000 +0000" stop="20261221150000 +0000" channel="Paramount+ 08">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Concacaf Champions Cup: Concacaf Champions Cup Draw starts Tue 22 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261221150000 +0000" stop="20261221170000 +0000" channel="Paramount+ 08">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Concacaf Champions Cup: Concacaf Champions Cup Draw starts Tue 22 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261221170000 +0000" stop="20261221190000 +0000" channel="Paramount+ 08">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Concacaf Champions Cup: Concacaf Champions Cup Draw starts Tue 22 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261221190000 +0000" stop="20261221210000 +0000" channel="Paramount+ 08">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Concacaf Champions Cup: Concacaf Champions Cup Draw starts Tue 22 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261221210000 +0000" stop="20261221230000 +0000" channel="Paramount+ 08">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Concacaf Champions Cup: Concacaf Champions Cup Draw starts Tue 22 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261221230000 +0000" stop="20261222010000 +0000" channel="Paramount+ 08">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Concacaf Champions Cup: Concacaf Champions Cup Draw starts Tue 22 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261222010000 +0000" stop="20261222043000 +0000" channel="Paramount+ 08">
+    <title lang="en">Concacaf Champions Cup: Concacaf Champions Cup Draw ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 22 Dec 12:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261222043000 +0000" stop="20261222120000 +0000" channel="Paramount+ 08">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261221120000 +0000" stop="20261221130000 +0000" channel="Paramount+ 09">
+    <title lang="en">Live in 13 hours</title>
+    <desc lang="en">Concacaf Champions Cup: Concacaf Champions Cup Draw starts Tue 22 Dec 12:00 PM · Spanish</desc>
+  </programme>
+  <programme start="20261221130000 +0000" stop="20261221150000 +0000" channel="Paramount+ 09">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Concacaf Champions Cup: Concacaf Champions Cup Draw starts Tue 22 Dec 12:00 PM · Spanish</desc>
+  </programme>
+  <programme start="20261221150000 +0000" stop="20261221170000 +0000" channel="Paramount+ 09">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Concacaf Champions Cup: Concacaf Champions Cup Draw starts Tue 22 Dec 12:00 PM · Spanish</desc>
+  </programme>
+  <programme start="20261221170000 +0000" stop="20261221190000 +0000" channel="Paramount+ 09">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Concacaf Champions Cup: Concacaf Champions Cup Draw starts Tue 22 Dec 12:00 PM · Spanish</desc>
+  </programme>
+  <programme start="20261221190000 +0000" stop="20261221210000 +0000" channel="Paramount+ 09">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Concacaf Champions Cup: Concacaf Champions Cup Draw starts Tue 22 Dec 12:00 PM · Spanish</desc>
+  </programme>
+  <programme start="20261221210000 +0000" stop="20261221230000 +0000" channel="Paramount+ 09">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Concacaf Champions Cup: Concacaf Champions Cup Draw starts Tue 22 Dec 12:00 PM · Spanish</desc>
+  </programme>
+  <programme start="20261221230000 +0000" stop="20261222010000 +0000" channel="Paramount+ 09">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Concacaf Champions Cup: Concacaf Champions Cup Draw starts Tue 22 Dec 12:00 PM · Spanish</desc>
+  </programme>
+  <programme start="20261222010000 +0000" stop="20261222043000 +0000" channel="Paramount+ 09">
+    <title lang="en">Concacaf Champions Cup: Concacaf Champions Cup Draw ᴸᶦᵛᵉ</title>
+    <desc lang="en">Spanish · Tue 22 Dec 12:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261222043000 +0000" stop="20261222120000 +0000" channel="Paramount+ 09">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261221120000 +0000" stop="20261221140000 +0000" channel="Paramount+ 10">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">cbssportshq: Scoreboard &amp; Highlights starts Tue 22 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261221140000 +0000" stop="20261221160000 +0000" channel="Paramount+ 10">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">cbssportshq: Scoreboard &amp; Highlights starts Tue 22 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261221160000 +0000" stop="20261221180000 +0000" channel="Paramount+ 10">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">cbssportshq: Scoreboard &amp; Highlights starts Tue 22 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261221180000 +0000" stop="20261221200000 +0000" channel="Paramount+ 10">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">cbssportshq: Scoreboard &amp; Highlights starts Tue 22 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261221200000 +0000" stop="20261221220000 +0000" channel="Paramount+ 10">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">cbssportshq: Scoreboard &amp; Highlights starts Tue 22 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261221220000 +0000" stop="20261222000000 +0000" channel="Paramount+ 10">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">cbssportshq: Scoreboard &amp; Highlights starts Tue 22 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261222000000 +0000" stop="20261222020000 +0000" channel="Paramount+ 10">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">cbssportshq: Scoreboard &amp; Highlights starts Tue 22 Dec 1:00 PM</desc>
+  </programme>
+  <programme start="20261222020000 +0000" stop="20261222053000 +0000" channel="Paramount+ 10">
+    <title lang="en">cbssportshq: Scoreboard &amp; Highlights ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 22 Dec 1:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261222053000 +0000" stop="20261222120000 +0000" channel="Paramount+ 10">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261221120000 +0000" stop="20261222120000 +0000" channel="Paramount+ 100">
     <title lang="en">No Event Today</title>
