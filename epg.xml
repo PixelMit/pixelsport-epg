@@ -2509,7 +2509,7 @@
   </channel>
   <channel id="Paramount+ AU 01">
     <display-name>Paramount+ AU 01</display-name>
-    <display-name>Paramount+ AU 01: Macarthur FC vs. Central Coast Mariners @ 21 Dec 07:00 PM Sydney</display-name>
+    <display-name>Paramount+ AU 01: NO EVENT</display-name>
   </channel>
   <channel id="Paramount+ AU 02">
     <display-name>Paramount+ AU 02</display-name>
@@ -2709,35 +2709,35 @@
   </channel>
   <channel id="Stan AU 01">
     <display-name>Stan AU 01</display-name>
-    <display-name>Stan AU 01: Charlton Athletic v Arsenal - WSL 2026/27 @ 20 Dec 10:50 PM Sydney</display-name>
+    <display-name>Stan AU 01: Chelsea v Aston Villa - Premier League Matchweek 16 2026/2027 @ 22 Dec 06:30 AM Sydney</display-name>
   </channel>
   <channel id="Stan AU 02">
     <display-name>Stan AU 02</display-name>
-    <display-name>Stan AU 02: Brighton &amp; Hove Albion v Ipswich Town - Premier League Matchweek 16 2026/2027 @ 21 Dec 12:50 AM Sydney</display-name>
+    <display-name>Stan AU 02: NO EVENT</display-name>
   </channel>
   <channel id="Stan AU 03">
     <display-name>Stan AU 03</display-name>
-    <display-name>Stan AU 03: Nottingham Forest v Everton - Premier League Matchweek 16 2026/2027 @ 21 Dec 12:50 AM Sydney</display-name>
+    <display-name>Stan AU 03: NO EVENT</display-name>
   </channel>
   <channel id="Stan AU 04">
     <display-name>Stan AU 04</display-name>
-    <display-name>Stan AU 04: Sunderland v Crystal Palace - Premier League Matchweek 16 2026/2027 @ 21 Dec 12:50 AM Sydney</display-name>
+    <display-name>Stan AU 04: NO EVENT</display-name>
   </channel>
   <channel id="Stan AU 05">
     <display-name>Stan AU 05</display-name>
-    <display-name>Stan AU 05: Manchester United v Tottenham Hotspur - WSL 2026/27 @ 21 Dec 01:20 AM Sydney</display-name>
+    <display-name>Stan AU 05: NO EVENT</display-name>
   </channel>
   <channel id="Stan AU 06">
     <display-name>Stan AU 06</display-name>
-    <display-name>Stan AU 06: Bristol v Harlequins - PREM Rugby Round 7 2026/27 @ 21 Dec 01:55 AM Sydney</display-name>
+    <display-name>Stan AU 06: NO EVENT</display-name>
   </channel>
   <channel id="Stan AU 07">
     <display-name>Stan AU 07</display-name>
-    <display-name>Stan AU 07: Arsenal v Manchester United - Premier League Matchweek 16 2026/2027 @ 21 Dec 03:20 AM Sydney</display-name>
+    <display-name>Stan AU 07: NO EVENT</display-name>
   </channel>
   <channel id="Stan AU 08">
     <display-name>Stan AU 08</display-name>
-    <display-name>Stan AU 08: PL Weekend Wrap: Matchweek 16 - Dec 21 @ 21 Dec 06:00 AM Sydney</display-name>
+    <display-name>Stan AU 08: NO EVENT</display-name>
   </channel>
   <channel id="Stan AU 09">
     <display-name>Stan AU 09</display-name>
@@ -6406,7 +6406,7 @@
     <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261221140000 +0000" stop="20261222140000 +0000" channel="Paramount+ AU 01">
-    <title lang="en">Signing off</title>
+    <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261221140000 +0000" stop="20261222140000 +0000" channel="Paramount+ AU 02">
     <title lang="en">No Event Today</title>
@@ -6555,8 +6555,25 @@
   <programme start="20261221140000 +0000" stop="20261222140000 +0000" channel="Paramount+ AU 50">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261221140000 +0000" stop="20261222140000 +0000" channel="Stan AU 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261221140000 +0000" stop="20261221153000 +0000" channel="Stan AU 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Chelsea v Aston Villa starts Tue 22 Dec 6:30 AM · Premier League Matchweek 16 2026/2027</desc>
+  </programme>
+  <programme start="20261221153000 +0000" stop="20261221173000 +0000" channel="Stan AU 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Chelsea v Aston Villa starts Tue 22 Dec 6:30 AM · Premier League Matchweek 16 2026/2027</desc>
+  </programme>
+  <programme start="20261221173000 +0000" stop="20261221193000 +0000" channel="Stan AU 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Chelsea v Aston Villa starts Tue 22 Dec 6:30 AM · Premier League Matchweek 16 2026/2027</desc>
+  </programme>
+  <programme start="20261221193000 +0000" stop="20261221212500 +0000" channel="Stan AU 01">
+    <title lang="en">Chelsea v Aston Villa ᴸᶦᵛᵉ</title>
+    <desc lang="en">Premier League Matchweek 16 2026/2027 · Tue 22 Dec 6:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261221212500 +0000" stop="20261222140000 +0000" channel="Stan AU 01">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261221140000 +0000" stop="20261222140000 +0000" channel="Stan AU 02">
     <title lang="en">No Event Today</title>
