@@ -1369,11 +1369,11 @@
   </channel>
   <channel id="LIVE EVENT 02">
     <display-name>LIVE EVENT 02</display-name>
-    <display-name>LIVE EVENT 02 - 7pm Bahamondes v Covington</display-name>
+    <display-name>LIVE EVENT 02 - NO EVENT</display-name>
   </channel>
   <channel id="LIVE EVENT 03">
     <display-name>LIVE EVENT 03</display-name>
-    <display-name>LIVE EVENT 03 - 7pm GCW For All The Dogs</display-name>
+    <display-name>LIVE EVENT 03 - NO EVENT</display-name>
   </channel>
   <channel id="LIVE EVENT 04">
     <display-name>LIVE EVENT 04</display-name>
@@ -4098,101 +4098,11 @@
   <programme start="20261222030000 +0000" stop="20261222040000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261221040000 +0000" stop="20261221060000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 20 hours</title>
-    <desc lang="en">Bahamondes v Covington starts Tue 22 Dec 11:00 AM</desc>
+  <programme start="20261221040000 +0000" stop="20261222040000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261221060000 +0000" stop="20261221080000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 18 hours</title>
-    <desc lang="en">Bahamondes v Covington starts Tue 22 Dec 11:00 AM</desc>
-  </programme>
-  <programme start="20261221080000 +0000" stop="20261221100000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 16 hours</title>
-    <desc lang="en">Bahamondes v Covington starts Tue 22 Dec 11:00 AM</desc>
-  </programme>
-  <programme start="20261221100000 +0000" stop="20261221120000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 14 hours</title>
-    <desc lang="en">Bahamondes v Covington starts Tue 22 Dec 11:00 AM</desc>
-  </programme>
-  <programme start="20261221120000 +0000" stop="20261221140000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 12 hours</title>
-    <desc lang="en">Bahamondes v Covington starts Tue 22 Dec 11:00 AM</desc>
-  </programme>
-  <programme start="20261221140000 +0000" stop="20261221160000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 10 hours</title>
-    <desc lang="en">Bahamondes v Covington starts Tue 22 Dec 11:00 AM</desc>
-  </programme>
-  <programme start="20261221160000 +0000" stop="20261221180000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 8 hours</title>
-    <desc lang="en">Bahamondes v Covington starts Tue 22 Dec 11:00 AM</desc>
-  </programme>
-  <programme start="20261221180000 +0000" stop="20261221200000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 6 hours</title>
-    <desc lang="en">Bahamondes v Covington starts Tue 22 Dec 11:00 AM</desc>
-  </programme>
-  <programme start="20261221200000 +0000" stop="20261221220000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 4 hours</title>
-    <desc lang="en">Bahamondes v Covington starts Tue 22 Dec 11:00 AM</desc>
-  </programme>
-  <programme start="20261221220000 +0000" stop="20261222000000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 2 hours</title>
-    <desc lang="en">Bahamondes v Covington starts Tue 22 Dec 11:00 AM</desc>
-  </programme>
-  <programme start="20261222000000 +0000" stop="20261222030000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Bahamondes v Covington ᴸᶦᵛᵉ</title>
-    <desc lang="en">Tue 22 Dec 11:00 AM</desc>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20261222030000 +0000" stop="20261222040000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Signing off</title>
-  </programme>
-  <programme start="20261221040000 +0000" stop="20261221060000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 20 hours</title>
-    <desc lang="en">GCW For All The Dogs starts Tue 22 Dec 11:00 AM</desc>
-  </programme>
-  <programme start="20261221060000 +0000" stop="20261221080000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 18 hours</title>
-    <desc lang="en">GCW For All The Dogs starts Tue 22 Dec 11:00 AM</desc>
-  </programme>
-  <programme start="20261221080000 +0000" stop="20261221100000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 16 hours</title>
-    <desc lang="en">GCW For All The Dogs starts Tue 22 Dec 11:00 AM</desc>
-  </programme>
-  <programme start="20261221100000 +0000" stop="20261221120000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 14 hours</title>
-    <desc lang="en">GCW For All The Dogs starts Tue 22 Dec 11:00 AM</desc>
-  </programme>
-  <programme start="20261221120000 +0000" stop="20261221140000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 12 hours</title>
-    <desc lang="en">GCW For All The Dogs starts Tue 22 Dec 11:00 AM</desc>
-  </programme>
-  <programme start="20261221140000 +0000" stop="20261221160000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 10 hours</title>
-    <desc lang="en">GCW For All The Dogs starts Tue 22 Dec 11:00 AM</desc>
-  </programme>
-  <programme start="20261221160000 +0000" stop="20261221180000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 8 hours</title>
-    <desc lang="en">GCW For All The Dogs starts Tue 22 Dec 11:00 AM</desc>
-  </programme>
-  <programme start="20261221180000 +0000" stop="20261221200000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 6 hours</title>
-    <desc lang="en">GCW For All The Dogs starts Tue 22 Dec 11:00 AM</desc>
-  </programme>
-  <programme start="20261221200000 +0000" stop="20261221220000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 4 hours</title>
-    <desc lang="en">GCW For All The Dogs starts Tue 22 Dec 11:00 AM</desc>
-  </programme>
-  <programme start="20261221220000 +0000" stop="20261222000000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 2 hours</title>
-    <desc lang="en">GCW For All The Dogs starts Tue 22 Dec 11:00 AM</desc>
-  </programme>
-  <programme start="20261222000000 +0000" stop="20261222030000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">GCW For All The Dogs ᴸᶦᵛᵉ</title>
-    <desc lang="en">Tue 22 Dec 11:00 AM</desc>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20261222030000 +0000" stop="20261222040000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Signing off</title>
+  <programme start="20261221040000 +0000" stop="20261222040000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261221040000 +0000" stop="20261222040000 +0000" channel="LIVE EVENT 04">
     <title lang="en">No Event Today</title>
