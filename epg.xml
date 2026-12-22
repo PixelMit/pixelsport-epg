@@ -1365,7 +1365,7 @@
   </channel>
   <channel id="LIVE EVENT 01">
     <display-name>LIVE EVENT 01</display-name>
-    <display-name>LIVE EVENT 01 - 7pm WWE Monday Night RAW</display-name>
+    <display-name>LIVE EVENT 01 - NO EVENT</display-name>
   </channel>
   <channel id="LIVE EVENT 02">
     <display-name>LIVE EVENT 02</display-name>
@@ -4172,13 +4172,8 @@
   <programme start="20261222020000 +0000" stop="20261223020000 +0000" channel="Kayo AU 50">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261222020000 +0000" stop="20261222030000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">WWE Monday Night RAW ᴸᶦᵛᵉ</title>
-    <desc lang="en">Tue 22 Dec 11:00 AM</desc>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20261222030000 +0000" stop="20261223020000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">Signing off</title>
+  <programme start="20261222020000 +0000" stop="20261223020000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261222020000 +0000" stop="20261223020000 +0000" channel="LIVE EVENT 02">
     <title lang="en">No Event Today</title>
