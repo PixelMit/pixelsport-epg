@@ -1365,7 +1365,7 @@
   </channel>
   <channel id="LIVE EVENT 01">
     <display-name>LIVE EVENT 01</display-name>
-    <display-name>LIVE EVENT 01 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 01 - 7:30am Paul v Doumbe</display-name>
   </channel>
   <channel id="LIVE EVENT 02">
     <display-name>LIVE EVENT 02</display-name>
@@ -4112,8 +4112,41 @@
   <programme start="20261223230000 +0000" stop="20261224230000 +0000" channel="Kayo AU 50">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261223230000 +0000" stop="20261224230000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261223230000 +0000" stop="20261224003000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Paul v Doumbe starts Thu 24 Dec 11:30 PM</desc>
+  </programme>
+  <programme start="20261224003000 +0000" stop="20261224023000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Paul v Doumbe starts Thu 24 Dec 11:30 PM</desc>
+  </programme>
+  <programme start="20261224023000 +0000" stop="20261224043000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Paul v Doumbe starts Thu 24 Dec 11:30 PM</desc>
+  </programme>
+  <programme start="20261224043000 +0000" stop="20261224063000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Paul v Doumbe starts Thu 24 Dec 11:30 PM</desc>
+  </programme>
+  <programme start="20261224063000 +0000" stop="20261224083000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Paul v Doumbe starts Thu 24 Dec 11:30 PM</desc>
+  </programme>
+  <programme start="20261224083000 +0000" stop="20261224103000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Paul v Doumbe starts Thu 24 Dec 11:30 PM</desc>
+  </programme>
+  <programme start="20261224103000 +0000" stop="20261224123000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Paul v Doumbe starts Thu 24 Dec 11:30 PM</desc>
+  </programme>
+  <programme start="20261224123000 +0000" stop="20261224153000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Paul v Doumbe ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 24 Dec 11:30 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261224153000 +0000" stop="20261224230000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261223230000 +0000" stop="20261224230000 +0000" channel="LIVE EVENT 02">
     <title lang="en">No Event Today</title>
