@@ -1713,27 +1713,27 @@
   </channel>
   <channel id="NFL Game Pass 02">
     <display-name>NFL Game Pass 02</display-name>
-    <display-name>NFL Game Pass 02: [4K] New England Patriots vs. Kansas City Chiefs @ 21 Dec 08:15 PM ET</display-name>
+    <display-name>NFL Game Pass 02: Houston Texans vs Philadelphia Eagles @ Dec 24 08:15 PM ET - Prime Feed</display-name>
   </channel>
   <channel id="NFL Game Pass 03">
     <display-name>NFL Game Pass 03</display-name>
-    <display-name>NFL Game Pass 03: MNF Playbook with Next Gen Stats: New England Patriots vs. Kansas City Chiefs @ 21 Dec 08:15 PM ET</display-name>
+    <display-name>NFL Game Pass 03: [4K] Houston Texans vs Philadelphia Eagles @ Dec 24 08:15 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 04">
     <display-name>NFL Game Pass 04</display-name>
-    <display-name>NFL Game Pass 04: MNF with Peyton and Eli-New England Patriots vs. Kansas City Chiefs @ 21 Dec 08:15 PM ET</display-name>
+    <display-name>NFL Game Pass 04: Texans @ Eagles (Prime Vision with Next Gen Stats) @ Dec 24 08:15 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 05">
     <display-name>NFL Game Pass 05</display-name>
-    <display-name>NFL Game Pass 05: MNF Field Pass with The Pat McAfee Show-New England Patriots vs. Kansas City Chiefs @ 21 Dec 08:15 PM ET</display-name>
+    <display-name>NFL Game Pass 05: Houston Texans vs Philadelphia Eagles @ Dec 24 08:15 PM ET - Special Feed</display-name>
   </channel>
   <channel id="NFL Game Pass 06">
     <display-name>NFL Game Pass 06</display-name>
-    <display-name>NFL Game Pass 06: New England Patriots vs. Kansas City Chiefs @ 21 Dec 08:15 PM ET - Special Feed</display-name>
+    <display-name>NFL Game Pass 06: En Español- Houston Texans vs Philadelphia Eagles @ Dec 24 08:15 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 07">
     <display-name>NFL Game Pass 07</display-name>
-    <display-name>NFL Game Pass 07: En Español-New England Patriots vs. Kansas City Chiefs @ 21 Dec 08:00 PM ET</display-name>
+    <display-name>NFL Game Pass 07:</display-name>
   </channel>
   <channel id="NFL Game Pass 08">
     <display-name>NFL Game Pass 08</display-name>
@@ -4709,20 +4709,165 @@
   <programme start="20261225044500 +0000" stop="20261225140000 +0000" channel="NFL Game Pass 01">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261224140000 +0000" stop="20261225140000 +0000" channel="NFL Game Pass 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261224140000 +0000" stop="20261224151500 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Houston Texans vs Philadelphia Eagles starts Fri 25 Dec 12:15 PM · Prime Feed</desc>
   </programme>
-  <programme start="20261224140000 +0000" stop="20261225140000 +0000" channel="NFL Game Pass 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261224151500 +0000" stop="20261224171500 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Houston Texans vs Philadelphia Eagles starts Fri 25 Dec 12:15 PM · Prime Feed</desc>
   </programme>
-  <programme start="20261224140000 +0000" stop="20261225140000 +0000" channel="NFL Game Pass 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261224171500 +0000" stop="20261224191500 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Houston Texans vs Philadelphia Eagles starts Fri 25 Dec 12:15 PM · Prime Feed</desc>
   </programme>
-  <programme start="20261224140000 +0000" stop="20261225140000 +0000" channel="NFL Game Pass 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20261224191500 +0000" stop="20261224211500 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Houston Texans vs Philadelphia Eagles starts Fri 25 Dec 12:15 PM · Prime Feed</desc>
   </programme>
-  <programme start="20261224140000 +0000" stop="20261225140000 +0000" channel="NFL Game Pass 06">
-    <title lang="en">No Event Today</title>
+  <programme start="20261224211500 +0000" stop="20261224231500 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Houston Texans vs Philadelphia Eagles starts Fri 25 Dec 12:15 PM · Prime Feed</desc>
+  </programme>
+  <programme start="20261224231500 +0000" stop="20261225011500 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Houston Texans vs Philadelphia Eagles starts Fri 25 Dec 12:15 PM · Prime Feed</desc>
+  </programme>
+  <programme start="20261225011500 +0000" stop="20261225044500 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Houston Texans vs Philadelphia Eagles ᴸᶦᵛᵉ</title>
+    <desc lang="en">Prime Feed · Fri 25 Dec 12:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261225044500 +0000" stop="20261225140000 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261224140000 +0000" stop="20261224151500 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">[4K] Houston Texans vs Philadelphia Eagles starts Fri 25 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261224151500 +0000" stop="20261224171500 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">[4K] Houston Texans vs Philadelphia Eagles starts Fri 25 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261224171500 +0000" stop="20261224191500 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">[4K] Houston Texans vs Philadelphia Eagles starts Fri 25 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261224191500 +0000" stop="20261224211500 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">[4K] Houston Texans vs Philadelphia Eagles starts Fri 25 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261224211500 +0000" stop="20261224231500 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">[4K] Houston Texans vs Philadelphia Eagles starts Fri 25 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261224231500 +0000" stop="20261225011500 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">[4K] Houston Texans vs Philadelphia Eagles starts Fri 25 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225011500 +0000" stop="20261225044500 +0000" channel="NFL Game Pass 03">
+    <title lang="en">[4K] Houston Texans vs Philadelphia Eagles ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 25 Dec 12:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261225044500 +0000" stop="20261225140000 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261224140000 +0000" stop="20261224151500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Texans @ Eagles (Prime Vision with Next Gen Stats) starts Fri 25 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261224151500 +0000" stop="20261224171500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Texans @ Eagles (Prime Vision with Next Gen Stats) starts Fri 25 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261224171500 +0000" stop="20261224191500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Texans @ Eagles (Prime Vision with Next Gen Stats) starts Fri 25 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261224191500 +0000" stop="20261224211500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Texans @ Eagles (Prime Vision with Next Gen Stats) starts Fri 25 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261224211500 +0000" stop="20261224231500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Texans @ Eagles (Prime Vision with Next Gen Stats) starts Fri 25 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261224231500 +0000" stop="20261225011500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Texans @ Eagles (Prime Vision with Next Gen Stats) starts Fri 25 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225011500 +0000" stop="20261225044500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Texans @ Eagles (Prime Vision with Next Gen Stats) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 25 Dec 12:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261225044500 +0000" stop="20261225140000 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261224140000 +0000" stop="20261224151500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Houston Texans vs Philadelphia Eagles starts Fri 25 Dec 12:15 PM · Special Feed</desc>
+  </programme>
+  <programme start="20261224151500 +0000" stop="20261224171500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Houston Texans vs Philadelphia Eagles starts Fri 25 Dec 12:15 PM · Special Feed</desc>
+  </programme>
+  <programme start="20261224171500 +0000" stop="20261224191500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Houston Texans vs Philadelphia Eagles starts Fri 25 Dec 12:15 PM · Special Feed</desc>
+  </programme>
+  <programme start="20261224191500 +0000" stop="20261224211500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Houston Texans vs Philadelphia Eagles starts Fri 25 Dec 12:15 PM · Special Feed</desc>
+  </programme>
+  <programme start="20261224211500 +0000" stop="20261224231500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Houston Texans vs Philadelphia Eagles starts Fri 25 Dec 12:15 PM · Special Feed</desc>
+  </programme>
+  <programme start="20261224231500 +0000" stop="20261225011500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Houston Texans vs Philadelphia Eagles starts Fri 25 Dec 12:15 PM · Special Feed</desc>
+  </programme>
+  <programme start="20261225011500 +0000" stop="20261225044500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Houston Texans vs Philadelphia Eagles ᴸᶦᵛᵉ</title>
+    <desc lang="en">Special Feed · Fri 25 Dec 12:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261225044500 +0000" stop="20261225140000 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261224140000 +0000" stop="20261224151500 +0000" channel="NFL Game Pass 06">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">En Español- Houston Texans vs Philadelphia Eagles starts Fri 25 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261224151500 +0000" stop="20261224171500 +0000" channel="NFL Game Pass 06">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">En Español- Houston Texans vs Philadelphia Eagles starts Fri 25 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261224171500 +0000" stop="20261224191500 +0000" channel="NFL Game Pass 06">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">En Español- Houston Texans vs Philadelphia Eagles starts Fri 25 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261224191500 +0000" stop="20261224211500 +0000" channel="NFL Game Pass 06">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">En Español- Houston Texans vs Philadelphia Eagles starts Fri 25 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261224211500 +0000" stop="20261224231500 +0000" channel="NFL Game Pass 06">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">En Español- Houston Texans vs Philadelphia Eagles starts Fri 25 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261224231500 +0000" stop="20261225011500 +0000" channel="NFL Game Pass 06">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">En Español- Houston Texans vs Philadelphia Eagles starts Fri 25 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225011500 +0000" stop="20261225044500 +0000" channel="NFL Game Pass 06">
+    <title lang="en">En Español- Houston Texans vs Philadelphia Eagles ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 25 Dec 12:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261225044500 +0000" stop="20261225140000 +0000" channel="NFL Game Pass 06">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261224140000 +0000" stop="20261225140000 +0000" channel="NFL Game Pass 07">
     <title lang="en">No Event Today</title>
