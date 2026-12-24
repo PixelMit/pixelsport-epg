@@ -1185,7 +1185,7 @@
   </channel>
   <channel id="Kayo AU 06">
     <display-name>Kayo AU 06</display-name>
-    <display-name>Kayo AU 06: Cricket T20 Cricket India v Sri Lanka G2 @ Dec 24 11:20PM AEST</display-name>
+    <display-name>Kayo AU 06: NO EVENT</display-name>
   </channel>
   <channel id="Kayo AU 07">
     <display-name>Kayo AU 07</display-name>
@@ -4095,7 +4095,7 @@
     <title lang="en">Signing off</title>
   </programme>
   <programme start="20261224180000 +0000" stop="20261225180000 +0000" channel="Kayo AU 06">
-    <title lang="en">Signing off</title>
+    <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261224180000 +0000" stop="20261225180000 +0000" channel="Kayo AU 07">
     <title lang="en">No Event Today</title>
