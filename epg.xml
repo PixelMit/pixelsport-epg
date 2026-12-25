@@ -1165,55 +1165,55 @@
   </channel>
   <channel id="Kayo AU 01">
     <display-name>Kayo AU 01</display-name>
-    <display-name>Kayo AU 01: Boxing Paul vs. Doumbe Paul v Doumbe @ Dec 25 5:00AM AEST</display-name>
+    <display-name>Kayo AU 01: Basketball NBA Knicks v Spurs @ Dec 26 2:00AM AEST</display-name>
   </channel>
   <channel id="Kayo AU 02">
     <display-name>Kayo AU 02</display-name>
-    <display-name>Kayo AU 02: American Football NCAA Football Tulane v Wyoming @ Dec 25 5:30AM AEST</display-name>
+    <display-name>Kayo AU 02: Basketball NBA Celtics v Heat @ Dec 26 5:30AM AEST</display-name>
   </channel>
   <channel id="Kayo AU 03">
     <display-name>Kayo AU 03</display-name>
-    <display-name>Kayo AU 03: American Football NCAA Football UNLV v San Diego State @ Dec 25 10:00AM AEST</display-name>
+    <display-name>Kayo AU 03: Basketball NBA Lakers v 76ers @ Dec 26 8:00AM AEST</display-name>
   </channel>
   <channel id="Kayo AU 04">
     <display-name>Kayo AU 04</display-name>
-    <display-name>Kayo AU 04: American Football NFL Eagles v Texans @ Dec 25 11:15AM AEST</display-name>
+    <display-name>Kayo AU 04: Cricket ICC World Test Championship Boxing Day Test Day 1 @ Dec 26 8:30AM AEST</display-name>
   </channel>
   <channel id="Kayo AU 05">
     <display-name>Kayo AU 05</display-name>
-    <display-name>Kayo AU 05: Basketball NBL Sydney v Illawarra @ Dec 25 6:00PM AEST</display-name>
+    <display-name>Kayo AU 05: Basketball NBA Timberwolves v Thunder @ Dec 26 11:00AM AEST</display-name>
   </channel>
   <channel id="Kayo AU 06">
     <display-name>Kayo AU 06</display-name>
-    <display-name>Kayo AU 06: NO EVENT</display-name>
+    <display-name>Kayo AU 06: American Football NFL Seahawks v Rams @ Dec 26 11:15AM AEST</display-name>
   </channel>
   <channel id="Kayo AU 07">
     <display-name>Kayo AU 07</display-name>
-    <display-name>Kayo AU 07: NO EVENT</display-name>
+    <display-name>Kayo AU 07: Basketball NBA Warriors v Nuggets @ Dec 26 1:30PM AEST</display-name>
   </channel>
   <channel id="Kayo AU 08">
     <display-name>Kayo AU 08</display-name>
-    <display-name>Kayo AU 08: NO EVENT</display-name>
+    <display-name>Kayo AU 08: Cricket Big Bash League Sixers v Heat @ Dec 26 5:00PM AEST</display-name>
   </channel>
   <channel id="Kayo AU 09">
     <display-name>Kayo AU 09</display-name>
-    <display-name>Kayo AU 09: NO EVENT</display-name>
+    <display-name>Kayo AU 09: Cricket ICC World Test Championship South Africa v England Second Test Day 1 @ Dec 26 5:30PM AEST</display-name>
   </channel>
   <channel id="Kayo AU 10">
     <display-name>Kayo AU 10</display-name>
-    <display-name>Kayo AU 10: NO EVENT</display-name>
+    <display-name>Kayo AU 10: Basketball NBL Tasmania v SE Melbourne @ Dec 26 6:00PM AEST</display-name>
   </channel>
   <channel id="Kayo AU 11">
     <display-name>Kayo AU 11</display-name>
-    <display-name>Kayo AU 11: NO EVENT</display-name>
+    <display-name>Kayo AU 11: Baseball Australia–New Zealand Shield Melbourne Aces v NZ Diamond Blacks @ Dec 26 6:00PM AEST</display-name>
   </channel>
   <channel id="Kayo AU 12">
     <display-name>Kayo AU 12</display-name>
-    <display-name>Kayo AU 12: NO EVENT</display-name>
+    <display-name>Kayo AU 12: Cricket Big Bash League Scorchers v Stars @ Dec 26 8:15PM AEST</display-name>
   </channel>
   <channel id="Kayo AU 13">
     <display-name>Kayo AU 13</display-name>
-    <display-name>Kayo AU 13: NO EVENT</display-name>
+    <display-name>Kayo AU 13: Football Sky Bet Championship Sheffield United v Middlesbrough @ Dec 26 10:22PM AEST</display-name>
   </channel>
   <channel id="Kayo AU 14">
     <display-name>Kayo AU 14</display-name>
@@ -3955,44 +3955,373 @@
   <programme start="20261225180000 +0000" stop="20261226180000 +0000" channel="EPLⒷⓟ 10">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261225180000 +0000" stop="20261226180000 +0000" channel="Kayo AU 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261225180000 +0000" stop="20261225190000 +0000" channel="Kayo AU 01">
+    <title lang="en">Basketball NBA Knicks v Spurs ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 26 Dec 3:00 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261225180000 +0000" stop="20261226180000 +0000" channel="Kayo AU 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261225190000 +0000" stop="20261226180000 +0000" channel="Kayo AU 01">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261225180000 +0000" stop="20261226180000 +0000" channel="Kayo AU 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261225180000 +0000" stop="20261225193000 +0000" channel="Kayo AU 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Basketball NBA Celtics v Heat starts Sat 26 Dec 6:30 AM</desc>
   </programme>
-  <programme start="20261225180000 +0000" stop="20261226180000 +0000" channel="Kayo AU 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261225193000 +0000" stop="20261225223000 +0000" channel="Kayo AU 02">
+    <title lang="en">Basketball NBA Celtics v Heat ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 26 Dec 6:30 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261225180000 +0000" stop="20261226180000 +0000" channel="Kayo AU 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20261225223000 +0000" stop="20261226180000 +0000" channel="Kayo AU 02">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261225180000 +0000" stop="20261226180000 +0000" channel="Kayo AU 06">
-    <title lang="en">No Event Today</title>
+  <programme start="20261225180000 +0000" stop="20261225200000 +0000" channel="Kayo AU 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Basketball NBA Lakers v 76ers starts Sat 26 Dec 9:00 AM</desc>
   </programme>
-  <programme start="20261225180000 +0000" stop="20261226180000 +0000" channel="Kayo AU 07">
-    <title lang="en">No Event Today</title>
+  <programme start="20261225200000 +0000" stop="20261225220000 +0000" channel="Kayo AU 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Basketball NBA Lakers v 76ers starts Sat 26 Dec 9:00 AM</desc>
   </programme>
-  <programme start="20261225180000 +0000" stop="20261226180000 +0000" channel="Kayo AU 08">
-    <title lang="en">No Event Today</title>
+  <programme start="20261225220000 +0000" stop="20261226010000 +0000" channel="Kayo AU 03">
+    <title lang="en">Basketball NBA Lakers v 76ers ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 26 Dec 9:00 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261225180000 +0000" stop="20261226180000 +0000" channel="Kayo AU 09">
-    <title lang="en">No Event Today</title>
+  <programme start="20261226010000 +0000" stop="20261226180000 +0000" channel="Kayo AU 03">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261225180000 +0000" stop="20261226180000 +0000" channel="Kayo AU 10">
-    <title lang="en">No Event Today</title>
+  <programme start="20261225180000 +0000" stop="20261225183000 +0000" channel="Kayo AU 04">
+    <title lang="en">Live in 5 hours</title>
+    <desc lang="en">Cricket ICC World Test Championship Boxing Day Test Day 1 starts Sat 26 Dec 9:30 AM</desc>
   </programme>
-  <programme start="20261225180000 +0000" stop="20261226180000 +0000" channel="Kayo AU 11">
-    <title lang="en">No Event Today</title>
+  <programme start="20261225183000 +0000" stop="20261225203000 +0000" channel="Kayo AU 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Cricket ICC World Test Championship Boxing Day Test Day 1 starts Sat 26 Dec 9:30 AM</desc>
   </programme>
-  <programme start="20261225180000 +0000" stop="20261226180000 +0000" channel="Kayo AU 12">
-    <title lang="en">No Event Today</title>
+  <programme start="20261225203000 +0000" stop="20261225223000 +0000" channel="Kayo AU 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Cricket ICC World Test Championship Boxing Day Test Day 1 starts Sat 26 Dec 9:30 AM</desc>
   </programme>
-  <programme start="20261225180000 +0000" stop="20261226180000 +0000" channel="Kayo AU 13">
-    <title lang="en">No Event Today</title>
+  <programme start="20261225223000 +0000" stop="20261226023000 +0000" channel="Kayo AU 04">
+    <title lang="en">Cricket ICC World Test Championship Boxing Day Test Day 1 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 26 Dec 9:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261226023000 +0000" stop="20261226180000 +0000" channel="Kayo AU 04">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261225180000 +0000" stop="20261225190000 +0000" channel="Kayo AU 05">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Basketball NBA Timberwolves v Thunder starts Sat 26 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261225190000 +0000" stop="20261225210000 +0000" channel="Kayo AU 05">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Basketball NBA Timberwolves v Thunder starts Sat 26 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261225210000 +0000" stop="20261225230000 +0000" channel="Kayo AU 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Basketball NBA Timberwolves v Thunder starts Sat 26 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261225230000 +0000" stop="20261226010000 +0000" channel="Kayo AU 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Basketball NBA Timberwolves v Thunder starts Sat 26 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261226010000 +0000" stop="20261226040000 +0000" channel="Kayo AU 05">
+    <title lang="en">Basketball NBA Timberwolves v Thunder ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 26 Dec 12:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261226040000 +0000" stop="20261226180000 +0000" channel="Kayo AU 05">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261225180000 +0000" stop="20261225191500 +0000" channel="Kayo AU 06">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">American Football NFL Seahawks v Rams starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225191500 +0000" stop="20261225211500 +0000" channel="Kayo AU 06">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">American Football NFL Seahawks v Rams starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225211500 +0000" stop="20261225231500 +0000" channel="Kayo AU 06">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">American Football NFL Seahawks v Rams starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225231500 +0000" stop="20261226011500 +0000" channel="Kayo AU 06">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">American Football NFL Seahawks v Rams starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261226011500 +0000" stop="20261226041500 +0000" channel="Kayo AU 06">
+    <title lang="en">American Football NFL Seahawks v Rams ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 26 Dec 12:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261226041500 +0000" stop="20261226180000 +0000" channel="Kayo AU 06">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261225180000 +0000" stop="20261225193000 +0000" channel="Kayo AU 07">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Basketball NBA Warriors v Nuggets starts Sat 26 Dec 2:30 PM</desc>
+  </programme>
+  <programme start="20261225193000 +0000" stop="20261225213000 +0000" channel="Kayo AU 07">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Basketball NBA Warriors v Nuggets starts Sat 26 Dec 2:30 PM</desc>
+  </programme>
+  <programme start="20261225213000 +0000" stop="20261225233000 +0000" channel="Kayo AU 07">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Basketball NBA Warriors v Nuggets starts Sat 26 Dec 2:30 PM</desc>
+  </programme>
+  <programme start="20261225233000 +0000" stop="20261226013000 +0000" channel="Kayo AU 07">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Basketball NBA Warriors v Nuggets starts Sat 26 Dec 2:30 PM</desc>
+  </programme>
+  <programme start="20261226013000 +0000" stop="20261226033000 +0000" channel="Kayo AU 07">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Basketball NBA Warriors v Nuggets starts Sat 26 Dec 2:30 PM</desc>
+  </programme>
+  <programme start="20261226033000 +0000" stop="20261226063000 +0000" channel="Kayo AU 07">
+    <title lang="en">Basketball NBA Warriors v Nuggets ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 26 Dec 2:30 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261226063000 +0000" stop="20261226180000 +0000" channel="Kayo AU 07">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261225180000 +0000" stop="20261225190000 +0000" channel="Kayo AU 08">
+    <title lang="en">Live in 13 hours</title>
+    <desc lang="en">Cricket Big Bash League Sixers v Heat starts Sat 26 Dec 6:00 PM</desc>
+  </programme>
+  <programme start="20261225190000 +0000" stop="20261225210000 +0000" channel="Kayo AU 08">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Cricket Big Bash League Sixers v Heat starts Sat 26 Dec 6:00 PM</desc>
+  </programme>
+  <programme start="20261225210000 +0000" stop="20261225230000 +0000" channel="Kayo AU 08">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Cricket Big Bash League Sixers v Heat starts Sat 26 Dec 6:00 PM</desc>
+  </programme>
+  <programme start="20261225230000 +0000" stop="20261226010000 +0000" channel="Kayo AU 08">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Cricket Big Bash League Sixers v Heat starts Sat 26 Dec 6:00 PM</desc>
+  </programme>
+  <programme start="20261226010000 +0000" stop="20261226030000 +0000" channel="Kayo AU 08">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Cricket Big Bash League Sixers v Heat starts Sat 26 Dec 6:00 PM</desc>
+  </programme>
+  <programme start="20261226030000 +0000" stop="20261226050000 +0000" channel="Kayo AU 08">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Cricket Big Bash League Sixers v Heat starts Sat 26 Dec 6:00 PM</desc>
+  </programme>
+  <programme start="20261226050000 +0000" stop="20261226070000 +0000" channel="Kayo AU 08">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Cricket Big Bash League Sixers v Heat starts Sat 26 Dec 6:00 PM</desc>
+  </programme>
+  <programme start="20261226070000 +0000" stop="20261226100000 +0000" channel="Kayo AU 08">
+    <title lang="en">Cricket Big Bash League Sixers v Heat ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 26 Dec 6:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261226100000 +0000" stop="20261226180000 +0000" channel="Kayo AU 08">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261225180000 +0000" stop="20261225193000 +0000" channel="Kayo AU 09">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Cricket ICC World Test Championship South Africa v England Second Test Day 1 starts Sat 26 Dec 6:30 PM</desc>
+  </programme>
+  <programme start="20261225193000 +0000" stop="20261225213000 +0000" channel="Kayo AU 09">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Cricket ICC World Test Championship South Africa v England Second Test Day 1 starts Sat 26 Dec 6:30 PM</desc>
+  </programme>
+  <programme start="20261225213000 +0000" stop="20261225233000 +0000" channel="Kayo AU 09">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Cricket ICC World Test Championship South Africa v England Second Test Day 1 starts Sat 26 Dec 6:30 PM</desc>
+  </programme>
+  <programme start="20261225233000 +0000" stop="20261226013000 +0000" channel="Kayo AU 09">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Cricket ICC World Test Championship South Africa v England Second Test Day 1 starts Sat 26 Dec 6:30 PM</desc>
+  </programme>
+  <programme start="20261226013000 +0000" stop="20261226033000 +0000" channel="Kayo AU 09">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Cricket ICC World Test Championship South Africa v England Second Test Day 1 starts Sat 26 Dec 6:30 PM</desc>
+  </programme>
+  <programme start="20261226033000 +0000" stop="20261226053000 +0000" channel="Kayo AU 09">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Cricket ICC World Test Championship South Africa v England Second Test Day 1 starts Sat 26 Dec 6:30 PM</desc>
+  </programme>
+  <programme start="20261226053000 +0000" stop="20261226073000 +0000" channel="Kayo AU 09">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Cricket ICC World Test Championship South Africa v England Second Test Day 1 starts Sat 26 Dec 6:30 PM</desc>
+  </programme>
+  <programme start="20261226073000 +0000" stop="20261226103000 +0000" channel="Kayo AU 09">
+    <title lang="en">Cricket ICC World Test Championship South Africa v England Second Test Day 1 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 26 Dec 6:30 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261226103000 +0000" stop="20261226180000 +0000" channel="Kayo AU 09">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261225180000 +0000" stop="20261225200000 +0000" channel="Kayo AU 10">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Basketball NBL Tasmania v SE Melbourne starts Sat 26 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261225200000 +0000" stop="20261225220000 +0000" channel="Kayo AU 10">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Basketball NBL Tasmania v SE Melbourne starts Sat 26 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261225220000 +0000" stop="20261226000000 +0000" channel="Kayo AU 10">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Basketball NBL Tasmania v SE Melbourne starts Sat 26 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261226000000 +0000" stop="20261226020000 +0000" channel="Kayo AU 10">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Basketball NBL Tasmania v SE Melbourne starts Sat 26 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261226020000 +0000" stop="20261226040000 +0000" channel="Kayo AU 10">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Basketball NBL Tasmania v SE Melbourne starts Sat 26 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261226040000 +0000" stop="20261226060000 +0000" channel="Kayo AU 10">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Basketball NBL Tasmania v SE Melbourne starts Sat 26 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261226060000 +0000" stop="20261226080000 +0000" channel="Kayo AU 10">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Basketball NBL Tasmania v SE Melbourne starts Sat 26 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261226080000 +0000" stop="20261226110000 +0000" channel="Kayo AU 10">
+    <title lang="en">Basketball NBL Tasmania v SE Melbourne ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 26 Dec 7:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261226110000 +0000" stop="20261226180000 +0000" channel="Kayo AU 10">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261225180000 +0000" stop="20261225200000 +0000" channel="Kayo AU 11">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Baseball Australia–New Zealand Shield Melbourne Aces v NZ Diamond Blacks starts Sat 26 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261225200000 +0000" stop="20261225220000 +0000" channel="Kayo AU 11">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Baseball Australia–New Zealand Shield Melbourne Aces v NZ Diamond Blacks starts Sat 26 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261225220000 +0000" stop="20261226000000 +0000" channel="Kayo AU 11">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Baseball Australia–New Zealand Shield Melbourne Aces v NZ Diamond Blacks starts Sat 26 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261226000000 +0000" stop="20261226020000 +0000" channel="Kayo AU 11">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Baseball Australia–New Zealand Shield Melbourne Aces v NZ Diamond Blacks starts Sat 26 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261226020000 +0000" stop="20261226040000 +0000" channel="Kayo AU 11">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Baseball Australia–New Zealand Shield Melbourne Aces v NZ Diamond Blacks starts Sat 26 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261226040000 +0000" stop="20261226060000 +0000" channel="Kayo AU 11">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Baseball Australia–New Zealand Shield Melbourne Aces v NZ Diamond Blacks starts Sat 26 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261226060000 +0000" stop="20261226080000 +0000" channel="Kayo AU 11">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Baseball Australia–New Zealand Shield Melbourne Aces v NZ Diamond Blacks starts Sat 26 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261226080000 +0000" stop="20261226110000 +0000" channel="Kayo AU 11">
+    <title lang="en">Baseball Australia–New Zealand Shield Melbourne Aces v NZ Diamond Blacks ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 26 Dec 7:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261226110000 +0000" stop="20261226180000 +0000" channel="Kayo AU 11">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261225180000 +0000" stop="20261225181500 +0000" channel="Kayo AU 12">
+    <title lang="en">Live in 17 hours</title>
+    <desc lang="en">Cricket Big Bash League Scorchers v Stars starts Sat 26 Dec 9:15 PM</desc>
+  </programme>
+  <programme start="20261225181500 +0000" stop="20261225201500 +0000" channel="Kayo AU 12">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Cricket Big Bash League Scorchers v Stars starts Sat 26 Dec 9:15 PM</desc>
+  </programme>
+  <programme start="20261225201500 +0000" stop="20261225221500 +0000" channel="Kayo AU 12">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Cricket Big Bash League Scorchers v Stars starts Sat 26 Dec 9:15 PM</desc>
+  </programme>
+  <programme start="20261225221500 +0000" stop="20261226001500 +0000" channel="Kayo AU 12">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Cricket Big Bash League Scorchers v Stars starts Sat 26 Dec 9:15 PM</desc>
+  </programme>
+  <programme start="20261226001500 +0000" stop="20261226021500 +0000" channel="Kayo AU 12">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Cricket Big Bash League Scorchers v Stars starts Sat 26 Dec 9:15 PM</desc>
+  </programme>
+  <programme start="20261226021500 +0000" stop="20261226041500 +0000" channel="Kayo AU 12">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Cricket Big Bash League Scorchers v Stars starts Sat 26 Dec 9:15 PM</desc>
+  </programme>
+  <programme start="20261226041500 +0000" stop="20261226061500 +0000" channel="Kayo AU 12">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Cricket Big Bash League Scorchers v Stars starts Sat 26 Dec 9:15 PM</desc>
+  </programme>
+  <programme start="20261226061500 +0000" stop="20261226081500 +0000" channel="Kayo AU 12">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Cricket Big Bash League Scorchers v Stars starts Sat 26 Dec 9:15 PM</desc>
+  </programme>
+  <programme start="20261226081500 +0000" stop="20261226101500 +0000" channel="Kayo AU 12">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Cricket Big Bash League Scorchers v Stars starts Sat 26 Dec 9:15 PM</desc>
+  </programme>
+  <programme start="20261226101500 +0000" stop="20261226131500 +0000" channel="Kayo AU 12">
+    <title lang="en">Cricket Big Bash League Scorchers v Stars ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 26 Dec 9:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261226131500 +0000" stop="20261226180000 +0000" channel="Kayo AU 12">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261225180000 +0000" stop="20261225182200 +0000" channel="Kayo AU 13">
+    <title lang="en">Live in 19 hours</title>
+    <desc lang="en">Football Sky Bet Championship Sheffield United v Middlesbrough starts Sat 26 Dec 11:22 PM</desc>
+  </programme>
+  <programme start="20261225182200 +0000" stop="20261225202200 +0000" channel="Kayo AU 13">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Football Sky Bet Championship Sheffield United v Middlesbrough starts Sat 26 Dec 11:22 PM</desc>
+  </programme>
+  <programme start="20261225202200 +0000" stop="20261225222200 +0000" channel="Kayo AU 13">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Football Sky Bet Championship Sheffield United v Middlesbrough starts Sat 26 Dec 11:22 PM</desc>
+  </programme>
+  <programme start="20261225222200 +0000" stop="20261226002200 +0000" channel="Kayo AU 13">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Football Sky Bet Championship Sheffield United v Middlesbrough starts Sat 26 Dec 11:22 PM</desc>
+  </programme>
+  <programme start="20261226002200 +0000" stop="20261226022200 +0000" channel="Kayo AU 13">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Football Sky Bet Championship Sheffield United v Middlesbrough starts Sat 26 Dec 11:22 PM</desc>
+  </programme>
+  <programme start="20261226022200 +0000" stop="20261226042200 +0000" channel="Kayo AU 13">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Football Sky Bet Championship Sheffield United v Middlesbrough starts Sat 26 Dec 11:22 PM</desc>
+  </programme>
+  <programme start="20261226042200 +0000" stop="20261226062200 +0000" channel="Kayo AU 13">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Football Sky Bet Championship Sheffield United v Middlesbrough starts Sat 26 Dec 11:22 PM</desc>
+  </programme>
+  <programme start="20261226062200 +0000" stop="20261226082200 +0000" channel="Kayo AU 13">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Football Sky Bet Championship Sheffield United v Middlesbrough starts Sat 26 Dec 11:22 PM</desc>
+  </programme>
+  <programme start="20261226082200 +0000" stop="20261226102200 +0000" channel="Kayo AU 13">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Football Sky Bet Championship Sheffield United v Middlesbrough starts Sat 26 Dec 11:22 PM</desc>
+  </programme>
+  <programme start="20261226102200 +0000" stop="20261226122200 +0000" channel="Kayo AU 13">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Football Sky Bet Championship Sheffield United v Middlesbrough starts Sat 26 Dec 11:22 PM</desc>
+  </programme>
+  <programme start="20261226122200 +0000" stop="20261226152200 +0000" channel="Kayo AU 13">
+    <title lang="en">Football Sky Bet Championship Sheffield United v Middlesbrough ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 26 Dec 11:22 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261226152200 +0000" stop="20261226180000 +0000" channel="Kayo AU 13">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261225180000 +0000" stop="20261226180000 +0000" channel="Kayo AU 14">
     <title lang="en">No Event Today</title>
