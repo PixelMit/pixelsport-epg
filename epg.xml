@@ -2,31 +2,31 @@
 <tv generator-info-name="PixelSport">
   <channel id="DAZN CA 01">
     <display-name>DAZN CA 01</display-name>
-    <display-name>DAZN CA 01: Jake Paul vs. Doumbe: Prelims @ 24 Dec 08:00 AM ET</display-name>
+    <display-name>DAZN CA 01: Ministry of Education Cup @ 25 Dec 08:10 AM ET</display-name>
   </channel>
   <channel id="DAZN CA 02">
     <display-name>DAZN CA 02</display-name>
-    <display-name>DAZN CA 02: Texans @ Eagles @ 24 Dec 08:15 PM ET</display-name>
+    <display-name>DAZN CA 02: Packers @ Bears @ 25 Dec 01:00 PM ET</display-name>
   </channel>
   <channel id="DAZN CA 03">
     <display-name>DAZN CA 03</display-name>
-    <display-name>DAZN CA 03: Texans @ Eagles (in French) @ 24 Dec 08:15 PM ET</display-name>
+    <display-name>DAZN CA 03: Packers @ Bears (in French) @ 25 Dec 01:00 PM ET</display-name>
   </channel>
   <channel id="DAZN CA 04">
     <display-name>DAZN CA 04</display-name>
-    <display-name>DAZN CA 04: NO EVENT</display-name>
+    <display-name>DAZN CA 04: Bills @ Broncos @ 25 Dec 04:30 PM ET</display-name>
   </channel>
   <channel id="DAZN CA 05">
     <display-name>DAZN CA 05</display-name>
-    <display-name>DAZN CA 05: NO EVENT</display-name>
+    <display-name>DAZN CA 05: Bills @ Broncos (in French) @ 25 Dec 04:30 PM ET</display-name>
   </channel>
   <channel id="DAZN CA 06">
     <display-name>DAZN CA 06</display-name>
-    <display-name>DAZN CA 06: NO EVENT</display-name>
+    <display-name>DAZN CA 06: Rams @ Seahawks @ 25 Dec 08:15 PM ET</display-name>
   </channel>
   <channel id="DAZN CA 07">
     <display-name>DAZN CA 07</display-name>
-    <display-name>DAZN CA 07: NO EVENT</display-name>
+    <display-name>DAZN CA 07: Rams @ Seahawks (in French) @ 25 Dec 08:15 PM ET</display-name>
   </channel>
   <channel id="DAZN CA 08">
     <display-name>DAZN CA 08</display-name>
@@ -282,43 +282,43 @@
   </channel>
   <channel id="DAZN UK 01">
     <display-name>DAZN UK 01</display-name>
-    <display-name>DAZN UK 01: Muscat vs. Al Taliya @ 24 Dec 12:40 PM London</display-name>
+    <display-name>DAZN UK 01: Sumqayıt FK vs. Sabah FK @ 25 Dec 11:00 AM London</display-name>
   </channel>
   <channel id="DAZN UK 02">
     <display-name>DAZN UK 02</display-name>
-    <display-name>DAZN UK 02: Jake Paul vs. Doumbe: Prelims @ 24 Dec 01:00 PM London</display-name>
+    <display-name>DAZN UK 02: Emirates Club vs. Dibba Al Hisn @ 25 Dec 12:45 PM London</display-name>
   </channel>
   <channel id="DAZN UK 03">
     <display-name>DAZN UK 03</display-name>
-    <display-name>DAZN UK 03: US Comoé vs. RC Kadiogo @ 24 Dec 03:30 PM London</display-name>
+    <display-name>DAZN UK 03: Al Shabab vs. Majees @ 25 Dec 12:45 PM London</display-name>
   </channel>
   <channel id="DAZN UK 04">
     <display-name>DAZN UK 04</display-name>
-    <display-name>DAZN UK 04: CFFEB vs. FocuSport FC @ 24 Dec 03:30 PM London</display-name>
+    <display-name>DAZN UK 04: Al Arabi vs. Forte Virtus @ 25 Dec 12:50 PM London</display-name>
   </channel>
   <channel id="DAZN UK 05">
     <display-name>DAZN UK 05</display-name>
-    <display-name>DAZN UK 05: Vitesse FC vs. Salitas FC @ 24 Dec 03:30 PM London</display-name>
+    <display-name>DAZN UK 05: Ministry of Education Cup @ 25 Dec 01:10 PM London</display-name>
   </channel>
   <channel id="DAZN UK 06">
     <display-name>DAZN UK 06</display-name>
-    <display-name>DAZN UK 06: AS Sonabel vs. AS Douanes @ 24 Dec 03:30 PM London</display-name>
+    <display-name>DAZN UK 06: Al Nasr vs. Fanja @ 25 Dec 03:45 PM London</display-name>
   </channel>
   <channel id="DAZN UK 07">
     <display-name>DAZN UK 07</display-name>
-    <display-name>DAZN UK 07: AS Bakaridjan vs CS Bamako @ 24 Dec 04:00 PM London</display-name>
+    <display-name>DAZN UK 07: AS Douanes vs. ASC Police @ 25 Dec 05:00 PM London</display-name>
   </channel>
   <channel id="DAZN UK 08">
     <display-name>DAZN UK 08</display-name>
-    <display-name>DAZN UK 08: Djoliba AC vs. AS Kayes @ 24 Dec 04:00 PM London</display-name>
+    <display-name>DAZN UK 08: Packers @ Bears @ 25 Dec 06:00 PM London</display-name>
   </channel>
   <channel id="DAZN UK 09">
     <display-name>DAZN UK 09</display-name>
-    <display-name>DAZN UK 09: KF Teuta vs. KF Egnatia @ 24 Dec 05:30 PM London</display-name>
+    <display-name>DAZN UK 09: Packers @ Bears (Spanish Broadcast) @ 25 Dec 06:00 PM London</display-name>
   </channel>
   <channel id="DAZN UK 10">
     <display-name>DAZN UK 10</display-name>
-    <display-name>DAZN UK 10: FC Dinamo vs. KF Tirana @ 24 Dec 05:30 PM London</display-name>
+    <display-name>DAZN UK 10: ASC Gendrim vs. Nouakchott Kings @ 25 Dec 07:50 PM London</display-name>
   </channel>
   <channel id="DAZN UK 100">
     <display-name>DAZN UK 100</display-name>
@@ -326,31 +326,31 @@
   </channel>
   <channel id="DAZN UK 11">
     <display-name>DAZN UK 11</display-name>
-    <display-name>DAZN UK 11: Jake Paul vs. Doumbe @ 24 Dec 07:00 PM London</display-name>
+    <display-name>DAZN UK 11: Bills @ Broncos @ 25 Dec 09:30 PM London</display-name>
   </channel>
   <channel id="DAZN UK 12">
     <display-name>DAZN UK 12</display-name>
-    <display-name>DAZN UK 12: New Mexico Bowl: Wyoming vs. Tulane @ 24 Dec 07:30 PM London</display-name>
+    <display-name>DAZN UK 12: Bills @ Broncos (Spanish Broadcast) @ 25 Dec 09:30 PM London</display-name>
   </channel>
   <channel id="DAZN UK 13">
     <display-name>DAZN UK 13</display-name>
-    <display-name>DAZN UK 13: Hawai'i Bowl: San Diego State vs. UNLV @ 25 Dec 12:00 AM London</display-name>
+    <display-name>DAZN UK 13: Rams @ Seahawks @ 26 Dec 01:15 AM London</display-name>
   </channel>
   <channel id="DAZN UK 14">
     <display-name>DAZN UK 14</display-name>
-    <display-name>DAZN UK 14: Texans @ Eagles (Spanish Broadcast) @ 25 Dec 01:15 AM London</display-name>
+    <display-name>DAZN UK 14: Rams @ Seahawks (Spanish Broadcast) @ 26 Dec 01:15 AM London</display-name>
   </channel>
   <channel id="DAZN UK 15">
     <display-name>DAZN UK 15</display-name>
-    <display-name>DAZN UK 15: Texans @ Eagles (French, German, Japanese or Portuguese Game Commentary) @ 25 Dec 01:15 AM London</display-name>
+    <display-name>DAZN UK 15: NO EVENT</display-name>
   </channel>
   <channel id="DAZN UK 16">
     <display-name>DAZN UK 16</display-name>
-    <display-name>DAZN UK 16: Texans @ Eagles (Prime Vision with Next Gen Stats) @ 25 Dec 01:15 AM London</display-name>
+    <display-name>DAZN UK 16: NO EVENT</display-name>
   </channel>
   <channel id="DAZN UK 17">
     <display-name>DAZN UK 17</display-name>
-    <display-name>DAZN UK 17: Texans @ Eagles @ 25 Dec 01:15 AM London</display-name>
+    <display-name>DAZN UK 17: NO EVENT</display-name>
   </channel>
   <channel id="DAZN UK 18">
     <display-name>DAZN UK 18</display-name>
@@ -2907,26 +2907,265 @@
     <display-name>Stan AU 50</display-name>
     <display-name>Stan AU 50: NO EVENT</display-name>
   </channel>
-  <programme start="20261225070000 +0000" stop="20261226070000 +0000" channel="DAZN CA 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261225070000 +0000" stop="20261225091000 +0000" channel="DAZN CA 01">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Ministry of Education Cup starts Sat 26 Dec 12:10 AM</desc>
   </programme>
-  <programme start="20261225070000 +0000" stop="20261226070000 +0000" channel="DAZN CA 02">
+  <programme start="20261225091000 +0000" stop="20261225111000 +0000" channel="DAZN CA 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Ministry of Education Cup starts Sat 26 Dec 12:10 AM</desc>
+  </programme>
+  <programme start="20261225111000 +0000" stop="20261225131000 +0000" channel="DAZN CA 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Ministry of Education Cup starts Sat 26 Dec 12:10 AM</desc>
+  </programme>
+  <programme start="20261225131000 +0000" stop="20261225164000 +0000" channel="DAZN CA 01">
+    <title lang="en">Ministry of Education Cup ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 26 Dec 12:10 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261225164000 +0000" stop="20261226070000 +0000" channel="DAZN CA 01">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261225070000 +0000" stop="20261226070000 +0000" channel="DAZN CA 03">
+  <programme start="20261225070000 +0000" stop="20261225080000 +0000" channel="DAZN CA 02">
+    <title lang="en">Live in 11 hours</title>
+    <desc lang="en">Packers @ Bears starts Sat 26 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261225080000 +0000" stop="20261225100000 +0000" channel="DAZN CA 02">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Packers @ Bears starts Sat 26 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261225100000 +0000" stop="20261225120000 +0000" channel="DAZN CA 02">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Packers @ Bears starts Sat 26 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261225120000 +0000" stop="20261225140000 +0000" channel="DAZN CA 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Packers @ Bears starts Sat 26 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261225140000 +0000" stop="20261225160000 +0000" channel="DAZN CA 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Packers @ Bears starts Sat 26 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261225160000 +0000" stop="20261225180000 +0000" channel="DAZN CA 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Packers @ Bears starts Sat 26 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261225180000 +0000" stop="20261225213000 +0000" channel="DAZN CA 02">
+    <title lang="en">Packers @ Bears ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 26 Dec 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261225213000 +0000" stop="20261226070000 +0000" channel="DAZN CA 02">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261225070000 +0000" stop="20261226070000 +0000" channel="DAZN CA 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261225070000 +0000" stop="20261225080000 +0000" channel="DAZN CA 03">
+    <title lang="en">Live in 11 hours</title>
+    <desc lang="en">Packers @ Bears (in French) starts Sat 26 Dec 5:00 AM</desc>
   </programme>
-  <programme start="20261225070000 +0000" stop="20261226070000 +0000" channel="DAZN CA 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20261225080000 +0000" stop="20261225100000 +0000" channel="DAZN CA 03">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Packers @ Bears (in French) starts Sat 26 Dec 5:00 AM</desc>
   </programme>
-  <programme start="20261225070000 +0000" stop="20261226070000 +0000" channel="DAZN CA 06">
-    <title lang="en">No Event Today</title>
+  <programme start="20261225100000 +0000" stop="20261225120000 +0000" channel="DAZN CA 03">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Packers @ Bears (in French) starts Sat 26 Dec 5:00 AM</desc>
   </programme>
-  <programme start="20261225070000 +0000" stop="20261226070000 +0000" channel="DAZN CA 07">
-    <title lang="en">No Event Today</title>
+  <programme start="20261225120000 +0000" stop="20261225140000 +0000" channel="DAZN CA 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Packers @ Bears (in French) starts Sat 26 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261225140000 +0000" stop="20261225160000 +0000" channel="DAZN CA 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Packers @ Bears (in French) starts Sat 26 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261225160000 +0000" stop="20261225180000 +0000" channel="DAZN CA 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Packers @ Bears (in French) starts Sat 26 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261225180000 +0000" stop="20261225213000 +0000" channel="DAZN CA 03">
+    <title lang="en">Packers @ Bears (in French) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 26 Dec 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261225213000 +0000" stop="20261226070000 +0000" channel="DAZN CA 03">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261225070000 +0000" stop="20261225073000 +0000" channel="DAZN CA 04">
+    <title lang="en">Live in 15 hours</title>
+    <desc lang="en">Bills @ Broncos starts Sat 26 Dec 8:30 AM</desc>
+  </programme>
+  <programme start="20261225073000 +0000" stop="20261225093000 +0000" channel="DAZN CA 04">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Bills @ Broncos starts Sat 26 Dec 8:30 AM</desc>
+  </programme>
+  <programme start="20261225093000 +0000" stop="20261225113000 +0000" channel="DAZN CA 04">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Bills @ Broncos starts Sat 26 Dec 8:30 AM</desc>
+  </programme>
+  <programme start="20261225113000 +0000" stop="20261225133000 +0000" channel="DAZN CA 04">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Bills @ Broncos starts Sat 26 Dec 8:30 AM</desc>
+  </programme>
+  <programme start="20261225133000 +0000" stop="20261225153000 +0000" channel="DAZN CA 04">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Bills @ Broncos starts Sat 26 Dec 8:30 AM</desc>
+  </programme>
+  <programme start="20261225153000 +0000" stop="20261225173000 +0000" channel="DAZN CA 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Bills @ Broncos starts Sat 26 Dec 8:30 AM</desc>
+  </programme>
+  <programme start="20261225173000 +0000" stop="20261225193000 +0000" channel="DAZN CA 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Bills @ Broncos starts Sat 26 Dec 8:30 AM</desc>
+  </programme>
+  <programme start="20261225193000 +0000" stop="20261225213000 +0000" channel="DAZN CA 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Bills @ Broncos starts Sat 26 Dec 8:30 AM</desc>
+  </programme>
+  <programme start="20261225213000 +0000" stop="20261226010000 +0000" channel="DAZN CA 04">
+    <title lang="en">Bills @ Broncos ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 26 Dec 8:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261226010000 +0000" stop="20261226070000 +0000" channel="DAZN CA 04">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261225070000 +0000" stop="20261225073000 +0000" channel="DAZN CA 05">
+    <title lang="en">Live in 15 hours</title>
+    <desc lang="en">Bills @ Broncos (in French) starts Sat 26 Dec 8:30 AM</desc>
+  </programme>
+  <programme start="20261225073000 +0000" stop="20261225093000 +0000" channel="DAZN CA 05">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Bills @ Broncos (in French) starts Sat 26 Dec 8:30 AM</desc>
+  </programme>
+  <programme start="20261225093000 +0000" stop="20261225113000 +0000" channel="DAZN CA 05">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Bills @ Broncos (in French) starts Sat 26 Dec 8:30 AM</desc>
+  </programme>
+  <programme start="20261225113000 +0000" stop="20261225133000 +0000" channel="DAZN CA 05">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Bills @ Broncos (in French) starts Sat 26 Dec 8:30 AM</desc>
+  </programme>
+  <programme start="20261225133000 +0000" stop="20261225153000 +0000" channel="DAZN CA 05">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Bills @ Broncos (in French) starts Sat 26 Dec 8:30 AM</desc>
+  </programme>
+  <programme start="20261225153000 +0000" stop="20261225173000 +0000" channel="DAZN CA 05">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Bills @ Broncos (in French) starts Sat 26 Dec 8:30 AM</desc>
+  </programme>
+  <programme start="20261225173000 +0000" stop="20261225193000 +0000" channel="DAZN CA 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Bills @ Broncos (in French) starts Sat 26 Dec 8:30 AM</desc>
+  </programme>
+  <programme start="20261225193000 +0000" stop="20261225213000 +0000" channel="DAZN CA 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Bills @ Broncos (in French) starts Sat 26 Dec 8:30 AM</desc>
+  </programme>
+  <programme start="20261225213000 +0000" stop="20261226010000 +0000" channel="DAZN CA 05">
+    <title lang="en">Bills @ Broncos (in French) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 26 Dec 8:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261226010000 +0000" stop="20261226070000 +0000" channel="DAZN CA 05">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261225070000 +0000" stop="20261225071500 +0000" channel="DAZN CA 06">
+    <title lang="en">Live in 19 hours</title>
+    <desc lang="en">Rams @ Seahawks starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225071500 +0000" stop="20261225091500 +0000" channel="DAZN CA 06">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Rams @ Seahawks starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225091500 +0000" stop="20261225111500 +0000" channel="DAZN CA 06">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Rams @ Seahawks starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225111500 +0000" stop="20261225131500 +0000" channel="DAZN CA 06">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Rams @ Seahawks starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225131500 +0000" stop="20261225151500 +0000" channel="DAZN CA 06">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Rams @ Seahawks starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225151500 +0000" stop="20261225171500 +0000" channel="DAZN CA 06">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Rams @ Seahawks starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225171500 +0000" stop="20261225191500 +0000" channel="DAZN CA 06">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Rams @ Seahawks starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225191500 +0000" stop="20261225211500 +0000" channel="DAZN CA 06">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Rams @ Seahawks starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225211500 +0000" stop="20261225231500 +0000" channel="DAZN CA 06">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Rams @ Seahawks starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225231500 +0000" stop="20261226011500 +0000" channel="DAZN CA 06">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Rams @ Seahawks starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261226011500 +0000" stop="20261226044500 +0000" channel="DAZN CA 06">
+    <title lang="en">Rams @ Seahawks ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 26 Dec 12:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261226044500 +0000" stop="20261226070000 +0000" channel="DAZN CA 06">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261225070000 +0000" stop="20261225071500 +0000" channel="DAZN CA 07">
+    <title lang="en">Live in 19 hours</title>
+    <desc lang="en">Rams @ Seahawks (in French) starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225071500 +0000" stop="20261225091500 +0000" channel="DAZN CA 07">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Rams @ Seahawks (in French) starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225091500 +0000" stop="20261225111500 +0000" channel="DAZN CA 07">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Rams @ Seahawks (in French) starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225111500 +0000" stop="20261225131500 +0000" channel="DAZN CA 07">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Rams @ Seahawks (in French) starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225131500 +0000" stop="20261225151500 +0000" channel="DAZN CA 07">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Rams @ Seahawks (in French) starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225151500 +0000" stop="20261225171500 +0000" channel="DAZN CA 07">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Rams @ Seahawks (in French) starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225171500 +0000" stop="20261225191500 +0000" channel="DAZN CA 07">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Rams @ Seahawks (in French) starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225191500 +0000" stop="20261225211500 +0000" channel="DAZN CA 07">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Rams @ Seahawks (in French) starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225211500 +0000" stop="20261225231500 +0000" channel="DAZN CA 07">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Rams @ Seahawks (in French) starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225231500 +0000" stop="20261226011500 +0000" channel="DAZN CA 07">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Rams @ Seahawks (in French) starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261226011500 +0000" stop="20261226044500 +0000" channel="DAZN CA 07">
+    <title lang="en">Rams @ Seahawks (in French) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 26 Dec 12:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261226044500 +0000" stop="20261226070000 +0000" channel="DAZN CA 07">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261225070000 +0000" stop="20261226070000 +0000" channel="DAZN CA 08">
     <title lang="en">No Event Today</title>
@@ -3117,59 +3356,445 @@
   <programme start="20261225070000 +0000" stop="20261226070000 +0000" channel="DAZN CA 70">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261225070000 +0000" stop="20261226070000 +0000" channel="DAZN UK 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261225070000 +0000" stop="20261225090000 +0000" channel="DAZN UK 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Sumqayıt FK vs. Sabah FK starts Fri 25 Dec 10:00 PM</desc>
   </programme>
-  <programme start="20261225070000 +0000" stop="20261226070000 +0000" channel="DAZN UK 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261225090000 +0000" stop="20261225110000 +0000" channel="DAZN UK 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Sumqayıt FK vs. Sabah FK starts Fri 25 Dec 10:00 PM</desc>
   </programme>
-  <programme start="20261225070000 +0000" stop="20261226070000 +0000" channel="DAZN UK 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261225110000 +0000" stop="20261225143000 +0000" channel="DAZN UK 01">
+    <title lang="en">Sumqayıt FK vs. Sabah FK ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 25 Dec 10:00 PM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261225070000 +0000" stop="20261226070000 +0000" channel="DAZN UK 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261225143000 +0000" stop="20261226070000 +0000" channel="DAZN UK 01">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261225070000 +0000" stop="20261226070000 +0000" channel="DAZN UK 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20261225070000 +0000" stop="20261225084500 +0000" channel="DAZN UK 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Emirates Club vs. Dibba Al Hisn starts Fri 25 Dec 11:45 PM</desc>
   </programme>
-  <programme start="20261225070000 +0000" stop="20261226070000 +0000" channel="DAZN UK 06">
-    <title lang="en">No Event Today</title>
+  <programme start="20261225084500 +0000" stop="20261225104500 +0000" channel="DAZN UK 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Emirates Club vs. Dibba Al Hisn starts Fri 25 Dec 11:45 PM</desc>
   </programme>
-  <programme start="20261225070000 +0000" stop="20261226070000 +0000" channel="DAZN UK 07">
-    <title lang="en">No Event Today</title>
+  <programme start="20261225104500 +0000" stop="20261225124500 +0000" channel="DAZN UK 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Emirates Club vs. Dibba Al Hisn starts Fri 25 Dec 11:45 PM</desc>
   </programme>
-  <programme start="20261225070000 +0000" stop="20261226070000 +0000" channel="DAZN UK 08">
-    <title lang="en">No Event Today</title>
+  <programme start="20261225124500 +0000" stop="20261225161500 +0000" channel="DAZN UK 02">
+    <title lang="en">Emirates Club vs. Dibba Al Hisn ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 25 Dec 11:45 PM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261225070000 +0000" stop="20261226070000 +0000" channel="DAZN UK 09">
-    <title lang="en">No Event Today</title>
+  <programme start="20261225161500 +0000" stop="20261226070000 +0000" channel="DAZN UK 02">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261225070000 +0000" stop="20261226070000 +0000" channel="DAZN UK 10">
-    <title lang="en">No Event Today</title>
+  <programme start="20261225070000 +0000" stop="20261225084500 +0000" channel="DAZN UK 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Al Shabab vs. Majees starts Fri 25 Dec 11:45 PM</desc>
+  </programme>
+  <programme start="20261225084500 +0000" stop="20261225104500 +0000" channel="DAZN UK 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Al Shabab vs. Majees starts Fri 25 Dec 11:45 PM</desc>
+  </programme>
+  <programme start="20261225104500 +0000" stop="20261225124500 +0000" channel="DAZN UK 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Al Shabab vs. Majees starts Fri 25 Dec 11:45 PM</desc>
+  </programme>
+  <programme start="20261225124500 +0000" stop="20261225161500 +0000" channel="DAZN UK 03">
+    <title lang="en">Al Shabab vs. Majees ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 25 Dec 11:45 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261225161500 +0000" stop="20261226070000 +0000" channel="DAZN UK 03">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261225070000 +0000" stop="20261225085000 +0000" channel="DAZN UK 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Al Arabi vs. Forte Virtus starts Fri 25 Dec 11:50 PM</desc>
+  </programme>
+  <programme start="20261225085000 +0000" stop="20261225105000 +0000" channel="DAZN UK 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Al Arabi vs. Forte Virtus starts Fri 25 Dec 11:50 PM</desc>
+  </programme>
+  <programme start="20261225105000 +0000" stop="20261225125000 +0000" channel="DAZN UK 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Al Arabi vs. Forte Virtus starts Fri 25 Dec 11:50 PM</desc>
+  </programme>
+  <programme start="20261225125000 +0000" stop="20261225162000 +0000" channel="DAZN UK 04">
+    <title lang="en">Al Arabi vs. Forte Virtus ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 25 Dec 11:50 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261225162000 +0000" stop="20261226070000 +0000" channel="DAZN UK 04">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261225070000 +0000" stop="20261225091000 +0000" channel="DAZN UK 05">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Ministry of Education Cup starts Sat 26 Dec 12:10 AM</desc>
+  </programme>
+  <programme start="20261225091000 +0000" stop="20261225111000 +0000" channel="DAZN UK 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Ministry of Education Cup starts Sat 26 Dec 12:10 AM</desc>
+  </programme>
+  <programme start="20261225111000 +0000" stop="20261225131000 +0000" channel="DAZN UK 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Ministry of Education Cup starts Sat 26 Dec 12:10 AM</desc>
+  </programme>
+  <programme start="20261225131000 +0000" stop="20261225164000 +0000" channel="DAZN UK 05">
+    <title lang="en">Ministry of Education Cup ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 26 Dec 12:10 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261225164000 +0000" stop="20261226070000 +0000" channel="DAZN UK 05">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261225070000 +0000" stop="20261225074500 +0000" channel="DAZN UK 06">
+    <title lang="en">Live in 9 hours</title>
+    <desc lang="en">Al Nasr vs. Fanja starts Sat 26 Dec 2:45 AM</desc>
+  </programme>
+  <programme start="20261225074500 +0000" stop="20261225094500 +0000" channel="DAZN UK 06">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Al Nasr vs. Fanja starts Sat 26 Dec 2:45 AM</desc>
+  </programme>
+  <programme start="20261225094500 +0000" stop="20261225114500 +0000" channel="DAZN UK 06">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Al Nasr vs. Fanja starts Sat 26 Dec 2:45 AM</desc>
+  </programme>
+  <programme start="20261225114500 +0000" stop="20261225134500 +0000" channel="DAZN UK 06">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Al Nasr vs. Fanja starts Sat 26 Dec 2:45 AM</desc>
+  </programme>
+  <programme start="20261225134500 +0000" stop="20261225154500 +0000" channel="DAZN UK 06">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Al Nasr vs. Fanja starts Sat 26 Dec 2:45 AM</desc>
+  </programme>
+  <programme start="20261225154500 +0000" stop="20261225191500 +0000" channel="DAZN UK 06">
+    <title lang="en">Al Nasr vs. Fanja ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 26 Dec 2:45 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261225191500 +0000" stop="20261226070000 +0000" channel="DAZN UK 06">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261225070000 +0000" stop="20261225090000 +0000" channel="DAZN UK 07">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">AS Douanes vs. ASC Police starts Sat 26 Dec 4:00 AM</desc>
+  </programme>
+  <programme start="20261225090000 +0000" stop="20261225110000 +0000" channel="DAZN UK 07">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">AS Douanes vs. ASC Police starts Sat 26 Dec 4:00 AM</desc>
+  </programme>
+  <programme start="20261225110000 +0000" stop="20261225130000 +0000" channel="DAZN UK 07">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">AS Douanes vs. ASC Police starts Sat 26 Dec 4:00 AM</desc>
+  </programme>
+  <programme start="20261225130000 +0000" stop="20261225150000 +0000" channel="DAZN UK 07">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">AS Douanes vs. ASC Police starts Sat 26 Dec 4:00 AM</desc>
+  </programme>
+  <programme start="20261225150000 +0000" stop="20261225170000 +0000" channel="DAZN UK 07">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">AS Douanes vs. ASC Police starts Sat 26 Dec 4:00 AM</desc>
+  </programme>
+  <programme start="20261225170000 +0000" stop="20261225203000 +0000" channel="DAZN UK 07">
+    <title lang="en">AS Douanes vs. ASC Police ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 26 Dec 4:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261225203000 +0000" stop="20261226070000 +0000" channel="DAZN UK 07">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261225070000 +0000" stop="20261225080000 +0000" channel="DAZN UK 08">
+    <title lang="en">Live in 11 hours</title>
+    <desc lang="en">Packers @ Bears starts Sat 26 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261225080000 +0000" stop="20261225100000 +0000" channel="DAZN UK 08">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Packers @ Bears starts Sat 26 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261225100000 +0000" stop="20261225120000 +0000" channel="DAZN UK 08">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Packers @ Bears starts Sat 26 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261225120000 +0000" stop="20261225140000 +0000" channel="DAZN UK 08">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Packers @ Bears starts Sat 26 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261225140000 +0000" stop="20261225160000 +0000" channel="DAZN UK 08">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Packers @ Bears starts Sat 26 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261225160000 +0000" stop="20261225180000 +0000" channel="DAZN UK 08">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Packers @ Bears starts Sat 26 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261225180000 +0000" stop="20261225213000 +0000" channel="DAZN UK 08">
+    <title lang="en">Packers @ Bears ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 26 Dec 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261225213000 +0000" stop="20261226070000 +0000" channel="DAZN UK 08">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261225070000 +0000" stop="20261225080000 +0000" channel="DAZN UK 09">
+    <title lang="en">Live in 11 hours</title>
+    <desc lang="en">Packers @ Bears (Spanish Broadcast) starts Sat 26 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261225080000 +0000" stop="20261225100000 +0000" channel="DAZN UK 09">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Packers @ Bears (Spanish Broadcast) starts Sat 26 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261225100000 +0000" stop="20261225120000 +0000" channel="DAZN UK 09">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Packers @ Bears (Spanish Broadcast) starts Sat 26 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261225120000 +0000" stop="20261225140000 +0000" channel="DAZN UK 09">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Packers @ Bears (Spanish Broadcast) starts Sat 26 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261225140000 +0000" stop="20261225160000 +0000" channel="DAZN UK 09">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Packers @ Bears (Spanish Broadcast) starts Sat 26 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261225160000 +0000" stop="20261225180000 +0000" channel="DAZN UK 09">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Packers @ Bears (Spanish Broadcast) starts Sat 26 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261225180000 +0000" stop="20261225213000 +0000" channel="DAZN UK 09">
+    <title lang="en">Packers @ Bears (Spanish Broadcast) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 26 Dec 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261225213000 +0000" stop="20261226070000 +0000" channel="DAZN UK 09">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261225070000 +0000" stop="20261225075000 +0000" channel="DAZN UK 10">
+    <title lang="en">Live in 13 hours</title>
+    <desc lang="en">ASC Gendrim vs. Nouakchott Kings starts Sat 26 Dec 6:50 AM</desc>
+  </programme>
+  <programme start="20261225075000 +0000" stop="20261225095000 +0000" channel="DAZN UK 10">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">ASC Gendrim vs. Nouakchott Kings starts Sat 26 Dec 6:50 AM</desc>
+  </programme>
+  <programme start="20261225095000 +0000" stop="20261225115000 +0000" channel="DAZN UK 10">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">ASC Gendrim vs. Nouakchott Kings starts Sat 26 Dec 6:50 AM</desc>
+  </programme>
+  <programme start="20261225115000 +0000" stop="20261225135000 +0000" channel="DAZN UK 10">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">ASC Gendrim vs. Nouakchott Kings starts Sat 26 Dec 6:50 AM</desc>
+  </programme>
+  <programme start="20261225135000 +0000" stop="20261225155000 +0000" channel="DAZN UK 10">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">ASC Gendrim vs. Nouakchott Kings starts Sat 26 Dec 6:50 AM</desc>
+  </programme>
+  <programme start="20261225155000 +0000" stop="20261225175000 +0000" channel="DAZN UK 10">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">ASC Gendrim vs. Nouakchott Kings starts Sat 26 Dec 6:50 AM</desc>
+  </programme>
+  <programme start="20261225175000 +0000" stop="20261225195000 +0000" channel="DAZN UK 10">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">ASC Gendrim vs. Nouakchott Kings starts Sat 26 Dec 6:50 AM</desc>
+  </programme>
+  <programme start="20261225195000 +0000" stop="20261225232000 +0000" channel="DAZN UK 10">
+    <title lang="en">ASC Gendrim vs. Nouakchott Kings ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 26 Dec 6:50 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261225232000 +0000" stop="20261226070000 +0000" channel="DAZN UK 10">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261225070000 +0000" stop="20261226070000 +0000" channel="DAZN UK 100">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261225070000 +0000" stop="20261226070000 +0000" channel="DAZN UK 11">
-    <title lang="en">No Event Today</title>
+  <programme start="20261225070000 +0000" stop="20261225073000 +0000" channel="DAZN UK 11">
+    <title lang="en">Live in 15 hours</title>
+    <desc lang="en">Bills @ Broncos starts Sat 26 Dec 8:30 AM</desc>
   </programme>
-  <programme start="20261225070000 +0000" stop="20261226070000 +0000" channel="DAZN UK 12">
-    <title lang="en">No Event Today</title>
+  <programme start="20261225073000 +0000" stop="20261225093000 +0000" channel="DAZN UK 11">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Bills @ Broncos starts Sat 26 Dec 8:30 AM</desc>
   </programme>
-  <programme start="20261225070000 +0000" stop="20261226070000 +0000" channel="DAZN UK 13">
+  <programme start="20261225093000 +0000" stop="20261225113000 +0000" channel="DAZN UK 11">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Bills @ Broncos starts Sat 26 Dec 8:30 AM</desc>
+  </programme>
+  <programme start="20261225113000 +0000" stop="20261225133000 +0000" channel="DAZN UK 11">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Bills @ Broncos starts Sat 26 Dec 8:30 AM</desc>
+  </programme>
+  <programme start="20261225133000 +0000" stop="20261225153000 +0000" channel="DAZN UK 11">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Bills @ Broncos starts Sat 26 Dec 8:30 AM</desc>
+  </programme>
+  <programme start="20261225153000 +0000" stop="20261225173000 +0000" channel="DAZN UK 11">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Bills @ Broncos starts Sat 26 Dec 8:30 AM</desc>
+  </programme>
+  <programme start="20261225173000 +0000" stop="20261225193000 +0000" channel="DAZN UK 11">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Bills @ Broncos starts Sat 26 Dec 8:30 AM</desc>
+  </programme>
+  <programme start="20261225193000 +0000" stop="20261225213000 +0000" channel="DAZN UK 11">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Bills @ Broncos starts Sat 26 Dec 8:30 AM</desc>
+  </programme>
+  <programme start="20261225213000 +0000" stop="20261226010000 +0000" channel="DAZN UK 11">
+    <title lang="en">Bills @ Broncos ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 26 Dec 8:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261226010000 +0000" stop="20261226070000 +0000" channel="DAZN UK 11">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261225070000 +0000" stop="20261226070000 +0000" channel="DAZN UK 14">
+  <programme start="20261225070000 +0000" stop="20261225073000 +0000" channel="DAZN UK 12">
+    <title lang="en">Live in 15 hours</title>
+    <desc lang="en">Bills @ Broncos (Spanish Broadcast) starts Sat 26 Dec 8:30 AM</desc>
+  </programme>
+  <programme start="20261225073000 +0000" stop="20261225093000 +0000" channel="DAZN UK 12">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Bills @ Broncos (Spanish Broadcast) starts Sat 26 Dec 8:30 AM</desc>
+  </programme>
+  <programme start="20261225093000 +0000" stop="20261225113000 +0000" channel="DAZN UK 12">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Bills @ Broncos (Spanish Broadcast) starts Sat 26 Dec 8:30 AM</desc>
+  </programme>
+  <programme start="20261225113000 +0000" stop="20261225133000 +0000" channel="DAZN UK 12">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Bills @ Broncos (Spanish Broadcast) starts Sat 26 Dec 8:30 AM</desc>
+  </programme>
+  <programme start="20261225133000 +0000" stop="20261225153000 +0000" channel="DAZN UK 12">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Bills @ Broncos (Spanish Broadcast) starts Sat 26 Dec 8:30 AM</desc>
+  </programme>
+  <programme start="20261225153000 +0000" stop="20261225173000 +0000" channel="DAZN UK 12">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Bills @ Broncos (Spanish Broadcast) starts Sat 26 Dec 8:30 AM</desc>
+  </programme>
+  <programme start="20261225173000 +0000" stop="20261225193000 +0000" channel="DAZN UK 12">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Bills @ Broncos (Spanish Broadcast) starts Sat 26 Dec 8:30 AM</desc>
+  </programme>
+  <programme start="20261225193000 +0000" stop="20261225213000 +0000" channel="DAZN UK 12">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Bills @ Broncos (Spanish Broadcast) starts Sat 26 Dec 8:30 AM</desc>
+  </programme>
+  <programme start="20261225213000 +0000" stop="20261226010000 +0000" channel="DAZN UK 12">
+    <title lang="en">Bills @ Broncos (Spanish Broadcast) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 26 Dec 8:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261226010000 +0000" stop="20261226070000 +0000" channel="DAZN UK 12">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261225070000 +0000" stop="20261225071500 +0000" channel="DAZN UK 13">
+    <title lang="en">Live in 19 hours</title>
+    <desc lang="en">Rams @ Seahawks starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225071500 +0000" stop="20261225091500 +0000" channel="DAZN UK 13">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Rams @ Seahawks starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225091500 +0000" stop="20261225111500 +0000" channel="DAZN UK 13">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Rams @ Seahawks starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225111500 +0000" stop="20261225131500 +0000" channel="DAZN UK 13">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Rams @ Seahawks starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225131500 +0000" stop="20261225151500 +0000" channel="DAZN UK 13">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Rams @ Seahawks starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225151500 +0000" stop="20261225171500 +0000" channel="DAZN UK 13">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Rams @ Seahawks starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225171500 +0000" stop="20261225191500 +0000" channel="DAZN UK 13">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Rams @ Seahawks starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225191500 +0000" stop="20261225211500 +0000" channel="DAZN UK 13">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Rams @ Seahawks starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225211500 +0000" stop="20261225231500 +0000" channel="DAZN UK 13">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Rams @ Seahawks starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225231500 +0000" stop="20261226011500 +0000" channel="DAZN UK 13">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Rams @ Seahawks starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261226011500 +0000" stop="20261226044500 +0000" channel="DAZN UK 13">
+    <title lang="en">Rams @ Seahawks ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 26 Dec 12:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261226044500 +0000" stop="20261226070000 +0000" channel="DAZN UK 13">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261225070000 +0000" stop="20261225071500 +0000" channel="DAZN UK 14">
+    <title lang="en">Live in 19 hours</title>
+    <desc lang="en">Rams @ Seahawks (Spanish Broadcast) starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225071500 +0000" stop="20261225091500 +0000" channel="DAZN UK 14">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Rams @ Seahawks (Spanish Broadcast) starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225091500 +0000" stop="20261225111500 +0000" channel="DAZN UK 14">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Rams @ Seahawks (Spanish Broadcast) starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225111500 +0000" stop="20261225131500 +0000" channel="DAZN UK 14">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Rams @ Seahawks (Spanish Broadcast) starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225131500 +0000" stop="20261225151500 +0000" channel="DAZN UK 14">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Rams @ Seahawks (Spanish Broadcast) starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225151500 +0000" stop="20261225171500 +0000" channel="DAZN UK 14">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Rams @ Seahawks (Spanish Broadcast) starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225171500 +0000" stop="20261225191500 +0000" channel="DAZN UK 14">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Rams @ Seahawks (Spanish Broadcast) starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225191500 +0000" stop="20261225211500 +0000" channel="DAZN UK 14">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Rams @ Seahawks (Spanish Broadcast) starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225211500 +0000" stop="20261225231500 +0000" channel="DAZN UK 14">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Rams @ Seahawks (Spanish Broadcast) starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261225231500 +0000" stop="20261226011500 +0000" channel="DAZN UK 14">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Rams @ Seahawks (Spanish Broadcast) starts Sat 26 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261226011500 +0000" stop="20261226044500 +0000" channel="DAZN UK 14">
+    <title lang="en">Rams @ Seahawks (Spanish Broadcast) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 26 Dec 12:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261226044500 +0000" stop="20261226070000 +0000" channel="DAZN UK 14">
     <title lang="en">Signing off</title>
   </programme>
   <programme start="20261225070000 +0000" stop="20261226070000 +0000" channel="DAZN UK 15">
-    <title lang="en">Signing off</title>
+    <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261225070000 +0000" stop="20261226070000 +0000" channel="DAZN UK 16">
-    <title lang="en">Signing off</title>
+    <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261225070000 +0000" stop="20261226070000 +0000" channel="DAZN UK 17">
-    <title lang="en">Signing off</title>
+    <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261225070000 +0000" stop="20261226070000 +0000" channel="DAZN UK 18">
     <title lang="en">No Event Today</title>
