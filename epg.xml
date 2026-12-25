@@ -1509,23 +1509,23 @@
   </channel>
   <channel id="NBA 01">
     <display-name>NBA 01</display-name>
-    <display-name>NBA 01: NO EVENT</display-name>
+    <display-name>NBA 01: Spurs vs. Knicks @ 25 Dec 11:58 AM ET</display-name>
   </channel>
   <channel id="NBA 02">
     <display-name>NBA 02</display-name>
-    <display-name>NBA 02: NO EVENT</display-name>
+    <display-name>NBA 02: Heat vs. Celtics @ 25 Dec 02:28 PM ET</display-name>
   </channel>
   <channel id="NBA 03">
     <display-name>NBA 03</display-name>
-    <display-name>NBA 03: NO EVENT</display-name>
+    <display-name>NBA 03: 76ers vs. Lakers @ 25 Dec 04:58 PM ET</display-name>
   </channel>
   <channel id="NBA 04">
     <display-name>NBA 04</display-name>
-    <display-name>NBA 04: NO EVENT</display-name>
+    <display-name>NBA 04: Thunder vs. Timberwolves @ 25 Dec 07:58 PM ET</display-name>
   </channel>
   <channel id="NBA 05">
     <display-name>NBA 05</display-name>
-    <display-name>NBA 05: NO EVENT</display-name>
+    <display-name>NBA 05: Nuggets vs. Warriors @ 25 Dec 10:28 PM ET</display-name>
   </channel>
   <channel id="NBA 06">
     <display-name>NBA 06</display-name>
@@ -4672,20 +4672,205 @@
   <programme start="20261225070000 +0000" stop="20261226070000 +0000" channel="LIVE EVENT 36">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261225070000 +0000" stop="20261226070000 +0000" channel="NBA 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261225070000 +0000" stop="20261225085800 +0000" channel="NBA 01">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Spurs vs. Knicks starts Sat 26 Dec 3:58 AM</desc>
   </programme>
-  <programme start="20261225070000 +0000" stop="20261226070000 +0000" channel="NBA 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261225085800 +0000" stop="20261225105800 +0000" channel="NBA 01">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Spurs vs. Knicks starts Sat 26 Dec 3:58 AM</desc>
   </programme>
-  <programme start="20261225070000 +0000" stop="20261226070000 +0000" channel="NBA 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261225105800 +0000" stop="20261225125800 +0000" channel="NBA 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Spurs vs. Knicks starts Sat 26 Dec 3:58 AM</desc>
   </programme>
-  <programme start="20261225070000 +0000" stop="20261226070000 +0000" channel="NBA 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261225125800 +0000" stop="20261225145800 +0000" channel="NBA 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Spurs vs. Knicks starts Sat 26 Dec 3:58 AM</desc>
   </programme>
-  <programme start="20261225070000 +0000" stop="20261226070000 +0000" channel="NBA 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20261225145800 +0000" stop="20261225165800 +0000" channel="NBA 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Spurs vs. Knicks starts Sat 26 Dec 3:58 AM</desc>
+  </programme>
+  <programme start="20261225165800 +0000" stop="20261225192800 +0000" channel="NBA 01">
+    <title lang="en">Spurs vs. Knicks ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 26 Dec 3:58 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261225192800 +0000" stop="20261226070000 +0000" channel="NBA 01">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261225070000 +0000" stop="20261225072800 +0000" channel="NBA 02">
+    <title lang="en">Live in 13 hours</title>
+    <desc lang="en">Heat vs. Celtics starts Sat 26 Dec 6:28 AM</desc>
+  </programme>
+  <programme start="20261225072800 +0000" stop="20261225092800 +0000" channel="NBA 02">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Heat vs. Celtics starts Sat 26 Dec 6:28 AM</desc>
+  </programme>
+  <programme start="20261225092800 +0000" stop="20261225112800 +0000" channel="NBA 02">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Heat vs. Celtics starts Sat 26 Dec 6:28 AM</desc>
+  </programme>
+  <programme start="20261225112800 +0000" stop="20261225132800 +0000" channel="NBA 02">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Heat vs. Celtics starts Sat 26 Dec 6:28 AM</desc>
+  </programme>
+  <programme start="20261225132800 +0000" stop="20261225152800 +0000" channel="NBA 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Heat vs. Celtics starts Sat 26 Dec 6:28 AM</desc>
+  </programme>
+  <programme start="20261225152800 +0000" stop="20261225172800 +0000" channel="NBA 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Heat vs. Celtics starts Sat 26 Dec 6:28 AM</desc>
+  </programme>
+  <programme start="20261225172800 +0000" stop="20261225192800 +0000" channel="NBA 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Heat vs. Celtics starts Sat 26 Dec 6:28 AM</desc>
+  </programme>
+  <programme start="20261225192800 +0000" stop="20261225215800 +0000" channel="NBA 02">
+    <title lang="en">Heat vs. Celtics ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 26 Dec 6:28 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261225215800 +0000" stop="20261226070000 +0000" channel="NBA 02">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261225070000 +0000" stop="20261225075800 +0000" channel="NBA 03">
+    <title lang="en">Live in 15 hours</title>
+    <desc lang="en">76ers vs. Lakers starts Sat 26 Dec 8:58 AM</desc>
+  </programme>
+  <programme start="20261225075800 +0000" stop="20261225095800 +0000" channel="NBA 03">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">76ers vs. Lakers starts Sat 26 Dec 8:58 AM</desc>
+  </programme>
+  <programme start="20261225095800 +0000" stop="20261225115800 +0000" channel="NBA 03">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">76ers vs. Lakers starts Sat 26 Dec 8:58 AM</desc>
+  </programme>
+  <programme start="20261225115800 +0000" stop="20261225135800 +0000" channel="NBA 03">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">76ers vs. Lakers starts Sat 26 Dec 8:58 AM</desc>
+  </programme>
+  <programme start="20261225135800 +0000" stop="20261225155800 +0000" channel="NBA 03">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">76ers vs. Lakers starts Sat 26 Dec 8:58 AM</desc>
+  </programme>
+  <programme start="20261225155800 +0000" stop="20261225175800 +0000" channel="NBA 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">76ers vs. Lakers starts Sat 26 Dec 8:58 AM</desc>
+  </programme>
+  <programme start="20261225175800 +0000" stop="20261225195800 +0000" channel="NBA 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">76ers vs. Lakers starts Sat 26 Dec 8:58 AM</desc>
+  </programme>
+  <programme start="20261225195800 +0000" stop="20261225215800 +0000" channel="NBA 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">76ers vs. Lakers starts Sat 26 Dec 8:58 AM</desc>
+  </programme>
+  <programme start="20261225215800 +0000" stop="20261226002800 +0000" channel="NBA 03">
+    <title lang="en">76ers vs. Lakers ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 26 Dec 8:58 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261226002800 +0000" stop="20261226070000 +0000" channel="NBA 03">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261225070000 +0000" stop="20261225085800 +0000" channel="NBA 04">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Thunder vs. Timberwolves starts Sat 26 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261225085800 +0000" stop="20261225105800 +0000" channel="NBA 04">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Thunder vs. Timberwolves starts Sat 26 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261225105800 +0000" stop="20261225125800 +0000" channel="NBA 04">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Thunder vs. Timberwolves starts Sat 26 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261225125800 +0000" stop="20261225145800 +0000" channel="NBA 04">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Thunder vs. Timberwolves starts Sat 26 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261225145800 +0000" stop="20261225165800 +0000" channel="NBA 04">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Thunder vs. Timberwolves starts Sat 26 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261225165800 +0000" stop="20261225185800 +0000" channel="NBA 04">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Thunder vs. Timberwolves starts Sat 26 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261225185800 +0000" stop="20261225205800 +0000" channel="NBA 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Thunder vs. Timberwolves starts Sat 26 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261225205800 +0000" stop="20261225225800 +0000" channel="NBA 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Thunder vs. Timberwolves starts Sat 26 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261225225800 +0000" stop="20261226005800 +0000" channel="NBA 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Thunder vs. Timberwolves starts Sat 26 Dec 11:58 AM</desc>
+  </programme>
+  <programme start="20261226005800 +0000" stop="20261226032800 +0000" channel="NBA 04">
+    <title lang="en">Thunder vs. Timberwolves ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 26 Dec 11:58 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261226032800 +0000" stop="20261226070000 +0000" channel="NBA 04">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261225070000 +0000" stop="20261225072800 +0000" channel="NBA 05">
+    <title lang="en">Live in 21 hours</title>
+    <desc lang="en">Nuggets vs. Warriors starts Sat 26 Dec 2:28 PM</desc>
+  </programme>
+  <programme start="20261225072800 +0000" stop="20261225092800 +0000" channel="NBA 05">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">Nuggets vs. Warriors starts Sat 26 Dec 2:28 PM</desc>
+  </programme>
+  <programme start="20261225092800 +0000" stop="20261225112800 +0000" channel="NBA 05">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Nuggets vs. Warriors starts Sat 26 Dec 2:28 PM</desc>
+  </programme>
+  <programme start="20261225112800 +0000" stop="20261225132800 +0000" channel="NBA 05">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Nuggets vs. Warriors starts Sat 26 Dec 2:28 PM</desc>
+  </programme>
+  <programme start="20261225132800 +0000" stop="20261225152800 +0000" channel="NBA 05">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Nuggets vs. Warriors starts Sat 26 Dec 2:28 PM</desc>
+  </programme>
+  <programme start="20261225152800 +0000" stop="20261225172800 +0000" channel="NBA 05">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Nuggets vs. Warriors starts Sat 26 Dec 2:28 PM</desc>
+  </programme>
+  <programme start="20261225172800 +0000" stop="20261225192800 +0000" channel="NBA 05">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Nuggets vs. Warriors starts Sat 26 Dec 2:28 PM</desc>
+  </programme>
+  <programme start="20261225192800 +0000" stop="20261225212800 +0000" channel="NBA 05">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Nuggets vs. Warriors starts Sat 26 Dec 2:28 PM</desc>
+  </programme>
+  <programme start="20261225212800 +0000" stop="20261225232800 +0000" channel="NBA 05">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Nuggets vs. Warriors starts Sat 26 Dec 2:28 PM</desc>
+  </programme>
+  <programme start="20261225232800 +0000" stop="20261226012800 +0000" channel="NBA 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Nuggets vs. Warriors starts Sat 26 Dec 2:28 PM</desc>
+  </programme>
+  <programme start="20261226012800 +0000" stop="20261226032800 +0000" channel="NBA 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Nuggets vs. Warriors starts Sat 26 Dec 2:28 PM</desc>
+  </programme>
+  <programme start="20261226032800 +0000" stop="20261226055800 +0000" channel="NBA 05">
+    <title lang="en">Nuggets vs. Warriors ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 26 Dec 2:28 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261226055800 +0000" stop="20261226070000 +0000" channel="NBA 05">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261225070000 +0000" stop="20261226070000 +0000" channel="NBA 06">
     <title lang="en">No Event Today</title>
