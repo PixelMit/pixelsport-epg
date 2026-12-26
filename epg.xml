@@ -2107,9 +2107,6 @@
     <display-name>PPV EVENT 40</display-name>
     <display-name>[PPV EVENT 40]</display-name>
   </channel>
-  <channel id="PPV Test">
-    <display-name>PPV Test</display-name>
-  </channel>
   <channel id="Paramount+ 01">
     <display-name>Paramount+ 01</display-name>
     <display-name>Paramount+ 01: NO EVENT</display-name>
@@ -4591,9 +4588,6 @@
   </programme>
   <programme start="20261226050000 +0000" stop="20261227050000 +0000" channel="PPV EVENT 40">
     <title lang="en">No Event Today</title>
-  </programme>
-  <programme start="20261226050000 +0000" stop="20261227050000 +0000" channel="PPV Test">
-    <title lang="en">PPV Test</title>
   </programme>
   <programme start="20261226050000 +0000" stop="20261227050000 +0000" channel="Paramount+ 01">
     <title lang="en">No Event Today</title>
