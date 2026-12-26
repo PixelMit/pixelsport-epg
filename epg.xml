@@ -1721,7 +1721,7 @@
   </channel>
   <channel id="NFL Game Pass 04">
     <display-name>NFL Game Pass 04</display-name>
-    <display-name>NFL Game Pass 04: Washington Commanders vs. Minnesota Vikings @ 26 Dec 08:00 PM ET</display-name>
+    <display-name>NFL Game Pass 04: Washington Commanders vs. Minnesota Vikings @ 26 Dec 08:00 PM ET - Special Feed</display-name>
   </channel>
   <channel id="NFL Game Pass 05">
     <display-name>NFL Game Pass 05</display-name>
@@ -5668,27 +5668,27 @@
   </programme>
   <programme start="20261226160000 +0000" stop="20261226170000 +0000" channel="NFL Game Pass 04">
     <title lang="en">Live in 9 hours</title>
-    <desc lang="en">Washington Commanders vs. Minnesota Vikings starts Sun 27 Dec 12:00 PM</desc>
+    <desc lang="en">Washington Commanders vs. Minnesota Vikings starts Sun 27 Dec 12:00 PM · Special Feed</desc>
   </programme>
   <programme start="20261226170000 +0000" stop="20261226190000 +0000" channel="NFL Game Pass 04">
     <title lang="en">Live in 8 hours</title>
-    <desc lang="en">Washington Commanders vs. Minnesota Vikings starts Sun 27 Dec 12:00 PM</desc>
+    <desc lang="en">Washington Commanders vs. Minnesota Vikings starts Sun 27 Dec 12:00 PM · Special Feed</desc>
   </programme>
   <programme start="20261226190000 +0000" stop="20261226210000 +0000" channel="NFL Game Pass 04">
     <title lang="en">Live in 6 hours</title>
-    <desc lang="en">Washington Commanders vs. Minnesota Vikings starts Sun 27 Dec 12:00 PM</desc>
+    <desc lang="en">Washington Commanders vs. Minnesota Vikings starts Sun 27 Dec 12:00 PM · Special Feed</desc>
   </programme>
   <programme start="20261226210000 +0000" stop="20261226230000 +0000" channel="NFL Game Pass 04">
     <title lang="en">Live in 4 hours</title>
-    <desc lang="en">Washington Commanders vs. Minnesota Vikings starts Sun 27 Dec 12:00 PM</desc>
+    <desc lang="en">Washington Commanders vs. Minnesota Vikings starts Sun 27 Dec 12:00 PM · Special Feed</desc>
   </programme>
   <programme start="20261226230000 +0000" stop="20261227010000 +0000" channel="NFL Game Pass 04">
     <title lang="en">Live in 2 hours</title>
-    <desc lang="en">Washington Commanders vs. Minnesota Vikings starts Sun 27 Dec 12:00 PM</desc>
+    <desc lang="en">Washington Commanders vs. Minnesota Vikings starts Sun 27 Dec 12:00 PM · Special Feed</desc>
   </programme>
   <programme start="20261227010000 +0000" stop="20261227043000 +0000" channel="NFL Game Pass 04">
     <title lang="en">Washington Commanders vs. Minnesota Vikings ᴸᶦᵛᵉ</title>
-    <desc lang="en">Sun 27 Dec 12:00 PM</desc>
+    <desc lang="en">Special Feed · Sun 27 Dec 12:00 PM</desc>
     <category lang="en">Live</category>
   </programme>
   <programme start="20261227043000 +0000" stop="20261227160000 +0000" channel="NFL Game Pass 04">
