@@ -1749,7 +1749,7 @@
   </channel>
   <channel id="NFL Game Pass 11">
     <display-name>NFL Game Pass 11</display-name>
-    <display-name>NFL Game Pass 11: NO EVENT</display-name>
+    <display-name>NFL Game Pass 11: [4K] Jacksonville Jaguars vs Dallas Cowboys @ Dec 27 08:20 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 12">
     <display-name>NFL Game Pass 12</display-name>
@@ -6626,8 +6626,37 @@
   <programme start="20261228045000 +0000" stop="20261228150000 +0000" channel="NFL Game Pass 10">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261227150000 +0000" stop="20261228150000 +0000" channel="NFL Game Pass 11">
-    <title lang="en">No Event Today</title>
+  <programme start="20261227150000 +0000" stop="20261227152000 +0000" channel="NFL Game Pass 11">
+    <title lang="en">Live in 11 hours</title>
+    <desc lang="en">[4K] Jacksonville Jaguars vs Dallas Cowboys starts Mon 28 Dec 12:20 PM</desc>
+  </programme>
+  <programme start="20261227152000 +0000" stop="20261227172000 +0000" channel="NFL Game Pass 11">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">[4K] Jacksonville Jaguars vs Dallas Cowboys starts Mon 28 Dec 12:20 PM</desc>
+  </programme>
+  <programme start="20261227172000 +0000" stop="20261227192000 +0000" channel="NFL Game Pass 11">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">[4K] Jacksonville Jaguars vs Dallas Cowboys starts Mon 28 Dec 12:20 PM</desc>
+  </programme>
+  <programme start="20261227192000 +0000" stop="20261227212000 +0000" channel="NFL Game Pass 11">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">[4K] Jacksonville Jaguars vs Dallas Cowboys starts Mon 28 Dec 12:20 PM</desc>
+  </programme>
+  <programme start="20261227212000 +0000" stop="20261227232000 +0000" channel="NFL Game Pass 11">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">[4K] Jacksonville Jaguars vs Dallas Cowboys starts Mon 28 Dec 12:20 PM</desc>
+  </programme>
+  <programme start="20261227232000 +0000" stop="20261228012000 +0000" channel="NFL Game Pass 11">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">[4K] Jacksonville Jaguars vs Dallas Cowboys starts Mon 28 Dec 12:20 PM</desc>
+  </programme>
+  <programme start="20261228012000 +0000" stop="20261228045000 +0000" channel="NFL Game Pass 11">
+    <title lang="en">[4K] Jacksonville Jaguars vs Dallas Cowboys ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 28 Dec 12:20 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261228045000 +0000" stop="20261228150000 +0000" channel="NFL Game Pass 11">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261227150000 +0000" stop="20261228150000 +0000" channel="NFL Game Pass 12">
     <title lang="en">No Event Today</title>
