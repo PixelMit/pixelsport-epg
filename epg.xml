@@ -1082,31 +1082,31 @@
   </channel>
   <channel id="EPL 01">
     <display-name>EPL 01</display-name>
-    <display-name>EPL01: Aston Villa 12:30 Leeds 26/12</display-name>
+    <display-name>EPL01: Coventry 14:00 Chelsea 27/12</display-name>
   </channel>
   <channel id="EPL 02">
     <display-name>EPL 02</display-name>
-    <display-name>EPL02: Everton 15:00 Sunderland 26/12</display-name>
+    <display-name>EPL02: Man Utd 16:30 Notts Forest 27/12</display-name>
   </channel>
   <channel id="EPL 03">
     <display-name>EPL 03</display-name>
-    <display-name>EPL03: Fulham 15:00 Brighton 26/12</display-name>
+    <display-name>EPL03: Crystal Palace 19:00 Arsenal 27/12</display-name>
   </channel>
   <channel id="EPL 04">
     <display-name>EPL 04</display-name>
-    <display-name>EPL04: Ipswich 15:00 Brentford 26/12</display-name>
+    <display-name>EPL04:</display-name>
   </channel>
   <channel id="EPL 05">
     <display-name>EPL 05</display-name>
-    <display-name>EPL05: Spurs 15:00 Bournemouth 26/12</display-name>
+    <display-name>EPL05:</display-name>
   </channel>
   <channel id="EPL 06">
     <display-name>EPL 06</display-name>
-    <display-name>EPL06: Hull 17:30 Liverpool 26/12</display-name>
+    <display-name>EPL06:</display-name>
   </channel>
   <channel id="EPL 07">
     <display-name>EPL 07</display-name>
-    <display-name>EPL07: Newcastle Utd 20:00 Man City 26/12</display-name>
+    <display-name>EPL07:</display-name>
   </channel>
   <channel id="EPL 08">
     <display-name>EPL 08</display-name>
@@ -6467,14 +6467,77 @@
   <programme start="20261227090000 +0000" stop="20261228090000 +0000" channel="DAZN US 99">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261227090000 +0000" stop="20261228090000 +0000" channel="EPL 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261227090000 +0000" stop="20261227100000 +0000" channel="EPL 01">
+    <title lang="en">Live in 5 hours</title>
+    <desc lang="en">Coventry v Chelsea starts Mon 28 Dec 1:00 AM</desc>
   </programme>
-  <programme start="20261227090000 +0000" stop="20261228090000 +0000" channel="EPL 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261227100000 +0000" stop="20261227120000 +0000" channel="EPL 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Coventry v Chelsea starts Mon 28 Dec 1:00 AM</desc>
   </programme>
-  <programme start="20261227090000 +0000" stop="20261228090000 +0000" channel="EPL 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261227120000 +0000" stop="20261227140000 +0000" channel="EPL 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Coventry v Chelsea starts Mon 28 Dec 1:00 AM</desc>
+  </programme>
+  <programme start="20261227140000 +0000" stop="20261227155500 +0000" channel="EPL 01">
+    <title lang="en">Coventry v Chelsea ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 28 Dec 1:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261227155500 +0000" stop="20261228090000 +0000" channel="EPL 01">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261227090000 +0000" stop="20261227103000 +0000" channel="EPL 02">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Man Utd v Notts Forest starts Mon 28 Dec 3:30 AM</desc>
+  </programme>
+  <programme start="20261227103000 +0000" stop="20261227123000 +0000" channel="EPL 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Man Utd v Notts Forest starts Mon 28 Dec 3:30 AM</desc>
+  </programme>
+  <programme start="20261227123000 +0000" stop="20261227143000 +0000" channel="EPL 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Man Utd v Notts Forest starts Mon 28 Dec 3:30 AM</desc>
+  </programme>
+  <programme start="20261227143000 +0000" stop="20261227163000 +0000" channel="EPL 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Man Utd v Notts Forest starts Mon 28 Dec 3:30 AM</desc>
+  </programme>
+  <programme start="20261227163000 +0000" stop="20261227182500 +0000" channel="EPL 02">
+    <title lang="en">Man Utd v Notts Forest ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 28 Dec 3:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261227182500 +0000" stop="20261228090000 +0000" channel="EPL 02">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261227090000 +0000" stop="20261227110000 +0000" channel="EPL 03">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Crystal Palace v Arsenal starts Mon 28 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261227110000 +0000" stop="20261227130000 +0000" channel="EPL 03">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Crystal Palace v Arsenal starts Mon 28 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261227130000 +0000" stop="20261227150000 +0000" channel="EPL 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Crystal Palace v Arsenal starts Mon 28 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261227150000 +0000" stop="20261227170000 +0000" channel="EPL 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Crystal Palace v Arsenal starts Mon 28 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261227170000 +0000" stop="20261227190000 +0000" channel="EPL 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Crystal Palace v Arsenal starts Mon 28 Dec 6:00 AM</desc>
+  </programme>
+  <programme start="20261227190000 +0000" stop="20261227205500 +0000" channel="EPL 03">
+    <title lang="en">Crystal Palace v Arsenal ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 28 Dec 6:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261227205500 +0000" stop="20261228090000 +0000" channel="EPL 03">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261227090000 +0000" stop="20261228090000 +0000" channel="EPL 04">
     <title lang="en">No Event Today</title>
