@@ -1721,31 +1721,31 @@
   </channel>
   <channel id="NFL Game Pass 04">
     <display-name>NFL Game Pass 04</display-name>
-    <display-name>NFL Game Pass 04: Washington Commanders vs. Minnesota Vikings @ 26 Dec 08:00 PM ET - Special Feed</display-name>
+    <display-name>NFL Game Pass 04: Cleveland Browns vs Baltimore Ravens @ Dec 27 01:00 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 05">
     <display-name>NFL Game Pass 05</display-name>
-    <display-name>NFL Game Pass 05: NO EVENT</display-name>
+    <display-name>NFL Game Pass 05: Los Angeles Chargers vs Miami Dolphins @ Dec 27 01:00 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 06">
     <display-name>NFL Game Pass 06</display-name>
-    <display-name>NFL Game Pass 06: NO EVENT</display-name>
+    <display-name>NFL Game Pass 06: New England Patriots vs New York Jets @ Dec 27 01:00 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 07">
     <display-name>NFL Game Pass 07</display-name>
-    <display-name>NFL Game Pass 07: NO EVENT</display-name>
+    <display-name>NFL Game Pass 07: Tampa Bay Buccaneers vs Atlanta Falcons @ Dec 27 01:00 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 08">
     <display-name>NFL Game Pass 08</display-name>
-    <display-name>NFL Game Pass 08: NO EVENT</display-name>
+    <display-name>NFL Game Pass 08: Tennessee Titans vs Las Vegas Raiders @ Dec 27 04:05 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 09">
     <display-name>NFL Game Pass 09</display-name>
-    <display-name>NFL Game Pass 09: NO EVENT</display-name>
+    <display-name>NFL Game Pass 09: San Francisco 49ers vs Kansas City Chiefs @ Dec 27 04:25 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 10">
     <display-name>NFL Game Pass 10</display-name>
-    <display-name>NFL Game Pass 10: NO EVENT</display-name>
+    <display-name>NFL Game Pass 10: Jacksonville Jaguars vs Dallas Cowboys @ Dec 27 08:20 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 11">
     <display-name>NFL Game Pass 11</display-name>
@@ -6486,26 +6486,145 @@
   <programme start="20261227213000 +0000" stop="20261228150000 +0000" channel="NFL Game Pass 03">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261227150000 +0000" stop="20261228150000 +0000" channel="NFL Game Pass 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261227150000 +0000" stop="20261227160000 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 3 hours</title>
+    <desc lang="en">Cleveland Browns vs Baltimore Ravens starts Mon 28 Dec 5:00 AM</desc>
   </programme>
-  <programme start="20261227150000 +0000" stop="20261228150000 +0000" channel="NFL Game Pass 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20261227160000 +0000" stop="20261227180000 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Cleveland Browns vs Baltimore Ravens starts Mon 28 Dec 5:00 AM</desc>
   </programme>
-  <programme start="20261227150000 +0000" stop="20261228150000 +0000" channel="NFL Game Pass 06">
-    <title lang="en">No Event Today</title>
+  <programme start="20261227180000 +0000" stop="20261227213000 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Cleveland Browns vs Baltimore Ravens ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 28 Dec 5:00 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261227150000 +0000" stop="20261228150000 +0000" channel="NFL Game Pass 07">
-    <title lang="en">No Event Today</title>
+  <programme start="20261227213000 +0000" stop="20261228150000 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261227150000 +0000" stop="20261228150000 +0000" channel="NFL Game Pass 08">
-    <title lang="en">No Event Today</title>
+  <programme start="20261227150000 +0000" stop="20261227160000 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Live in 3 hours</title>
+    <desc lang="en">Los Angeles Chargers vs Miami Dolphins starts Mon 28 Dec 5:00 AM</desc>
   </programme>
-  <programme start="20261227150000 +0000" stop="20261228150000 +0000" channel="NFL Game Pass 09">
-    <title lang="en">No Event Today</title>
+  <programme start="20261227160000 +0000" stop="20261227180000 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Los Angeles Chargers vs Miami Dolphins starts Mon 28 Dec 5:00 AM</desc>
   </programme>
-  <programme start="20261227150000 +0000" stop="20261228150000 +0000" channel="NFL Game Pass 10">
-    <title lang="en">No Event Today</title>
+  <programme start="20261227180000 +0000" stop="20261227213000 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Los Angeles Chargers vs Miami Dolphins ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 28 Dec 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261227213000 +0000" stop="20261228150000 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261227150000 +0000" stop="20261227160000 +0000" channel="NFL Game Pass 06">
+    <title lang="en">Live in 3 hours</title>
+    <desc lang="en">New England Patriots vs New York Jets starts Mon 28 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227180000 +0000" channel="NFL Game Pass 06">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">New England Patriots vs New York Jets starts Mon 28 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227213000 +0000" channel="NFL Game Pass 06">
+    <title lang="en">New England Patriots vs New York Jets ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 28 Dec 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261227213000 +0000" stop="20261228150000 +0000" channel="NFL Game Pass 06">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261227150000 +0000" stop="20261227160000 +0000" channel="NFL Game Pass 07">
+    <title lang="en">Live in 3 hours</title>
+    <desc lang="en">Tampa Bay Buccaneers vs Atlanta Falcons starts Mon 28 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227180000 +0000" channel="NFL Game Pass 07">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Tampa Bay Buccaneers vs Atlanta Falcons starts Mon 28 Dec 5:00 AM</desc>
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227213000 +0000" channel="NFL Game Pass 07">
+    <title lang="en">Tampa Bay Buccaneers vs Atlanta Falcons ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 28 Dec 5:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261227213000 +0000" stop="20261228150000 +0000" channel="NFL Game Pass 07">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261227150000 +0000" stop="20261227170500 +0000" channel="NFL Game Pass 08">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Tennessee Titans vs Las Vegas Raiders starts Mon 28 Dec 8:05 AM</desc>
+  </programme>
+  <programme start="20261227170500 +0000" stop="20261227190500 +0000" channel="NFL Game Pass 08">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Tennessee Titans vs Las Vegas Raiders starts Mon 28 Dec 8:05 AM</desc>
+  </programme>
+  <programme start="20261227190500 +0000" stop="20261227210500 +0000" channel="NFL Game Pass 08">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Tennessee Titans vs Las Vegas Raiders starts Mon 28 Dec 8:05 AM</desc>
+  </programme>
+  <programme start="20261227210500 +0000" stop="20261228003500 +0000" channel="NFL Game Pass 08">
+    <title lang="en">Tennessee Titans vs Las Vegas Raiders ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 28 Dec 8:05 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261228003500 +0000" stop="20261228150000 +0000" channel="NFL Game Pass 08">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261227150000 +0000" stop="20261227152500 +0000" channel="NFL Game Pass 09">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">San Francisco 49ers vs Kansas City Chiefs starts Mon 28 Dec 8:25 AM</desc>
+  </programme>
+  <programme start="20261227152500 +0000" stop="20261227172500 +0000" channel="NFL Game Pass 09">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">San Francisco 49ers vs Kansas City Chiefs starts Mon 28 Dec 8:25 AM</desc>
+  </programme>
+  <programme start="20261227172500 +0000" stop="20261227192500 +0000" channel="NFL Game Pass 09">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">San Francisco 49ers vs Kansas City Chiefs starts Mon 28 Dec 8:25 AM</desc>
+  </programme>
+  <programme start="20261227192500 +0000" stop="20261227212500 +0000" channel="NFL Game Pass 09">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">San Francisco 49ers vs Kansas City Chiefs starts Mon 28 Dec 8:25 AM</desc>
+  </programme>
+  <programme start="20261227212500 +0000" stop="20261228005500 +0000" channel="NFL Game Pass 09">
+    <title lang="en">San Francisco 49ers vs Kansas City Chiefs ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 28 Dec 8:25 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261228005500 +0000" stop="20261228150000 +0000" channel="NFL Game Pass 09">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261227150000 +0000" stop="20261227152000 +0000" channel="NFL Game Pass 10">
+    <title lang="en">Live in 11 hours</title>
+    <desc lang="en">Jacksonville Jaguars vs Dallas Cowboys starts Mon 28 Dec 12:20 PM</desc>
+  </programme>
+  <programme start="20261227152000 +0000" stop="20261227172000 +0000" channel="NFL Game Pass 10">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Jacksonville Jaguars vs Dallas Cowboys starts Mon 28 Dec 12:20 PM</desc>
+  </programme>
+  <programme start="20261227172000 +0000" stop="20261227192000 +0000" channel="NFL Game Pass 10">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Jacksonville Jaguars vs Dallas Cowboys starts Mon 28 Dec 12:20 PM</desc>
+  </programme>
+  <programme start="20261227192000 +0000" stop="20261227212000 +0000" channel="NFL Game Pass 10">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Jacksonville Jaguars vs Dallas Cowboys starts Mon 28 Dec 12:20 PM</desc>
+  </programme>
+  <programme start="20261227212000 +0000" stop="20261227232000 +0000" channel="NFL Game Pass 10">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Jacksonville Jaguars vs Dallas Cowboys starts Mon 28 Dec 12:20 PM</desc>
+  </programme>
+  <programme start="20261227232000 +0000" stop="20261228012000 +0000" channel="NFL Game Pass 10">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Jacksonville Jaguars vs Dallas Cowboys starts Mon 28 Dec 12:20 PM</desc>
+  </programme>
+  <programme start="20261228012000 +0000" stop="20261228045000 +0000" channel="NFL Game Pass 10">
+    <title lang="en">Jacksonville Jaguars vs Dallas Cowboys ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 28 Dec 12:20 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261228045000 +0000" stop="20261228150000 +0000" channel="NFL Game Pass 10">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261227150000 +0000" stop="20261228150000 +0000" channel="NFL Game Pass 11">
     <title lang="en">No Event Today</title>
