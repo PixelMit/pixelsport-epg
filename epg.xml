@@ -1082,15 +1082,15 @@
   </channel>
   <channel id="EPL 01">
     <display-name>EPL 01</display-name>
-    <display-name>EPL01: Coventry 14:00 Chelsea 27/12</display-name>
+    <display-name>EPL01:</display-name>
   </channel>
   <channel id="EPL 02">
     <display-name>EPL 02</display-name>
-    <display-name>EPL02: Man Utd 16:30 Notts Forest 27/12</display-name>
+    <display-name>EPL02:</display-name>
   </channel>
   <channel id="EPL 03">
     <display-name>EPL 03</display-name>
-    <display-name>EPL03: Crystal Palace 19:00 Arsenal 27/12</display-name>
+    <display-name>EPL03:</display-name>
   </channel>
   <channel id="EPL 04">
     <display-name>EPL 04</display-name>
