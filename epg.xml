@@ -1373,7 +1373,7 @@
   </channel>
   <channel id="LIVE EVENT 03">
     <display-name>LIVE EVENT 03</display-name>
-    <display-name>LIVE EVENT 03 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 03 - 8am High Limit International at Perth</display-name>
   </channel>
   <channel id="LIVE EVENT 04">
     <display-name>LIVE EVENT 04</display-name>
@@ -4744,8 +4744,58 @@
   <programme start="20261229030000 +0000" stop="20261229140000 +0000" channel="LIVE EVENT 02">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261228140000 +0000" stop="20261229140000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261228140000 +0000" stop="20261228150000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 23 hours</title>
+    <desc lang="en">High Limit International at Perth starts Wed 30 Dec 12:00 AM</desc>
+  </programme>
+  <programme start="20261228150000 +0000" stop="20261228170000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 22 hours</title>
+    <desc lang="en">High Limit International at Perth starts Wed 30 Dec 12:00 AM</desc>
+  </programme>
+  <programme start="20261228170000 +0000" stop="20261228190000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">High Limit International at Perth starts Wed 30 Dec 12:00 AM</desc>
+  </programme>
+  <programme start="20261228190000 +0000" stop="20261228210000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">High Limit International at Perth starts Wed 30 Dec 12:00 AM</desc>
+  </programme>
+  <programme start="20261228210000 +0000" stop="20261228230000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">High Limit International at Perth starts Wed 30 Dec 12:00 AM</desc>
+  </programme>
+  <programme start="20261228230000 +0000" stop="20261229010000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">High Limit International at Perth starts Wed 30 Dec 12:00 AM</desc>
+  </programme>
+  <programme start="20261229010000 +0000" stop="20261229030000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">High Limit International at Perth starts Wed 30 Dec 12:00 AM</desc>
+  </programme>
+  <programme start="20261229030000 +0000" stop="20261229050000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">High Limit International at Perth starts Wed 30 Dec 12:00 AM</desc>
+  </programme>
+  <programme start="20261229050000 +0000" stop="20261229070000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">High Limit International at Perth starts Wed 30 Dec 12:00 AM</desc>
+  </programme>
+  <programme start="20261229070000 +0000" stop="20261229090000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">High Limit International at Perth starts Wed 30 Dec 12:00 AM</desc>
+  </programme>
+  <programme start="20261229090000 +0000" stop="20261229110000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">High Limit International at Perth starts Wed 30 Dec 12:00 AM</desc>
+  </programme>
+  <programme start="20261229110000 +0000" stop="20261229130000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">High Limit International at Perth starts Wed 30 Dec 12:00 AM</desc>
+  </programme>
+  <programme start="20261229130000 +0000" stop="20261229140000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">High Limit International at Perth ᴸᶦᵛᵉ</title>
+    <desc lang="en">Wed 30 Dec 12:00 AM</desc>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261228140000 +0000" stop="20261229140000 +0000" channel="LIVE EVENT 04">
     <title lang="en">No Event Today</title>
