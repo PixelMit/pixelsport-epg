@@ -1709,47 +1709,47 @@
   </channel>
   <channel id="NFL Game Pass 01">
     <display-name>NFL Game Pass 01</display-name>
-    <display-name>NFL Game Pass 01: NFL RedZone @ Dec 27 01:00 PM ET</display-name>
+    <display-name>NFL Game Pass 01: New York Giants vs. Detroit Lions @ 28 Dec 08:15 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 02">
     <display-name>NFL Game Pass 02</display-name>
-    <display-name>NFL Game Pass 02: Arizona Cardinals vs New Orleans Saints @ Dec 27 01:00 PM ET</display-name>
+    <display-name>NFL Game Pass 02: [4K] New York Giants vs. Detroit Lions @ 28 Dec 08:15 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 03">
     <display-name>NFL Game Pass 03</display-name>
-    <display-name>NFL Game Pass 03: Carolina Panthers vs Pittsburgh Steelers @ Dec 27 01:00 PM ET</display-name>
+    <display-name>NFL Game Pass 03: MNF Playbook with Next Gen Stats: New York Giants vs. Detroit Lions @ 28 Dec 08:15 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 04">
     <display-name>NFL Game Pass 04</display-name>
-    <display-name>NFL Game Pass 04: Cleveland Browns vs Baltimore Ravens @ Dec 27 01:00 PM ET</display-name>
+    <display-name>NFL Game Pass 04: MNF Field Pass with The Pat McAfee Show: New York Giants vs. Detroit Lions @ 28 Dec 08:15 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 05">
     <display-name>NFL Game Pass 05</display-name>
-    <display-name>NFL Game Pass 05: Los Angeles Chargers vs Miami Dolphins @ Dec 27 01:00 PM ET</display-name>
+    <display-name>NFL Game Pass 05: New York Giants vs. Detroit Lions @ 28 Dec 08:15 PM ET - Special Feed</display-name>
   </channel>
   <channel id="NFL Game Pass 06">
     <display-name>NFL Game Pass 06</display-name>
-    <display-name>NFL Game Pass 06: New England Patriots vs New York Jets @ Dec 27 01:00 PM ET</display-name>
+    <display-name>NFL Game Pass 06: NO EVENT</display-name>
   </channel>
   <channel id="NFL Game Pass 07">
     <display-name>NFL Game Pass 07</display-name>
-    <display-name>NFL Game Pass 07: Tampa Bay Buccaneers vs Atlanta Falcons @ Dec 27 01:00 PM ET</display-name>
+    <display-name>NFL Game Pass 07: NO EVENT</display-name>
   </channel>
   <channel id="NFL Game Pass 08">
     <display-name>NFL Game Pass 08</display-name>
-    <display-name>NFL Game Pass 08: Tennessee Titans vs Las Vegas Raiders @ Dec 27 04:05 PM ET</display-name>
+    <display-name>NFL Game Pass 08: NO EVENT</display-name>
   </channel>
   <channel id="NFL Game Pass 09">
     <display-name>NFL Game Pass 09</display-name>
-    <display-name>NFL Game Pass 09: San Francisco 49ers vs Kansas City Chiefs @ Dec 27 04:25 PM ET</display-name>
+    <display-name>NFL Game Pass 09: NO EVENT</display-name>
   </channel>
   <channel id="NFL Game Pass 10">
     <display-name>NFL Game Pass 10</display-name>
-    <display-name>NFL Game Pass 10: Jacksonville Jaguars vs Dallas Cowboys @ Dec 27 08:20 PM ET</display-name>
+    <display-name>NFL Game Pass 10: NO EVENT</display-name>
   </channel>
   <channel id="NFL Game Pass 11">
     <display-name>NFL Game Pass 11</display-name>
-    <display-name>NFL Game Pass 11: [4K] Jacksonville Jaguars vs Dallas Cowboys @ Dec 27 08:20 PM ET</display-name>
+    <display-name>NFL Game Pass 11: NO EVENT</display-name>
   </channel>
   <channel id="NFL Game Pass 12">
     <display-name>NFL Game Pass 12</display-name>
@@ -5184,20 +5184,165 @@
   <programme start="20261228150000 +0000" stop="20261229150000 +0000" channel="NBA League Pass 30">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261228150000 +0000" stop="20261229150000 +0000" channel="NFL Game Pass 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261228150000 +0000" stop="20261228151500 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Live in 11 hours</title>
+    <desc lang="en">New York Giants vs. Detroit Lions starts Tue 29 Dec 12:15 PM</desc>
   </programme>
-  <programme start="20261228150000 +0000" stop="20261229150000 +0000" channel="NFL Game Pass 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261228151500 +0000" stop="20261228171500 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">New York Giants vs. Detroit Lions starts Tue 29 Dec 12:15 PM</desc>
   </programme>
-  <programme start="20261228150000 +0000" stop="20261229150000 +0000" channel="NFL Game Pass 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261228171500 +0000" stop="20261228191500 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">New York Giants vs. Detroit Lions starts Tue 29 Dec 12:15 PM</desc>
   </programme>
-  <programme start="20261228150000 +0000" stop="20261229150000 +0000" channel="NFL Game Pass 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261228191500 +0000" stop="20261228211500 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">New York Giants vs. Detroit Lions starts Tue 29 Dec 12:15 PM</desc>
   </programme>
-  <programme start="20261228150000 +0000" stop="20261229150000 +0000" channel="NFL Game Pass 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20261228211500 +0000" stop="20261228231500 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">New York Giants vs. Detroit Lions starts Tue 29 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261228231500 +0000" stop="20261229011500 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">New York Giants vs. Detroit Lions starts Tue 29 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261229011500 +0000" stop="20261229044500 +0000" channel="NFL Game Pass 01">
+    <title lang="en">New York Giants vs. Detroit Lions ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 29 Dec 12:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261229044500 +0000" stop="20261229150000 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261228150000 +0000" stop="20261228151500 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 11 hours</title>
+    <desc lang="en">[4K] New York Giants vs. Detroit Lions starts Tue 29 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261228151500 +0000" stop="20261228171500 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">[4K] New York Giants vs. Detroit Lions starts Tue 29 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261228171500 +0000" stop="20261228191500 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">[4K] New York Giants vs. Detroit Lions starts Tue 29 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261228191500 +0000" stop="20261228211500 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">[4K] New York Giants vs. Detroit Lions starts Tue 29 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261228211500 +0000" stop="20261228231500 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">[4K] New York Giants vs. Detroit Lions starts Tue 29 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261228231500 +0000" stop="20261229011500 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">[4K] New York Giants vs. Detroit Lions starts Tue 29 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261229011500 +0000" stop="20261229044500 +0000" channel="NFL Game Pass 02">
+    <title lang="en">[4K] New York Giants vs. Detroit Lions ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 29 Dec 12:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261229044500 +0000" stop="20261229150000 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261228150000 +0000" stop="20261228151500 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Live in 11 hours</title>
+    <desc lang="en">MNF Playbook with Next Gen Stats: New York Giants vs. Detroit Lions starts Tue 29 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261228151500 +0000" stop="20261228171500 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">MNF Playbook with Next Gen Stats: New York Giants vs. Detroit Lions starts Tue 29 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261228171500 +0000" stop="20261228191500 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">MNF Playbook with Next Gen Stats: New York Giants vs. Detroit Lions starts Tue 29 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261228191500 +0000" stop="20261228211500 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">MNF Playbook with Next Gen Stats: New York Giants vs. Detroit Lions starts Tue 29 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261228211500 +0000" stop="20261228231500 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">MNF Playbook with Next Gen Stats: New York Giants vs. Detroit Lions starts Tue 29 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261228231500 +0000" stop="20261229011500 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">MNF Playbook with Next Gen Stats: New York Giants vs. Detroit Lions starts Tue 29 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261229011500 +0000" stop="20261229044500 +0000" channel="NFL Game Pass 03">
+    <title lang="en">MNF Playbook with Next Gen Stats: New York Giants vs. Detroit Lions ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 29 Dec 12:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261229044500 +0000" stop="20261229150000 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261228150000 +0000" stop="20261228151500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 11 hours</title>
+    <desc lang="en">MNF Field Pass with The Pat McAfee Show: New York Giants vs. Detroit Lions starts Tue 29 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261228151500 +0000" stop="20261228171500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">MNF Field Pass with The Pat McAfee Show: New York Giants vs. Detroit Lions starts Tue 29 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261228171500 +0000" stop="20261228191500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">MNF Field Pass with The Pat McAfee Show: New York Giants vs. Detroit Lions starts Tue 29 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261228191500 +0000" stop="20261228211500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">MNF Field Pass with The Pat McAfee Show: New York Giants vs. Detroit Lions starts Tue 29 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261228211500 +0000" stop="20261228231500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">MNF Field Pass with The Pat McAfee Show: New York Giants vs. Detroit Lions starts Tue 29 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261228231500 +0000" stop="20261229011500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">MNF Field Pass with The Pat McAfee Show: New York Giants vs. Detroit Lions starts Tue 29 Dec 12:15 PM</desc>
+  </programme>
+  <programme start="20261229011500 +0000" stop="20261229044500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">MNF Field Pass with The Pat McAfee Show: New York Giants vs. Detroit Lions ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 29 Dec 12:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261229044500 +0000" stop="20261229150000 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261228150000 +0000" stop="20261228151500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Live in 11 hours</title>
+    <desc lang="en">New York Giants vs. Detroit Lions starts Tue 29 Dec 12:15 PM · Special Feed</desc>
+  </programme>
+  <programme start="20261228151500 +0000" stop="20261228171500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">New York Giants vs. Detroit Lions starts Tue 29 Dec 12:15 PM · Special Feed</desc>
+  </programme>
+  <programme start="20261228171500 +0000" stop="20261228191500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">New York Giants vs. Detroit Lions starts Tue 29 Dec 12:15 PM · Special Feed</desc>
+  </programme>
+  <programme start="20261228191500 +0000" stop="20261228211500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">New York Giants vs. Detroit Lions starts Tue 29 Dec 12:15 PM · Special Feed</desc>
+  </programme>
+  <programme start="20261228211500 +0000" stop="20261228231500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">New York Giants vs. Detroit Lions starts Tue 29 Dec 12:15 PM · Special Feed</desc>
+  </programme>
+  <programme start="20261228231500 +0000" stop="20261229011500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">New York Giants vs. Detroit Lions starts Tue 29 Dec 12:15 PM · Special Feed</desc>
+  </programme>
+  <programme start="20261229011500 +0000" stop="20261229044500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">New York Giants vs. Detroit Lions ᴸᶦᵛᵉ</title>
+    <desc lang="en">Special Feed · Tue 29 Dec 12:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261229044500 +0000" stop="20261229150000 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261228150000 +0000" stop="20261229150000 +0000" channel="NFL Game Pass 06">
     <title lang="en">No Event Today</title>
