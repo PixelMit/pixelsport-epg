@@ -1165,63 +1165,63 @@
   </channel>
   <channel id="Kayo AU 01">
     <display-name>Kayo AU 01</display-name>
-    <display-name>Kayo AU 01: American Football NFL Steelers v Panthers @ Dec 28 4:00AM AEST</display-name>
+    <display-name>Kayo AU 01: Pool Ultimate Pool Pro Cup Day 2 @ Dec 29 5:00AM AEST</display-name>
   </channel>
   <channel id="Kayo AU 02">
     <display-name>Kayo AU 02</display-name>
-    <display-name>Kayo AU 02: American Football NFL Ravens v Browns @ Dec 28 4:00AM AEST</display-name>
+    <display-name>Kayo AU 02: American Football NCAA Football Virginia Tech v Army @ Dec 29 5:00AM AEST</display-name>
   </channel>
   <channel id="Kayo AU 03">
     <display-name>Kayo AU 03</display-name>
-    <display-name>Kayo AU 03: Golf TGL Golf Boston v Detroit @ Dec 28 4:00AM AEST</display-name>
+    <display-name>Kayo AU 03: Darts Cazoo World Championship World Championship Day 15 @ Dec 29 5:00AM AEST</display-name>
   </channel>
   <channel id="Kayo AU 04">
     <display-name>Kayo AU 04</display-name>
-    <display-name>Kayo AU 04: Darts Cazoo World Championship World Championship Day 14 @ Dec 28 5:00AM AEST</display-name>
+    <display-name>Kayo AU 04: Cricket ICC World Test Championship Boxing Day Test Day 4 @ Dec 29 8:30AM AEST</display-name>
   </channel>
   <channel id="Kayo AU 05">
     <display-name>Kayo AU 05</display-name>
-    <display-name>Kayo AU 05: Pool Ultimate Pool Pro Cup Day 1 @ Dec 28 5:00AM AEST</display-name>
+    <display-name>Kayo AU 05: Basketball NBA Celtics v Cavaliers @ Dec 29 10:30AM AEST</display-name>
   </channel>
   <channel id="Kayo AU 06">
     <display-name>Kayo AU 06</display-name>
-    <display-name>Kayo AU 06: Golf TGL Golf Jupiter v Los Angeles @ Dec 28 6:00AM AEST</display-name>
+    <display-name>Kayo AU 06: American Football NFL Lions v Giants @ Dec 29 11:00AM AEST</display-name>
   </channel>
   <channel id="Kayo AU 07">
     <display-name>Kayo AU 07</display-name>
-    <display-name>Kayo AU 07: American Football NFL Chiefs v 49ers @ Dec 28 7:25AM AEST</display-name>
+    <display-name>Kayo AU 07: Basketball NBA Nuggets v Timberwolves @ Dec 29 1:30PM AEST</display-name>
   </channel>
   <channel id="Kayo AU 08">
     <display-name>Kayo AU 08</display-name>
-    <display-name>Kayo AU 08: Cricket ICC World Test Championship Boxing Day Test Day 3 @ Dec 28 8:30AM AEST</display-name>
+    <display-name>Kayo AU 08: Basketball WNBL Flames v Jewels @ Dec 29 4:00PM AEST</display-name>
   </channel>
   <channel id="Kayo AU 09">
     <display-name>Kayo AU 09</display-name>
-    <display-name>Kayo AU 09: American Football NFL Cowboys v Jaguars @ Dec 28 11:15AM AEST</display-name>
+    <display-name>Kayo AU 09: Cricket ICC World Test Championship South Africa v England Second Test Day 4 @ Dec 29 5:30PM AEST</display-name>
   </channel>
   <channel id="Kayo AU 10">
     <display-name>Kayo AU 10</display-name>
-    <display-name>Kayo AU 10: Basketball NBA Warriors v Timberwolves @ Dec 28 11:30AM AEST</display-name>
+    <display-name>Kayo AU 10: Cricket Big Bash League Hurricanes v Stars @ Dec 29 5:30PM AEST</display-name>
   </channel>
   <channel id="Kayo AU 11">
     <display-name>Kayo AU 11</display-name>
-    <display-name>Kayo AU 11: Cricket ICC World Test Championship South Africa v England Second Test Day 3 @ Dec 28 5:30PM AEST</display-name>
+    <display-name>Kayo AU 11: Basketball WNBL Flyers v Fire @ Dec 29 6:00PM AEST</display-name>
   </channel>
   <channel id="Kayo AU 12">
     <display-name>Kayo AU 12</display-name>
-    <display-name>Kayo AU 12: Cricket Big Bash League Heat v Strikers @ Dec 28 5:30PM AEST</display-name>
+    <display-name>Kayo AU 12: Basketball NBL Sydney v Melbourne @ Dec 29 6:00PM AEST</display-name>
   </channel>
   <channel id="Kayo AU 13">
     <display-name>Kayo AU 13</display-name>
-    <display-name>Kayo AU 13: Baseball Australia–New Zealand Shield Aces v Diamondblacks @ Dec 28 6:00PM AEST</display-name>
+    <display-name>Kayo AU 13: Pool Ultimate Pool Pro Cup Day 3 @ Dec 29 9:00PM AEST</display-name>
   </channel>
   <channel id="Kayo AU 14">
     <display-name>Kayo AU 14</display-name>
-    <display-name>Kayo AU 14: Pool Ultimate Pool Pro Cup Day 2 @ Dec 28 9:00PM AEST</display-name>
+    <display-name>Kayo AU 14: Darts Cazoo World Championship World Championship Day 16 @ Dec 29 10:30PM AEST</display-name>
   </channel>
   <channel id="Kayo AU 15">
     <display-name>Kayo AU 15</display-name>
-    <display-name>Kayo AU 15: Darts Cazoo World Championship World Championship Day 15 @ Dec 28 10:30PM AEST</display-name>
+    <display-name>Kayo AU 15: NO EVENT</display-name>
   </channel>
   <channel id="Kayo AU 16">
     <display-name>Kayo AU 16</display-name>
@@ -4272,50 +4272,408 @@
   <programme start="20261228180000 +0000" stop="20261229180000 +0000" channel="EPLⒷⓟ 10">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261228180000 +0000" stop="20261229180000 +0000" channel="Kayo AU 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261228180000 +0000" stop="20261228190000 +0000" channel="Kayo AU 01">
+    <title lang="en">Live in 1 hour</title>
+    <desc lang="en">Pool Ultimate Pool Pro Cup Day 2 starts Tue 29 Dec 6:00 AM</desc>
   </programme>
-  <programme start="20261228180000 +0000" stop="20261229180000 +0000" channel="Kayo AU 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261228190000 +0000" stop="20261228220000 +0000" channel="Kayo AU 01">
+    <title lang="en">Pool Ultimate Pool Pro Cup Day 2 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 29 Dec 6:00 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261228180000 +0000" stop="20261229180000 +0000" channel="Kayo AU 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261228220000 +0000" stop="20261229180000 +0000" channel="Kayo AU 01">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261228180000 +0000" stop="20261229180000 +0000" channel="Kayo AU 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261228180000 +0000" stop="20261228190000 +0000" channel="Kayo AU 02">
+    <title lang="en">Live in 1 hour</title>
+    <desc lang="en">American Football NCAA Football Virginia Tech v Army starts Tue 29 Dec 6:00 AM</desc>
   </programme>
-  <programme start="20261228180000 +0000" stop="20261229180000 +0000" channel="Kayo AU 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20261228190000 +0000" stop="20261228220000 +0000" channel="Kayo AU 02">
+    <title lang="en">American Football NCAA Football Virginia Tech v Army ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 29 Dec 6:00 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261228180000 +0000" stop="20261229180000 +0000" channel="Kayo AU 06">
-    <title lang="en">No Event Today</title>
+  <programme start="20261228220000 +0000" stop="20261229180000 +0000" channel="Kayo AU 02">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261228180000 +0000" stop="20261229180000 +0000" channel="Kayo AU 07">
-    <title lang="en">No Event Today</title>
+  <programme start="20261228180000 +0000" stop="20261228190000 +0000" channel="Kayo AU 03">
+    <title lang="en">Live in 1 hour</title>
+    <desc lang="en">Darts Cazoo World Championship World Championship Day 15 starts Tue 29 Dec 6:00 AM</desc>
   </programme>
-  <programme start="20261228180000 +0000" stop="20261229180000 +0000" channel="Kayo AU 08">
-    <title lang="en">No Event Today</title>
+  <programme start="20261228190000 +0000" stop="20261228220000 +0000" channel="Kayo AU 03">
+    <title lang="en">Darts Cazoo World Championship World Championship Day 15 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 29 Dec 6:00 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261228180000 +0000" stop="20261229180000 +0000" channel="Kayo AU 09">
-    <title lang="en">No Event Today</title>
+  <programme start="20261228220000 +0000" stop="20261229180000 +0000" channel="Kayo AU 03">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261228180000 +0000" stop="20261229180000 +0000" channel="Kayo AU 10">
-    <title lang="en">No Event Today</title>
+  <programme start="20261228180000 +0000" stop="20261228183000 +0000" channel="Kayo AU 04">
+    <title lang="en">Live in 5 hours</title>
+    <desc lang="en">Cricket ICC World Test Championship Boxing Day Test Day 4 starts Tue 29 Dec 9:30 AM</desc>
   </programme>
-  <programme start="20261228180000 +0000" stop="20261229180000 +0000" channel="Kayo AU 11">
-    <title lang="en">No Event Today</title>
+  <programme start="20261228183000 +0000" stop="20261228203000 +0000" channel="Kayo AU 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Cricket ICC World Test Championship Boxing Day Test Day 4 starts Tue 29 Dec 9:30 AM</desc>
   </programme>
-  <programme start="20261228180000 +0000" stop="20261229180000 +0000" channel="Kayo AU 12">
-    <title lang="en">No Event Today</title>
+  <programme start="20261228203000 +0000" stop="20261228223000 +0000" channel="Kayo AU 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Cricket ICC World Test Championship Boxing Day Test Day 4 starts Tue 29 Dec 9:30 AM</desc>
   </programme>
-  <programme start="20261228180000 +0000" stop="20261229180000 +0000" channel="Kayo AU 13">
-    <title lang="en">No Event Today</title>
+  <programme start="20261228223000 +0000" stop="20261229023000 +0000" channel="Kayo AU 04">
+    <title lang="en">Cricket ICC World Test Championship Boxing Day Test Day 4 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 29 Dec 9:30 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261228180000 +0000" stop="20261229180000 +0000" channel="Kayo AU 14">
+  <programme start="20261229023000 +0000" stop="20261229180000 +0000" channel="Kayo AU 04">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261228180000 +0000" stop="20261228183000 +0000" channel="Kayo AU 05">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Basketball NBA Celtics v Cavaliers starts Tue 29 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261228183000 +0000" stop="20261228203000 +0000" channel="Kayo AU 05">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Basketball NBA Celtics v Cavaliers starts Tue 29 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261228203000 +0000" stop="20261228223000 +0000" channel="Kayo AU 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Basketball NBA Celtics v Cavaliers starts Tue 29 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261228223000 +0000" stop="20261229003000 +0000" channel="Kayo AU 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Basketball NBA Celtics v Cavaliers starts Tue 29 Dec 11:30 AM</desc>
+  </programme>
+  <programme start="20261229003000 +0000" stop="20261229033000 +0000" channel="Kayo AU 05">
+    <title lang="en">Basketball NBA Celtics v Cavaliers ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 29 Dec 11:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261229033000 +0000" stop="20261229180000 +0000" channel="Kayo AU 05">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261228180000 +0000" stop="20261228190000 +0000" channel="Kayo AU 06">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">American Football NFL Lions v Giants starts Tue 29 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261228190000 +0000" stop="20261228210000 +0000" channel="Kayo AU 06">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">American Football NFL Lions v Giants starts Tue 29 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261228210000 +0000" stop="20261228230000 +0000" channel="Kayo AU 06">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">American Football NFL Lions v Giants starts Tue 29 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261228230000 +0000" stop="20261229010000 +0000" channel="Kayo AU 06">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">American Football NFL Lions v Giants starts Tue 29 Dec 12:00 PM</desc>
+  </programme>
+  <programme start="20261229010000 +0000" stop="20261229040000 +0000" channel="Kayo AU 06">
+    <title lang="en">American Football NFL Lions v Giants ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 29 Dec 12:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261229040000 +0000" stop="20261229180000 +0000" channel="Kayo AU 06">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261228180000 +0000" stop="20261228193000 +0000" channel="Kayo AU 07">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Basketball NBA Nuggets v Timberwolves starts Tue 29 Dec 2:30 PM</desc>
+  </programme>
+  <programme start="20261228193000 +0000" stop="20261228213000 +0000" channel="Kayo AU 07">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Basketball NBA Nuggets v Timberwolves starts Tue 29 Dec 2:30 PM</desc>
+  </programme>
+  <programme start="20261228213000 +0000" stop="20261228233000 +0000" channel="Kayo AU 07">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Basketball NBA Nuggets v Timberwolves starts Tue 29 Dec 2:30 PM</desc>
+  </programme>
+  <programme start="20261228233000 +0000" stop="20261229013000 +0000" channel="Kayo AU 07">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Basketball NBA Nuggets v Timberwolves starts Tue 29 Dec 2:30 PM</desc>
+  </programme>
+  <programme start="20261229013000 +0000" stop="20261229033000 +0000" channel="Kayo AU 07">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Basketball NBA Nuggets v Timberwolves starts Tue 29 Dec 2:30 PM</desc>
+  </programme>
+  <programme start="20261229033000 +0000" stop="20261229063000 +0000" channel="Kayo AU 07">
+    <title lang="en">Basketball NBA Nuggets v Timberwolves ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 29 Dec 2:30 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261229063000 +0000" stop="20261229180000 +0000" channel="Kayo AU 07">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261228180000 +0000" stop="20261228200000 +0000" channel="Kayo AU 08">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Basketball WNBL Flames v Jewels starts Tue 29 Dec 5:00 PM</desc>
+  </programme>
+  <programme start="20261228200000 +0000" stop="20261228220000 +0000" channel="Kayo AU 08">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Basketball WNBL Flames v Jewels starts Tue 29 Dec 5:00 PM</desc>
+  </programme>
+  <programme start="20261228220000 +0000" stop="20261229000000 +0000" channel="Kayo AU 08">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Basketball WNBL Flames v Jewels starts Tue 29 Dec 5:00 PM</desc>
+  </programme>
+  <programme start="20261229000000 +0000" stop="20261229020000 +0000" channel="Kayo AU 08">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Basketball WNBL Flames v Jewels starts Tue 29 Dec 5:00 PM</desc>
+  </programme>
+  <programme start="20261229020000 +0000" stop="20261229040000 +0000" channel="Kayo AU 08">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Basketball WNBL Flames v Jewels starts Tue 29 Dec 5:00 PM</desc>
+  </programme>
+  <programme start="20261229040000 +0000" stop="20261229060000 +0000" channel="Kayo AU 08">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Basketball WNBL Flames v Jewels starts Tue 29 Dec 5:00 PM</desc>
+  </programme>
+  <programme start="20261229060000 +0000" stop="20261229090000 +0000" channel="Kayo AU 08">
+    <title lang="en">Basketball WNBL Flames v Jewels ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 29 Dec 5:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261229090000 +0000" stop="20261229180000 +0000" channel="Kayo AU 08">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261228180000 +0000" stop="20261228193000 +0000" channel="Kayo AU 09">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Cricket ICC World Test Championship South Africa v England Second Test Day 4 starts Tue 29 Dec 6:30 PM</desc>
+  </programme>
+  <programme start="20261228193000 +0000" stop="20261228213000 +0000" channel="Kayo AU 09">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Cricket ICC World Test Championship South Africa v England Second Test Day 4 starts Tue 29 Dec 6:30 PM</desc>
+  </programme>
+  <programme start="20261228213000 +0000" stop="20261228233000 +0000" channel="Kayo AU 09">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Cricket ICC World Test Championship South Africa v England Second Test Day 4 starts Tue 29 Dec 6:30 PM</desc>
+  </programme>
+  <programme start="20261228233000 +0000" stop="20261229013000 +0000" channel="Kayo AU 09">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Cricket ICC World Test Championship South Africa v England Second Test Day 4 starts Tue 29 Dec 6:30 PM</desc>
+  </programme>
+  <programme start="20261229013000 +0000" stop="20261229033000 +0000" channel="Kayo AU 09">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Cricket ICC World Test Championship South Africa v England Second Test Day 4 starts Tue 29 Dec 6:30 PM</desc>
+  </programme>
+  <programme start="20261229033000 +0000" stop="20261229053000 +0000" channel="Kayo AU 09">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Cricket ICC World Test Championship South Africa v England Second Test Day 4 starts Tue 29 Dec 6:30 PM</desc>
+  </programme>
+  <programme start="20261229053000 +0000" stop="20261229073000 +0000" channel="Kayo AU 09">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Cricket ICC World Test Championship South Africa v England Second Test Day 4 starts Tue 29 Dec 6:30 PM</desc>
+  </programme>
+  <programme start="20261229073000 +0000" stop="20261229103000 +0000" channel="Kayo AU 09">
+    <title lang="en">Cricket ICC World Test Championship South Africa v England Second Test Day 4 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 29 Dec 6:30 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261229103000 +0000" stop="20261229180000 +0000" channel="Kayo AU 09">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261228180000 +0000" stop="20261228193000 +0000" channel="Kayo AU 10">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Cricket Big Bash League Hurricanes v Stars starts Tue 29 Dec 6:30 PM</desc>
+  </programme>
+  <programme start="20261228193000 +0000" stop="20261228213000 +0000" channel="Kayo AU 10">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Cricket Big Bash League Hurricanes v Stars starts Tue 29 Dec 6:30 PM</desc>
+  </programme>
+  <programme start="20261228213000 +0000" stop="20261228233000 +0000" channel="Kayo AU 10">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Cricket Big Bash League Hurricanes v Stars starts Tue 29 Dec 6:30 PM</desc>
+  </programme>
+  <programme start="20261228233000 +0000" stop="20261229013000 +0000" channel="Kayo AU 10">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Cricket Big Bash League Hurricanes v Stars starts Tue 29 Dec 6:30 PM</desc>
+  </programme>
+  <programme start="20261229013000 +0000" stop="20261229033000 +0000" channel="Kayo AU 10">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Cricket Big Bash League Hurricanes v Stars starts Tue 29 Dec 6:30 PM</desc>
+  </programme>
+  <programme start="20261229033000 +0000" stop="20261229053000 +0000" channel="Kayo AU 10">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Cricket Big Bash League Hurricanes v Stars starts Tue 29 Dec 6:30 PM</desc>
+  </programme>
+  <programme start="20261229053000 +0000" stop="20261229073000 +0000" channel="Kayo AU 10">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Cricket Big Bash League Hurricanes v Stars starts Tue 29 Dec 6:30 PM</desc>
+  </programme>
+  <programme start="20261229073000 +0000" stop="20261229103000 +0000" channel="Kayo AU 10">
+    <title lang="en">Cricket Big Bash League Hurricanes v Stars ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 29 Dec 6:30 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261229103000 +0000" stop="20261229180000 +0000" channel="Kayo AU 10">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261228180000 +0000" stop="20261228200000 +0000" channel="Kayo AU 11">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Basketball WNBL Flyers v Fire starts Tue 29 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261228200000 +0000" stop="20261228220000 +0000" channel="Kayo AU 11">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Basketball WNBL Flyers v Fire starts Tue 29 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261228220000 +0000" stop="20261229000000 +0000" channel="Kayo AU 11">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Basketball WNBL Flyers v Fire starts Tue 29 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261229000000 +0000" stop="20261229020000 +0000" channel="Kayo AU 11">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Basketball WNBL Flyers v Fire starts Tue 29 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261229020000 +0000" stop="20261229040000 +0000" channel="Kayo AU 11">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Basketball WNBL Flyers v Fire starts Tue 29 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261229040000 +0000" stop="20261229060000 +0000" channel="Kayo AU 11">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Basketball WNBL Flyers v Fire starts Tue 29 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261229060000 +0000" stop="20261229080000 +0000" channel="Kayo AU 11">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Basketball WNBL Flyers v Fire starts Tue 29 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261229080000 +0000" stop="20261229110000 +0000" channel="Kayo AU 11">
+    <title lang="en">Basketball WNBL Flyers v Fire ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 29 Dec 7:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261229110000 +0000" stop="20261229180000 +0000" channel="Kayo AU 11">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261228180000 +0000" stop="20261228200000 +0000" channel="Kayo AU 12">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Basketball NBL Sydney v Melbourne starts Tue 29 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261228200000 +0000" stop="20261228220000 +0000" channel="Kayo AU 12">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Basketball NBL Sydney v Melbourne starts Tue 29 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261228220000 +0000" stop="20261229000000 +0000" channel="Kayo AU 12">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Basketball NBL Sydney v Melbourne starts Tue 29 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261229000000 +0000" stop="20261229020000 +0000" channel="Kayo AU 12">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Basketball NBL Sydney v Melbourne starts Tue 29 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261229020000 +0000" stop="20261229040000 +0000" channel="Kayo AU 12">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Basketball NBL Sydney v Melbourne starts Tue 29 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261229040000 +0000" stop="20261229060000 +0000" channel="Kayo AU 12">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Basketball NBL Sydney v Melbourne starts Tue 29 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261229060000 +0000" stop="20261229080000 +0000" channel="Kayo AU 12">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Basketball NBL Sydney v Melbourne starts Tue 29 Dec 7:00 PM</desc>
+  </programme>
+  <programme start="20261229080000 +0000" stop="20261229110000 +0000" channel="Kayo AU 12">
+    <title lang="en">Basketball NBL Sydney v Melbourne ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 29 Dec 7:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261229110000 +0000" stop="20261229180000 +0000" channel="Kayo AU 12">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261228180000 +0000" stop="20261228190000 +0000" channel="Kayo AU 13">
+    <title lang="en">Live in 17 hours</title>
+    <desc lang="en">Pool Ultimate Pool Pro Cup Day 3 starts Tue 29 Dec 10:00 PM</desc>
+  </programme>
+  <programme start="20261228190000 +0000" stop="20261228210000 +0000" channel="Kayo AU 13">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Pool Ultimate Pool Pro Cup Day 3 starts Tue 29 Dec 10:00 PM</desc>
+  </programme>
+  <programme start="20261228210000 +0000" stop="20261228230000 +0000" channel="Kayo AU 13">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Pool Ultimate Pool Pro Cup Day 3 starts Tue 29 Dec 10:00 PM</desc>
+  </programme>
+  <programme start="20261228230000 +0000" stop="20261229010000 +0000" channel="Kayo AU 13">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Pool Ultimate Pool Pro Cup Day 3 starts Tue 29 Dec 10:00 PM</desc>
+  </programme>
+  <programme start="20261229010000 +0000" stop="20261229030000 +0000" channel="Kayo AU 13">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Pool Ultimate Pool Pro Cup Day 3 starts Tue 29 Dec 10:00 PM</desc>
+  </programme>
+  <programme start="20261229030000 +0000" stop="20261229050000 +0000" channel="Kayo AU 13">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Pool Ultimate Pool Pro Cup Day 3 starts Tue 29 Dec 10:00 PM</desc>
+  </programme>
+  <programme start="20261229050000 +0000" stop="20261229070000 +0000" channel="Kayo AU 13">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Pool Ultimate Pool Pro Cup Day 3 starts Tue 29 Dec 10:00 PM</desc>
+  </programme>
+  <programme start="20261229070000 +0000" stop="20261229090000 +0000" channel="Kayo AU 13">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Pool Ultimate Pool Pro Cup Day 3 starts Tue 29 Dec 10:00 PM</desc>
+  </programme>
+  <programme start="20261229090000 +0000" stop="20261229110000 +0000" channel="Kayo AU 13">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Pool Ultimate Pool Pro Cup Day 3 starts Tue 29 Dec 10:00 PM</desc>
+  </programme>
+  <programme start="20261229110000 +0000" stop="20261229140000 +0000" channel="Kayo AU 13">
+    <title lang="en">Pool Ultimate Pool Pro Cup Day 3 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 29 Dec 10:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261229140000 +0000" stop="20261229180000 +0000" channel="Kayo AU 13">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261228180000 +0000" stop="20261228183000 +0000" channel="Kayo AU 14">
+    <title lang="en">Live in 19 hours</title>
+    <desc lang="en">Darts Cazoo World Championship World Championship Day 16 starts Tue 29 Dec 11:30 PM</desc>
+  </programme>
+  <programme start="20261228183000 +0000" stop="20261228203000 +0000" channel="Kayo AU 14">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Darts Cazoo World Championship World Championship Day 16 starts Tue 29 Dec 11:30 PM</desc>
+  </programme>
+  <programme start="20261228203000 +0000" stop="20261228223000 +0000" channel="Kayo AU 14">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Darts Cazoo World Championship World Championship Day 16 starts Tue 29 Dec 11:30 PM</desc>
+  </programme>
+  <programme start="20261228223000 +0000" stop="20261229003000 +0000" channel="Kayo AU 14">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Darts Cazoo World Championship World Championship Day 16 starts Tue 29 Dec 11:30 PM</desc>
+  </programme>
+  <programme start="20261229003000 +0000" stop="20261229023000 +0000" channel="Kayo AU 14">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Darts Cazoo World Championship World Championship Day 16 starts Tue 29 Dec 11:30 PM</desc>
+  </programme>
+  <programme start="20261229023000 +0000" stop="20261229043000 +0000" channel="Kayo AU 14">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Darts Cazoo World Championship World Championship Day 16 starts Tue 29 Dec 11:30 PM</desc>
+  </programme>
+  <programme start="20261229043000 +0000" stop="20261229063000 +0000" channel="Kayo AU 14">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Darts Cazoo World Championship World Championship Day 16 starts Tue 29 Dec 11:30 PM</desc>
+  </programme>
+  <programme start="20261229063000 +0000" stop="20261229083000 +0000" channel="Kayo AU 14">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Darts Cazoo World Championship World Championship Day 16 starts Tue 29 Dec 11:30 PM</desc>
+  </programme>
+  <programme start="20261229083000 +0000" stop="20261229103000 +0000" channel="Kayo AU 14">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Darts Cazoo World Championship World Championship Day 16 starts Tue 29 Dec 11:30 PM</desc>
+  </programme>
+  <programme start="20261229103000 +0000" stop="20261229123000 +0000" channel="Kayo AU 14">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Darts Cazoo World Championship World Championship Day 16 starts Tue 29 Dec 11:30 PM</desc>
+  </programme>
+  <programme start="20261229123000 +0000" stop="20261229153000 +0000" channel="Kayo AU 14">
+    <title lang="en">Darts Cazoo World Championship World Championship Day 16 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Tue 29 Dec 11:30 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261229153000 +0000" stop="20261229180000 +0000" channel="Kayo AU 14">
     <title lang="en">Signing off</title>
   </programme>
   <programme start="20261228180000 +0000" stop="20261229180000 +0000" channel="Kayo AU 15">
-    <title lang="en">Signing off</title>
+    <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261228180000 +0000" stop="20261229180000 +0000" channel="Kayo AU 16">
     <title lang="en">No Event Today</title>
