@@ -1369,7 +1369,7 @@
   </channel>
   <channel id="LIVE EVENT 02">
     <display-name>LIVE EVENT 02</display-name>
-    <display-name>LIVE EVENT 02 - 9pm CFFC BJJ 19</display-name>
+    <display-name>LIVE EVENT 02 - 10:30am APFC: IFL 6 MUMBAI v CHENNAI</display-name>
   </channel>
   <channel id="LIVE EVENT 03">
     <display-name>LIVE EVENT 03</display-name>
@@ -4077,8 +4077,38 @@
   <programme start="20261230050000 +0000" stop="20261231050000 +0000" channel="LIVE EVENT 01">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261230050000 +0000" stop="20261231050000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Signing off</title>
+  <programme start="20261230050000 +0000" stop="20261230053000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 11 hours</title>
+    <desc lang="en">APFC: IFL 6 MUMBAI v CHENNAI starts Thu 31 Dec 2:30 AM</desc>
+  </programme>
+  <programme start="20261230053000 +0000" stop="20261230073000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">APFC: IFL 6 MUMBAI v CHENNAI starts Thu 31 Dec 2:30 AM</desc>
+  </programme>
+  <programme start="20261230073000 +0000" stop="20261230093000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">APFC: IFL 6 MUMBAI v CHENNAI starts Thu 31 Dec 2:30 AM</desc>
+  </programme>
+  <programme start="20261230093000 +0000" stop="20261230113000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">APFC: IFL 6 MUMBAI v CHENNAI starts Thu 31 Dec 2:30 AM</desc>
+  </programme>
+  <programme start="20261230113000 +0000" stop="20261230133000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">APFC: IFL 6 MUMBAI v CHENNAI starts Thu 31 Dec 2:30 AM</desc>
+  </programme>
+  <programme start="20261230133000 +0000" stop="20261230153000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">APFC: IFL 6 MUMBAI v CHENNAI starts Thu 31 Dec 2:30 AM</desc>
+  </programme>
+  <programme start="20261230153000 +0000" stop="20261230183000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">APFC: IFL 6 MUMBAI v CHENNAI ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 31 Dec 2:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261230183000 +0000" stop="20261231050000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Next: APFC: IFL 6 MUMBAI v CHENNAI</title>
+    <desc lang="en">APFC: IFL 6 MUMBAI v CHENNAI · Fri 01 Jan 2:30 AM</desc>
   </programme>
   <programme start="20261230050000 +0000" stop="20261231050000 +0000" channel="LIVE EVENT 03">
     <title lang="en">No Event Today</title>
