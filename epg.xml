@@ -1082,31 +1082,31 @@
   </channel>
   <channel id="EPL 01">
     <display-name>EPL 01</display-name>
-    <display-name>EPL01: Hull 19:30 Leeds 29/12</display-name>
+    <display-name>EPL01: Coventry 19:30 Brentford 30/12</display-name>
   </channel>
   <channel id="EPL 02">
     <display-name>EPL 02</display-name>
-    <display-name>EPL02: Spurs 19:30 Brighton 29/12</display-name>
+    <display-name>EPL02: Crystal Palace 19:30 Bournemouth 30/12</display-name>
   </channel>
   <channel id="EPL 03">
     <display-name>EPL 03</display-name>
-    <display-name>EPL03: Everton 20:15 Man City 29/12</display-name>
+    <display-name>EPL03: Fulham 19:30 Arsenal 30/12</display-name>
   </channel>
   <channel id="EPL 04">
     <display-name>EPL 04</display-name>
-    <display-name>EPL04:</display-name>
+    <display-name>EPL04: Man Utd 19:30 Sunderland 30/12</display-name>
   </channel>
   <channel id="EPL 05">
     <display-name>EPL 05</display-name>
-    <display-name>EPL05:</display-name>
+    <display-name>EPL05: Newcastle Utd 19:30 Notts Forest 30/12</display-name>
   </channel>
   <channel id="EPL 06">
     <display-name>EPL 06</display-name>
-    <display-name>EPL06:</display-name>
+    <display-name>EPL06: Aston Villa 20:15 Liverpool 30/12</display-name>
   </channel>
   <channel id="EPL 07">
     <display-name>EPL 07</display-name>
-    <display-name>EPL07:</display-name>
+    <display-name>EPL07: Ipswich 20:15 Chelsea 30/12</display-name>
   </channel>
   <channel id="EPL 08">
     <display-name>EPL 08</display-name>
@@ -5360,26 +5360,229 @@
   <programme start="20261230090000 +0000" stop="20261231090000 +0000" channel="DAZN US 99">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261230090000 +0000" stop="20261231090000 +0000" channel="EPL 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261230090000 +0000" stop="20261230093000 +0000" channel="EPL 01">
+    <title lang="en">Live in 11 hours</title>
+    <desc lang="en">Coventry v Brentford starts Thu 31 Dec 6:30 AM</desc>
   </programme>
-  <programme start="20261230090000 +0000" stop="20261231090000 +0000" channel="EPL 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261230093000 +0000" stop="20261230113000 +0000" channel="EPL 01">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Coventry v Brentford starts Thu 31 Dec 6:30 AM</desc>
   </programme>
-  <programme start="20261230090000 +0000" stop="20261231090000 +0000" channel="EPL 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261230113000 +0000" stop="20261230133000 +0000" channel="EPL 01">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Coventry v Brentford starts Thu 31 Dec 6:30 AM</desc>
   </programme>
-  <programme start="20261230090000 +0000" stop="20261231090000 +0000" channel="EPL 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261230133000 +0000" stop="20261230153000 +0000" channel="EPL 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Coventry v Brentford starts Thu 31 Dec 6:30 AM</desc>
   </programme>
-  <programme start="20261230090000 +0000" stop="20261231090000 +0000" channel="EPL 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20261230153000 +0000" stop="20261230173000 +0000" channel="EPL 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Coventry v Brentford starts Thu 31 Dec 6:30 AM</desc>
   </programme>
-  <programme start="20261230090000 +0000" stop="20261231090000 +0000" channel="EPL 06">
-    <title lang="en">No Event Today</title>
+  <programme start="20261230173000 +0000" stop="20261230193000 +0000" channel="EPL 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Coventry v Brentford starts Thu 31 Dec 6:30 AM</desc>
   </programme>
-  <programme start="20261230090000 +0000" stop="20261231090000 +0000" channel="EPL 07">
-    <title lang="en">No Event Today</title>
+  <programme start="20261230193000 +0000" stop="20261230212500 +0000" channel="EPL 01">
+    <title lang="en">Coventry v Brentford ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 31 Dec 6:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261230212500 +0000" stop="20261231090000 +0000" channel="EPL 01">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261230090000 +0000" stop="20261230093000 +0000" channel="EPL 02">
+    <title lang="en">Live in 11 hours</title>
+    <desc lang="en">Crystal Palace v Bournemouth starts Thu 31 Dec 6:30 AM</desc>
+  </programme>
+  <programme start="20261230093000 +0000" stop="20261230113000 +0000" channel="EPL 02">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Crystal Palace v Bournemouth starts Thu 31 Dec 6:30 AM</desc>
+  </programme>
+  <programme start="20261230113000 +0000" stop="20261230133000 +0000" channel="EPL 02">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Crystal Palace v Bournemouth starts Thu 31 Dec 6:30 AM</desc>
+  </programme>
+  <programme start="20261230133000 +0000" stop="20261230153000 +0000" channel="EPL 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Crystal Palace v Bournemouth starts Thu 31 Dec 6:30 AM</desc>
+  </programme>
+  <programme start="20261230153000 +0000" stop="20261230173000 +0000" channel="EPL 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Crystal Palace v Bournemouth starts Thu 31 Dec 6:30 AM</desc>
+  </programme>
+  <programme start="20261230173000 +0000" stop="20261230193000 +0000" channel="EPL 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Crystal Palace v Bournemouth starts Thu 31 Dec 6:30 AM</desc>
+  </programme>
+  <programme start="20261230193000 +0000" stop="20261230212500 +0000" channel="EPL 02">
+    <title lang="en">Crystal Palace v Bournemouth ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 31 Dec 6:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261230212500 +0000" stop="20261231090000 +0000" channel="EPL 02">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261230090000 +0000" stop="20261230093000 +0000" channel="EPL 03">
+    <title lang="en">Live in 11 hours</title>
+    <desc lang="en">Fulham v Arsenal starts Thu 31 Dec 6:30 AM</desc>
+  </programme>
+  <programme start="20261230093000 +0000" stop="20261230113000 +0000" channel="EPL 03">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Fulham v Arsenal starts Thu 31 Dec 6:30 AM</desc>
+  </programme>
+  <programme start="20261230113000 +0000" stop="20261230133000 +0000" channel="EPL 03">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Fulham v Arsenal starts Thu 31 Dec 6:30 AM</desc>
+  </programme>
+  <programme start="20261230133000 +0000" stop="20261230153000 +0000" channel="EPL 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Fulham v Arsenal starts Thu 31 Dec 6:30 AM</desc>
+  </programme>
+  <programme start="20261230153000 +0000" stop="20261230173000 +0000" channel="EPL 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Fulham v Arsenal starts Thu 31 Dec 6:30 AM</desc>
+  </programme>
+  <programme start="20261230173000 +0000" stop="20261230193000 +0000" channel="EPL 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Fulham v Arsenal starts Thu 31 Dec 6:30 AM</desc>
+  </programme>
+  <programme start="20261230193000 +0000" stop="20261230212500 +0000" channel="EPL 03">
+    <title lang="en">Fulham v Arsenal ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 31 Dec 6:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261230212500 +0000" stop="20261231090000 +0000" channel="EPL 03">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261230090000 +0000" stop="20261230093000 +0000" channel="EPL 04">
+    <title lang="en">Live in 11 hours</title>
+    <desc lang="en">Man Utd v Sunderland starts Thu 31 Dec 6:30 AM</desc>
+  </programme>
+  <programme start="20261230093000 +0000" stop="20261230113000 +0000" channel="EPL 04">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Man Utd v Sunderland starts Thu 31 Dec 6:30 AM</desc>
+  </programme>
+  <programme start="20261230113000 +0000" stop="20261230133000 +0000" channel="EPL 04">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Man Utd v Sunderland starts Thu 31 Dec 6:30 AM</desc>
+  </programme>
+  <programme start="20261230133000 +0000" stop="20261230153000 +0000" channel="EPL 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Man Utd v Sunderland starts Thu 31 Dec 6:30 AM</desc>
+  </programme>
+  <programme start="20261230153000 +0000" stop="20261230173000 +0000" channel="EPL 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Man Utd v Sunderland starts Thu 31 Dec 6:30 AM</desc>
+  </programme>
+  <programme start="20261230173000 +0000" stop="20261230193000 +0000" channel="EPL 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Man Utd v Sunderland starts Thu 31 Dec 6:30 AM</desc>
+  </programme>
+  <programme start="20261230193000 +0000" stop="20261230212500 +0000" channel="EPL 04">
+    <title lang="en">Man Utd v Sunderland ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 31 Dec 6:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261230212500 +0000" stop="20261231090000 +0000" channel="EPL 04">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261230090000 +0000" stop="20261230093000 +0000" channel="EPL 05">
+    <title lang="en">Live in 11 hours</title>
+    <desc lang="en">Newcastle Utd v Notts Forest starts Thu 31 Dec 6:30 AM</desc>
+  </programme>
+  <programme start="20261230093000 +0000" stop="20261230113000 +0000" channel="EPL 05">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Newcastle Utd v Notts Forest starts Thu 31 Dec 6:30 AM</desc>
+  </programme>
+  <programme start="20261230113000 +0000" stop="20261230133000 +0000" channel="EPL 05">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Newcastle Utd v Notts Forest starts Thu 31 Dec 6:30 AM</desc>
+  </programme>
+  <programme start="20261230133000 +0000" stop="20261230153000 +0000" channel="EPL 05">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Newcastle Utd v Notts Forest starts Thu 31 Dec 6:30 AM</desc>
+  </programme>
+  <programme start="20261230153000 +0000" stop="20261230173000 +0000" channel="EPL 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Newcastle Utd v Notts Forest starts Thu 31 Dec 6:30 AM</desc>
+  </programme>
+  <programme start="20261230173000 +0000" stop="20261230193000 +0000" channel="EPL 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Newcastle Utd v Notts Forest starts Thu 31 Dec 6:30 AM</desc>
+  </programme>
+  <programme start="20261230193000 +0000" stop="20261230212500 +0000" channel="EPL 05">
+    <title lang="en">Newcastle Utd v Notts Forest ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 31 Dec 6:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261230212500 +0000" stop="20261231090000 +0000" channel="EPL 05">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261230090000 +0000" stop="20261230101500 +0000" channel="EPL 06">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Aston Villa v Liverpool starts Thu 31 Dec 7:15 AM</desc>
+  </programme>
+  <programme start="20261230101500 +0000" stop="20261230121500 +0000" channel="EPL 06">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Aston Villa v Liverpool starts Thu 31 Dec 7:15 AM</desc>
+  </programme>
+  <programme start="20261230121500 +0000" stop="20261230141500 +0000" channel="EPL 06">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Aston Villa v Liverpool starts Thu 31 Dec 7:15 AM</desc>
+  </programme>
+  <programme start="20261230141500 +0000" stop="20261230161500 +0000" channel="EPL 06">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Aston Villa v Liverpool starts Thu 31 Dec 7:15 AM</desc>
+  </programme>
+  <programme start="20261230161500 +0000" stop="20261230181500 +0000" channel="EPL 06">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Aston Villa v Liverpool starts Thu 31 Dec 7:15 AM</desc>
+  </programme>
+  <programme start="20261230181500 +0000" stop="20261230201500 +0000" channel="EPL 06">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Aston Villa v Liverpool starts Thu 31 Dec 7:15 AM</desc>
+  </programme>
+  <programme start="20261230201500 +0000" stop="20261230221000 +0000" channel="EPL 06">
+    <title lang="en">Aston Villa v Liverpool ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 31 Dec 7:15 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261230221000 +0000" stop="20261231090000 +0000" channel="EPL 06">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261230090000 +0000" stop="20261230101500 +0000" channel="EPL 07">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Ipswich v Chelsea starts Thu 31 Dec 7:15 AM</desc>
+  </programme>
+  <programme start="20261230101500 +0000" stop="20261230121500 +0000" channel="EPL 07">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Ipswich v Chelsea starts Thu 31 Dec 7:15 AM</desc>
+  </programme>
+  <programme start="20261230121500 +0000" stop="20261230141500 +0000" channel="EPL 07">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Ipswich v Chelsea starts Thu 31 Dec 7:15 AM</desc>
+  </programme>
+  <programme start="20261230141500 +0000" stop="20261230161500 +0000" channel="EPL 07">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Ipswich v Chelsea starts Thu 31 Dec 7:15 AM</desc>
+  </programme>
+  <programme start="20261230161500 +0000" stop="20261230181500 +0000" channel="EPL 07">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Ipswich v Chelsea starts Thu 31 Dec 7:15 AM</desc>
+  </programme>
+  <programme start="20261230181500 +0000" stop="20261230201500 +0000" channel="EPL 07">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Ipswich v Chelsea starts Thu 31 Dec 7:15 AM</desc>
+  </programme>
+  <programme start="20261230201500 +0000" stop="20261230221000 +0000" channel="EPL 07">
+    <title lang="en">Ipswich v Chelsea ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 31 Dec 7:15 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261230221000 +0000" stop="20261231090000 +0000" channel="EPL 07">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261230090000 +0000" stop="20261231090000 +0000" channel="EPL 08">
     <title lang="en">No Event Today</title>
