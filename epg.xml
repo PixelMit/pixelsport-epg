@@ -1165,59 +1165,59 @@
   </channel>
   <channel id="Kayo AU 01">
     <display-name>Kayo AU 01</display-name>
-    <display-name>Kayo AU 01: Cricket Women's Twenty20 Internationals South Africa v India G3 @ Dec 31 1:40AM AEST</display-name>
+    <display-name>Kayo AU 01: Football Saudi Pro League Al Ittihad v Al Taawoun @ Jan 1 2:45AM AEST</display-name>
   </channel>
   <channel id="Kayo AU 02">
     <display-name>Kayo AU 02</display-name>
-    <display-name>Kayo AU 02: American Football NCAA Football Auburn v Louisville @ Dec 31 2:30AM AEST</display-name>
+    <display-name>Kayo AU 02: American Football NCAA Football Nebraska v Florida @ Jan 1 3:00AM AEST</display-name>
   </channel>
   <channel id="Kayo AU 03">
     <display-name>Kayo AU 03</display-name>
-    <display-name>Kayo AU 03: Boxing Queensberry Promotions Dubois v Parker @ Dec 31 4:00AM AEST</display-name>
+    <display-name>Kayo AU 03: American Football NCAA Football Ole Miss v USC @ Jan 1 6:45AM AEST</display-name>
   </channel>
   <channel id="Kayo AU 04">
     <display-name>Kayo AU 04</display-name>
-    <display-name>Kayo AU 04: Darts Cazoo World Championship World Championship Day 17 @ Dec 31 5:00AM AEST</display-name>
+    <display-name>Kayo AU 04: Ice Hockey NHL Mammoth v Avalanche @ Jan 1 9:00AM AEST</display-name>
   </channel>
   <channel id="Kayo AU 05">
     <display-name>Kayo AU 05</display-name>
-    <display-name>Kayo AU 05: Pool Ultimate Pool Pro Cup Final Day @ Dec 31 5:00AM AEST</display-name>
+    <display-name>Kayo AU 05: American Football NFL Bengals v Ravens @ Jan 1 11:15AM AEST</display-name>
   </channel>
   <channel id="Kayo AU 06">
     <display-name>Kayo AU 06</display-name>
-    <display-name>Kayo AU 06: Football Premiership Dundee United v Celtic @ Dec 31 5:40AM AEST</display-name>
+    <display-name>Kayo AU 06: Basketball NBA Suns v Knicks @ Jan 1 12:00PM AEST</display-name>
   </channel>
   <channel id="Kayo AU 07">
     <display-name>Kayo AU 07</display-name>
-    <display-name>Kayo AU 07: American Football NCAA Football Kentucky v Penn State @ Dec 31 6:00AM AEST</display-name>
+    <display-name>Kayo AU 07: Cricket Big Bash League Renegades v Sixers @ Jan 1 2:30PM AEST</display-name>
   </channel>
   <channel id="Kayo AU 08">
     <display-name>Kayo AU 08</display-name>
-    <display-name>Kayo AU 08: Ice Hockey NHL Islanders v Capitals @ Dec 31 7:00AM AEST</display-name>
+    <display-name>Kayo AU 08: Cricket Big Bash League Heat v Hurricanes @ Jan 1 6:00PM AEST</display-name>
   </channel>
   <channel id="Kayo AU 09">
     <display-name>Kayo AU 09</display-name>
-    <display-name>Kayo AU 09: American Football NCAA Football Utah v Miami @ Dec 31 10:30AM AEST</display-name>
+    <display-name>Kayo AU 09: Basketball NBL JackJumpers v Wildcats @ Jan 1 6:00PM AEST</display-name>
   </channel>
   <channel id="Kayo AU 10">
     <display-name>Kayo AU 10</display-name>
-    <display-name>Kayo AU 10: Basketball NBA Bulls v Celtics @ Dec 31 11:00AM AEST</display-name>
+    <display-name>Kayo AU 10: Football Sky Bet Championship Millwall v Wolverhampton Wanderers @ Jan 1 10:22PM AEST</display-name>
   </channel>
   <channel id="Kayo AU 11">
     <display-name>Kayo AU 11</display-name>
-    <display-name>Kayo AU 11: Basketball NBL Hawks v SE Melbourne @ Dec 31 4:00PM AEST</display-name>
+    <display-name>Kayo AU 11: Darts Cazoo World Championship Darts World Championship @ Jan 1 10:30PM AEST</display-name>
   </channel>
   <channel id="Kayo AU 12">
     <display-name>Kayo AU 12</display-name>
-    <display-name>Kayo AU 12: Cricket Big Bash League Strikers v Stars @ Dec 31 6:00PM AEST</display-name>
+    <display-name>Kayo AU 12: NO EVENT</display-name>
   </channel>
   <channel id="Kayo AU 13">
     <display-name>Kayo AU 13</display-name>
-    <display-name>Kayo AU 13: Basketball WNBL Fire v Spirit @ Dec 31 6:00PM AEST</display-name>
+    <display-name>Kayo AU 13: NO EVENT</display-name>
   </channel>
   <channel id="Kayo AU 14">
     <display-name>Kayo AU 14</display-name>
-    <display-name>Kayo AU 14: Basketball NBL Taipans v Breakers @ Dec 31 6:30PM AEST</display-name>
+    <display-name>Kayo AU 14: NO EVENT</display-name>
   </channel>
   <channel id="Kayo AU 15">
     <display-name>Kayo AU 15</display-name>
@@ -4328,47 +4328,396 @@
   <programme start="20261231140000 +0000" stop="20270101140000 +0000" channel="EPLⒷⓟ 10">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261231140000 +0000" stop="20270101140000 +0000" channel="Kayo AU 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261231140000 +0000" stop="20261231144500 +0000" channel="Kayo AU 01">
+    <title lang="en">Live in 3 hours</title>
+    <desc lang="en">Football Saudi Pro League Al Ittihad v Al Taawoun starts Fri 01 Jan 3:45 AM</desc>
   </programme>
-  <programme start="20261231140000 +0000" stop="20270101140000 +0000" channel="Kayo AU 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261231144500 +0000" stop="20261231164500 +0000" channel="Kayo AU 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Football Saudi Pro League Al Ittihad v Al Taawoun starts Fri 01 Jan 3:45 AM</desc>
   </programme>
-  <programme start="20261231140000 +0000" stop="20270101140000 +0000" channel="Kayo AU 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261231164500 +0000" stop="20261231194500 +0000" channel="Kayo AU 01">
+    <title lang="en">Football Saudi Pro League Al Ittihad v Al Taawoun ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 01 Jan 3:45 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20261231140000 +0000" stop="20270101140000 +0000" channel="Kayo AU 04">
-    <title lang="en">No Event Today</title>
-  </programme>
-  <programme start="20261231140000 +0000" stop="20270101140000 +0000" channel="Kayo AU 05">
-    <title lang="en">No Event Today</title>
-  </programme>
-  <programme start="20261231140000 +0000" stop="20270101140000 +0000" channel="Kayo AU 06">
-    <title lang="en">No Event Today</title>
-  </programme>
-  <programme start="20261231140000 +0000" stop="20270101140000 +0000" channel="Kayo AU 07">
-    <title lang="en">No Event Today</title>
-  </programme>
-  <programme start="20261231140000 +0000" stop="20270101140000 +0000" channel="Kayo AU 08">
-    <title lang="en">No Event Today</title>
-  </programme>
-  <programme start="20261231140000 +0000" stop="20270101140000 +0000" channel="Kayo AU 09">
-    <title lang="en">No Event Today</title>
-  </programme>
-  <programme start="20261231140000 +0000" stop="20270101140000 +0000" channel="Kayo AU 10">
-    <title lang="en">No Event Today</title>
-  </programme>
-  <programme start="20261231140000 +0000" stop="20270101140000 +0000" channel="Kayo AU 11">
+  <programme start="20261231194500 +0000" stop="20270101140000 +0000" channel="Kayo AU 01">
     <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261231140000 +0000" stop="20261231150000 +0000" channel="Kayo AU 02">
+    <title lang="en">Live in 3 hours</title>
+    <desc lang="en">American Football NCAA Football Nebraska v Florida starts Fri 01 Jan 4:00 AM</desc>
+  </programme>
+  <programme start="20261231150000 +0000" stop="20261231170000 +0000" channel="Kayo AU 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">American Football NCAA Football Nebraska v Florida starts Fri 01 Jan 4:00 AM</desc>
+  </programme>
+  <programme start="20261231170000 +0000" stop="20261231200000 +0000" channel="Kayo AU 02">
+    <title lang="en">American Football NCAA Football Nebraska v Florida ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 01 Jan 4:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261231200000 +0000" stop="20270101140000 +0000" channel="Kayo AU 02">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261231140000 +0000" stop="20261231144500 +0000" channel="Kayo AU 03">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">American Football NCAA Football Ole Miss v USC starts Fri 01 Jan 7:45 AM</desc>
+  </programme>
+  <programme start="20261231144500 +0000" stop="20261231164500 +0000" channel="Kayo AU 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">American Football NCAA Football Ole Miss v USC starts Fri 01 Jan 7:45 AM</desc>
+  </programme>
+  <programme start="20261231164500 +0000" stop="20261231184500 +0000" channel="Kayo AU 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">American Football NCAA Football Ole Miss v USC starts Fri 01 Jan 7:45 AM</desc>
+  </programme>
+  <programme start="20261231184500 +0000" stop="20261231204500 +0000" channel="Kayo AU 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">American Football NCAA Football Ole Miss v USC starts Fri 01 Jan 7:45 AM</desc>
+  </programme>
+  <programme start="20261231204500 +0000" stop="20261231234500 +0000" channel="Kayo AU 03">
+    <title lang="en">American Football NCAA Football Ole Miss v USC ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 01 Jan 7:45 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261231234500 +0000" stop="20270101140000 +0000" channel="Kayo AU 03">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261231140000 +0000" stop="20261231150000 +0000" channel="Kayo AU 04">
+    <title lang="en">Live in 9 hours</title>
+    <desc lang="en">Ice Hockey NHL Mammoth v Avalanche starts Fri 01 Jan 10:00 AM</desc>
+  </programme>
+  <programme start="20261231150000 +0000" stop="20261231170000 +0000" channel="Kayo AU 04">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Ice Hockey NHL Mammoth v Avalanche starts Fri 01 Jan 10:00 AM</desc>
+  </programme>
+  <programme start="20261231170000 +0000" stop="20261231190000 +0000" channel="Kayo AU 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Ice Hockey NHL Mammoth v Avalanche starts Fri 01 Jan 10:00 AM</desc>
+  </programme>
+  <programme start="20261231190000 +0000" stop="20261231210000 +0000" channel="Kayo AU 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Ice Hockey NHL Mammoth v Avalanche starts Fri 01 Jan 10:00 AM</desc>
+  </programme>
+  <programme start="20261231210000 +0000" stop="20261231230000 +0000" channel="Kayo AU 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Ice Hockey NHL Mammoth v Avalanche starts Fri 01 Jan 10:00 AM</desc>
+  </programme>
+  <programme start="20261231230000 +0000" stop="20270101020000 +0000" channel="Kayo AU 04">
+    <title lang="en">Ice Hockey NHL Mammoth v Avalanche ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 01 Jan 10:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270101020000 +0000" stop="20270101140000 +0000" channel="Kayo AU 04">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261231140000 +0000" stop="20261231151500 +0000" channel="Kayo AU 05">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">American Football NFL Bengals v Ravens starts Fri 01 Jan 12:15 PM</desc>
+  </programme>
+  <programme start="20261231151500 +0000" stop="20261231171500 +0000" channel="Kayo AU 05">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">American Football NFL Bengals v Ravens starts Fri 01 Jan 12:15 PM</desc>
+  </programme>
+  <programme start="20261231171500 +0000" stop="20261231191500 +0000" channel="Kayo AU 05">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">American Football NFL Bengals v Ravens starts Fri 01 Jan 12:15 PM</desc>
+  </programme>
+  <programme start="20261231191500 +0000" stop="20261231211500 +0000" channel="Kayo AU 05">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">American Football NFL Bengals v Ravens starts Fri 01 Jan 12:15 PM</desc>
+  </programme>
+  <programme start="20261231211500 +0000" stop="20261231231500 +0000" channel="Kayo AU 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">American Football NFL Bengals v Ravens starts Fri 01 Jan 12:15 PM</desc>
+  </programme>
+  <programme start="20261231231500 +0000" stop="20270101011500 +0000" channel="Kayo AU 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">American Football NFL Bengals v Ravens starts Fri 01 Jan 12:15 PM</desc>
+  </programme>
+  <programme start="20270101011500 +0000" stop="20270101041500 +0000" channel="Kayo AU 05">
+    <title lang="en">American Football NFL Bengals v Ravens ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 01 Jan 12:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270101041500 +0000" stop="20270101140000 +0000" channel="Kayo AU 05">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261231140000 +0000" stop="20261231160000 +0000" channel="Kayo AU 06">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Basketball NBA Suns v Knicks starts Fri 01 Jan 1:00 PM</desc>
+  </programme>
+  <programme start="20261231160000 +0000" stop="20261231180000 +0000" channel="Kayo AU 06">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Basketball NBA Suns v Knicks starts Fri 01 Jan 1:00 PM</desc>
+  </programme>
+  <programme start="20261231180000 +0000" stop="20261231200000 +0000" channel="Kayo AU 06">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Basketball NBA Suns v Knicks starts Fri 01 Jan 1:00 PM</desc>
+  </programme>
+  <programme start="20261231200000 +0000" stop="20261231220000 +0000" channel="Kayo AU 06">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Basketball NBA Suns v Knicks starts Fri 01 Jan 1:00 PM</desc>
+  </programme>
+  <programme start="20261231220000 +0000" stop="20270101000000 +0000" channel="Kayo AU 06">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Basketball NBA Suns v Knicks starts Fri 01 Jan 1:00 PM</desc>
+  </programme>
+  <programme start="20270101000000 +0000" stop="20270101020000 +0000" channel="Kayo AU 06">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Basketball NBA Suns v Knicks starts Fri 01 Jan 1:00 PM</desc>
+  </programme>
+  <programme start="20270101020000 +0000" stop="20270101050000 +0000" channel="Kayo AU 06">
+    <title lang="en">Basketball NBA Suns v Knicks ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 01 Jan 1:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270101050000 +0000" stop="20270101140000 +0000" channel="Kayo AU 06">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261231140000 +0000" stop="20261231143000 +0000" channel="Kayo AU 07">
+    <title lang="en">Live in 15 hours</title>
+    <desc lang="en">Cricket Big Bash League Renegades v Sixers starts Fri 01 Jan 3:30 PM</desc>
+  </programme>
+  <programme start="20261231143000 +0000" stop="20261231163000 +0000" channel="Kayo AU 07">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Cricket Big Bash League Renegades v Sixers starts Fri 01 Jan 3:30 PM</desc>
+  </programme>
+  <programme start="20261231163000 +0000" stop="20261231183000 +0000" channel="Kayo AU 07">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Cricket Big Bash League Renegades v Sixers starts Fri 01 Jan 3:30 PM</desc>
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231203000 +0000" channel="Kayo AU 07">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Cricket Big Bash League Renegades v Sixers starts Fri 01 Jan 3:30 PM</desc>
+  </programme>
+  <programme start="20261231203000 +0000" stop="20261231223000 +0000" channel="Kayo AU 07">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Cricket Big Bash League Renegades v Sixers starts Fri 01 Jan 3:30 PM</desc>
+  </programme>
+  <programme start="20261231223000 +0000" stop="20270101003000 +0000" channel="Kayo AU 07">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Cricket Big Bash League Renegades v Sixers starts Fri 01 Jan 3:30 PM</desc>
+  </programme>
+  <programme start="20270101003000 +0000" stop="20270101023000 +0000" channel="Kayo AU 07">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Cricket Big Bash League Renegades v Sixers starts Fri 01 Jan 3:30 PM</desc>
+  </programme>
+  <programme start="20270101023000 +0000" stop="20270101043000 +0000" channel="Kayo AU 07">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Cricket Big Bash League Renegades v Sixers starts Fri 01 Jan 3:30 PM</desc>
+  </programme>
+  <programme start="20270101043000 +0000" stop="20270101073000 +0000" channel="Kayo AU 07">
+    <title lang="en">Cricket Big Bash League Renegades v Sixers ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 01 Jan 3:30 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270101073000 +0000" stop="20270101140000 +0000" channel="Kayo AU 07">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261231140000 +0000" stop="20261231160000 +0000" channel="Kayo AU 08">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Cricket Big Bash League Heat v Hurricanes starts Fri 01 Jan 7:00 PM</desc>
+  </programme>
+  <programme start="20261231160000 +0000" stop="20261231180000 +0000" channel="Kayo AU 08">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Cricket Big Bash League Heat v Hurricanes starts Fri 01 Jan 7:00 PM</desc>
+  </programme>
+  <programme start="20261231180000 +0000" stop="20261231200000 +0000" channel="Kayo AU 08">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Cricket Big Bash League Heat v Hurricanes starts Fri 01 Jan 7:00 PM</desc>
+  </programme>
+  <programme start="20261231200000 +0000" stop="20261231220000 +0000" channel="Kayo AU 08">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Cricket Big Bash League Heat v Hurricanes starts Fri 01 Jan 7:00 PM</desc>
+  </programme>
+  <programme start="20261231220000 +0000" stop="20270101000000 +0000" channel="Kayo AU 08">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Cricket Big Bash League Heat v Hurricanes starts Fri 01 Jan 7:00 PM</desc>
+  </programme>
+  <programme start="20270101000000 +0000" stop="20270101020000 +0000" channel="Kayo AU 08">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Cricket Big Bash League Heat v Hurricanes starts Fri 01 Jan 7:00 PM</desc>
+  </programme>
+  <programme start="20270101020000 +0000" stop="20270101040000 +0000" channel="Kayo AU 08">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Cricket Big Bash League Heat v Hurricanes starts Fri 01 Jan 7:00 PM</desc>
+  </programme>
+  <programme start="20270101040000 +0000" stop="20270101060000 +0000" channel="Kayo AU 08">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Cricket Big Bash League Heat v Hurricanes starts Fri 01 Jan 7:00 PM</desc>
+  </programme>
+  <programme start="20270101060000 +0000" stop="20270101080000 +0000" channel="Kayo AU 08">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Cricket Big Bash League Heat v Hurricanes starts Fri 01 Jan 7:00 PM</desc>
+  </programme>
+  <programme start="20270101080000 +0000" stop="20270101110000 +0000" channel="Kayo AU 08">
+    <title lang="en">Cricket Big Bash League Heat v Hurricanes ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 01 Jan 7:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270101110000 +0000" stop="20270101140000 +0000" channel="Kayo AU 08">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261231140000 +0000" stop="20261231160000 +0000" channel="Kayo AU 09">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Basketball NBL JackJumpers v Wildcats starts Fri 01 Jan 7:00 PM</desc>
+  </programme>
+  <programme start="20261231160000 +0000" stop="20261231180000 +0000" channel="Kayo AU 09">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Basketball NBL JackJumpers v Wildcats starts Fri 01 Jan 7:00 PM</desc>
+  </programme>
+  <programme start="20261231180000 +0000" stop="20261231200000 +0000" channel="Kayo AU 09">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Basketball NBL JackJumpers v Wildcats starts Fri 01 Jan 7:00 PM</desc>
+  </programme>
+  <programme start="20261231200000 +0000" stop="20261231220000 +0000" channel="Kayo AU 09">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Basketball NBL JackJumpers v Wildcats starts Fri 01 Jan 7:00 PM</desc>
+  </programme>
+  <programme start="20261231220000 +0000" stop="20270101000000 +0000" channel="Kayo AU 09">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Basketball NBL JackJumpers v Wildcats starts Fri 01 Jan 7:00 PM</desc>
+  </programme>
+  <programme start="20270101000000 +0000" stop="20270101020000 +0000" channel="Kayo AU 09">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Basketball NBL JackJumpers v Wildcats starts Fri 01 Jan 7:00 PM</desc>
+  </programme>
+  <programme start="20270101020000 +0000" stop="20270101040000 +0000" channel="Kayo AU 09">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Basketball NBL JackJumpers v Wildcats starts Fri 01 Jan 7:00 PM</desc>
+  </programme>
+  <programme start="20270101040000 +0000" stop="20270101060000 +0000" channel="Kayo AU 09">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Basketball NBL JackJumpers v Wildcats starts Fri 01 Jan 7:00 PM</desc>
+  </programme>
+  <programme start="20270101060000 +0000" stop="20270101080000 +0000" channel="Kayo AU 09">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Basketball NBL JackJumpers v Wildcats starts Fri 01 Jan 7:00 PM</desc>
+  </programme>
+  <programme start="20270101080000 +0000" stop="20270101110000 +0000" channel="Kayo AU 09">
+    <title lang="en">Basketball NBL JackJumpers v Wildcats ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 01 Jan 7:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270101110000 +0000" stop="20270101140000 +0000" channel="Kayo AU 09">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261231140000 +0000" stop="20261231142200 +0000" channel="Kayo AU 10">
+    <title lang="en">Live in 23 hours</title>
+    <desc lang="en">Football Sky Bet Championship Millwall v Wolverhampton Wanderers starts Fri 01 Jan 11:22 PM</desc>
+  </programme>
+  <programme start="20261231142200 +0000" stop="20261231162200 +0000" channel="Kayo AU 10">
+    <title lang="en">Live in 22 hours</title>
+    <desc lang="en">Football Sky Bet Championship Millwall v Wolverhampton Wanderers starts Fri 01 Jan 11:22 PM</desc>
+  </programme>
+  <programme start="20261231162200 +0000" stop="20261231182200 +0000" channel="Kayo AU 10">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">Football Sky Bet Championship Millwall v Wolverhampton Wanderers starts Fri 01 Jan 11:22 PM</desc>
+  </programme>
+  <programme start="20261231182200 +0000" stop="20261231202200 +0000" channel="Kayo AU 10">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Football Sky Bet Championship Millwall v Wolverhampton Wanderers starts Fri 01 Jan 11:22 PM</desc>
+  </programme>
+  <programme start="20261231202200 +0000" stop="20261231222200 +0000" channel="Kayo AU 10">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Football Sky Bet Championship Millwall v Wolverhampton Wanderers starts Fri 01 Jan 11:22 PM</desc>
+  </programme>
+  <programme start="20261231222200 +0000" stop="20270101002200 +0000" channel="Kayo AU 10">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Football Sky Bet Championship Millwall v Wolverhampton Wanderers starts Fri 01 Jan 11:22 PM</desc>
+  </programme>
+  <programme start="20270101002200 +0000" stop="20270101022200 +0000" channel="Kayo AU 10">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Football Sky Bet Championship Millwall v Wolverhampton Wanderers starts Fri 01 Jan 11:22 PM</desc>
+  </programme>
+  <programme start="20270101022200 +0000" stop="20270101042200 +0000" channel="Kayo AU 10">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Football Sky Bet Championship Millwall v Wolverhampton Wanderers starts Fri 01 Jan 11:22 PM</desc>
+  </programme>
+  <programme start="20270101042200 +0000" stop="20270101062200 +0000" channel="Kayo AU 10">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Football Sky Bet Championship Millwall v Wolverhampton Wanderers starts Fri 01 Jan 11:22 PM</desc>
+  </programme>
+  <programme start="20270101062200 +0000" stop="20270101082200 +0000" channel="Kayo AU 10">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Football Sky Bet Championship Millwall v Wolverhampton Wanderers starts Fri 01 Jan 11:22 PM</desc>
+  </programme>
+  <programme start="20270101082200 +0000" stop="20270101102200 +0000" channel="Kayo AU 10">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Football Sky Bet Championship Millwall v Wolverhampton Wanderers starts Fri 01 Jan 11:22 PM</desc>
+  </programme>
+  <programme start="20270101102200 +0000" stop="20270101122200 +0000" channel="Kayo AU 10">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Football Sky Bet Championship Millwall v Wolverhampton Wanderers starts Fri 01 Jan 11:22 PM</desc>
+  </programme>
+  <programme start="20270101122200 +0000" stop="20270101140000 +0000" channel="Kayo AU 10">
+    <title lang="en">Football Sky Bet Championship Millwall v Wolverhampton Wanderers ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 01 Jan 11:22 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261231140000 +0000" stop="20261231143000 +0000" channel="Kayo AU 11">
+    <title lang="en">Live in 23 hours</title>
+    <desc lang="en">Darts Cazoo World Championship Darts World Championship starts Fri 01 Jan 11:30 PM</desc>
+  </programme>
+  <programme start="20261231143000 +0000" stop="20261231163000 +0000" channel="Kayo AU 11">
+    <title lang="en">Live in 22 hours</title>
+    <desc lang="en">Darts Cazoo World Championship Darts World Championship starts Fri 01 Jan 11:30 PM</desc>
+  </programme>
+  <programme start="20261231163000 +0000" stop="20261231183000 +0000" channel="Kayo AU 11">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">Darts Cazoo World Championship Darts World Championship starts Fri 01 Jan 11:30 PM</desc>
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231203000 +0000" channel="Kayo AU 11">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Darts Cazoo World Championship Darts World Championship starts Fri 01 Jan 11:30 PM</desc>
+  </programme>
+  <programme start="20261231203000 +0000" stop="20261231223000 +0000" channel="Kayo AU 11">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Darts Cazoo World Championship Darts World Championship starts Fri 01 Jan 11:30 PM</desc>
+  </programme>
+  <programme start="20261231223000 +0000" stop="20270101003000 +0000" channel="Kayo AU 11">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Darts Cazoo World Championship Darts World Championship starts Fri 01 Jan 11:30 PM</desc>
+  </programme>
+  <programme start="20270101003000 +0000" stop="20270101023000 +0000" channel="Kayo AU 11">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Darts Cazoo World Championship Darts World Championship starts Fri 01 Jan 11:30 PM</desc>
+  </programme>
+  <programme start="20270101023000 +0000" stop="20270101043000 +0000" channel="Kayo AU 11">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Darts Cazoo World Championship Darts World Championship starts Fri 01 Jan 11:30 PM</desc>
+  </programme>
+  <programme start="20270101043000 +0000" stop="20270101063000 +0000" channel="Kayo AU 11">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Darts Cazoo World Championship Darts World Championship starts Fri 01 Jan 11:30 PM</desc>
+  </programme>
+  <programme start="20270101063000 +0000" stop="20270101083000 +0000" channel="Kayo AU 11">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Darts Cazoo World Championship Darts World Championship starts Fri 01 Jan 11:30 PM</desc>
+  </programme>
+  <programme start="20270101083000 +0000" stop="20270101103000 +0000" channel="Kayo AU 11">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Darts Cazoo World Championship Darts World Championship starts Fri 01 Jan 11:30 PM</desc>
+  </programme>
+  <programme start="20270101103000 +0000" stop="20270101123000 +0000" channel="Kayo AU 11">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Darts Cazoo World Championship Darts World Championship starts Fri 01 Jan 11:30 PM</desc>
+  </programme>
+  <programme start="20270101123000 +0000" stop="20270101140000 +0000" channel="Kayo AU 11">
+    <title lang="en">Darts Cazoo World Championship Darts World Championship ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 01 Jan 11:30 PM</desc>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261231140000 +0000" stop="20270101140000 +0000" channel="Kayo AU 12">
-    <title lang="en">Signing off</title>
+    <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261231140000 +0000" stop="20270101140000 +0000" channel="Kayo AU 13">
-    <title lang="en">Signing off</title>
+    <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261231140000 +0000" stop="20270101140000 +0000" channel="Kayo AU 14">
-    <title lang="en">Signing off</title>
+    <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261231140000 +0000" stop="20270101140000 +0000" channel="Kayo AU 15">
     <title lang="en">No Event Today</title>
