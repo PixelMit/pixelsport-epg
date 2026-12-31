@@ -1365,11 +1365,11 @@
   </channel>
   <channel id="LIVE EVENT 01">
     <display-name>LIVE EVENT 01</display-name>
-    <display-name>LIVE EVENT 01 - 9am Tulsa Shootout</display-name>
+    <display-name>LIVE EVENT 01 - 10am Tulsa Shootout</display-name>
   </channel>
   <channel id="LIVE EVENT 02">
     <display-name>LIVE EVENT 02</display-name>
-    <display-name>LIVE EVENT 02 - 11PM SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival</display-name>
+    <display-name>LIVE EVENT 02 - 8pm GCW Til Infinity 2026</display-name>
   </channel>
   <channel id="LIVE EVENT 03">
     <display-name>LIVE EVENT 03</display-name>
@@ -4098,25 +4098,45 @@
   <programme start="20261231010000 +0000" stop="20270101010000 +0000" channel="Kayo AU 50">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261231010000 +0000" stop="20270101010000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261231010000 +0000" stop="20261231030000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Tulsa Shootout starts Fri 01 Jan 2:00 AM</desc>
   </programme>
-  <programme start="20261231010000 +0000" stop="20261231020000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 3 hours</title>
-    <desc lang="en">SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival starts Thu 31 Dec 3:00 PM</desc>
+  <programme start="20261231030000 +0000" stop="20261231050000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Tulsa Shootout starts Fri 01 Jan 2:00 AM</desc>
   </programme>
-  <programme start="20261231020000 +0000" stop="20261231040000 +0000" channel="LIVE EVENT 02">
+  <programme start="20261231050000 +0000" stop="20261231070000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Tulsa Shootout starts Fri 01 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Tulsa Shootout starts Fri 01 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20261231090000 +0000" stop="20261231110000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Tulsa Shootout starts Fri 01 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20261231110000 +0000" stop="20261231130000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Tulsa Shootout starts Fri 01 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20261231130000 +0000" stop="20261231150000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Live in 2 hours</title>
-    <desc lang="en">SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival starts Thu 31 Dec 3:00 PM</desc>
+    <desc lang="en">Tulsa Shootout starts Fri 01 Jan 2:00 AM</desc>
   </programme>
-  <programme start="20261231040000 +0000" stop="20261231070000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival ᴸᶦᵛᵉ</title>
-    <desc lang="en">Thu 31 Dec 3:00 PM</desc>
+  <programme start="20261231150000 +0000" stop="20261231180000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Tulsa Shootout ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 01 Jan 2:00 AM</desc>
     <category lang="en">Live</category>
   </programme>
-  <programme start="20261231070000 +0000" stop="20270101010000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Next: SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival</title>
-    <desc lang="en">SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival · Fri 01 Jan 3:00 PM</desc>
+  <programme start="20261231180000 +0000" stop="20270101010000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261231010000 +0000" stop="20270101010000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Next: GCW Til Infinity 2026</title>
+    <desc lang="en">GCW Til Infinity 2026 · Fri 01 Jan 12:00 PM</desc>
   </programme>
   <programme start="20261231010000 +0000" stop="20261231030000 +0000" channel="LIVE EVENT 03">
     <title lang="en">Live in 16 hours</title>
