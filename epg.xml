@@ -1369,7 +1369,7 @@
   </channel>
   <channel id="LIVE EVENT 02">
     <display-name>LIVE EVENT 02</display-name>
-    <display-name>LIVE EVENT 02 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 02 - 11PM SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival</display-name>
   </channel>
   <channel id="LIVE EVENT 03">
     <display-name>LIVE EVENT 03</display-name>
@@ -4179,8 +4179,22 @@
   <programme start="20261231000000 +0000" stop="20270101000000 +0000" channel="LIVE EVENT 01">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261231000000 +0000" stop="20270101000000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261231000000 +0000" stop="20261231020000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival starts Thu 31 Dec 3:00 PM</desc>
+  </programme>
+  <programme start="20261231020000 +0000" stop="20261231040000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival starts Thu 31 Dec 3:00 PM</desc>
+  </programme>
+  <programme start="20261231040000 +0000" stop="20261231070000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival ᴸᶦᵛᵉ</title>
+    <desc lang="en">Thu 31 Dec 3:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261231070000 +0000" stop="20270101000000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Next: SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival</title>
+    <desc lang="en">SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival · Fri 01 Jan 3:00 PM</desc>
   </programme>
   <programme start="20261231000000 +0000" stop="20261231010000 +0000" channel="LIVE EVENT 03">
     <title lang="en">Live in 17 hours</title>
