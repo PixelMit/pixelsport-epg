@@ -2109,39 +2109,39 @@
   </channel>
   <channel id="Paramount+ 01">
     <display-name>Paramount+ 01</display-name>
-    <display-name>Paramount+ 01: cbssportshq: Morning Boxscore @ 30 Dec 10:00 AM ET</display-name>
+    <display-name>Paramount+ 01: cbssportshq: Morning Boxscore @ 31 Dec 11:00 AM ET</display-name>
   </channel>
   <channel id="Paramount+ 02">
     <display-name>Paramount+ 02</display-name>
-    <display-name>Paramount+ 02: cbssportshq: What 2 Watch @ 30 Dec 12:00 PM ET</display-name>
+    <display-name>Paramount+ 02: cbssportshq: HQ Gameday Scoreboard @ 31 Dec 12:00 PM ET</display-name>
   </channel>
   <channel id="Paramount+ 03">
     <display-name>Paramount+ 03</display-name>
-    <display-name>Paramount+ 03: cbssportshq: Just Football @ 30 Dec 01:00 PM ET</display-name>
+    <display-name>Paramount+ 03: cbssportshq: College Football Pregame @ 31 Dec 02:00 PM ET</display-name>
   </channel>
   <channel id="Paramount+ 04">
     <display-name>Paramount+ 04</display-name>
-    <display-name>Paramount+ 04: cbssportshq: Trending Now @ 30 Dec 03:00 PM ET</display-name>
+    <display-name>Paramount+ 04: cbssportshq: Scoreboard &amp; Highlights @ 31 Dec 03:00 PM ET</display-name>
   </channel>
   <channel id="Paramount+ 05">
     <display-name>Paramount+ 05</display-name>
-    <display-name>Paramount+ 05: Scottish Professional Football League: Dundee United vs. Celtic @ 30 Dec 03:40 PM ET</display-name>
+    <display-name>Paramount+ 05: cbssportshq: Primetime Pregame LIVE @ 31 Dec 07:00 PM ET</display-name>
   </channel>
   <channel id="Paramount+ 06">
     <display-name>Paramount+ 06</display-name>
-    <display-name>Paramount+ 06: cbssportshq: This Just In @ 30 Dec 04:00 PM ET</display-name>
+    <display-name>Paramount+ 06: NO EVENT</display-name>
   </channel>
   <channel id="Paramount+ 07">
     <display-name>Paramount+ 07</display-name>
-    <display-name>Paramount+ 07: cbssportshq: CBS Sports HQ Spotlight @ 30 Dec 05:00 PM ET</display-name>
+    <display-name>Paramount+ 07: NO EVENT</display-name>
   </channel>
   <channel id="Paramount+ 08">
     <display-name>Paramount+ 08</display-name>
-    <display-name>Paramount+ 08: cbssportshq: Primetime Pregame LIVE @ 30 Dec 07:00 PM ET</display-name>
+    <display-name>Paramount+ 08: NO EVENT</display-name>
   </channel>
   <channel id="Paramount+ 09">
     <display-name>Paramount+ 09</display-name>
-    <display-name>Paramount+ 09: cbssportshq: Scoreboard &amp; Highlights @ 30 Dec 08:00 PM ET</display-name>
+    <display-name>Paramount+ 09: NO EVENT</display-name>
   </channel>
   <channel id="Paramount+ 10">
     <display-name>Paramount+ 10</display-name>
@@ -4669,20 +4669,161 @@
   <programme start="20261231080000 +0000" stop="20270101080000 +0000" channel="PPV EVENT 40">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261231080000 +0000" stop="20270101080000 +0000" channel="Paramount+ 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261231080000 +0000" stop="20261231100000 +0000" channel="Paramount+ 01">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">cbssportshq: Morning Boxscore starts Fri 01 Jan 3:00 AM</desc>
   </programme>
-  <programme start="20261231080000 +0000" stop="20270101080000 +0000" channel="Paramount+ 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261231100000 +0000" stop="20261231120000 +0000" channel="Paramount+ 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">cbssportshq: Morning Boxscore starts Fri 01 Jan 3:00 AM</desc>
   </programme>
-  <programme start="20261231080000 +0000" stop="20270101080000 +0000" channel="Paramount+ 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261231120000 +0000" stop="20261231140000 +0000" channel="Paramount+ 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">cbssportshq: Morning Boxscore starts Fri 01 Jan 3:00 AM</desc>
   </programme>
-  <programme start="20261231080000 +0000" stop="20270101080000 +0000" channel="Paramount+ 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261231140000 +0000" stop="20261231160000 +0000" channel="Paramount+ 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">cbssportshq: Morning Boxscore starts Fri 01 Jan 3:00 AM</desc>
   </programme>
-  <programme start="20261231080000 +0000" stop="20270101080000 +0000" channel="Paramount+ 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20261231160000 +0000" stop="20261231193000 +0000" channel="Paramount+ 01">
+    <title lang="en">cbssportshq: Morning Boxscore ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 01 Jan 3:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261231193000 +0000" stop="20270101080000 +0000" channel="Paramount+ 01">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261231080000 +0000" stop="20261231090000 +0000" channel="Paramount+ 02">
+    <title lang="en">Live in 9 hours</title>
+    <desc lang="en">cbssportshq: HQ Gameday Scoreboard starts Fri 01 Jan 4:00 AM</desc>
+  </programme>
+  <programme start="20261231090000 +0000" stop="20261231110000 +0000" channel="Paramount+ 02">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">cbssportshq: HQ Gameday Scoreboard starts Fri 01 Jan 4:00 AM</desc>
+  </programme>
+  <programme start="20261231110000 +0000" stop="20261231130000 +0000" channel="Paramount+ 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">cbssportshq: HQ Gameday Scoreboard starts Fri 01 Jan 4:00 AM</desc>
+  </programme>
+  <programme start="20261231130000 +0000" stop="20261231150000 +0000" channel="Paramount+ 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">cbssportshq: HQ Gameday Scoreboard starts Fri 01 Jan 4:00 AM</desc>
+  </programme>
+  <programme start="20261231150000 +0000" stop="20261231170000 +0000" channel="Paramount+ 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">cbssportshq: HQ Gameday Scoreboard starts Fri 01 Jan 4:00 AM</desc>
+  </programme>
+  <programme start="20261231170000 +0000" stop="20261231203000 +0000" channel="Paramount+ 02">
+    <title lang="en">cbssportshq: HQ Gameday Scoreboard ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 01 Jan 4:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261231203000 +0000" stop="20270101080000 +0000" channel="Paramount+ 02">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261231080000 +0000" stop="20261231090000 +0000" channel="Paramount+ 03">
+    <title lang="en">Live in 11 hours</title>
+    <desc lang="en">cbssportshq: College Football Pregame starts Fri 01 Jan 6:00 AM</desc>
+  </programme>
+  <programme start="20261231090000 +0000" stop="20261231110000 +0000" channel="Paramount+ 03">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">cbssportshq: College Football Pregame starts Fri 01 Jan 6:00 AM</desc>
+  </programme>
+  <programme start="20261231110000 +0000" stop="20261231130000 +0000" channel="Paramount+ 03">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">cbssportshq: College Football Pregame starts Fri 01 Jan 6:00 AM</desc>
+  </programme>
+  <programme start="20261231130000 +0000" stop="20261231150000 +0000" channel="Paramount+ 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">cbssportshq: College Football Pregame starts Fri 01 Jan 6:00 AM</desc>
+  </programme>
+  <programme start="20261231150000 +0000" stop="20261231170000 +0000" channel="Paramount+ 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">cbssportshq: College Football Pregame starts Fri 01 Jan 6:00 AM</desc>
+  </programme>
+  <programme start="20261231170000 +0000" stop="20261231190000 +0000" channel="Paramount+ 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">cbssportshq: College Football Pregame starts Fri 01 Jan 6:00 AM</desc>
+  </programme>
+  <programme start="20261231190000 +0000" stop="20261231223000 +0000" channel="Paramount+ 03">
+    <title lang="en">cbssportshq: College Football Pregame ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 01 Jan 6:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261231223000 +0000" stop="20270101080000 +0000" channel="Paramount+ 03">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261231080000 +0000" stop="20261231100000 +0000" channel="Paramount+ 04">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">cbssportshq: Scoreboard &amp; Highlights starts Fri 01 Jan 7:00 AM</desc>
+  </programme>
+  <programme start="20261231100000 +0000" stop="20261231120000 +0000" channel="Paramount+ 04">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">cbssportshq: Scoreboard &amp; Highlights starts Fri 01 Jan 7:00 AM</desc>
+  </programme>
+  <programme start="20261231120000 +0000" stop="20261231140000 +0000" channel="Paramount+ 04">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">cbssportshq: Scoreboard &amp; Highlights starts Fri 01 Jan 7:00 AM</desc>
+  </programme>
+  <programme start="20261231140000 +0000" stop="20261231160000 +0000" channel="Paramount+ 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">cbssportshq: Scoreboard &amp; Highlights starts Fri 01 Jan 7:00 AM</desc>
+  </programme>
+  <programme start="20261231160000 +0000" stop="20261231180000 +0000" channel="Paramount+ 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">cbssportshq: Scoreboard &amp; Highlights starts Fri 01 Jan 7:00 AM</desc>
+  </programme>
+  <programme start="20261231180000 +0000" stop="20261231200000 +0000" channel="Paramount+ 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">cbssportshq: Scoreboard &amp; Highlights starts Fri 01 Jan 7:00 AM</desc>
+  </programme>
+  <programme start="20261231200000 +0000" stop="20261231233000 +0000" channel="Paramount+ 04">
+    <title lang="en">cbssportshq: Scoreboard &amp; Highlights ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 01 Jan 7:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261231233000 +0000" stop="20270101080000 +0000" channel="Paramount+ 04">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261231080000 +0000" stop="20261231100000 +0000" channel="Paramount+ 05">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">cbssportshq: Primetime Pregame LIVE starts Fri 01 Jan 11:00 AM</desc>
+  </programme>
+  <programme start="20261231100000 +0000" stop="20261231120000 +0000" channel="Paramount+ 05">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">cbssportshq: Primetime Pregame LIVE starts Fri 01 Jan 11:00 AM</desc>
+  </programme>
+  <programme start="20261231120000 +0000" stop="20261231140000 +0000" channel="Paramount+ 05">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">cbssportshq: Primetime Pregame LIVE starts Fri 01 Jan 11:00 AM</desc>
+  </programme>
+  <programme start="20261231140000 +0000" stop="20261231160000 +0000" channel="Paramount+ 05">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">cbssportshq: Primetime Pregame LIVE starts Fri 01 Jan 11:00 AM</desc>
+  </programme>
+  <programme start="20261231160000 +0000" stop="20261231180000 +0000" channel="Paramount+ 05">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">cbssportshq: Primetime Pregame LIVE starts Fri 01 Jan 11:00 AM</desc>
+  </programme>
+  <programme start="20261231180000 +0000" stop="20261231200000 +0000" channel="Paramount+ 05">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">cbssportshq: Primetime Pregame LIVE starts Fri 01 Jan 11:00 AM</desc>
+  </programme>
+  <programme start="20261231200000 +0000" stop="20261231220000 +0000" channel="Paramount+ 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">cbssportshq: Primetime Pregame LIVE starts Fri 01 Jan 11:00 AM</desc>
+  </programme>
+  <programme start="20261231220000 +0000" stop="20270101000000 +0000" channel="Paramount+ 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">cbssportshq: Primetime Pregame LIVE starts Fri 01 Jan 11:00 AM</desc>
+  </programme>
+  <programme start="20270101000000 +0000" stop="20270101033000 +0000" channel="Paramount+ 05">
+    <title lang="en">cbssportshq: Primetime Pregame LIVE ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 01 Jan 11:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270101033000 +0000" stop="20270101080000 +0000" channel="Paramount+ 05">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261231080000 +0000" stop="20270101080000 +0000" channel="Paramount+ 06">
     <title lang="en">No Event Today</title>
@@ -4691,10 +4832,10 @@
     <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261231080000 +0000" stop="20270101080000 +0000" channel="Paramount+ 08">
-    <title lang="en">Signing off</title>
+    <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261231080000 +0000" stop="20270101080000 +0000" channel="Paramount+ 09">
-    <title lang="en">Signing off</title>
+    <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261231080000 +0000" stop="20270101080000 +0000" channel="Paramount+ 10">
     <title lang="en">No Event Today</title>
