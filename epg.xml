@@ -2509,15 +2509,15 @@
   </channel>
   <channel id="Paramount+ AU 01">
     <display-name>Paramount+ AU 01</display-name>
-    <display-name>Paramount+ AU 01: Brisbane Roar vs. Perth Glory @ 30 Dec 04:50 PM Sydney</display-name>
+    <display-name>Paramount+ AU 01: Auckland FC vs. Adelaide United @ 1 Jan 03:00 PM Sydney</display-name>
   </channel>
   <channel id="Paramount+ AU 02">
     <display-name>Paramount+ AU 02</display-name>
-    <display-name>Paramount+ AU 02: NO EVENT</display-name>
+    <display-name>Paramount+ AU 02: Newcastle Jets vs. Wellington Phoenix @ 1 Jan 05:00 PM Sydney</display-name>
   </channel>
   <channel id="Paramount+ AU 03">
     <display-name>Paramount+ AU 03</display-name>
-    <display-name>Paramount+ AU 03: NO EVENT</display-name>
+    <display-name>Paramount+ AU 03: Western Sydney Wanderers vs. Macarthur FC @ 1 Jan 07:00 PM Sydney</display-name>
   </channel>
   <channel id="Paramount+ AU 04">
     <display-name>Paramount+ AU 04</display-name>
@@ -2709,31 +2709,31 @@
   </channel>
   <channel id="Stan AU 01">
     <display-name>Stan AU 01</display-name>
-    <display-name>Stan AU 01: Tottenham Hotspur v Brighton &amp; Hove Albion - Premier League Matchweek 18 2026/2027 @ 30 Dec 05:30 AM Sydney</display-name>
+    <display-name>Stan AU 01: Day 1 Channel - United Cup 2027 @ 1 Jan 12:30 PM Sydney</display-name>
   </channel>
   <channel id="Stan AU 02">
     <display-name>Stan AU 02</display-name>
-    <display-name>Stan AU 02: Hull City v Leeds United - Premier League Matchweek 18 2026/2027 @ 30 Dec 06:20 AM Sydney</display-name>
+    <display-name>Stan AU 02: Prizmic v Shevchenko - Group A United Cup 2027 @ 1 Jan 12:50 PM Sydney</display-name>
   </channel>
   <channel id="Stan AU 03">
     <display-name>Stan AU 03</display-name>
-    <display-name>Stan AU 03: Everton v Manchester City - Premier League Matchweek 18 2026/2027 @ 30 Dec 07:05 AM Sydney</display-name>
+    <display-name>Stan AU 03: Vekic v Putintseva - Group A United Cup 2027 @ 1 Jan 02:30 PM Sydney</display-name>
   </channel>
   <channel id="Stan AU 04">
     <display-name>Stan AU 04</display-name>
-    <display-name>Stan AU 04: NO EVENT</display-name>
+    <display-name>Stan AU 04: Vekic/Pavic v Kulambayeva/Popko - Group A United Cup 2027 @ 1 Jan 04:00 PM Sydney</display-name>
   </channel>
   <channel id="Stan AU 05">
     <display-name>Stan AU 05</display-name>
-    <display-name>Stan AU 05: NO EVENT</display-name>
+    <display-name>Stan AU 05: Chwalinska v Bencic - Group E United Cup 2027 @ 1 Jan 08:00 PM Sydney</display-name>
   </channel>
   <channel id="Stan AU 06">
     <display-name>Stan AU 06</display-name>
-    <display-name>Stan AU 06: NO EVENT</display-name>
+    <display-name>Stan AU 06: Hurkacz v Kym - Group E United Cup 2027 @ 1 Jan 09:30 PM Sydney</display-name>
   </channel>
   <channel id="Stan AU 07">
     <display-name>Stan AU 07</display-name>
-    <display-name>Stan AU 07: NO EVENT</display-name>
+    <display-name>Stan AU 07: Chwalinska/Zielinski v Bencic/Paul - Group E United Cup 2027 @ 1 Jan 11:00 PM Sydney</display-name>
   </channel>
   <channel id="Stan AU 08">
     <display-name>Stan AU 08</display-name>
@@ -6068,14 +6068,125 @@
   <programme start="20261231140000 +0000" stop="20270101140000 +0000" channel="Paramount+ 99">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261231140000 +0000" stop="20270101140000 +0000" channel="Paramount+ AU 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261231140000 +0000" stop="20261231160000 +0000" channel="Paramount+ AU 01">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Auckland FC vs. Adelaide United starts Fri 01 Jan 3:00 PM</desc>
   </programme>
-  <programme start="20261231140000 +0000" stop="20270101140000 +0000" channel="Paramount+ AU 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261231160000 +0000" stop="20261231180000 +0000" channel="Paramount+ AU 01">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Auckland FC vs. Adelaide United starts Fri 01 Jan 3:00 PM</desc>
   </programme>
-  <programme start="20261231140000 +0000" stop="20270101140000 +0000" channel="Paramount+ AU 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261231180000 +0000" stop="20261231200000 +0000" channel="Paramount+ AU 01">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Auckland FC vs. Adelaide United starts Fri 01 Jan 3:00 PM</desc>
+  </programme>
+  <programme start="20261231200000 +0000" stop="20261231220000 +0000" channel="Paramount+ AU 01">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Auckland FC vs. Adelaide United starts Fri 01 Jan 3:00 PM</desc>
+  </programme>
+  <programme start="20261231220000 +0000" stop="20270101000000 +0000" channel="Paramount+ AU 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Auckland FC vs. Adelaide United starts Fri 01 Jan 3:00 PM</desc>
+  </programme>
+  <programme start="20270101000000 +0000" stop="20270101020000 +0000" channel="Paramount+ AU 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Auckland FC vs. Adelaide United starts Fri 01 Jan 3:00 PM</desc>
+  </programme>
+  <programme start="20270101020000 +0000" stop="20270101040000 +0000" channel="Paramount+ AU 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Auckland FC vs. Adelaide United starts Fri 01 Jan 3:00 PM</desc>
+  </programme>
+  <programme start="20270101040000 +0000" stop="20270101055500 +0000" channel="Paramount+ AU 01">
+    <title lang="en">Auckland FC vs. Adelaide United ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 01 Jan 3:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270101055500 +0000" stop="20270101140000 +0000" channel="Paramount+ AU 01">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261231140000 +0000" stop="20261231160000 +0000" channel="Paramount+ AU 02">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Newcastle Jets vs. Wellington Phoenix starts Fri 01 Jan 5:00 PM</desc>
+  </programme>
+  <programme start="20261231160000 +0000" stop="20261231180000 +0000" channel="Paramount+ AU 02">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Newcastle Jets vs. Wellington Phoenix starts Fri 01 Jan 5:00 PM</desc>
+  </programme>
+  <programme start="20261231180000 +0000" stop="20261231200000 +0000" channel="Paramount+ AU 02">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Newcastle Jets vs. Wellington Phoenix starts Fri 01 Jan 5:00 PM</desc>
+  </programme>
+  <programme start="20261231200000 +0000" stop="20261231220000 +0000" channel="Paramount+ AU 02">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Newcastle Jets vs. Wellington Phoenix starts Fri 01 Jan 5:00 PM</desc>
+  </programme>
+  <programme start="20261231220000 +0000" stop="20270101000000 +0000" channel="Paramount+ AU 02">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Newcastle Jets vs. Wellington Phoenix starts Fri 01 Jan 5:00 PM</desc>
+  </programme>
+  <programme start="20270101000000 +0000" stop="20270101020000 +0000" channel="Paramount+ AU 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Newcastle Jets vs. Wellington Phoenix starts Fri 01 Jan 5:00 PM</desc>
+  </programme>
+  <programme start="20270101020000 +0000" stop="20270101040000 +0000" channel="Paramount+ AU 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Newcastle Jets vs. Wellington Phoenix starts Fri 01 Jan 5:00 PM</desc>
+  </programme>
+  <programme start="20270101040000 +0000" stop="20270101060000 +0000" channel="Paramount+ AU 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Newcastle Jets vs. Wellington Phoenix starts Fri 01 Jan 5:00 PM</desc>
+  </programme>
+  <programme start="20270101060000 +0000" stop="20270101075500 +0000" channel="Paramount+ AU 02">
+    <title lang="en">Newcastle Jets vs. Wellington Phoenix ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 01 Jan 5:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270101075500 +0000" stop="20270101140000 +0000" channel="Paramount+ AU 02">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261231140000 +0000" stop="20261231160000 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Western Sydney Wanderers vs. Macarthur FC starts Fri 01 Jan 7:00 PM</desc>
+  </programme>
+  <programme start="20261231160000 +0000" stop="20261231180000 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Western Sydney Wanderers vs. Macarthur FC starts Fri 01 Jan 7:00 PM</desc>
+  </programme>
+  <programme start="20261231180000 +0000" stop="20261231200000 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Western Sydney Wanderers vs. Macarthur FC starts Fri 01 Jan 7:00 PM</desc>
+  </programme>
+  <programme start="20261231200000 +0000" stop="20261231220000 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Western Sydney Wanderers vs. Macarthur FC starts Fri 01 Jan 7:00 PM</desc>
+  </programme>
+  <programme start="20261231220000 +0000" stop="20270101000000 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Western Sydney Wanderers vs. Macarthur FC starts Fri 01 Jan 7:00 PM</desc>
+  </programme>
+  <programme start="20270101000000 +0000" stop="20270101020000 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Western Sydney Wanderers vs. Macarthur FC starts Fri 01 Jan 7:00 PM</desc>
+  </programme>
+  <programme start="20270101020000 +0000" stop="20270101040000 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Western Sydney Wanderers vs. Macarthur FC starts Fri 01 Jan 7:00 PM</desc>
+  </programme>
+  <programme start="20270101040000 +0000" stop="20270101060000 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Western Sydney Wanderers vs. Macarthur FC starts Fri 01 Jan 7:00 PM</desc>
+  </programme>
+  <programme start="20270101060000 +0000" stop="20270101080000 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Western Sydney Wanderers vs. Macarthur FC starts Fri 01 Jan 7:00 PM</desc>
+  </programme>
+  <programme start="20270101080000 +0000" stop="20270101095500 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Western Sydney Wanderers vs. Macarthur FC ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 01 Jan 7:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270101095500 +0000" stop="20270101140000 +0000" channel="Paramount+ AU 03">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261231140000 +0000" stop="20270101140000 +0000" channel="Paramount+ AU 04">
     <title lang="en">No Event Today</title>
@@ -6218,26 +6329,297 @@
   <programme start="20261231140000 +0000" stop="20270101140000 +0000" channel="Paramount+ AU 50">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20261231140000 +0000" stop="20270101140000 +0000" channel="Stan AU 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20261231140000 +0000" stop="20261231153000 +0000" channel="Stan AU 01">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Day 1 Channel starts Fri 01 Jan 12:30 PM · United Cup 2027</desc>
   </programme>
-  <programme start="20261231140000 +0000" stop="20270101140000 +0000" channel="Stan AU 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20261231153000 +0000" stop="20261231173000 +0000" channel="Stan AU 01">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Day 1 Channel starts Fri 01 Jan 12:30 PM · United Cup 2027</desc>
   </programme>
-  <programme start="20261231140000 +0000" stop="20270101140000 +0000" channel="Stan AU 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20261231173000 +0000" stop="20261231193000 +0000" channel="Stan AU 01">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Day 1 Channel starts Fri 01 Jan 12:30 PM · United Cup 2027</desc>
   </programme>
-  <programme start="20261231140000 +0000" stop="20270101140000 +0000" channel="Stan AU 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261231193000 +0000" stop="20261231213000 +0000" channel="Stan AU 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Day 1 Channel starts Fri 01 Jan 12:30 PM · United Cup 2027</desc>
   </programme>
-  <programme start="20261231140000 +0000" stop="20270101140000 +0000" channel="Stan AU 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20261231213000 +0000" stop="20261231233000 +0000" channel="Stan AU 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Day 1 Channel starts Fri 01 Jan 12:30 PM · United Cup 2027</desc>
   </programme>
-  <programme start="20261231140000 +0000" stop="20270101140000 +0000" channel="Stan AU 06">
-    <title lang="en">No Event Today</title>
+  <programme start="20261231233000 +0000" stop="20270101013000 +0000" channel="Stan AU 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Day 1 Channel starts Fri 01 Jan 12:30 PM · United Cup 2027</desc>
   </programme>
-  <programme start="20261231140000 +0000" stop="20270101140000 +0000" channel="Stan AU 07">
-    <title lang="en">No Event Today</title>
+  <programme start="20270101013000 +0000" stop="20270101032500 +0000" channel="Stan AU 01">
+    <title lang="en">Day 1 Channel ᴸᶦᵛᵉ</title>
+    <desc lang="en">United Cup 2027 · Fri 01 Jan 12:30 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270101032500 +0000" stop="20270101140000 +0000" channel="Stan AU 01">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261231140000 +0000" stop="20261231155000 +0000" channel="Stan AU 02">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Prizmic v Shevchenko starts Fri 01 Jan 12:50 PM · Group A United Cup 2027</desc>
+  </programme>
+  <programme start="20261231155000 +0000" stop="20261231175000 +0000" channel="Stan AU 02">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Prizmic v Shevchenko starts Fri 01 Jan 12:50 PM · Group A United Cup 2027</desc>
+  </programme>
+  <programme start="20261231175000 +0000" stop="20261231195000 +0000" channel="Stan AU 02">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Prizmic v Shevchenko starts Fri 01 Jan 12:50 PM · Group A United Cup 2027</desc>
+  </programme>
+  <programme start="20261231195000 +0000" stop="20261231215000 +0000" channel="Stan AU 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Prizmic v Shevchenko starts Fri 01 Jan 12:50 PM · Group A United Cup 2027</desc>
+  </programme>
+  <programme start="20261231215000 +0000" stop="20261231235000 +0000" channel="Stan AU 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Prizmic v Shevchenko starts Fri 01 Jan 12:50 PM · Group A United Cup 2027</desc>
+  </programme>
+  <programme start="20261231235000 +0000" stop="20270101015000 +0000" channel="Stan AU 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Prizmic v Shevchenko starts Fri 01 Jan 12:50 PM · Group A United Cup 2027</desc>
+  </programme>
+  <programme start="20270101015000 +0000" stop="20270101034500 +0000" channel="Stan AU 02">
+    <title lang="en">Prizmic v Shevchenko ᴸᶦᵛᵉ</title>
+    <desc lang="en">Group A United Cup 2027 · Fri 01 Jan 12:50 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270101034500 +0000" stop="20270101140000 +0000" channel="Stan AU 02">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261231140000 +0000" stop="20261231153000 +0000" channel="Stan AU 03">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Vekic v Putintseva starts Fri 01 Jan 2:30 PM · Group A United Cup 2027</desc>
+  </programme>
+  <programme start="20261231153000 +0000" stop="20261231173000 +0000" channel="Stan AU 03">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Vekic v Putintseva starts Fri 01 Jan 2:30 PM · Group A United Cup 2027</desc>
+  </programme>
+  <programme start="20261231173000 +0000" stop="20261231193000 +0000" channel="Stan AU 03">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Vekic v Putintseva starts Fri 01 Jan 2:30 PM · Group A United Cup 2027</desc>
+  </programme>
+  <programme start="20261231193000 +0000" stop="20261231213000 +0000" channel="Stan AU 03">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Vekic v Putintseva starts Fri 01 Jan 2:30 PM · Group A United Cup 2027</desc>
+  </programme>
+  <programme start="20261231213000 +0000" stop="20261231233000 +0000" channel="Stan AU 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Vekic v Putintseva starts Fri 01 Jan 2:30 PM · Group A United Cup 2027</desc>
+  </programme>
+  <programme start="20261231233000 +0000" stop="20270101013000 +0000" channel="Stan AU 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Vekic v Putintseva starts Fri 01 Jan 2:30 PM · Group A United Cup 2027</desc>
+  </programme>
+  <programme start="20270101013000 +0000" stop="20270101033000 +0000" channel="Stan AU 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Vekic v Putintseva starts Fri 01 Jan 2:30 PM · Group A United Cup 2027</desc>
+  </programme>
+  <programme start="20270101033000 +0000" stop="20270101052500 +0000" channel="Stan AU 03">
+    <title lang="en">Vekic v Putintseva ᴸᶦᵛᵉ</title>
+    <desc lang="en">Group A United Cup 2027 · Fri 01 Jan 2:30 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270101052500 +0000" stop="20270101140000 +0000" channel="Stan AU 03">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261231140000 +0000" stop="20261231150000 +0000" channel="Stan AU 04">
+    <title lang="en">Live in 15 hours</title>
+    <desc lang="en">Vekic/Pavic v Kulambayeva/Popko starts Fri 01 Jan 4:00 PM · Group A United Cup 2027</desc>
+  </programme>
+  <programme start="20261231150000 +0000" stop="20261231170000 +0000" channel="Stan AU 04">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Vekic/Pavic v Kulambayeva/Popko starts Fri 01 Jan 4:00 PM · Group A United Cup 2027</desc>
+  </programme>
+  <programme start="20261231170000 +0000" stop="20261231190000 +0000" channel="Stan AU 04">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Vekic/Pavic v Kulambayeva/Popko starts Fri 01 Jan 4:00 PM · Group A United Cup 2027</desc>
+  </programme>
+  <programme start="20261231190000 +0000" stop="20261231210000 +0000" channel="Stan AU 04">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Vekic/Pavic v Kulambayeva/Popko starts Fri 01 Jan 4:00 PM · Group A United Cup 2027</desc>
+  </programme>
+  <programme start="20261231210000 +0000" stop="20261231230000 +0000" channel="Stan AU 04">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Vekic/Pavic v Kulambayeva/Popko starts Fri 01 Jan 4:00 PM · Group A United Cup 2027</desc>
+  </programme>
+  <programme start="20261231230000 +0000" stop="20270101010000 +0000" channel="Stan AU 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Vekic/Pavic v Kulambayeva/Popko starts Fri 01 Jan 4:00 PM · Group A United Cup 2027</desc>
+  </programme>
+  <programme start="20270101010000 +0000" stop="20270101030000 +0000" channel="Stan AU 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Vekic/Pavic v Kulambayeva/Popko starts Fri 01 Jan 4:00 PM · Group A United Cup 2027</desc>
+  </programme>
+  <programme start="20270101030000 +0000" stop="20270101050000 +0000" channel="Stan AU 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Vekic/Pavic v Kulambayeva/Popko starts Fri 01 Jan 4:00 PM · Group A United Cup 2027</desc>
+  </programme>
+  <programme start="20270101050000 +0000" stop="20270101065500 +0000" channel="Stan AU 04">
+    <title lang="en">Vekic/Pavic v Kulambayeva/Popko ᴸᶦᵛᵉ</title>
+    <desc lang="en">Group A United Cup 2027 · Fri 01 Jan 4:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270101065500 +0000" stop="20270101140000 +0000" channel="Stan AU 04">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261231140000 +0000" stop="20261231150000 +0000" channel="Stan AU 05">
+    <title lang="en">Live in 19 hours</title>
+    <desc lang="en">Chwalinska v Bencic starts Fri 01 Jan 8:00 PM · Group E United Cup 2027</desc>
+  </programme>
+  <programme start="20261231150000 +0000" stop="20261231170000 +0000" channel="Stan AU 05">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Chwalinska v Bencic starts Fri 01 Jan 8:00 PM · Group E United Cup 2027</desc>
+  </programme>
+  <programme start="20261231170000 +0000" stop="20261231190000 +0000" channel="Stan AU 05">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Chwalinska v Bencic starts Fri 01 Jan 8:00 PM · Group E United Cup 2027</desc>
+  </programme>
+  <programme start="20261231190000 +0000" stop="20261231210000 +0000" channel="Stan AU 05">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Chwalinska v Bencic starts Fri 01 Jan 8:00 PM · Group E United Cup 2027</desc>
+  </programme>
+  <programme start="20261231210000 +0000" stop="20261231230000 +0000" channel="Stan AU 05">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Chwalinska v Bencic starts Fri 01 Jan 8:00 PM · Group E United Cup 2027</desc>
+  </programme>
+  <programme start="20261231230000 +0000" stop="20270101010000 +0000" channel="Stan AU 05">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Chwalinska v Bencic starts Fri 01 Jan 8:00 PM · Group E United Cup 2027</desc>
+  </programme>
+  <programme start="20270101010000 +0000" stop="20270101030000 +0000" channel="Stan AU 05">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Chwalinska v Bencic starts Fri 01 Jan 8:00 PM · Group E United Cup 2027</desc>
+  </programme>
+  <programme start="20270101030000 +0000" stop="20270101050000 +0000" channel="Stan AU 05">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Chwalinska v Bencic starts Fri 01 Jan 8:00 PM · Group E United Cup 2027</desc>
+  </programme>
+  <programme start="20270101050000 +0000" stop="20270101070000 +0000" channel="Stan AU 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Chwalinska v Bencic starts Fri 01 Jan 8:00 PM · Group E United Cup 2027</desc>
+  </programme>
+  <programme start="20270101070000 +0000" stop="20270101090000 +0000" channel="Stan AU 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Chwalinska v Bencic starts Fri 01 Jan 8:00 PM · Group E United Cup 2027</desc>
+  </programme>
+  <programme start="20270101090000 +0000" stop="20270101105500 +0000" channel="Stan AU 05">
+    <title lang="en">Chwalinska v Bencic ᴸᶦᵛᵉ</title>
+    <desc lang="en">Group E United Cup 2027 · Fri 01 Jan 8:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270101105500 +0000" stop="20270101140000 +0000" channel="Stan AU 05">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261231140000 +0000" stop="20261231143000 +0000" channel="Stan AU 06">
+    <title lang="en">Live in 21 hours</title>
+    <desc lang="en">Hurkacz v Kym starts Fri 01 Jan 9:30 PM · Group E United Cup 2027</desc>
+  </programme>
+  <programme start="20261231143000 +0000" stop="20261231163000 +0000" channel="Stan AU 06">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">Hurkacz v Kym starts Fri 01 Jan 9:30 PM · Group E United Cup 2027</desc>
+  </programme>
+  <programme start="20261231163000 +0000" stop="20261231183000 +0000" channel="Stan AU 06">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Hurkacz v Kym starts Fri 01 Jan 9:30 PM · Group E United Cup 2027</desc>
+  </programme>
+  <programme start="20261231183000 +0000" stop="20261231203000 +0000" channel="Stan AU 06">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Hurkacz v Kym starts Fri 01 Jan 9:30 PM · Group E United Cup 2027</desc>
+  </programme>
+  <programme start="20261231203000 +0000" stop="20261231223000 +0000" channel="Stan AU 06">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Hurkacz v Kym starts Fri 01 Jan 9:30 PM · Group E United Cup 2027</desc>
+  </programme>
+  <programme start="20261231223000 +0000" stop="20270101003000 +0000" channel="Stan AU 06">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Hurkacz v Kym starts Fri 01 Jan 9:30 PM · Group E United Cup 2027</desc>
+  </programme>
+  <programme start="20270101003000 +0000" stop="20270101023000 +0000" channel="Stan AU 06">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Hurkacz v Kym starts Fri 01 Jan 9:30 PM · Group E United Cup 2027</desc>
+  </programme>
+  <programme start="20270101023000 +0000" stop="20270101043000 +0000" channel="Stan AU 06">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Hurkacz v Kym starts Fri 01 Jan 9:30 PM · Group E United Cup 2027</desc>
+  </programme>
+  <programme start="20270101043000 +0000" stop="20270101063000 +0000" channel="Stan AU 06">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Hurkacz v Kym starts Fri 01 Jan 9:30 PM · Group E United Cup 2027</desc>
+  </programme>
+  <programme start="20270101063000 +0000" stop="20270101083000 +0000" channel="Stan AU 06">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Hurkacz v Kym starts Fri 01 Jan 9:30 PM · Group E United Cup 2027</desc>
+  </programme>
+  <programme start="20270101083000 +0000" stop="20270101103000 +0000" channel="Stan AU 06">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Hurkacz v Kym starts Fri 01 Jan 9:30 PM · Group E United Cup 2027</desc>
+  </programme>
+  <programme start="20270101103000 +0000" stop="20270101122500 +0000" channel="Stan AU 06">
+    <title lang="en">Hurkacz v Kym ᴸᶦᵛᵉ</title>
+    <desc lang="en">Group E United Cup 2027 · Fri 01 Jan 9:30 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270101122500 +0000" stop="20270101140000 +0000" channel="Stan AU 06">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261231140000 +0000" stop="20261231160000 +0000" channel="Stan AU 07">
+    <title lang="en">Live in 22 hours</title>
+    <desc lang="en">Chwalinska/Zielinski v Bencic/Paul starts Fri 01 Jan 11:00 PM · Group E United Cup 2027</desc>
+  </programme>
+  <programme start="20261231160000 +0000" stop="20261231180000 +0000" channel="Stan AU 07">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">Chwalinska/Zielinski v Bencic/Paul starts Fri 01 Jan 11:00 PM · Group E United Cup 2027</desc>
+  </programme>
+  <programme start="20261231180000 +0000" stop="20261231200000 +0000" channel="Stan AU 07">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Chwalinska/Zielinski v Bencic/Paul starts Fri 01 Jan 11:00 PM · Group E United Cup 2027</desc>
+  </programme>
+  <programme start="20261231200000 +0000" stop="20261231220000 +0000" channel="Stan AU 07">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Chwalinska/Zielinski v Bencic/Paul starts Fri 01 Jan 11:00 PM · Group E United Cup 2027</desc>
+  </programme>
+  <programme start="20261231220000 +0000" stop="20270101000000 +0000" channel="Stan AU 07">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Chwalinska/Zielinski v Bencic/Paul starts Fri 01 Jan 11:00 PM · Group E United Cup 2027</desc>
+  </programme>
+  <programme start="20270101000000 +0000" stop="20270101020000 +0000" channel="Stan AU 07">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Chwalinska/Zielinski v Bencic/Paul starts Fri 01 Jan 11:00 PM · Group E United Cup 2027</desc>
+  </programme>
+  <programme start="20270101020000 +0000" stop="20270101040000 +0000" channel="Stan AU 07">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Chwalinska/Zielinski v Bencic/Paul starts Fri 01 Jan 11:00 PM · Group E United Cup 2027</desc>
+  </programme>
+  <programme start="20270101040000 +0000" stop="20270101060000 +0000" channel="Stan AU 07">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Chwalinska/Zielinski v Bencic/Paul starts Fri 01 Jan 11:00 PM · Group E United Cup 2027</desc>
+  </programme>
+  <programme start="20270101060000 +0000" stop="20270101080000 +0000" channel="Stan AU 07">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Chwalinska/Zielinski v Bencic/Paul starts Fri 01 Jan 11:00 PM · Group E United Cup 2027</desc>
+  </programme>
+  <programme start="20270101080000 +0000" stop="20270101100000 +0000" channel="Stan AU 07">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Chwalinska/Zielinski v Bencic/Paul starts Fri 01 Jan 11:00 PM · Group E United Cup 2027</desc>
+  </programme>
+  <programme start="20270101100000 +0000" stop="20270101120000 +0000" channel="Stan AU 07">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Chwalinska/Zielinski v Bencic/Paul starts Fri 01 Jan 11:00 PM · Group E United Cup 2027</desc>
+  </programme>
+  <programme start="20270101120000 +0000" stop="20270101135500 +0000" channel="Stan AU 07">
+    <title lang="en">Chwalinska/Zielinski v Bencic/Paul ᴸᶦᵛᵉ</title>
+    <desc lang="en">Group E United Cup 2027 · Fri 01 Jan 11:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270101135500 +0000" stop="20270101140000 +0000" channel="Stan AU 07">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261231140000 +0000" stop="20270101140000 +0000" channel="Stan AU 08">
     <title lang="en">No Event Today</title>
