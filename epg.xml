@@ -1721,11 +1721,11 @@
   </channel>
   <channel id="NFL Game Pass 04">
     <display-name>NFL Game Pass 04</display-name>
-    <display-name>NFL Game Pass 04: NO EVENT</display-name>
+    <display-name>NFL Game Pass 04: Ravens @ Bengals (Prime Vision with Next Gen Stats) @ Dec 31 08:15 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 05">
     <display-name>NFL Game Pass 05</display-name>
-    <display-name>NFL Game Pass 05: NO EVENT</display-name>
+    <display-name>NFL Game Pass 05: Baltimore Ravens vs Cincinnati Bengals @ Dec 31 08:15 PM ET - Special Feed</display-name>
   </channel>
   <channel id="NFL Game Pass 06">
     <display-name>NFL Game Pass 06</display-name>
@@ -5481,11 +5481,61 @@
   <programme start="20270101044500 +0000" stop="20270101170000 +0000" channel="NFL Game Pass 03">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261231170000 +0000" stop="20270101170000 +0000" channel="NFL Game Pass 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20261231170000 +0000" stop="20261231171500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 9 hours</title>
+    <desc lang="en">Ravens @ Bengals (Prime Vision with Next Gen Stats) starts Fri 01 Jan 12:15 PM</desc>
   </programme>
-  <programme start="20261231170000 +0000" stop="20270101170000 +0000" channel="NFL Game Pass 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20261231171500 +0000" stop="20261231191500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Ravens @ Bengals (Prime Vision with Next Gen Stats) starts Fri 01 Jan 12:15 PM</desc>
+  </programme>
+  <programme start="20261231191500 +0000" stop="20261231211500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Ravens @ Bengals (Prime Vision with Next Gen Stats) starts Fri 01 Jan 12:15 PM</desc>
+  </programme>
+  <programme start="20261231211500 +0000" stop="20261231231500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Ravens @ Bengals (Prime Vision with Next Gen Stats) starts Fri 01 Jan 12:15 PM</desc>
+  </programme>
+  <programme start="20261231231500 +0000" stop="20270101011500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Ravens @ Bengals (Prime Vision with Next Gen Stats) starts Fri 01 Jan 12:15 PM</desc>
+  </programme>
+  <programme start="20270101011500 +0000" stop="20270101044500 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Ravens @ Bengals (Prime Vision with Next Gen Stats) ᴸᶦᵛᵉ</title>
+    <desc lang="en">Fri 01 Jan 12:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270101044500 +0000" stop="20270101170000 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20261231170000 +0000" stop="20261231171500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Live in 9 hours</title>
+    <desc lang="en">Baltimore Ravens vs Cincinnati Bengals starts Fri 01 Jan 12:15 PM · Special Feed</desc>
+  </programme>
+  <programme start="20261231171500 +0000" stop="20261231191500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Baltimore Ravens vs Cincinnati Bengals starts Fri 01 Jan 12:15 PM · Special Feed</desc>
+  </programme>
+  <programme start="20261231191500 +0000" stop="20261231211500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Baltimore Ravens vs Cincinnati Bengals starts Fri 01 Jan 12:15 PM · Special Feed</desc>
+  </programme>
+  <programme start="20261231211500 +0000" stop="20261231231500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Baltimore Ravens vs Cincinnati Bengals starts Fri 01 Jan 12:15 PM · Special Feed</desc>
+  </programme>
+  <programme start="20261231231500 +0000" stop="20270101011500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Baltimore Ravens vs Cincinnati Bengals starts Fri 01 Jan 12:15 PM · Special Feed</desc>
+  </programme>
+  <programme start="20270101011500 +0000" stop="20270101044500 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Baltimore Ravens vs Cincinnati Bengals ᴸᶦᵛᵉ</title>
+    <desc lang="en">Special Feed · Fri 01 Jan 12:15 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270101044500 +0000" stop="20270101170000 +0000" channel="NFL Game Pass 05">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20261231170000 +0000" stop="20270101170000 +0000" channel="NFL Game Pass 06">
     <title lang="en">No Event Today</title>
