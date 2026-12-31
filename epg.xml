@@ -1369,11 +1369,11 @@
   </channel>
   <channel id="LIVE EVENT 02">
     <display-name>LIVE EVENT 02</display-name>
-    <display-name>LIVE EVENT 02 - 8pm GCW Til Infinity 2026</display-name>
+    <display-name>LIVE EVENT 02 - 11PM SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival</display-name>
   </channel>
   <channel id="LIVE EVENT 03">
     <display-name>LIVE EVENT 03</display-name>
-    <display-name>LIVE EVENT 03 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 03 - 11PM SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival</display-name>
   </channel>
   <channel id="LIVE EVENT 04">
     <display-name>LIVE EVENT 04</display-name>
@@ -1381,7 +1381,7 @@
   </channel>
   <channel id="LIVE EVENT 05">
     <display-name>LIVE EVENT 05</display-name>
-    <display-name>LIVE EVENT 05 - NO EVENT</display-name>
+    <display-name>LIVE EVENT 05 - 11PM SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival</display-name>
   </channel>
   <channel id="LIVE EVENT 06">
     <display-name>LIVE EVENT 06</display-name>
@@ -4044,64 +4044,21 @@
   <programme start="20261231180000 +0000" stop="20270101040000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20261231040000 +0000" stop="20261231050000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 21 hours</title>
-    <desc lang="en">GCW Til Infinity 2026 starts Fri 01 Jan 12:00 PM</desc>
-  </programme>
-  <programme start="20261231050000 +0000" stop="20261231070000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 20 hours</title>
-    <desc lang="en">GCW Til Infinity 2026 starts Fri 01 Jan 12:00 PM</desc>
-  </programme>
-  <programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 18 hours</title>
-    <desc lang="en">GCW Til Infinity 2026 starts Fri 01 Jan 12:00 PM</desc>
-  </programme>
-  <programme start="20261231090000 +0000" stop="20261231110000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 16 hours</title>
-    <desc lang="en">GCW Til Infinity 2026 starts Fri 01 Jan 12:00 PM</desc>
-  </programme>
-  <programme start="20261231110000 +0000" stop="20261231130000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 14 hours</title>
-    <desc lang="en">GCW Til Infinity 2026 starts Fri 01 Jan 12:00 PM</desc>
-  </programme>
-  <programme start="20261231130000 +0000" stop="20261231150000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 12 hours</title>
-    <desc lang="en">GCW Til Infinity 2026 starts Fri 01 Jan 12:00 PM</desc>
-  </programme>
-  <programme start="20261231150000 +0000" stop="20261231170000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 10 hours</title>
-    <desc lang="en">GCW Til Infinity 2026 starts Fri 01 Jan 12:00 PM</desc>
-  </programme>
-  <programme start="20261231170000 +0000" stop="20261231190000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 8 hours</title>
-    <desc lang="en">GCW Til Infinity 2026 starts Fri 01 Jan 12:00 PM</desc>
-  </programme>
-  <programme start="20261231190000 +0000" stop="20261231210000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 6 hours</title>
-    <desc lang="en">GCW Til Infinity 2026 starts Fri 01 Jan 12:00 PM</desc>
-  </programme>
-  <programme start="20261231210000 +0000" stop="20261231230000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 4 hours</title>
-    <desc lang="en">GCW Til Infinity 2026 starts Fri 01 Jan 12:00 PM</desc>
-  </programme>
-  <programme start="20261231230000 +0000" stop="20270101010000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Live in 2 hours</title>
-    <desc lang="en">GCW Til Infinity 2026 starts Fri 01 Jan 12:00 PM</desc>
-  </programme>
-  <programme start="20270101010000 +0000" stop="20270101040000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">GCW Til Infinity 2026 ᴸᶦᵛᵉ</title>
-    <desc lang="en">Fri 01 Jan 12:00 PM</desc>
-    <category lang="en">Live</category>
+  <programme start="20261231040000 +0000" stop="20270101040000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">Next: SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival</title>
+    <desc lang="en">SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival · Fri 01 Jan 3:00 PM</desc>
   </programme>
   <programme start="20261231040000 +0000" stop="20270101040000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">No Event Today</title>
+    <title lang="en">Next: SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival</title>
+    <desc lang="en">SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival · Fri 01 Jan 3:00 PM</desc>
   </programme>
   <programme start="20261231040000 +0000" stop="20270101040000 +0000" channel="LIVE EVENT 04">
     <title lang="en">Six Kings Slam</title>
     <desc lang="en">Riyadh, Saudi Arabia</desc>
   </programme>
   <programme start="20261231040000 +0000" stop="20270101040000 +0000" channel="LIVE EVENT 05">
-    <title lang="en">No Event Today</title>
+    <title lang="en">Next: SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival</title>
+    <desc lang="en">SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival · Fri 01 Jan 3:00 PM</desc>
   </programme>
   <programme start="20261231040000 +0000" stop="20270101040000 +0000" channel="LIVE EVENT 06">
     <title lang="en">No Event Today</title>
