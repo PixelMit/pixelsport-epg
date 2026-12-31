@@ -1373,7 +1373,7 @@
   </channel>
   <channel id="LIVE EVENT 03">
     <display-name>LIVE EVENT 03</display-name>
-    <display-name>LIVE EVENT 03 - 12pm Six Kings Slam</display-name>
+    <display-name>LIVE EVENT 03 - NO EVENT</display-name>
   </channel>
   <channel id="LIVE EVENT 04">
     <display-name>LIVE EVENT 04</display-name>
@@ -4175,45 +4175,8 @@
     <desc lang="en">Fri 01 Jan 12:00 PM</desc>
     <category lang="en">Live</category>
   </programme>
-  <programme start="20261231020000 +0000" stop="20261231030000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 15 hours</title>
-    <desc lang="en">Six Kings Slam starts Fri 01 Jan 4:00 AM</desc>
-  </programme>
-  <programme start="20261231030000 +0000" stop="20261231050000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 14 hours</title>
-    <desc lang="en">Six Kings Slam starts Fri 01 Jan 4:00 AM</desc>
-  </programme>
-  <programme start="20261231050000 +0000" stop="20261231070000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 12 hours</title>
-    <desc lang="en">Six Kings Slam starts Fri 01 Jan 4:00 AM</desc>
-  </programme>
-  <programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 10 hours</title>
-    <desc lang="en">Six Kings Slam starts Fri 01 Jan 4:00 AM</desc>
-  </programme>
-  <programme start="20261231090000 +0000" stop="20261231110000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 8 hours</title>
-    <desc lang="en">Six Kings Slam starts Fri 01 Jan 4:00 AM</desc>
-  </programme>
-  <programme start="20261231110000 +0000" stop="20261231130000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 6 hours</title>
-    <desc lang="en">Six Kings Slam starts Fri 01 Jan 4:00 AM</desc>
-  </programme>
-  <programme start="20261231130000 +0000" stop="20261231150000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 4 hours</title>
-    <desc lang="en">Six Kings Slam starts Fri 01 Jan 4:00 AM</desc>
-  </programme>
-  <programme start="20261231150000 +0000" stop="20261231170000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Live in 2 hours</title>
-    <desc lang="en">Six Kings Slam starts Fri 01 Jan 4:00 AM</desc>
-  </programme>
-  <programme start="20261231170000 +0000" stop="20261231200000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Six Kings Slam ᴸᶦᵛᵉ</title>
-    <desc lang="en">Fri 01 Jan 4:00 AM</desc>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20261231200000 +0000" stop="20270101020000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">Signing off</title>
+  <programme start="20261231020000 +0000" stop="20270101020000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">No Event Today</title>
   </programme>
   <programme start="20261231020000 +0000" stop="20270101020000 +0000" channel="LIVE EVENT 04">
     <title lang="en">Six Kings Slam</title>
