@@ -682,11 +682,11 @@
   </channel>
   <channel id="DAZN US 01">
     <display-name>DAZN US 01</display-name>
-    <display-name>DAZN US 01: Sheffield Sharks vs. Manchester Basketball @ 31 Dec 11:00 AM ET</display-name>
+    <display-name>DAZN US 01: Mishref bin Shannan Cup @ 1 Jan 08:15 AM ET</display-name>
   </channel>
   <channel id="DAZN US 02">
     <display-name>DAZN US 02</display-name>
-    <display-name>DAZN US 02: NO EVENT</display-name>
+    <display-name>DAZN US 02: Leicester Riders vs. Liverpool @ 1 Jan 11:00 AM ET</display-name>
   </channel>
   <channel id="DAZN US 03">
     <display-name>DAZN US 03</display-name>
@@ -3417,11 +3417,41 @@
   <programme start="20270101110000 +0000" stop="20270102110000 +0000" channel="DAZN UK 99">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20270101110000 +0000" stop="20270102110000 +0000" channel="DAZN US 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20270101110000 +0000" stop="20270101111500 +0000" channel="DAZN US 01">
+    <title lang="en">Live in 3 hours</title>
+    <desc lang="en">Mishref bin Shannan Cup starts Sat 02 Jan 12:15 AM</desc>
   </programme>
-  <programme start="20270101110000 +0000" stop="20270102110000 +0000" channel="DAZN US 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20270101111500 +0000" stop="20270101131500 +0000" channel="DAZN US 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Mishref bin Shannan Cup starts Sat 02 Jan 12:15 AM</desc>
+  </programme>
+  <programme start="20270101131500 +0000" stop="20270101164500 +0000" channel="DAZN US 01">
+    <title lang="en">Mishref bin Shannan Cup ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 02 Jan 12:15 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270101164500 +0000" stop="20270102110000 +0000" channel="DAZN US 01">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20270101110000 +0000" stop="20270101120000 +0000" channel="DAZN US 02">
+    <title lang="en">Live in 5 hours</title>
+    <desc lang="en">Leicester Riders vs. Liverpool starts Sat 02 Jan 3:00 AM</desc>
+  </programme>
+  <programme start="20270101120000 +0000" stop="20270101140000 +0000" channel="DAZN US 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Leicester Riders vs. Liverpool starts Sat 02 Jan 3:00 AM</desc>
+  </programme>
+  <programme start="20270101140000 +0000" stop="20270101160000 +0000" channel="DAZN US 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Leicester Riders vs. Liverpool starts Sat 02 Jan 3:00 AM</desc>
+  </programme>
+  <programme start="20270101160000 +0000" stop="20270101193000 +0000" channel="DAZN US 02">
+    <title lang="en">Leicester Riders vs. Liverpool ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 02 Jan 3:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270101193000 +0000" stop="20270102110000 +0000" channel="DAZN US 02">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20270101110000 +0000" stop="20270102110000 +0000" channel="DAZN US 03">
     <title lang="en">No Event Today</title>
