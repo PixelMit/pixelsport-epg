@@ -1365,7 +1365,7 @@
   </channel>
   <channel id="LIVE EVENT 01">
     <display-name>LIVE EVENT 01</display-name>
-    <display-name>LIVE EVENT 01 - 10am Tulsa Shootout</display-name>
+    <display-name>LIVE EVENT 01 - 11am Tulsa Shootout</display-name>
   </channel>
   <channel id="LIVE EVENT 02">
     <display-name>LIVE EVENT 02</display-name>
@@ -4679,8 +4679,53 @@
   <programme start="20270101210000 +0000" stop="20270102210000 +0000" channel="Kayo AU 50">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20270101210000 +0000" stop="20270102210000 +0000" channel="LIVE EVENT 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20270101210000 +0000" stop="20270101220000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 19 hours</title>
+    <desc lang="en">Tulsa Shootout starts Sun 03 Jan 3:00 AM</desc>
+  </programme>
+  <programme start="20270101220000 +0000" stop="20270102000000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Tulsa Shootout starts Sun 03 Jan 3:00 AM</desc>
+  </programme>
+  <programme start="20270102000000 +0000" stop="20270102020000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Tulsa Shootout starts Sun 03 Jan 3:00 AM</desc>
+  </programme>
+  <programme start="20270102020000 +0000" stop="20270102040000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Tulsa Shootout starts Sun 03 Jan 3:00 AM</desc>
+  </programme>
+  <programme start="20270102040000 +0000" stop="20270102060000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Tulsa Shootout starts Sun 03 Jan 3:00 AM</desc>
+  </programme>
+  <programme start="20270102060000 +0000" stop="20270102080000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Tulsa Shootout starts Sun 03 Jan 3:00 AM</desc>
+  </programme>
+  <programme start="20270102080000 +0000" stop="20270102100000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Tulsa Shootout starts Sun 03 Jan 3:00 AM</desc>
+  </programme>
+  <programme start="20270102100000 +0000" stop="20270102120000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Tulsa Shootout starts Sun 03 Jan 3:00 AM</desc>
+  </programme>
+  <programme start="20270102120000 +0000" stop="20270102140000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Tulsa Shootout starts Sun 03 Jan 3:00 AM</desc>
+  </programme>
+  <programme start="20270102140000 +0000" stop="20270102160000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Tulsa Shootout starts Sun 03 Jan 3:00 AM</desc>
+  </programme>
+  <programme start="20270102160000 +0000" stop="20270102190000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Tulsa Shootout ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 03 Jan 3:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270102190000 +0000" stop="20270102210000 +0000" channel="LIVE EVENT 01">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20270101210000 +0000" stop="20270101230000 +0000" channel="LIVE EVENT 02">
     <title lang="en">Live in 4 hours</title>
