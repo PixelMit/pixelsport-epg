@@ -1082,31 +1082,31 @@
   </channel>
   <channel id="EPL 01">
     <display-name>EPL 01</display-name>
-    <display-name>EPL01:</display-name>
+    <display-name>EPL01: Leeds 20:00 Everton 01/01</display-name>
   </channel>
   <channel id="EPL 02">
     <display-name>EPL 02</display-name>
-    <display-name>EPL02:</display-name>
+    <display-name>EPL02: Brighton 12:30 Man Utd 02/01</display-name>
   </channel>
   <channel id="EPL 03">
     <display-name>EPL 03</display-name>
-    <display-name>EPL03:</display-name>
+    <display-name>EPL03: Arsenal 15:00 Ipswich 02/01</display-name>
   </channel>
   <channel id="EPL 04">
     <display-name>EPL 04</display-name>
-    <display-name>EPL04:</display-name>
+    <display-name>EPL04: Brentford 15:00 Crystal Palace 02/01</display-name>
   </channel>
   <channel id="EPL 05">
     <display-name>EPL 05</display-name>
-    <display-name>EPL05:</display-name>
+    <display-name>EPL05: Liverpool 15:00 Coventry 02/01</display-name>
   </channel>
   <channel id="EPL 06">
     <display-name>EPL 06</display-name>
-    <display-name>EPL06:</display-name>
+    <display-name>EPL06: Notts Forest 15:00 Fulham 02/01</display-name>
   </channel>
   <channel id="EPL 07">
     <display-name>EPL 07</display-name>
-    <display-name>EPL07:</display-name>
+    <display-name>EPL07: Sunderland 15:00 Hull 02/01</display-name>
   </channel>
   <channel id="EPL 08">
     <display-name>EPL 08</display-name>
@@ -4046,26 +4046,338 @@
   <programme start="20270101160000 +0000" stop="20270102160000 +0000" channel="DAZN US 99">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20270101160000 +0000" stop="20270102160000 +0000" channel="EPL 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20270101160000 +0000" stop="20270101180000 +0000" channel="EPL 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Leeds v Everton starts Sat 02 Jan 7:00 AM</desc>
   </programme>
-  <programme start="20270101160000 +0000" stop="20270102160000 +0000" channel="EPL 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20270101180000 +0000" stop="20270101200000 +0000" channel="EPL 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Leeds v Everton starts Sat 02 Jan 7:00 AM</desc>
   </programme>
-  <programme start="20270101160000 +0000" stop="20270102160000 +0000" channel="EPL 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20270101200000 +0000" stop="20270101215500 +0000" channel="EPL 01">
+    <title lang="en">Leeds v Everton ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 02 Jan 7:00 AM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20270101160000 +0000" stop="20270102160000 +0000" channel="EPL 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20270101215500 +0000" stop="20270102160000 +0000" channel="EPL 01">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20270101160000 +0000" stop="20270102160000 +0000" channel="EPL 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20270101160000 +0000" stop="20270101163000 +0000" channel="EPL 02">
+    <title lang="en">Live in 21 hours</title>
+    <desc lang="en">Brighton v Man Utd starts Sat 02 Jan 11:30 PM</desc>
   </programme>
-  <programme start="20270101160000 +0000" stop="20270102160000 +0000" channel="EPL 06">
-    <title lang="en">No Event Today</title>
+  <programme start="20270101163000 +0000" stop="20270101183000 +0000" channel="EPL 02">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">Brighton v Man Utd starts Sat 02 Jan 11:30 PM</desc>
   </programme>
-  <programme start="20270101160000 +0000" stop="20270102160000 +0000" channel="EPL 07">
-    <title lang="en">No Event Today</title>
+  <programme start="20270101183000 +0000" stop="20270101203000 +0000" channel="EPL 02">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Brighton v Man Utd starts Sat 02 Jan 11:30 PM</desc>
+  </programme>
+  <programme start="20270101203000 +0000" stop="20270101223000 +0000" channel="EPL 02">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Brighton v Man Utd starts Sat 02 Jan 11:30 PM</desc>
+  </programme>
+  <programme start="20270101223000 +0000" stop="20270102003000 +0000" channel="EPL 02">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Brighton v Man Utd starts Sat 02 Jan 11:30 PM</desc>
+  </programme>
+  <programme start="20270102003000 +0000" stop="20270102023000 +0000" channel="EPL 02">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Brighton v Man Utd starts Sat 02 Jan 11:30 PM</desc>
+  </programme>
+  <programme start="20270102023000 +0000" stop="20270102043000 +0000" channel="EPL 02">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Brighton v Man Utd starts Sat 02 Jan 11:30 PM</desc>
+  </programme>
+  <programme start="20270102043000 +0000" stop="20270102063000 +0000" channel="EPL 02">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Brighton v Man Utd starts Sat 02 Jan 11:30 PM</desc>
+  </programme>
+  <programme start="20270102063000 +0000" stop="20270102083000 +0000" channel="EPL 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Brighton v Man Utd starts Sat 02 Jan 11:30 PM</desc>
+  </programme>
+  <programme start="20270102083000 +0000" stop="20270102103000 +0000" channel="EPL 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Brighton v Man Utd starts Sat 02 Jan 11:30 PM</desc>
+  </programme>
+  <programme start="20270102103000 +0000" stop="20270102123000 +0000" channel="EPL 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Brighton v Man Utd starts Sat 02 Jan 11:30 PM</desc>
+  </programme>
+  <programme start="20270102123000 +0000" stop="20270102142500 +0000" channel="EPL 02">
+    <title lang="en">Brighton v Man Utd ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 02 Jan 11:30 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270102142500 +0000" stop="20270102160000 +0000" channel="EPL 02">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20270101160000 +0000" stop="20270101170000 +0000" channel="EPL 03">
+    <title lang="en">Live in 23 hours</title>
+    <desc lang="en">Arsenal v Ipswich starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270101170000 +0000" stop="20270101190000 +0000" channel="EPL 03">
+    <title lang="en">Live in 22 hours</title>
+    <desc lang="en">Arsenal v Ipswich starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270101190000 +0000" stop="20270101210000 +0000" channel="EPL 03">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">Arsenal v Ipswich starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270101210000 +0000" stop="20270101230000 +0000" channel="EPL 03">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Arsenal v Ipswich starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270101230000 +0000" stop="20270102010000 +0000" channel="EPL 03">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Arsenal v Ipswich starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102010000 +0000" stop="20270102030000 +0000" channel="EPL 03">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Arsenal v Ipswich starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102030000 +0000" stop="20270102050000 +0000" channel="EPL 03">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Arsenal v Ipswich starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102050000 +0000" stop="20270102070000 +0000" channel="EPL 03">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Arsenal v Ipswich starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102090000 +0000" channel="EPL 03">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Arsenal v Ipswich starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102090000 +0000" stop="20270102110000 +0000" channel="EPL 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Arsenal v Ipswich starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102110000 +0000" stop="20270102130000 +0000" channel="EPL 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Arsenal v Ipswich starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102130000 +0000" stop="20270102150000 +0000" channel="EPL 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Arsenal v Ipswich starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102160000 +0000" channel="EPL 03">
+    <title lang="en">Arsenal v Ipswich ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 03 Jan 2:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270101160000 +0000" stop="20270101170000 +0000" channel="EPL 04">
+    <title lang="en">Live in 23 hours</title>
+    <desc lang="en">Brentford v Crystal Palace starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270101170000 +0000" stop="20270101190000 +0000" channel="EPL 04">
+    <title lang="en">Live in 22 hours</title>
+    <desc lang="en">Brentford v Crystal Palace starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270101190000 +0000" stop="20270101210000 +0000" channel="EPL 04">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">Brentford v Crystal Palace starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270101210000 +0000" stop="20270101230000 +0000" channel="EPL 04">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Brentford v Crystal Palace starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270101230000 +0000" stop="20270102010000 +0000" channel="EPL 04">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Brentford v Crystal Palace starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102010000 +0000" stop="20270102030000 +0000" channel="EPL 04">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Brentford v Crystal Palace starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102030000 +0000" stop="20270102050000 +0000" channel="EPL 04">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Brentford v Crystal Palace starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102050000 +0000" stop="20270102070000 +0000" channel="EPL 04">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Brentford v Crystal Palace starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102090000 +0000" channel="EPL 04">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Brentford v Crystal Palace starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102090000 +0000" stop="20270102110000 +0000" channel="EPL 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Brentford v Crystal Palace starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102110000 +0000" stop="20270102130000 +0000" channel="EPL 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Brentford v Crystal Palace starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102130000 +0000" stop="20270102150000 +0000" channel="EPL 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Brentford v Crystal Palace starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102160000 +0000" channel="EPL 04">
+    <title lang="en">Brentford v Crystal Palace ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 03 Jan 2:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270101160000 +0000" stop="20270101170000 +0000" channel="EPL 05">
+    <title lang="en">Live in 23 hours</title>
+    <desc lang="en">Liverpool v Coventry starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270101170000 +0000" stop="20270101190000 +0000" channel="EPL 05">
+    <title lang="en">Live in 22 hours</title>
+    <desc lang="en">Liverpool v Coventry starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270101190000 +0000" stop="20270101210000 +0000" channel="EPL 05">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">Liverpool v Coventry starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270101210000 +0000" stop="20270101230000 +0000" channel="EPL 05">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Liverpool v Coventry starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270101230000 +0000" stop="20270102010000 +0000" channel="EPL 05">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Liverpool v Coventry starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102010000 +0000" stop="20270102030000 +0000" channel="EPL 05">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Liverpool v Coventry starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102030000 +0000" stop="20270102050000 +0000" channel="EPL 05">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Liverpool v Coventry starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102050000 +0000" stop="20270102070000 +0000" channel="EPL 05">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Liverpool v Coventry starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102090000 +0000" channel="EPL 05">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Liverpool v Coventry starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102090000 +0000" stop="20270102110000 +0000" channel="EPL 05">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Liverpool v Coventry starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102110000 +0000" stop="20270102130000 +0000" channel="EPL 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Liverpool v Coventry starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102130000 +0000" stop="20270102150000 +0000" channel="EPL 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Liverpool v Coventry starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102160000 +0000" channel="EPL 05">
+    <title lang="en">Liverpool v Coventry ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 03 Jan 2:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270101160000 +0000" stop="20270101170000 +0000" channel="EPL 06">
+    <title lang="en">Live in 23 hours</title>
+    <desc lang="en">Notts Forest v Fulham starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270101170000 +0000" stop="20270101190000 +0000" channel="EPL 06">
+    <title lang="en">Live in 22 hours</title>
+    <desc lang="en">Notts Forest v Fulham starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270101190000 +0000" stop="20270101210000 +0000" channel="EPL 06">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">Notts Forest v Fulham starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270101210000 +0000" stop="20270101230000 +0000" channel="EPL 06">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Notts Forest v Fulham starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270101230000 +0000" stop="20270102010000 +0000" channel="EPL 06">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Notts Forest v Fulham starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102010000 +0000" stop="20270102030000 +0000" channel="EPL 06">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Notts Forest v Fulham starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102030000 +0000" stop="20270102050000 +0000" channel="EPL 06">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Notts Forest v Fulham starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102050000 +0000" stop="20270102070000 +0000" channel="EPL 06">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Notts Forest v Fulham starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102090000 +0000" channel="EPL 06">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Notts Forest v Fulham starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102090000 +0000" stop="20270102110000 +0000" channel="EPL 06">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Notts Forest v Fulham starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102110000 +0000" stop="20270102130000 +0000" channel="EPL 06">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Notts Forest v Fulham starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102130000 +0000" stop="20270102150000 +0000" channel="EPL 06">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Notts Forest v Fulham starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102160000 +0000" channel="EPL 06">
+    <title lang="en">Notts Forest v Fulham ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 03 Jan 2:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270101160000 +0000" stop="20270101170000 +0000" channel="EPL 07">
+    <title lang="en">Live in 23 hours</title>
+    <desc lang="en">Sunderland v Hull starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270101170000 +0000" stop="20270101190000 +0000" channel="EPL 07">
+    <title lang="en">Live in 22 hours</title>
+    <desc lang="en">Sunderland v Hull starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270101190000 +0000" stop="20270101210000 +0000" channel="EPL 07">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">Sunderland v Hull starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270101210000 +0000" stop="20270101230000 +0000" channel="EPL 07">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Sunderland v Hull starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270101230000 +0000" stop="20270102010000 +0000" channel="EPL 07">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Sunderland v Hull starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102010000 +0000" stop="20270102030000 +0000" channel="EPL 07">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Sunderland v Hull starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102030000 +0000" stop="20270102050000 +0000" channel="EPL 07">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Sunderland v Hull starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102050000 +0000" stop="20270102070000 +0000" channel="EPL 07">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Sunderland v Hull starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102090000 +0000" channel="EPL 07">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Sunderland v Hull starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102090000 +0000" stop="20270102110000 +0000" channel="EPL 07">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Sunderland v Hull starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102110000 +0000" stop="20270102130000 +0000" channel="EPL 07">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Sunderland v Hull starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102130000 +0000" stop="20270102150000 +0000" channel="EPL 07">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Sunderland v Hull starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102160000 +0000" channel="EPL 07">
+    <title lang="en">Sunderland v Hull ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 03 Jan 2:00 AM</desc>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20270101160000 +0000" stop="20270102160000 +0000" channel="EPL 08">
     <title lang="en">No Event Today</title>
