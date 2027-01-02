@@ -1709,23 +1709,23 @@
   </channel>
   <channel id="NFL Game Pass 01">
     <display-name>NFL Game Pass 01</display-name>
-    <display-name>NFL Game Pass 01: Baltimore Ravens vs Cincinnati Bengals @ Dec 31 08:15 PM ET</display-name>
+    <display-name>NFL Game Pass 01: Washington Commanders vs Jacksonville Jaguars @ Jan 02 04:30 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 02">
     <display-name>NFL Game Pass 02</display-name>
-    <display-name>NFL Game Pass 02: Baltimore Ravens vs Cincinnati Bengals @ Dec 31 08:15 PM ET - Prime Feed</display-name>
+    <display-name>NFL Game Pass 02: [4K] Washington Commanders vs Jacksonville Jaguars @ Jan 02 04:30 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 03">
     <display-name>NFL Game Pass 03</display-name>
-    <display-name>NFL Game Pass 03: [4K] Baltimore Ravens vs Cincinnati Bengals @ Dec 31 08:15 PM ET</display-name>
+    <display-name>NFL Game Pass 03: Kansas City Chiefs vs Los Angeles Chargers @ Jan 02 08:00 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 04">
     <display-name>NFL Game Pass 04</display-name>
-    <display-name>NFL Game Pass 04: Ravens @ Bengals (Prime Vision with Next Gen Stats) @ Dec 31 08:15 PM ET</display-name>
+    <display-name>NFL Game Pass 04: [4k] Kansas City Chiefs vs Los Angeles Chargers @ Jan 02 08:00 PM ET</display-name>
   </channel>
   <channel id="NFL Game Pass 05">
     <display-name>NFL Game Pass 05</display-name>
-    <display-name>NFL Game Pass 05: Baltimore Ravens vs Cincinnati Bengals @ Dec 31 08:15 PM ET - Special Feed</display-name>
+    <display-name>NFL Game Pass 05: Commanders vs. Jaguars &amp; Chiefs vs. Chargers @ Jan 02 - Special Feeds</display-name>
   </channel>
   <channel id="NFL Game Pass 06">
     <display-name>NFL Game Pass 06</display-name>
@@ -7689,20 +7689,145 @@
   <programme start="20270102110000 +0000" stop="20270103110000 +0000" channel="NBA League Pass 30">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20270102110000 +0000" stop="20270103110000 +0000" channel="NFL Game Pass 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20270102110000 +0000" stop="20270102113000 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Live in 11 hours</title>
+    <desc lang="en">Washington Commanders vs Jacksonville Jaguars starts Sun 03 Jan 8:30 AM</desc>
   </programme>
-  <programme start="20270102110000 +0000" stop="20270103110000 +0000" channel="NFL Game Pass 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20270102113000 +0000" stop="20270102133000 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Washington Commanders vs Jacksonville Jaguars starts Sun 03 Jan 8:30 AM</desc>
   </programme>
-  <programme start="20270102110000 +0000" stop="20270103110000 +0000" channel="NFL Game Pass 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20270102133000 +0000" stop="20270102153000 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Washington Commanders vs Jacksonville Jaguars starts Sun 03 Jan 8:30 AM</desc>
   </programme>
-  <programme start="20270102110000 +0000" stop="20270103110000 +0000" channel="NFL Game Pass 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20270102153000 +0000" stop="20270102173000 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Washington Commanders vs Jacksonville Jaguars starts Sun 03 Jan 8:30 AM</desc>
+  </programme>
+  <programme start="20270102173000 +0000" stop="20270102193000 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Washington Commanders vs Jacksonville Jaguars starts Sun 03 Jan 8:30 AM</desc>
+  </programme>
+  <programme start="20270102193000 +0000" stop="20270102213000 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Washington Commanders vs Jacksonville Jaguars starts Sun 03 Jan 8:30 AM</desc>
+  </programme>
+  <programme start="20270102213000 +0000" stop="20270103010000 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Washington Commanders vs Jacksonville Jaguars ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 03 Jan 8:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270103010000 +0000" stop="20270103110000 +0000" channel="NFL Game Pass 01">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20270102110000 +0000" stop="20270102113000 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 11 hours</title>
+    <desc lang="en">[4K] Washington Commanders vs Jacksonville Jaguars starts Sun 03 Jan 8:30 AM</desc>
+  </programme>
+  <programme start="20270102113000 +0000" stop="20270102133000 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">[4K] Washington Commanders vs Jacksonville Jaguars starts Sun 03 Jan 8:30 AM</desc>
+  </programme>
+  <programme start="20270102133000 +0000" stop="20270102153000 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">[4K] Washington Commanders vs Jacksonville Jaguars starts Sun 03 Jan 8:30 AM</desc>
+  </programme>
+  <programme start="20270102153000 +0000" stop="20270102173000 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">[4K] Washington Commanders vs Jacksonville Jaguars starts Sun 03 Jan 8:30 AM</desc>
+  </programme>
+  <programme start="20270102173000 +0000" stop="20270102193000 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">[4K] Washington Commanders vs Jacksonville Jaguars starts Sun 03 Jan 8:30 AM</desc>
+  </programme>
+  <programme start="20270102193000 +0000" stop="20270102213000 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">[4K] Washington Commanders vs Jacksonville Jaguars starts Sun 03 Jan 8:30 AM</desc>
+  </programme>
+  <programme start="20270102213000 +0000" stop="20270103010000 +0000" channel="NFL Game Pass 02">
+    <title lang="en">[4K] Washington Commanders vs Jacksonville Jaguars ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 03 Jan 8:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270103010000 +0000" stop="20270103110000 +0000" channel="NFL Game Pass 02">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20270102110000 +0000" stop="20270102130000 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Kansas City Chiefs vs Los Angeles Chargers starts Sun 03 Jan 12:00 PM</desc>
+  </programme>
+  <programme start="20270102130000 +0000" stop="20270102150000 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Kansas City Chiefs vs Los Angeles Chargers starts Sun 03 Jan 12:00 PM</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102170000 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Kansas City Chiefs vs Los Angeles Chargers starts Sun 03 Jan 12:00 PM</desc>
+  </programme>
+  <programme start="20270102170000 +0000" stop="20270102190000 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Kansas City Chiefs vs Los Angeles Chargers starts Sun 03 Jan 12:00 PM</desc>
+  </programme>
+  <programme start="20270102190000 +0000" stop="20270102210000 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Kansas City Chiefs vs Los Angeles Chargers starts Sun 03 Jan 12:00 PM</desc>
+  </programme>
+  <programme start="20270102210000 +0000" stop="20270102230000 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Kansas City Chiefs vs Los Angeles Chargers starts Sun 03 Jan 12:00 PM</desc>
+  </programme>
+  <programme start="20270102230000 +0000" stop="20270103010000 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Kansas City Chiefs vs Los Angeles Chargers starts Sun 03 Jan 12:00 PM</desc>
+  </programme>
+  <programme start="20270103010000 +0000" stop="20270103043000 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Kansas City Chiefs vs Los Angeles Chargers ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 03 Jan 12:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270103043000 +0000" stop="20270103110000 +0000" channel="NFL Game Pass 03">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20270102110000 +0000" stop="20270102130000 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">[4k] Kansas City Chiefs vs Los Angeles Chargers starts Sun 03 Jan 12:00 PM</desc>
+  </programme>
+  <programme start="20270102130000 +0000" stop="20270102150000 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">[4k] Kansas City Chiefs vs Los Angeles Chargers starts Sun 03 Jan 12:00 PM</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102170000 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">[4k] Kansas City Chiefs vs Los Angeles Chargers starts Sun 03 Jan 12:00 PM</desc>
+  </programme>
+  <programme start="20270102170000 +0000" stop="20270102190000 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">[4k] Kansas City Chiefs vs Los Angeles Chargers starts Sun 03 Jan 12:00 PM</desc>
+  </programme>
+  <programme start="20270102190000 +0000" stop="20270102210000 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">[4k] Kansas City Chiefs vs Los Angeles Chargers starts Sun 03 Jan 12:00 PM</desc>
+  </programme>
+  <programme start="20270102210000 +0000" stop="20270102230000 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">[4k] Kansas City Chiefs vs Los Angeles Chargers starts Sun 03 Jan 12:00 PM</desc>
+  </programme>
+  <programme start="20270102230000 +0000" stop="20270103010000 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">[4k] Kansas City Chiefs vs Los Angeles Chargers starts Sun 03 Jan 12:00 PM</desc>
+  </programme>
+  <programme start="20270103010000 +0000" stop="20270103043000 +0000" channel="NFL Game Pass 04">
+    <title lang="en">[4k] Kansas City Chiefs vs Los Angeles Chargers ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 03 Jan 12:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270103043000 +0000" stop="20270103110000 +0000" channel="NFL Game Pass 04">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20270102110000 +0000" stop="20270103110000 +0000" channel="NFL Game Pass 05">
-    <title lang="en">No Event Today</title>
+    <title lang="en">Commanders vs. Jaguars &amp; Chiefs vs. Chargers @ Jan 02</title>
+    <desc lang="en">Special Feeds</desc>
   </programme>
   <programme start="20270102110000 +0000" stop="20270103110000 +0000" channel="NFL Game Pass 06">
     <title lang="en">No Event Today</title>
