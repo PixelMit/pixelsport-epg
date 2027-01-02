@@ -1369,7 +1369,7 @@
   </channel>
   <channel id="LIVE EVENT 02">
     <display-name>LIVE EVENT 02</display-name>
-    <display-name>LIVE EVENT 02 - 8PM Kill Tony New Years Eve 2026</display-name>
+    <display-name>LIVE EVENT 02 - 2027 Australian Championship R1 - Mildura</display-name>
   </channel>
   <channel id="LIVE EVENT 03">
     <display-name>LIVE EVENT 03</display-name>
@@ -4376,13 +4376,9 @@
   <programme start="20270102190000 +0000" stop="20270103030000 +0000" channel="LIVE EVENT 01">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20270102030000 +0000" stop="20270102040000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Kill Tony New Years Eve 2026 ᴸᶦᵛᵉ</title>
-    <desc lang="en">Sat 02 Jan 12:00 PM</desc>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20270102040000 +0000" stop="20270103030000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">Signing off</title>
+  <programme start="20270102030000 +0000" stop="20270103030000 +0000" channel="LIVE EVENT 02">
+    <title lang="en">2027 Australian Championship R1</title>
+    <desc lang="en">Mildura</desc>
   </programme>
   <programme start="20270102030000 +0000" stop="20270103030000 +0000" channel="LIVE EVENT 03">
     <title lang="en">No Event Today</title>
