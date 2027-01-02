@@ -1373,7 +1373,7 @@
   </channel>
   <channel id="LIVE EVENT 03">
     <display-name>LIVE EVENT 03</display-name>
-    <display-name>LIVE EVENT 03 - RWS Thananchai vs. Ferreira</display-name>
+    <display-name>LIVE EVENT 03 - 10:30am Mayweather v Floyd</display-name>
   </channel>
   <channel id="LIVE EVENT 04">
     <display-name>LIVE EVENT 04</display-name>
@@ -5655,8 +5655,58 @@
   <programme start="20270102160000 +0000" stop="20270103160000 +0000" channel="LIVE EVENT 02">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20270102160000 +0000" stop="20270103160000 +0000" channel="LIVE EVENT 03">
-    <title lang="en">RWS Thananchai vs. Ferreira</title>
+  <programme start="20270102160000 +0000" stop="20270102173000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 24 hours</title>
+    <desc lang="en">Mayweather v Floyd starts Mon 04 Jan 2:30 AM</desc>
+  </programme>
+  <programme start="20270102173000 +0000" stop="20270102193000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 22 hours</title>
+    <desc lang="en">Mayweather v Floyd starts Mon 04 Jan 2:30 AM</desc>
+  </programme>
+  <programme start="20270102193000 +0000" stop="20270102213000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 20 hours</title>
+    <desc lang="en">Mayweather v Floyd starts Mon 04 Jan 2:30 AM</desc>
+  </programme>
+  <programme start="20270102213000 +0000" stop="20270102233000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Mayweather v Floyd starts Mon 04 Jan 2:30 AM</desc>
+  </programme>
+  <programme start="20270102233000 +0000" stop="20270103013000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Mayweather v Floyd starts Mon 04 Jan 2:30 AM</desc>
+  </programme>
+  <programme start="20270103013000 +0000" stop="20270103033000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Mayweather v Floyd starts Mon 04 Jan 2:30 AM</desc>
+  </programme>
+  <programme start="20270103033000 +0000" stop="20270103053000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Mayweather v Floyd starts Mon 04 Jan 2:30 AM</desc>
+  </programme>
+  <programme start="20270103053000 +0000" stop="20270103073000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Mayweather v Floyd starts Mon 04 Jan 2:30 AM</desc>
+  </programme>
+  <programme start="20270103073000 +0000" stop="20270103093000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Mayweather v Floyd starts Mon 04 Jan 2:30 AM</desc>
+  </programme>
+  <programme start="20270103093000 +0000" stop="20270103113000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Mayweather v Floyd starts Mon 04 Jan 2:30 AM</desc>
+  </programme>
+  <programme start="20270103113000 +0000" stop="20270103133000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Mayweather v Floyd starts Mon 04 Jan 2:30 AM</desc>
+  </programme>
+  <programme start="20270103133000 +0000" stop="20270103153000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Mayweather v Floyd starts Mon 04 Jan 2:30 AM</desc>
+  </programme>
+  <programme start="20270103153000 +0000" stop="20270103160000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">Mayweather v Floyd ᴸᶦᵛᵉ</title>
+    <desc lang="en">Mon 04 Jan 2:30 AM</desc>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20270102160000 +0000" stop="20270103160000 +0000" channel="LIVE EVENT 04">
     <title lang="en">Floyd Mayweather vs. Matty Floyd</title>
