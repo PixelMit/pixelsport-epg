@@ -1369,19 +1369,19 @@
   </channel>
   <channel id="LIVE EVENT 02">
     <display-name>LIVE EVENT 02</display-name>
-    <display-name>LIVE EVENT 02 - 2027 Australian Championship R1 - Mildura</display-name>
+    <display-name>LIVE EVENT 02 -</display-name>
   </channel>
   <channel id="LIVE EVENT 03">
     <display-name>LIVE EVENT 03</display-name>
-    <display-name>LIVE EVENT 03 - 11PM SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival</display-name>
+    <display-name>LIVE EVENT 03 - RWS Thananchai vs. Ferreira</display-name>
   </channel>
   <channel id="LIVE EVENT 04">
     <display-name>LIVE EVENT 04</display-name>
-    <display-name>LIVE EVENT 04 - Six Kings Slam - Riyadh, Saudi Arabia</display-name>
+    <display-name>LIVE EVENT 04 - Floyd Mayweather vs. Matty Floyd</display-name>
   </channel>
   <channel id="LIVE EVENT 05">
     <display-name>LIVE EVENT 05</display-name>
-    <display-name>LIVE EVENT 05 - 11PM SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival</display-name>
+    <display-name>LIVE EVENT 05 -</display-name>
   </channel>
   <channel id="LIVE EVENT 06">
     <display-name>LIVE EVENT 06</display-name>
@@ -5864,15 +5864,13 @@
     <title lang="en">Signing off</title>
   </programme>
   <programme start="20270102150000 +0000" stop="20270103150000 +0000" channel="LIVE EVENT 02">
-    <title lang="en">2027 Australian Championship R1</title>
-    <desc lang="en">Mildura</desc>
-  </programme>
-  <programme start="20270102150000 +0000" stop="20270103150000 +0000" channel="LIVE EVENT 03">
     <title lang="en">No Event Today</title>
   </programme>
+  <programme start="20270102150000 +0000" stop="20270103150000 +0000" channel="LIVE EVENT 03">
+    <title lang="en">RWS Thananchai vs. Ferreira</title>
+  </programme>
   <programme start="20270102150000 +0000" stop="20270103150000 +0000" channel="LIVE EVENT 04">
-    <title lang="en">Six Kings Slam</title>
-    <desc lang="en">Riyadh, Saudi Arabia</desc>
+    <title lang="en">Floyd Mayweather vs. Matty Floyd</title>
   </programme>
   <programme start="20270102150000 +0000" stop="20270103150000 +0000" channel="LIVE EVENT 05">
     <title lang="en">No Event Today</title>
