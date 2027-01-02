@@ -1082,31 +1082,31 @@
   </channel>
   <channel id="EPL 01">
     <display-name>EPL 01</display-name>
-    <display-name>EPL01: Leeds 20:00 Everton 01/01</display-name>
+    <display-name>EPL01: Brighton 12:30 Man Utd 02/01</display-name>
   </channel>
   <channel id="EPL 02">
     <display-name>EPL 02</display-name>
-    <display-name>EPL02: Brighton 12:30 Man Utd 02/01</display-name>
+    <display-name>EPL02: Arsenal 15:00 Ipswich 02/01</display-name>
   </channel>
   <channel id="EPL 03">
     <display-name>EPL 03</display-name>
-    <display-name>EPL03: Arsenal 15:00 Ipswich 02/01</display-name>
+    <display-name>EPL03: Brentford 15:00 Crystal Palace 02/01</display-name>
   </channel>
   <channel id="EPL 04">
     <display-name>EPL 04</display-name>
-    <display-name>EPL04: Brentford 15:00 Crystal Palace 02/01</display-name>
+    <display-name>EPL04: Liverpool 15:00 Coventry 02/01</display-name>
   </channel>
   <channel id="EPL 05">
     <display-name>EPL 05</display-name>
-    <display-name>EPL05: Liverpool 15:00 Coventry 02/01</display-name>
+    <display-name>EPL05: Notts Forest 15:00 Fulham 02/01</display-name>
   </channel>
   <channel id="EPL 06">
     <display-name>EPL 06</display-name>
-    <display-name>EPL06: Notts Forest 15:00 Fulham 02/01</display-name>
+    <display-name>EPL06: Sunderland 15:00 Hull 02/01</display-name>
   </channel>
   <channel id="EPL 07">
     <display-name>EPL 07</display-name>
-    <display-name>EPL07: Sunderland 15:00 Hull 02/01</display-name>
+    <display-name>EPL07: Bournemouth 17:30 Aston Villa 02/01</display-name>
   </channel>
   <channel id="EPL 08">
     <display-name>EPL 08</display-name>
@@ -1509,43 +1509,43 @@
   </channel>
   <channel id="NBA 01">
     <display-name>NBA 01</display-name>
-    <display-name>NBA 01: Spurs vs. Wizards @ 1 Jan 04:58 PM ET</display-name>
+    <display-name>NBA 01: Cavaliers vs. Hornets @ 2 Jan 12:58 PM ET</display-name>
   </channel>
   <channel id="NBA 02">
     <display-name>NBA 02</display-name>
-    <display-name>NBA 02: Clippers vs. Raptors @ 1 Jan 07:28 PM ET</display-name>
+    <display-name>NBA 02: Knicks vs. Nuggets @ 2 Jan 04:58 PM ET</display-name>
   </channel>
   <channel id="NBA 03">
     <display-name>NBA 03</display-name>
-    <display-name>NBA 03: Magic vs. Pistons @ 1 Jan 07:28 PM ET</display-name>
+    <display-name>NBA 03: Timberwolves vs. Pacers @ 2 Jan 06:58 PM ET</display-name>
   </channel>
   <channel id="NBA 04">
     <display-name>NBA 04</display-name>
-    <display-name>NBA 04: 76ers vs. Bucks @ 1 Jan 07:58 PM ET</display-name>
+    <display-name>NBA 04: Heat vs. Pelicans @ 2 Jan 06:58 PM ET</display-name>
   </channel>
   <channel id="NBA 05">
     <display-name>NBA 05</display-name>
-    <display-name>NBA 05: Mavericks vs. Rockets @ 1 Jan 08:28 PM ET</display-name>
+    <display-name>NBA 05: Mavericks vs. Hawks @ 2 Jan 07:28 PM ET</display-name>
   </channel>
   <channel id="NBA 06">
     <display-name>NBA 06</display-name>
-    <display-name>NBA 06: Celtics vs. Jazz @ 1 Jan 09:28 PM ET</display-name>
+    <display-name>NBA 06: Jazz vs. Thunder @ 2 Jan 07:58 PM ET</display-name>
   </channel>
   <channel id="NBA 07">
     <display-name>NBA 07</display-name>
-    <display-name>NBA 07: NO EVENT</display-name>
+    <display-name>NBA 07: Lakers vs. Bulls @ 2 Jan 07:58 PM ET</display-name>
   </channel>
   <channel id="NBA 08">
     <display-name>NBA 08</display-name>
-    <display-name>NBA 08: NO EVENT</display-name>
+    <display-name>NBA 08: Nets vs. Warriors @ 2 Jan 08:28 PM ET</display-name>
   </channel>
   <channel id="NBA 09">
     <display-name>NBA 09</display-name>
-    <display-name>NBA 09: NO EVENT</display-name>
+    <display-name>NBA 09: Kings vs. Suns @ 2 Jan 08:58 PM ET</display-name>
   </channel>
   <channel id="NBA 10">
     <display-name>NBA 10</display-name>
-    <display-name>NBA 10: NO EVENT</display-name>
+    <display-name>NBA 10: Celtics vs. Trail Blazers @ 2 Jan 09:58 PM ET</display-name>
   </channel>
   <channel id="NBA 11">
     <display-name>NBA 11</display-name>
@@ -7332,39 +7332,56 @@
   <programme start="20270102090000 +0000" stop="20270103090000 +0000" channel="DAZN US 99">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20270102090000 +0000" stop="20270103090000 +0000" channel="EPL 01">
-    <title lang="en">No Event Today</title>
-  </programme>
-  <programme start="20270102090000 +0000" stop="20270102103000 +0000" channel="EPL 02">
+  <programme start="20270102090000 +0000" stop="20270102103000 +0000" channel="EPL 01">
     <title lang="en">Live in 4 hours</title>
     <desc lang="en">Brighton v Man Utd starts Sat 02 Jan 11:30 PM</desc>
   </programme>
-  <programme start="20270102103000 +0000" stop="20270102123000 +0000" channel="EPL 02">
+  <programme start="20270102103000 +0000" stop="20270102123000 +0000" channel="EPL 01">
     <title lang="en">Live in 2 hours</title>
     <desc lang="en">Brighton v Man Utd starts Sat 02 Jan 11:30 PM</desc>
   </programme>
-  <programme start="20270102123000 +0000" stop="20270102142500 +0000" channel="EPL 02">
+  <programme start="20270102123000 +0000" stop="20270102142500 +0000" channel="EPL 01">
     <title lang="en">Brighton v Man Utd ᴸᶦᵛᵉ</title>
     <desc lang="en">Sat 02 Jan 11:30 PM</desc>
     <category lang="en">Live</category>
   </programme>
-  <programme start="20270102142500 +0000" stop="20270103090000 +0000" channel="EPL 02">
+  <programme start="20270102142500 +0000" stop="20270103090000 +0000" channel="EPL 01">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20270102090000 +0000" stop="20270102110000 +0000" channel="EPL 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Arsenal v Ipswich starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102110000 +0000" stop="20270102130000 +0000" channel="EPL 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Arsenal v Ipswich starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102130000 +0000" stop="20270102150000 +0000" channel="EPL 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Arsenal v Ipswich starts Sun 03 Jan 2:00 AM</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102165500 +0000" channel="EPL 02">
+    <title lang="en">Arsenal v Ipswich ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 03 Jan 2:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270102165500 +0000" stop="20270103090000 +0000" channel="EPL 02">
     <title lang="en">Signing off</title>
   </programme>
   <programme start="20270102090000 +0000" stop="20270102110000 +0000" channel="EPL 03">
     <title lang="en">Live in 6 hours</title>
-    <desc lang="en">Arsenal v Ipswich starts Sun 03 Jan 2:00 AM</desc>
+    <desc lang="en">Brentford v Crystal Palace starts Sun 03 Jan 2:00 AM</desc>
   </programme>
   <programme start="20270102110000 +0000" stop="20270102130000 +0000" channel="EPL 03">
     <title lang="en">Live in 4 hours</title>
-    <desc lang="en">Arsenal v Ipswich starts Sun 03 Jan 2:00 AM</desc>
+    <desc lang="en">Brentford v Crystal Palace starts Sun 03 Jan 2:00 AM</desc>
   </programme>
   <programme start="20270102130000 +0000" stop="20270102150000 +0000" channel="EPL 03">
     <title lang="en">Live in 2 hours</title>
-    <desc lang="en">Arsenal v Ipswich starts Sun 03 Jan 2:00 AM</desc>
+    <desc lang="en">Brentford v Crystal Palace starts Sun 03 Jan 2:00 AM</desc>
   </programme>
   <programme start="20270102150000 +0000" stop="20270102165500 +0000" channel="EPL 03">
-    <title lang="en">Arsenal v Ipswich ᴸᶦᵛᵉ</title>
+    <title lang="en">Brentford v Crystal Palace ᴸᶦᵛᵉ</title>
     <desc lang="en">Sun 03 Jan 2:00 AM</desc>
     <category lang="en">Live</category>
   </programme>
@@ -7373,18 +7390,18 @@
   </programme>
   <programme start="20270102090000 +0000" stop="20270102110000 +0000" channel="EPL 04">
     <title lang="en">Live in 6 hours</title>
-    <desc lang="en">Brentford v Crystal Palace starts Sun 03 Jan 2:00 AM</desc>
+    <desc lang="en">Liverpool v Coventry starts Sun 03 Jan 2:00 AM</desc>
   </programme>
   <programme start="20270102110000 +0000" stop="20270102130000 +0000" channel="EPL 04">
     <title lang="en">Live in 4 hours</title>
-    <desc lang="en">Brentford v Crystal Palace starts Sun 03 Jan 2:00 AM</desc>
+    <desc lang="en">Liverpool v Coventry starts Sun 03 Jan 2:00 AM</desc>
   </programme>
   <programme start="20270102130000 +0000" stop="20270102150000 +0000" channel="EPL 04">
     <title lang="en">Live in 2 hours</title>
-    <desc lang="en">Brentford v Crystal Palace starts Sun 03 Jan 2:00 AM</desc>
+    <desc lang="en">Liverpool v Coventry starts Sun 03 Jan 2:00 AM</desc>
   </programme>
   <programme start="20270102150000 +0000" stop="20270102165500 +0000" channel="EPL 04">
-    <title lang="en">Brentford v Crystal Palace ᴸᶦᵛᵉ</title>
+    <title lang="en">Liverpool v Coventry ᴸᶦᵛᵉ</title>
     <desc lang="en">Sun 03 Jan 2:00 AM</desc>
     <category lang="en">Live</category>
   </programme>
@@ -7393,18 +7410,18 @@
   </programme>
   <programme start="20270102090000 +0000" stop="20270102110000 +0000" channel="EPL 05">
     <title lang="en">Live in 6 hours</title>
-    <desc lang="en">Liverpool v Coventry starts Sun 03 Jan 2:00 AM</desc>
+    <desc lang="en">Notts Forest v Fulham starts Sun 03 Jan 2:00 AM</desc>
   </programme>
   <programme start="20270102110000 +0000" stop="20270102130000 +0000" channel="EPL 05">
     <title lang="en">Live in 4 hours</title>
-    <desc lang="en">Liverpool v Coventry starts Sun 03 Jan 2:00 AM</desc>
+    <desc lang="en">Notts Forest v Fulham starts Sun 03 Jan 2:00 AM</desc>
   </programme>
   <programme start="20270102130000 +0000" stop="20270102150000 +0000" channel="EPL 05">
     <title lang="en">Live in 2 hours</title>
-    <desc lang="en">Liverpool v Coventry starts Sun 03 Jan 2:00 AM</desc>
+    <desc lang="en">Notts Forest v Fulham starts Sun 03 Jan 2:00 AM</desc>
   </programme>
   <programme start="20270102150000 +0000" stop="20270102165500 +0000" channel="EPL 05">
-    <title lang="en">Liverpool v Coventry ᴸᶦᵛᵉ</title>
+    <title lang="en">Notts Forest v Fulham ᴸᶦᵛᵉ</title>
     <desc lang="en">Sun 03 Jan 2:00 AM</desc>
     <category lang="en">Live</category>
   </programme>
@@ -7413,42 +7430,50 @@
   </programme>
   <programme start="20270102090000 +0000" stop="20270102110000 +0000" channel="EPL 06">
     <title lang="en">Live in 6 hours</title>
-    <desc lang="en">Notts Forest v Fulham starts Sun 03 Jan 2:00 AM</desc>
+    <desc lang="en">Sunderland v Hull starts Sun 03 Jan 2:00 AM</desc>
   </programme>
   <programme start="20270102110000 +0000" stop="20270102130000 +0000" channel="EPL 06">
     <title lang="en">Live in 4 hours</title>
-    <desc lang="en">Notts Forest v Fulham starts Sun 03 Jan 2:00 AM</desc>
+    <desc lang="en">Sunderland v Hull starts Sun 03 Jan 2:00 AM</desc>
   </programme>
   <programme start="20270102130000 +0000" stop="20270102150000 +0000" channel="EPL 06">
     <title lang="en">Live in 2 hours</title>
-    <desc lang="en">Notts Forest v Fulham starts Sun 03 Jan 2:00 AM</desc>
+    <desc lang="en">Sunderland v Hull starts Sun 03 Jan 2:00 AM</desc>
   </programme>
   <programme start="20270102150000 +0000" stop="20270102165500 +0000" channel="EPL 06">
-    <title lang="en">Notts Forest v Fulham ᴸᶦᵛᵉ</title>
+    <title lang="en">Sunderland v Hull ᴸᶦᵛᵉ</title>
     <desc lang="en">Sun 03 Jan 2:00 AM</desc>
     <category lang="en">Live</category>
   </programme>
   <programme start="20270102165500 +0000" stop="20270103090000 +0000" channel="EPL 06">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20270102090000 +0000" stop="20270102110000 +0000" channel="EPL 07">
+  <programme start="20270102090000 +0000" stop="20270102093000 +0000" channel="EPL 07">
+    <title lang="en">Live in 9 hours</title>
+    <desc lang="en">Bournemouth v Aston Villa starts Sun 03 Jan 4:30 AM</desc>
+  </programme>
+  <programme start="20270102093000 +0000" stop="20270102113000 +0000" channel="EPL 07">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Bournemouth v Aston Villa starts Sun 03 Jan 4:30 AM</desc>
+  </programme>
+  <programme start="20270102113000 +0000" stop="20270102133000 +0000" channel="EPL 07">
     <title lang="en">Live in 6 hours</title>
-    <desc lang="en">Sunderland v Hull starts Sun 03 Jan 2:00 AM</desc>
+    <desc lang="en">Bournemouth v Aston Villa starts Sun 03 Jan 4:30 AM</desc>
   </programme>
-  <programme start="20270102110000 +0000" stop="20270102130000 +0000" channel="EPL 07">
+  <programme start="20270102133000 +0000" stop="20270102153000 +0000" channel="EPL 07">
     <title lang="en">Live in 4 hours</title>
-    <desc lang="en">Sunderland v Hull starts Sun 03 Jan 2:00 AM</desc>
+    <desc lang="en">Bournemouth v Aston Villa starts Sun 03 Jan 4:30 AM</desc>
   </programme>
-  <programme start="20270102130000 +0000" stop="20270102150000 +0000" channel="EPL 07">
+  <programme start="20270102153000 +0000" stop="20270102173000 +0000" channel="EPL 07">
     <title lang="en">Live in 2 hours</title>
-    <desc lang="en">Sunderland v Hull starts Sun 03 Jan 2:00 AM</desc>
+    <desc lang="en">Bournemouth v Aston Villa starts Sun 03 Jan 4:30 AM</desc>
   </programme>
-  <programme start="20270102150000 +0000" stop="20270102165500 +0000" channel="EPL 07">
-    <title lang="en">Sunderland v Hull ᴸᶦᵛᵉ</title>
-    <desc lang="en">Sun 03 Jan 2:00 AM</desc>
+  <programme start="20270102173000 +0000" stop="20270102192500 +0000" channel="EPL 07">
+    <title lang="en">Bournemouth v Aston Villa ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 03 Jan 4:30 AM</desc>
     <category lang="en">Live</category>
   </programme>
-  <programme start="20270102165500 +0000" stop="20270103090000 +0000" channel="EPL 07">
+  <programme start="20270102192500 +0000" stop="20270103090000 +0000" channel="EPL 07">
     <title lang="en">Signing off</title>
   </programme>
   <programme start="20270102090000 +0000" stop="20270103090000 +0000" channel="EPL 08">
@@ -7859,35 +7884,401 @@
   <programme start="20270102090000 +0000" stop="20270103090000 +0000" channel="LIVE EVENT 36">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20270102090000 +0000" stop="20270103090000 +0000" channel="NBA 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20270102090000 +0000" stop="20270102095800 +0000" channel="NBA 01">
+    <title lang="en">Live in 9 hours</title>
+    <desc lang="en">Cavaliers vs. Hornets starts Sun 03 Jan 4:58 AM</desc>
   </programme>
-  <programme start="20270102090000 +0000" stop="20270103090000 +0000" channel="NBA 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20270102095800 +0000" stop="20270102115800 +0000" channel="NBA 01">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Cavaliers vs. Hornets starts Sun 03 Jan 4:58 AM</desc>
   </programme>
-  <programme start="20270102090000 +0000" stop="20270103090000 +0000" channel="NBA 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20270102115800 +0000" stop="20270102135800 +0000" channel="NBA 01">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Cavaliers vs. Hornets starts Sun 03 Jan 4:58 AM</desc>
   </programme>
-  <programme start="20270102090000 +0000" stop="20270103090000 +0000" channel="NBA 04">
+  <programme start="20270102135800 +0000" stop="20270102155800 +0000" channel="NBA 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Cavaliers vs. Hornets starts Sun 03 Jan 4:58 AM</desc>
+  </programme>
+  <programme start="20270102155800 +0000" stop="20270102175800 +0000" channel="NBA 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Cavaliers vs. Hornets starts Sun 03 Jan 4:58 AM</desc>
+  </programme>
+  <programme start="20270102175800 +0000" stop="20270102202800 +0000" channel="NBA 01">
+    <title lang="en">Cavaliers vs. Hornets ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 03 Jan 4:58 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270102202800 +0000" stop="20270103090000 +0000" channel="NBA 01">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20270102090000 +0000" stop="20270103090000 +0000" channel="NBA 05">
+  <programme start="20270102090000 +0000" stop="20270102095800 +0000" channel="NBA 02">
+    <title lang="en">Live in 13 hours</title>
+    <desc lang="en">Knicks vs. Nuggets starts Sun 03 Jan 8:58 AM</desc>
+  </programme>
+  <programme start="20270102095800 +0000" stop="20270102115800 +0000" channel="NBA 02">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Knicks vs. Nuggets starts Sun 03 Jan 8:58 AM</desc>
+  </programme>
+  <programme start="20270102115800 +0000" stop="20270102135800 +0000" channel="NBA 02">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Knicks vs. Nuggets starts Sun 03 Jan 8:58 AM</desc>
+  </programme>
+  <programme start="20270102135800 +0000" stop="20270102155800 +0000" channel="NBA 02">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Knicks vs. Nuggets starts Sun 03 Jan 8:58 AM</desc>
+  </programme>
+  <programme start="20270102155800 +0000" stop="20270102175800 +0000" channel="NBA 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Knicks vs. Nuggets starts Sun 03 Jan 8:58 AM</desc>
+  </programme>
+  <programme start="20270102175800 +0000" stop="20270102195800 +0000" channel="NBA 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Knicks vs. Nuggets starts Sun 03 Jan 8:58 AM</desc>
+  </programme>
+  <programme start="20270102195800 +0000" stop="20270102215800 +0000" channel="NBA 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Knicks vs. Nuggets starts Sun 03 Jan 8:58 AM</desc>
+  </programme>
+  <programme start="20270102215800 +0000" stop="20270103002800 +0000" channel="NBA 02">
+    <title lang="en">Knicks vs. Nuggets ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 03 Jan 8:58 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270103002800 +0000" stop="20270103090000 +0000" channel="NBA 02">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20270102090000 +0000" stop="20270103090000 +0000" channel="NBA 06">
+  <programme start="20270102090000 +0000" stop="20270102095800 +0000" channel="NBA 03">
+    <title lang="en">Live in 15 hours</title>
+    <desc lang="en">Timberwolves vs. Pacers starts Sun 03 Jan 10:58 AM</desc>
+  </programme>
+  <programme start="20270102095800 +0000" stop="20270102115800 +0000" channel="NBA 03">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Timberwolves vs. Pacers starts Sun 03 Jan 10:58 AM</desc>
+  </programme>
+  <programme start="20270102115800 +0000" stop="20270102135800 +0000" channel="NBA 03">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Timberwolves vs. Pacers starts Sun 03 Jan 10:58 AM</desc>
+  </programme>
+  <programme start="20270102135800 +0000" stop="20270102155800 +0000" channel="NBA 03">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Timberwolves vs. Pacers starts Sun 03 Jan 10:58 AM</desc>
+  </programme>
+  <programme start="20270102155800 +0000" stop="20270102175800 +0000" channel="NBA 03">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Timberwolves vs. Pacers starts Sun 03 Jan 10:58 AM</desc>
+  </programme>
+  <programme start="20270102175800 +0000" stop="20270102195800 +0000" channel="NBA 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Timberwolves vs. Pacers starts Sun 03 Jan 10:58 AM</desc>
+  </programme>
+  <programme start="20270102195800 +0000" stop="20270102215800 +0000" channel="NBA 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Timberwolves vs. Pacers starts Sun 03 Jan 10:58 AM</desc>
+  </programme>
+  <programme start="20270102215800 +0000" stop="20270102235800 +0000" channel="NBA 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Timberwolves vs. Pacers starts Sun 03 Jan 10:58 AM</desc>
+  </programme>
+  <programme start="20270102235800 +0000" stop="20270103022800 +0000" channel="NBA 03">
+    <title lang="en">Timberwolves vs. Pacers ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 03 Jan 10:58 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270103022800 +0000" stop="20270103090000 +0000" channel="NBA 03">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20270102090000 +0000" stop="20270103090000 +0000" channel="NBA 07">
-    <title lang="en">No Event Today</title>
+  <programme start="20270102090000 +0000" stop="20270102095800 +0000" channel="NBA 04">
+    <title lang="en">Live in 15 hours</title>
+    <desc lang="en">Heat vs. Pelicans starts Sun 03 Jan 10:58 AM</desc>
   </programme>
-  <programme start="20270102090000 +0000" stop="20270103090000 +0000" channel="NBA 08">
-    <title lang="en">No Event Today</title>
+  <programme start="20270102095800 +0000" stop="20270102115800 +0000" channel="NBA 04">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Heat vs. Pelicans starts Sun 03 Jan 10:58 AM</desc>
   </programme>
-  <programme start="20270102090000 +0000" stop="20270103090000 +0000" channel="NBA 09">
-    <title lang="en">No Event Today</title>
+  <programme start="20270102115800 +0000" stop="20270102135800 +0000" channel="NBA 04">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Heat vs. Pelicans starts Sun 03 Jan 10:58 AM</desc>
   </programme>
-  <programme start="20270102090000 +0000" stop="20270103090000 +0000" channel="NBA 10">
-    <title lang="en">No Event Today</title>
+  <programme start="20270102135800 +0000" stop="20270102155800 +0000" channel="NBA 04">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Heat vs. Pelicans starts Sun 03 Jan 10:58 AM</desc>
+  </programme>
+  <programme start="20270102155800 +0000" stop="20270102175800 +0000" channel="NBA 04">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Heat vs. Pelicans starts Sun 03 Jan 10:58 AM</desc>
+  </programme>
+  <programme start="20270102175800 +0000" stop="20270102195800 +0000" channel="NBA 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Heat vs. Pelicans starts Sun 03 Jan 10:58 AM</desc>
+  </programme>
+  <programme start="20270102195800 +0000" stop="20270102215800 +0000" channel="NBA 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Heat vs. Pelicans starts Sun 03 Jan 10:58 AM</desc>
+  </programme>
+  <programme start="20270102215800 +0000" stop="20270102235800 +0000" channel="NBA 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Heat vs. Pelicans starts Sun 03 Jan 10:58 AM</desc>
+  </programme>
+  <programme start="20270102235800 +0000" stop="20270103022800 +0000" channel="NBA 04">
+    <title lang="en">Heat vs. Pelicans ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 03 Jan 10:58 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270103022800 +0000" stop="20270103090000 +0000" channel="NBA 04">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20270102090000 +0000" stop="20270102102800 +0000" channel="NBA 05">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Mavericks vs. Hawks starts Sun 03 Jan 11:28 AM</desc>
+  </programme>
+  <programme start="20270102102800 +0000" stop="20270102122800 +0000" channel="NBA 05">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Mavericks vs. Hawks starts Sun 03 Jan 11:28 AM</desc>
+  </programme>
+  <programme start="20270102122800 +0000" stop="20270102142800 +0000" channel="NBA 05">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Mavericks vs. Hawks starts Sun 03 Jan 11:28 AM</desc>
+  </programme>
+  <programme start="20270102142800 +0000" stop="20270102162800 +0000" channel="NBA 05">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Mavericks vs. Hawks starts Sun 03 Jan 11:28 AM</desc>
+  </programme>
+  <programme start="20270102162800 +0000" stop="20270102182800 +0000" channel="NBA 05">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Mavericks vs. Hawks starts Sun 03 Jan 11:28 AM</desc>
+  </programme>
+  <programme start="20270102182800 +0000" stop="20270102202800 +0000" channel="NBA 05">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Mavericks vs. Hawks starts Sun 03 Jan 11:28 AM</desc>
+  </programme>
+  <programme start="20270102202800 +0000" stop="20270102222800 +0000" channel="NBA 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Mavericks vs. Hawks starts Sun 03 Jan 11:28 AM</desc>
+  </programme>
+  <programme start="20270102222800 +0000" stop="20270103002800 +0000" channel="NBA 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Mavericks vs. Hawks starts Sun 03 Jan 11:28 AM</desc>
+  </programme>
+  <programme start="20270103002800 +0000" stop="20270103025800 +0000" channel="NBA 05">
+    <title lang="en">Mavericks vs. Hawks ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 03 Jan 11:28 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270103025800 +0000" stop="20270103090000 +0000" channel="NBA 05">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20270102090000 +0000" stop="20270102105800 +0000" channel="NBA 06">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Jazz vs. Thunder starts Sun 03 Jan 11:58 AM</desc>
+  </programme>
+  <programme start="20270102105800 +0000" stop="20270102125800 +0000" channel="NBA 06">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Jazz vs. Thunder starts Sun 03 Jan 11:58 AM</desc>
+  </programme>
+  <programme start="20270102125800 +0000" stop="20270102145800 +0000" channel="NBA 06">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Jazz vs. Thunder starts Sun 03 Jan 11:58 AM</desc>
+  </programme>
+  <programme start="20270102145800 +0000" stop="20270102165800 +0000" channel="NBA 06">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Jazz vs. Thunder starts Sun 03 Jan 11:58 AM</desc>
+  </programme>
+  <programme start="20270102165800 +0000" stop="20270102185800 +0000" channel="NBA 06">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Jazz vs. Thunder starts Sun 03 Jan 11:58 AM</desc>
+  </programme>
+  <programme start="20270102185800 +0000" stop="20270102205800 +0000" channel="NBA 06">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Jazz vs. Thunder starts Sun 03 Jan 11:58 AM</desc>
+  </programme>
+  <programme start="20270102205800 +0000" stop="20270102225800 +0000" channel="NBA 06">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Jazz vs. Thunder starts Sun 03 Jan 11:58 AM</desc>
+  </programme>
+  <programme start="20270102225800 +0000" stop="20270103005800 +0000" channel="NBA 06">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Jazz vs. Thunder starts Sun 03 Jan 11:58 AM</desc>
+  </programme>
+  <programme start="20270103005800 +0000" stop="20270103032800 +0000" channel="NBA 06">
+    <title lang="en">Jazz vs. Thunder ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 03 Jan 11:58 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270103032800 +0000" stop="20270103090000 +0000" channel="NBA 06">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20270102090000 +0000" stop="20270102105800 +0000" channel="NBA 07">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Lakers vs. Bulls starts Sun 03 Jan 11:58 AM</desc>
+  </programme>
+  <programme start="20270102105800 +0000" stop="20270102125800 +0000" channel="NBA 07">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Lakers vs. Bulls starts Sun 03 Jan 11:58 AM</desc>
+  </programme>
+  <programme start="20270102125800 +0000" stop="20270102145800 +0000" channel="NBA 07">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Lakers vs. Bulls starts Sun 03 Jan 11:58 AM</desc>
+  </programme>
+  <programme start="20270102145800 +0000" stop="20270102165800 +0000" channel="NBA 07">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Lakers vs. Bulls starts Sun 03 Jan 11:58 AM</desc>
+  </programme>
+  <programme start="20270102165800 +0000" stop="20270102185800 +0000" channel="NBA 07">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Lakers vs. Bulls starts Sun 03 Jan 11:58 AM</desc>
+  </programme>
+  <programme start="20270102185800 +0000" stop="20270102205800 +0000" channel="NBA 07">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Lakers vs. Bulls starts Sun 03 Jan 11:58 AM</desc>
+  </programme>
+  <programme start="20270102205800 +0000" stop="20270102225800 +0000" channel="NBA 07">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Lakers vs. Bulls starts Sun 03 Jan 11:58 AM</desc>
+  </programme>
+  <programme start="20270102225800 +0000" stop="20270103005800 +0000" channel="NBA 07">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Lakers vs. Bulls starts Sun 03 Jan 11:58 AM</desc>
+  </programme>
+  <programme start="20270103005800 +0000" stop="20270103032800 +0000" channel="NBA 07">
+    <title lang="en">Lakers vs. Bulls ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 03 Jan 11:58 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270103032800 +0000" stop="20270103090000 +0000" channel="NBA 07">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20270102090000 +0000" stop="20270102092800 +0000" channel="NBA 08">
+    <title lang="en">Live in 17 hours</title>
+    <desc lang="en">Nets vs. Warriors starts Sun 03 Jan 12:28 PM</desc>
+  </programme>
+  <programme start="20270102092800 +0000" stop="20270102112800 +0000" channel="NBA 08">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Nets vs. Warriors starts Sun 03 Jan 12:28 PM</desc>
+  </programme>
+  <programme start="20270102112800 +0000" stop="20270102132800 +0000" channel="NBA 08">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Nets vs. Warriors starts Sun 03 Jan 12:28 PM</desc>
+  </programme>
+  <programme start="20270102132800 +0000" stop="20270102152800 +0000" channel="NBA 08">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Nets vs. Warriors starts Sun 03 Jan 12:28 PM</desc>
+  </programme>
+  <programme start="20270102152800 +0000" stop="20270102172800 +0000" channel="NBA 08">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Nets vs. Warriors starts Sun 03 Jan 12:28 PM</desc>
+  </programme>
+  <programme start="20270102172800 +0000" stop="20270102192800 +0000" channel="NBA 08">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Nets vs. Warriors starts Sun 03 Jan 12:28 PM</desc>
+  </programme>
+  <programme start="20270102192800 +0000" stop="20270102212800 +0000" channel="NBA 08">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Nets vs. Warriors starts Sun 03 Jan 12:28 PM</desc>
+  </programme>
+  <programme start="20270102212800 +0000" stop="20270102232800 +0000" channel="NBA 08">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Nets vs. Warriors starts Sun 03 Jan 12:28 PM</desc>
+  </programme>
+  <programme start="20270102232800 +0000" stop="20270103012800 +0000" channel="NBA 08">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Nets vs. Warriors starts Sun 03 Jan 12:28 PM</desc>
+  </programme>
+  <programme start="20270103012800 +0000" stop="20270103035800 +0000" channel="NBA 08">
+    <title lang="en">Nets vs. Warriors ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 03 Jan 12:28 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270103035800 +0000" stop="20270103090000 +0000" channel="NBA 08">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20270102090000 +0000" stop="20270102095800 +0000" channel="NBA 09">
+    <title lang="en">Live in 17 hours</title>
+    <desc lang="en">Kings vs. Suns starts Sun 03 Jan 12:58 PM</desc>
+  </programme>
+  <programme start="20270102095800 +0000" stop="20270102115800 +0000" channel="NBA 09">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Kings vs. Suns starts Sun 03 Jan 12:58 PM</desc>
+  </programme>
+  <programme start="20270102115800 +0000" stop="20270102135800 +0000" channel="NBA 09">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Kings vs. Suns starts Sun 03 Jan 12:58 PM</desc>
+  </programme>
+  <programme start="20270102135800 +0000" stop="20270102155800 +0000" channel="NBA 09">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Kings vs. Suns starts Sun 03 Jan 12:58 PM</desc>
+  </programme>
+  <programme start="20270102155800 +0000" stop="20270102175800 +0000" channel="NBA 09">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Kings vs. Suns starts Sun 03 Jan 12:58 PM</desc>
+  </programme>
+  <programme start="20270102175800 +0000" stop="20270102195800 +0000" channel="NBA 09">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Kings vs. Suns starts Sun 03 Jan 12:58 PM</desc>
+  </programme>
+  <programme start="20270102195800 +0000" stop="20270102215800 +0000" channel="NBA 09">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Kings vs. Suns starts Sun 03 Jan 12:58 PM</desc>
+  </programme>
+  <programme start="20270102215800 +0000" stop="20270102235800 +0000" channel="NBA 09">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Kings vs. Suns starts Sun 03 Jan 12:58 PM</desc>
+  </programme>
+  <programme start="20270102235800 +0000" stop="20270103015800 +0000" channel="NBA 09">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Kings vs. Suns starts Sun 03 Jan 12:58 PM</desc>
+  </programme>
+  <programme start="20270103015800 +0000" stop="20270103042800 +0000" channel="NBA 09">
+    <title lang="en">Kings vs. Suns ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 03 Jan 12:58 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270103042800 +0000" stop="20270103090000 +0000" channel="NBA 09">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20270102090000 +0000" stop="20270102105800 +0000" channel="NBA 10">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">Celtics vs. Trail Blazers starts Sun 03 Jan 1:58 PM</desc>
+  </programme>
+  <programme start="20270102105800 +0000" stop="20270102125800 +0000" channel="NBA 10">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">Celtics vs. Trail Blazers starts Sun 03 Jan 1:58 PM</desc>
+  </programme>
+  <programme start="20270102125800 +0000" stop="20270102145800 +0000" channel="NBA 10">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">Celtics vs. Trail Blazers starts Sun 03 Jan 1:58 PM</desc>
+  </programme>
+  <programme start="20270102145800 +0000" stop="20270102165800 +0000" channel="NBA 10">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Celtics vs. Trail Blazers starts Sun 03 Jan 1:58 PM</desc>
+  </programme>
+  <programme start="20270102165800 +0000" stop="20270102185800 +0000" channel="NBA 10">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Celtics vs. Trail Blazers starts Sun 03 Jan 1:58 PM</desc>
+  </programme>
+  <programme start="20270102185800 +0000" stop="20270102205800 +0000" channel="NBA 10">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Celtics vs. Trail Blazers starts Sun 03 Jan 1:58 PM</desc>
+  </programme>
+  <programme start="20270102205800 +0000" stop="20270102225800 +0000" channel="NBA 10">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Celtics vs. Trail Blazers starts Sun 03 Jan 1:58 PM</desc>
+  </programme>
+  <programme start="20270102225800 +0000" stop="20270103005800 +0000" channel="NBA 10">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Celtics vs. Trail Blazers starts Sun 03 Jan 1:58 PM</desc>
+  </programme>
+  <programme start="20270103005800 +0000" stop="20270103025800 +0000" channel="NBA 10">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Celtics vs. Trail Blazers starts Sun 03 Jan 1:58 PM</desc>
+  </programme>
+  <programme start="20270103025800 +0000" stop="20270103052800 +0000" channel="NBA 10">
+    <title lang="en">Celtics vs. Trail Blazers ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 03 Jan 1:58 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270103052800 +0000" stop="20270103090000 +0000" channel="NBA 10">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20270102090000 +0000" stop="20270103090000 +0000" channel="NBA 11">
     <title lang="en">No Event Today</title>
