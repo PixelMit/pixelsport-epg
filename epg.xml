@@ -2109,43 +2109,43 @@
   </channel>
   <channel id="Paramount+ 01">
     <display-name>Paramount+ 01</display-name>
-    <display-name>Paramount+ 01: English Football League: Millwall vs. Wolves @ 1 Jan 08:20 AM ET</display-name>
+    <display-name>Paramount+ 01: cbssportshq: Scoreboard Final @ 2 Jan 07:00 AM ET</display-name>
   </channel>
   <channel id="Paramount+ 02">
     <display-name>Paramount+ 02</display-name>
-    <display-name>Paramount+ 02: English Football League: Accrington Stanley vs. Shrewsbury Town @ 1 Jan 10:30 AM ET</display-name>
+    <display-name>Paramount+ 02: Serie A: Cagliari vs. Genoa @ 2 Jan 07:20 AM ET</display-name>
   </channel>
   <channel id="Paramount+ 03">
     <display-name>Paramount+ 03</display-name>
-    <display-name>Paramount+ 03: English Football League: Middlesbrough vs. Preston North End @ 1 Jan 10:30 AM ET</display-name>
+    <display-name>Paramount+ 03: Scottish Professional Football League: Dundee vs. Dundee United @ 2 Jan 08:25 AM ET</display-name>
   </channel>
   <channel id="Paramount+ 04">
     <display-name>Paramount+ 04</display-name>
-    <display-name>Paramount+ 04: English Football League: Wrexham vs. Bolton Wanderers @ 1 Jan 10:30 AM ET</display-name>
+    <display-name>Paramount+ 04: Serie A: Torino vs. Venezia @ 2 Jan 09:50 AM ET</display-name>
   </channel>
   <channel id="Paramount+ 05">
     <display-name>Paramount+ 05</display-name>
-    <display-name>Paramount+ 05: English Football League: The Golazo Show @ 1 Jan 10:30 AM ET</display-name>
+    <display-name>Paramount+ 05: Serie A: Fiorentina vs. Lazio @ 2 Jan 09:50 AM ET</display-name>
   </channel>
   <channel id="Paramount+ 06">
     <display-name>Paramount+ 06</display-name>
-    <display-name>Paramount+ 06: English Football League: Sheffield Wednesday vs. Huddersfield Town @ 1 Jan 10:30 AM ET</display-name>
+    <display-name>Paramount+ 06: English Football League: Northampton Town vs. Bristol Rovers @ 2 Jan 10:50 AM ET</display-name>
   </channel>
   <channel id="Paramount+ 07">
     <display-name>Paramount+ 07</display-name>
-    <display-name>Paramount+ 07: English Football League: West Bromwich Albion vs. Stoke City @ 1 Jan 10:30 AM ET</display-name>
+    <display-name>Paramount+ 07: English Football League: Plymouth Argyle vs. Luton Town @ 2 Jan 10:50 AM ET</display-name>
   </channel>
   <channel id="Paramount+ 08">
     <display-name>Paramount+ 08</display-name>
-    <display-name>Paramount+ 08: English Football League: Birmingham City vs. Portsmouth @ 1 Jan 10:30 AM ET</display-name>
+    <display-name>Paramount+ 08: cbssportshq: Gameday Pregame @ 2 Jan 12:00 PM ET</display-name>
   </channel>
   <channel id="Paramount+ 09">
     <display-name>Paramount+ 09</display-name>
-    <display-name>Paramount+ 09: English Football League: Bristol City vs. West Ham United @ 1 Jan 10:30 AM ET</display-name>
+    <display-name>Paramount+ 09: Serie A: Roma vs. Frosinone @ 2 Jan 12:00 PM ET</display-name>
   </channel>
   <channel id="Paramount+ 10">
     <display-name>Paramount+ 10</display-name>
-    <display-name>Paramount+ 10: cbssportshq: College Football Pregame @ 1 Jan 11:00 AM ET</display-name>
+    <display-name>Paramount+ 10: cbssportshq: HQ Gameday Scoreboard @ 2 Jan 01:30 PM ET</display-name>
   </channel>
   <channel id="Paramount+ 100">
     <display-name>Paramount+ 100</display-name>
@@ -2153,23 +2153,23 @@
   </channel>
   <channel id="Paramount+ 11">
     <display-name>Paramount+ 11</display-name>
-    <display-name>Paramount+ 11: cbssportshq: HQ Gameday Scoreboard @ 1 Jan 01:00 PM ET</display-name>
+    <display-name>Paramount+ 11: Serie A: Monza vs. Milan @ 2 Jan 03:00 PM ET</display-name>
   </channel>
   <channel id="Paramount+ 12">
     <display-name>Paramount+ 12</display-name>
-    <display-name>Paramount+ 12: English Football League: Burnley vs. Sheffield United @ 1 Jan 01:00 PM ET</display-name>
+    <display-name>Paramount+ 12: cbssportshq: Primetime Pregame LIVE @ 2 Jan 07:00 PM ET</display-name>
   </channel>
   <channel id="Paramount+ 13">
     <display-name>Paramount+ 13</display-name>
-    <display-name>Paramount+ 13: cbssportshq: CBS Sports HQ Spotlight @ 1 Jan 05:00 PM ET</display-name>
+    <display-name>Paramount+ 13: PBR: Unleash The Beast: PBR Boston Day 1 @ 2 Jan 08:45 PM ET</display-name>
   </channel>
   <channel id="Paramount+ 14">
     <display-name>Paramount+ 14</display-name>
-    <display-name>Paramount+ 14: cbssportshq: Primetime Pregame LIVE @ 1 Jan 07:00 PM ET</display-name>
+    <display-name>Paramount+ 14: cbssportshq: Scoreboard &amp; Highlights @ 2 Jan 09:00 PM ET</display-name>
   </channel>
   <channel id="Paramount+ 15">
     <display-name>Paramount+ 15</display-name>
-    <display-name>Paramount+ 15: cbssportshq: Scoreboard &amp; Highlights @ 1 Jan 08:00 PM ET</display-name>
+    <display-name>Paramount+ 15: NO EVENT</display-name>
   </channel>
   <channel id="Paramount+ 16">
     <display-name>Paramount+ 16</display-name>
@@ -4759,53 +4759,443 @@
   <programme start="20270102070000 +0000" stop="20270103070000 +0000" channel="PPV EVENT 40">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20270102070000 +0000" stop="20270103070000 +0000" channel="Paramount+ 01">
-    <title lang="en">No Event Today</title>
+  <programme start="20270102070000 +0000" stop="20270102080000 +0000" channel="Paramount+ 01">
+    <title lang="en">Live in 5 hours</title>
+    <desc lang="en">cbssportshq: Scoreboard Final starts Sat 02 Jan 11:00 PM</desc>
   </programme>
-  <programme start="20270102070000 +0000" stop="20270103070000 +0000" channel="Paramount+ 02">
-    <title lang="en">No Event Today</title>
+  <programme start="20270102080000 +0000" stop="20270102100000 +0000" channel="Paramount+ 01">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">cbssportshq: Scoreboard Final starts Sat 02 Jan 11:00 PM</desc>
   </programme>
-  <programme start="20270102070000 +0000" stop="20270103070000 +0000" channel="Paramount+ 03">
-    <title lang="en">No Event Today</title>
+  <programme start="20270102100000 +0000" stop="20270102120000 +0000" channel="Paramount+ 01">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">cbssportshq: Scoreboard Final starts Sat 02 Jan 11:00 PM</desc>
   </programme>
-  <programme start="20270102070000 +0000" stop="20270103070000 +0000" channel="Paramount+ 04">
-    <title lang="en">No Event Today</title>
+  <programme start="20270102120000 +0000" stop="20270102153000 +0000" channel="Paramount+ 01">
+    <title lang="en">cbssportshq: Scoreboard Final ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 02 Jan 11:00 PM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20270102070000 +0000" stop="20270103070000 +0000" channel="Paramount+ 05">
-    <title lang="en">No Event Today</title>
+  <programme start="20270102153000 +0000" stop="20270103070000 +0000" channel="Paramount+ 01">
+    <title lang="en">Signing off</title>
   </programme>
-  <programme start="20270102070000 +0000" stop="20270103070000 +0000" channel="Paramount+ 06">
-    <title lang="en">No Event Today</title>
+  <programme start="20270102070000 +0000" stop="20270102082000 +0000" channel="Paramount+ 02">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Serie A: Cagliari vs. Genoa starts Sat 02 Jan 11:20 PM</desc>
   </programme>
-  <programme start="20270102070000 +0000" stop="20270103070000 +0000" channel="Paramount+ 07">
-    <title lang="en">No Event Today</title>
+  <programme start="20270102082000 +0000" stop="20270102102000 +0000" channel="Paramount+ 02">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Serie A: Cagliari vs. Genoa starts Sat 02 Jan 11:20 PM</desc>
   </programme>
-  <programme start="20270102070000 +0000" stop="20270103070000 +0000" channel="Paramount+ 08">
-    <title lang="en">No Event Today</title>
+  <programme start="20270102102000 +0000" stop="20270102122000 +0000" channel="Paramount+ 02">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Serie A: Cagliari vs. Genoa starts Sat 02 Jan 11:20 PM</desc>
   </programme>
-  <programme start="20270102070000 +0000" stop="20270103070000 +0000" channel="Paramount+ 09">
-    <title lang="en">No Event Today</title>
+  <programme start="20270102122000 +0000" stop="20270102155000 +0000" channel="Paramount+ 02">
+    <title lang="en">Serie A: Cagliari vs. Genoa ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sat 02 Jan 11:20 PM</desc>
+    <category lang="en">Live</category>
   </programme>
-  <programme start="20270102070000 +0000" stop="20270103070000 +0000" channel="Paramount+ 10">
-    <title lang="en">No Event Today</title>
+  <programme start="20270102155000 +0000" stop="20270103070000 +0000" channel="Paramount+ 02">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102072500 +0000" channel="Paramount+ 03">
+    <title lang="en">Live in 7 hours</title>
+    <desc lang="en">Scottish Professional Football League: Dundee vs. Dundee United starts Sun 03 Jan 12:25 AM</desc>
+  </programme>
+  <programme start="20270102072500 +0000" stop="20270102092500 +0000" channel="Paramount+ 03">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Scottish Professional Football League: Dundee vs. Dundee United starts Sun 03 Jan 12:25 AM</desc>
+  </programme>
+  <programme start="20270102092500 +0000" stop="20270102112500 +0000" channel="Paramount+ 03">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Scottish Professional Football League: Dundee vs. Dundee United starts Sun 03 Jan 12:25 AM</desc>
+  </programme>
+  <programme start="20270102112500 +0000" stop="20270102132500 +0000" channel="Paramount+ 03">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Scottish Professional Football League: Dundee vs. Dundee United starts Sun 03 Jan 12:25 AM</desc>
+  </programme>
+  <programme start="20270102132500 +0000" stop="20270102165500 +0000" channel="Paramount+ 03">
+    <title lang="en">Scottish Professional Football League: Dundee vs. Dundee United ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 03 Jan 12:25 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270102165500 +0000" stop="20270103070000 +0000" channel="Paramount+ 03">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102085000 +0000" channel="Paramount+ 04">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Serie A: Torino vs. Venezia starts Sun 03 Jan 1:50 AM</desc>
+  </programme>
+  <programme start="20270102085000 +0000" stop="20270102105000 +0000" channel="Paramount+ 04">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Serie A: Torino vs. Venezia starts Sun 03 Jan 1:50 AM</desc>
+  </programme>
+  <programme start="20270102105000 +0000" stop="20270102125000 +0000" channel="Paramount+ 04">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Serie A: Torino vs. Venezia starts Sun 03 Jan 1:50 AM</desc>
+  </programme>
+  <programme start="20270102125000 +0000" stop="20270102145000 +0000" channel="Paramount+ 04">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Serie A: Torino vs. Venezia starts Sun 03 Jan 1:50 AM</desc>
+  </programme>
+  <programme start="20270102145000 +0000" stop="20270102182000 +0000" channel="Paramount+ 04">
+    <title lang="en">Serie A: Torino vs. Venezia ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 03 Jan 1:50 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270102182000 +0000" stop="20270103070000 +0000" channel="Paramount+ 04">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102085000 +0000" channel="Paramount+ 05">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Serie A: Fiorentina vs. Lazio starts Sun 03 Jan 1:50 AM</desc>
+  </programme>
+  <programme start="20270102085000 +0000" stop="20270102105000 +0000" channel="Paramount+ 05">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Serie A: Fiorentina vs. Lazio starts Sun 03 Jan 1:50 AM</desc>
+  </programme>
+  <programme start="20270102105000 +0000" stop="20270102125000 +0000" channel="Paramount+ 05">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Serie A: Fiorentina vs. Lazio starts Sun 03 Jan 1:50 AM</desc>
+  </programme>
+  <programme start="20270102125000 +0000" stop="20270102145000 +0000" channel="Paramount+ 05">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Serie A: Fiorentina vs. Lazio starts Sun 03 Jan 1:50 AM</desc>
+  </programme>
+  <programme start="20270102145000 +0000" stop="20270102182000 +0000" channel="Paramount+ 05">
+    <title lang="en">Serie A: Fiorentina vs. Lazio ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 03 Jan 1:50 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270102182000 +0000" stop="20270103070000 +0000" channel="Paramount+ 05">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102075000 +0000" channel="Paramount+ 06">
+    <title lang="en">Live in 9 hours</title>
+    <desc lang="en">English Football League: Northampton Town vs. Bristol Rovers starts Sun 03 Jan 2:50 AM</desc>
+  </programme>
+  <programme start="20270102075000 +0000" stop="20270102095000 +0000" channel="Paramount+ 06">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">English Football League: Northampton Town vs. Bristol Rovers starts Sun 03 Jan 2:50 AM</desc>
+  </programme>
+  <programme start="20270102095000 +0000" stop="20270102115000 +0000" channel="Paramount+ 06">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">English Football League: Northampton Town vs. Bristol Rovers starts Sun 03 Jan 2:50 AM</desc>
+  </programme>
+  <programme start="20270102115000 +0000" stop="20270102135000 +0000" channel="Paramount+ 06">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">English Football League: Northampton Town vs. Bristol Rovers starts Sun 03 Jan 2:50 AM</desc>
+  </programme>
+  <programme start="20270102135000 +0000" stop="20270102155000 +0000" channel="Paramount+ 06">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">English Football League: Northampton Town vs. Bristol Rovers starts Sun 03 Jan 2:50 AM</desc>
+  </programme>
+  <programme start="20270102155000 +0000" stop="20270102192000 +0000" channel="Paramount+ 06">
+    <title lang="en">English Football League: Northampton Town vs. Bristol Rovers ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 03 Jan 2:50 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270102192000 +0000" stop="20270103070000 +0000" channel="Paramount+ 06">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102075000 +0000" channel="Paramount+ 07">
+    <title lang="en">Live in 9 hours</title>
+    <desc lang="en">English Football League: Plymouth Argyle vs. Luton Town starts Sun 03 Jan 2:50 AM</desc>
+  </programme>
+  <programme start="20270102075000 +0000" stop="20270102095000 +0000" channel="Paramount+ 07">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">English Football League: Plymouth Argyle vs. Luton Town starts Sun 03 Jan 2:50 AM</desc>
+  </programme>
+  <programme start="20270102095000 +0000" stop="20270102115000 +0000" channel="Paramount+ 07">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">English Football League: Plymouth Argyle vs. Luton Town starts Sun 03 Jan 2:50 AM</desc>
+  </programme>
+  <programme start="20270102115000 +0000" stop="20270102135000 +0000" channel="Paramount+ 07">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">English Football League: Plymouth Argyle vs. Luton Town starts Sun 03 Jan 2:50 AM</desc>
+  </programme>
+  <programme start="20270102135000 +0000" stop="20270102155000 +0000" channel="Paramount+ 07">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">English Football League: Plymouth Argyle vs. Luton Town starts Sun 03 Jan 2:50 AM</desc>
+  </programme>
+  <programme start="20270102155000 +0000" stop="20270102192000 +0000" channel="Paramount+ 07">
+    <title lang="en">English Football League: Plymouth Argyle vs. Luton Town ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 03 Jan 2:50 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270102192000 +0000" stop="20270103070000 +0000" channel="Paramount+ 07">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102090000 +0000" channel="Paramount+ 08">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">cbssportshq: Gameday Pregame starts Sun 03 Jan 4:00 AM</desc>
+  </programme>
+  <programme start="20270102090000 +0000" stop="20270102110000 +0000" channel="Paramount+ 08">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">cbssportshq: Gameday Pregame starts Sun 03 Jan 4:00 AM</desc>
+  </programme>
+  <programme start="20270102110000 +0000" stop="20270102130000 +0000" channel="Paramount+ 08">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">cbssportshq: Gameday Pregame starts Sun 03 Jan 4:00 AM</desc>
+  </programme>
+  <programme start="20270102130000 +0000" stop="20270102150000 +0000" channel="Paramount+ 08">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">cbssportshq: Gameday Pregame starts Sun 03 Jan 4:00 AM</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102170000 +0000" channel="Paramount+ 08">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">cbssportshq: Gameday Pregame starts Sun 03 Jan 4:00 AM</desc>
+  </programme>
+  <programme start="20270102170000 +0000" stop="20270102203000 +0000" channel="Paramount+ 08">
+    <title lang="en">cbssportshq: Gameday Pregame ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 03 Jan 4:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270102203000 +0000" stop="20270103070000 +0000" channel="Paramount+ 08">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102090000 +0000" channel="Paramount+ 09">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Serie A: Roma vs. Frosinone starts Sun 03 Jan 4:00 AM</desc>
+  </programme>
+  <programme start="20270102090000 +0000" stop="20270102110000 +0000" channel="Paramount+ 09">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Serie A: Roma vs. Frosinone starts Sun 03 Jan 4:00 AM</desc>
+  </programme>
+  <programme start="20270102110000 +0000" stop="20270102130000 +0000" channel="Paramount+ 09">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Serie A: Roma vs. Frosinone starts Sun 03 Jan 4:00 AM</desc>
+  </programme>
+  <programme start="20270102130000 +0000" stop="20270102150000 +0000" channel="Paramount+ 09">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Serie A: Roma vs. Frosinone starts Sun 03 Jan 4:00 AM</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102170000 +0000" channel="Paramount+ 09">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Serie A: Roma vs. Frosinone starts Sun 03 Jan 4:00 AM</desc>
+  </programme>
+  <programme start="20270102170000 +0000" stop="20270102203000 +0000" channel="Paramount+ 09">
+    <title lang="en">Serie A: Roma vs. Frosinone ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 03 Jan 4:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270102203000 +0000" stop="20270103070000 +0000" channel="Paramount+ 09">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102083000 +0000" channel="Paramount+ 10">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">cbssportshq: HQ Gameday Scoreboard starts Sun 03 Jan 5:30 AM</desc>
+  </programme>
+  <programme start="20270102083000 +0000" stop="20270102103000 +0000" channel="Paramount+ 10">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">cbssportshq: HQ Gameday Scoreboard starts Sun 03 Jan 5:30 AM</desc>
+  </programme>
+  <programme start="20270102103000 +0000" stop="20270102123000 +0000" channel="Paramount+ 10">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">cbssportshq: HQ Gameday Scoreboard starts Sun 03 Jan 5:30 AM</desc>
+  </programme>
+  <programme start="20270102123000 +0000" stop="20270102143000 +0000" channel="Paramount+ 10">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">cbssportshq: HQ Gameday Scoreboard starts Sun 03 Jan 5:30 AM</desc>
+  </programme>
+  <programme start="20270102143000 +0000" stop="20270102163000 +0000" channel="Paramount+ 10">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">cbssportshq: HQ Gameday Scoreboard starts Sun 03 Jan 5:30 AM</desc>
+  </programme>
+  <programme start="20270102163000 +0000" stop="20270102183000 +0000" channel="Paramount+ 10">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">cbssportshq: HQ Gameday Scoreboard starts Sun 03 Jan 5:30 AM</desc>
+  </programme>
+  <programme start="20270102183000 +0000" stop="20270102220000 +0000" channel="Paramount+ 10">
+    <title lang="en">cbssportshq: HQ Gameday Scoreboard ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 03 Jan 5:30 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270102220000 +0000" stop="20270103070000 +0000" channel="Paramount+ 10">
+    <title lang="en">Signing off</title>
   </programme>
   <programme start="20270102070000 +0000" stop="20270103070000 +0000" channel="Paramount+ 100">
     <title lang="en">No Event Today</title>
   </programme>
-  <programme start="20270102070000 +0000" stop="20270103070000 +0000" channel="Paramount+ 11">
-    <title lang="en">No Event Today</title>
+  <programme start="20270102070000 +0000" stop="20270102080000 +0000" channel="Paramount+ 11">
+    <title lang="en">Live in 13 hours</title>
+    <desc lang="en">Serie A: Monza vs. Milan starts Sun 03 Jan 7:00 AM</desc>
   </programme>
-  <programme start="20270102070000 +0000" stop="20270103070000 +0000" channel="Paramount+ 12">
-    <title lang="en">No Event Today</title>
+  <programme start="20270102080000 +0000" stop="20270102100000 +0000" channel="Paramount+ 11">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">Serie A: Monza vs. Milan starts Sun 03 Jan 7:00 AM</desc>
   </programme>
-  <programme start="20270102070000 +0000" stop="20270103070000 +0000" channel="Paramount+ 13">
+  <programme start="20270102100000 +0000" stop="20270102120000 +0000" channel="Paramount+ 11">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">Serie A: Monza vs. Milan starts Sun 03 Jan 7:00 AM</desc>
+  </programme>
+  <programme start="20270102120000 +0000" stop="20270102140000 +0000" channel="Paramount+ 11">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">Serie A: Monza vs. Milan starts Sun 03 Jan 7:00 AM</desc>
+  </programme>
+  <programme start="20270102140000 +0000" stop="20270102160000 +0000" channel="Paramount+ 11">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">Serie A: Monza vs. Milan starts Sun 03 Jan 7:00 AM</desc>
+  </programme>
+  <programme start="20270102160000 +0000" stop="20270102180000 +0000" channel="Paramount+ 11">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">Serie A: Monza vs. Milan starts Sun 03 Jan 7:00 AM</desc>
+  </programme>
+  <programme start="20270102180000 +0000" stop="20270102200000 +0000" channel="Paramount+ 11">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">Serie A: Monza vs. Milan starts Sun 03 Jan 7:00 AM</desc>
+  </programme>
+  <programme start="20270102200000 +0000" stop="20270102233000 +0000" channel="Paramount+ 11">
+    <title lang="en">Serie A: Monza vs. Milan ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 03 Jan 7:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270102233000 +0000" stop="20270103070000 +0000" channel="Paramount+ 11">
     <title lang="en">Signing off</title>
   </programme>
-  <programme start="20270102070000 +0000" stop="20270103070000 +0000" channel="Paramount+ 14">
+  <programme start="20270102070000 +0000" stop="20270102080000 +0000" channel="Paramount+ 12">
+    <title lang="en">Live in 17 hours</title>
+    <desc lang="en">cbssportshq: Primetime Pregame LIVE starts Sun 03 Jan 11:00 AM</desc>
+  </programme>
+  <programme start="20270102080000 +0000" stop="20270102100000 +0000" channel="Paramount+ 12">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">cbssportshq: Primetime Pregame LIVE starts Sun 03 Jan 11:00 AM</desc>
+  </programme>
+  <programme start="20270102100000 +0000" stop="20270102120000 +0000" channel="Paramount+ 12">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">cbssportshq: Primetime Pregame LIVE starts Sun 03 Jan 11:00 AM</desc>
+  </programme>
+  <programme start="20270102120000 +0000" stop="20270102140000 +0000" channel="Paramount+ 12">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">cbssportshq: Primetime Pregame LIVE starts Sun 03 Jan 11:00 AM</desc>
+  </programme>
+  <programme start="20270102140000 +0000" stop="20270102160000 +0000" channel="Paramount+ 12">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">cbssportshq: Primetime Pregame LIVE starts Sun 03 Jan 11:00 AM</desc>
+  </programme>
+  <programme start="20270102160000 +0000" stop="20270102180000 +0000" channel="Paramount+ 12">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">cbssportshq: Primetime Pregame LIVE starts Sun 03 Jan 11:00 AM</desc>
+  </programme>
+  <programme start="20270102180000 +0000" stop="20270102200000 +0000" channel="Paramount+ 12">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">cbssportshq: Primetime Pregame LIVE starts Sun 03 Jan 11:00 AM</desc>
+  </programme>
+  <programme start="20270102200000 +0000" stop="20270102220000 +0000" channel="Paramount+ 12">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">cbssportshq: Primetime Pregame LIVE starts Sun 03 Jan 11:00 AM</desc>
+  </programme>
+  <programme start="20270102220000 +0000" stop="20270103000000 +0000" channel="Paramount+ 12">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">cbssportshq: Primetime Pregame LIVE starts Sun 03 Jan 11:00 AM</desc>
+  </programme>
+  <programme start="20270103000000 +0000" stop="20270103033000 +0000" channel="Paramount+ 12">
+    <title lang="en">cbssportshq: Primetime Pregame LIVE ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 03 Jan 11:00 AM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270103033000 +0000" stop="20270103070000 +0000" channel="Paramount+ 12">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102074500 +0000" channel="Paramount+ 13">
+    <title lang="en">Live in 19 hours</title>
+    <desc lang="en">PBR: Unleash The Beast: PBR Boston Day 1 starts Sun 03 Jan 12:45 PM</desc>
+  </programme>
+  <programme start="20270102074500 +0000" stop="20270102094500 +0000" channel="Paramount+ 13">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">PBR: Unleash The Beast: PBR Boston Day 1 starts Sun 03 Jan 12:45 PM</desc>
+  </programme>
+  <programme start="20270102094500 +0000" stop="20270102114500 +0000" channel="Paramount+ 13">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">PBR: Unleash The Beast: PBR Boston Day 1 starts Sun 03 Jan 12:45 PM</desc>
+  </programme>
+  <programme start="20270102114500 +0000" stop="20270102134500 +0000" channel="Paramount+ 13">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">PBR: Unleash The Beast: PBR Boston Day 1 starts Sun 03 Jan 12:45 PM</desc>
+  </programme>
+  <programme start="20270102134500 +0000" stop="20270102154500 +0000" channel="Paramount+ 13">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">PBR: Unleash The Beast: PBR Boston Day 1 starts Sun 03 Jan 12:45 PM</desc>
+  </programme>
+  <programme start="20270102154500 +0000" stop="20270102174500 +0000" channel="Paramount+ 13">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">PBR: Unleash The Beast: PBR Boston Day 1 starts Sun 03 Jan 12:45 PM</desc>
+  </programme>
+  <programme start="20270102174500 +0000" stop="20270102194500 +0000" channel="Paramount+ 13">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">PBR: Unleash The Beast: PBR Boston Day 1 starts Sun 03 Jan 12:45 PM</desc>
+  </programme>
+  <programme start="20270102194500 +0000" stop="20270102214500 +0000" channel="Paramount+ 13">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">PBR: Unleash The Beast: PBR Boston Day 1 starts Sun 03 Jan 12:45 PM</desc>
+  </programme>
+  <programme start="20270102214500 +0000" stop="20270102234500 +0000" channel="Paramount+ 13">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">PBR: Unleash The Beast: PBR Boston Day 1 starts Sun 03 Jan 12:45 PM</desc>
+  </programme>
+  <programme start="20270102234500 +0000" stop="20270103014500 +0000" channel="Paramount+ 13">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">PBR: Unleash The Beast: PBR Boston Day 1 starts Sun 03 Jan 12:45 PM</desc>
+  </programme>
+  <programme start="20270103014500 +0000" stop="20270103051500 +0000" channel="Paramount+ 13">
+    <title lang="en">PBR: Unleash The Beast: PBR Boston Day 1 ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 03 Jan 12:45 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270103051500 +0000" stop="20270103070000 +0000" channel="Paramount+ 13">
+    <title lang="en">Signing off</title>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102080000 +0000" channel="Paramount+ 14">
+    <title lang="en">Live in 19 hours</title>
+    <desc lang="en">cbssportshq: Scoreboard &amp; Highlights starts Sun 03 Jan 1:00 PM</desc>
+  </programme>
+  <programme start="20270102080000 +0000" stop="20270102100000 +0000" channel="Paramount+ 14">
+    <title lang="en">Live in 18 hours</title>
+    <desc lang="en">cbssportshq: Scoreboard &amp; Highlights starts Sun 03 Jan 1:00 PM</desc>
+  </programme>
+  <programme start="20270102100000 +0000" stop="20270102120000 +0000" channel="Paramount+ 14">
+    <title lang="en">Live in 16 hours</title>
+    <desc lang="en">cbssportshq: Scoreboard &amp; Highlights starts Sun 03 Jan 1:00 PM</desc>
+  </programme>
+  <programme start="20270102120000 +0000" stop="20270102140000 +0000" channel="Paramount+ 14">
+    <title lang="en">Live in 14 hours</title>
+    <desc lang="en">cbssportshq: Scoreboard &amp; Highlights starts Sun 03 Jan 1:00 PM</desc>
+  </programme>
+  <programme start="20270102140000 +0000" stop="20270102160000 +0000" channel="Paramount+ 14">
+    <title lang="en">Live in 12 hours</title>
+    <desc lang="en">cbssportshq: Scoreboard &amp; Highlights starts Sun 03 Jan 1:00 PM</desc>
+  </programme>
+  <programme start="20270102160000 +0000" stop="20270102180000 +0000" channel="Paramount+ 14">
+    <title lang="en">Live in 10 hours</title>
+    <desc lang="en">cbssportshq: Scoreboard &amp; Highlights starts Sun 03 Jan 1:00 PM</desc>
+  </programme>
+  <programme start="20270102180000 +0000" stop="20270102200000 +0000" channel="Paramount+ 14">
+    <title lang="en">Live in 8 hours</title>
+    <desc lang="en">cbssportshq: Scoreboard &amp; Highlights starts Sun 03 Jan 1:00 PM</desc>
+  </programme>
+  <programme start="20270102200000 +0000" stop="20270102220000 +0000" channel="Paramount+ 14">
+    <title lang="en">Live in 6 hours</title>
+    <desc lang="en">cbssportshq: Scoreboard &amp; Highlights starts Sun 03 Jan 1:00 PM</desc>
+  </programme>
+  <programme start="20270102220000 +0000" stop="20270103000000 +0000" channel="Paramount+ 14">
+    <title lang="en">Live in 4 hours</title>
+    <desc lang="en">cbssportshq: Scoreboard &amp; Highlights starts Sun 03 Jan 1:00 PM</desc>
+  </programme>
+  <programme start="20270103000000 +0000" stop="20270103020000 +0000" channel="Paramount+ 14">
+    <title lang="en">Live in 2 hours</title>
+    <desc lang="en">cbssportshq: Scoreboard &amp; Highlights starts Sun 03 Jan 1:00 PM</desc>
+  </programme>
+  <programme start="20270103020000 +0000" stop="20270103053000 +0000" channel="Paramount+ 14">
+    <title lang="en">cbssportshq: Scoreboard &amp; Highlights ᴸᶦᵛᵉ</title>
+    <desc lang="en">Sun 03 Jan 1:00 PM</desc>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270103053000 +0000" stop="20270103070000 +0000" channel="Paramount+ 14">
     <title lang="en">Signing off</title>
   </programme>
   <programme start="20270102070000 +0000" stop="20270103070000 +0000" channel="Paramount+ 15">
-    <title lang="en">Signing off</title>
+    <title lang="en">No Event Today</title>
   </programme>
   <programme start="20270102070000 +0000" stop="20270103070000 +0000" channel="Paramount+ 16">
     <title lang="en">No Event Today</title>
